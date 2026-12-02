@@ -1,0 +1,110 @@
+<!doctype html><html><body style="margin:0;background:#dfeaf5">
+<canvas id="c" width="600" height="1000"></canvas>
+<script type="module">
+import * as THREE from './three.module.js';
+const mode = new URLSearchParams(location.search).get('mode') || 'blocky';
+const C = { skin: 0xb9784f, hair: 0x1d1418, shirt: 0xd9692b, tee: 0xf4efe6, jeans: 0x3b5ba5, shoe: 0xf4f4f4, sole: 0xc7343a, ink: 0x241726 };
+const r = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1); r.setSize(600, 1000, false); r.setClearColor(0xdfeaf5);
+r.shadowMap.enabled = true; r.toneMapping = THREE.NeutralToneMapping; r.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(28, 0.6, 0.1, 100);
+cam.position.set(2.6, 3.0, 12.5); cam.lookAt(0, 2.2, 0);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a7f90, 1.6));
+const sun = new THREE.DirectionalLight(0xfff1dc, 2.4); sun.position.set(4, 7, 6); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); scene.add(sun);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(2.2, 48), new THREE.ShadowMaterial({ opacity: 0.22 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+// batik texture
+function batikTex() {
+  const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g = cv.getContext('2d');
+  g.fillStyle = '#d9692b'; g.fillRect(0, 0, 256, 256);
+  for (let y = 0; y < 256; y += 64) for (let x = 0; x < 256; x += 64) {
+    g.fillStyle = '#8a2e14'; g.beginPath(); g.moveTo(x + 32, y + 8); g.lineTo(x + 50, y + 32); g.lineTo(x + 32, y + 56); g.lineTo(x + 14, y + 32); g.fill();
+    g.fillStyle = '#f2c14e'; g.beginPath(); g.arc(x + 32, y + 32, 6, 0, 7); g.fill(); g.beginPath(); g.arc(x, y, 7, 0, 7); g.fill();
+  }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t;
+}
+// face texture (drawn, like a decal)
+function faceTex(w, h, toy) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const g = cv.getContext('2d');
+  g.fillStyle = '#b9784f'; g.fillRect(0, 0, w, h);
+  const ink = '#241726', ex = w * 0.3, ey = h * 0.46, sp = w * 0.2;
+  g.fillStyle = ink; g.strokeStyle = ink; g.lineCap = 'round';
+  // brows
+  g.lineWidth = h * 0.045;
+  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(w / 2 + s * sp - w * 0.09, ey - h * 0.15 + (toy ? 0 : 4)); g.quadraticCurveTo(w / 2 + s * sp, ey - h * 0.2, w / 2 + s * sp + w * 0.09, ey - h * 0.15); g.stroke(); }
+  // eyes
+  for (const s of [-1, 1]) {
+    if (toy) { g.fillStyle = '#fff'; g.beginPath(); g.ellipse(w / 2 + s * sp, ey, w * 0.085, h * 0.11, 0, 0, 7); g.fill(); g.fillStyle = ink; g.beginPath(); g.arc(w / 2 + s * sp + 3, ey + 4, w * 0.055, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(w / 2 + s * sp + 9, ey - 6, w * 0.02, 0, 7); g.fill(); }
+    else { g.fillStyle = ink; g.beginPath(); g.ellipse(w / 2 + s * sp, ey, w * 0.045, h * 0.075, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(w / 2 + s * sp + 4, ey - 7, w * 0.015, 0, 7); g.fill(); }
+  }
+  // grin
+  g.fillStyle = '#7a1f2b'; g.beginPath(); g.moveTo(w * 0.34, h * 0.68); g.quadraticCurveTo(w / 2, h * 0.86, w * 0.66, h * 0.68); g.quadraticCurveTo(w / 2, h * 0.74, w * 0.34, h * 0.68); g.fill();
+  g.lineWidth = h * 0.02; g.stroke();
+  g.fillStyle = '#fff'; g.fillRect(w * 0.4, h * 0.695, w * 0.2, h * 0.03);
+  g.fillStyle = 'rgba(224,123,95,.5)'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(w / 2 + s * w * 0.33, h * 0.66, w * 0.07, h * 0.035, 0, 0, 7); g.fill(); }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+const M = (c, extra = {}) => mode === 'toy' ? new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.45, clearcoat: 0.6, clearcoatRoughness: 0.35, ...extra }) : new THREE.MeshStandardMaterial({ color: c, roughness: 0.7, ...extra });
+const add = (geo, mat, x, y, z, parent = scene) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = true; m.receiveShadow = true; parent.add(m); return m; };
+const batik = batikTex();
+
+if (mode === 'blocky') {
+  // Roblox-like proportions: 2-unit torso, 1x2 limbs, box head, all chunky boxes with slight bevel
+  const B = (w, h, d) => new THREE.BoxGeometry(w, h, d, 1, 1, 1);
+  // legs
+  for (const s of [-1, 1]) {
+    add(B(0.48, 1.25, 0.5), M(C.jeans), s * 0.26, 0.85, 0);
+    add(B(0.52, 0.25, 0.62), M(C.shoe), s * 0.26, 0.13, 0.05);
+    add(B(0.54, 0.07, 0.64), M(C.sole), s * 0.26, 0.02, 0.05);
+  }
+  // torso: tee + open batik shirt
+  const shirtMat = M(0xffffff, { map: batik }); batik.repeat.set(2, 2);
+  add(B(1.04, 1.25, 0.52), shirtMat, 0, 2.1, 0);
+  add(B(0.36, 1.2, 0.04), M(C.tee), 0, 2.1, 0.27);
+  // arms (one waving)
+  add(B(0.44, 1.2, 0.48), shirtMat, -0.76, 2.05, 0);
+  add(B(0.4, 0.3, 0.44), M(C.skin), -0.76, 1.32, 0);
+  const arm = new THREE.Group(); arm.position.set(0.76, 2.6, 0); arm.rotation.z = 2.5; scene.add(arm);
+  add(B(0.44, 1.2, 0.48), shirtMat, 0, -0.55, 0, arm); add(B(0.4, 0.3, 0.44), M(C.skin), 0, -1.27, 0, arm);
+  // head: box with face decal on the front
+  const headMats = [M(C.skin), M(C.skin), M(C.skin), M(C.skin), M(0xffffff, { map: faceTex(256, 256, false) }), M(C.skin)];
+  add(new THREE.BoxGeometry(0.95, 0.95, 0.95), headMats, 0, 3.25, 0);
+  add(B(0.3, 0.25, 0.3), M(C.skin), 0, 2.8, 0);
+  // hair: chunky block cap + spikes
+  add(B(1.02, 0.3, 1.02), M(C.hair), 0, 3.73, -0.02);
+  add(B(1.02, 0.55, 0.2), M(C.hair), 0, 3.5, -0.43);
+  for (let i = -2; i <= 2; i++) { const sp = add(B(0.2, 0.28, 0.2), M(C.hair), i * 0.21, 3.66, 0.43); sp.rotation.z = i * 0.15; }
+  const cow = add(B(0.14, 0.32, 0.14), M(C.hair), 0.12, 4.0, 0); cow.rotation.z = -0.5;
+} else {
+  // soft toy: big round head, small rounded body, capsule limbs
+  const cap = (r, l) => new THREE.CapsuleGeometry(r, l, 8, 24);
+  for (const s of [-1, 1]) {
+    add(cap(0.2, 0.55), M(C.jeans), s * 0.27, 0.62, 0);
+    const shoe = add(new THREE.SphereGeometry(0.27, 32, 16), M(C.shoe), s * 0.29, 0.16, 0.08); shoe.scale.set(1, 0.6, 1.35);
+    const so = add(new THREE.CylinderGeometry(0.28, 0.28, 0.06, 32), M(C.sole), s * 0.29, 0.04, 0.08); so.scale.set(1, 1, 1.3);
+  }
+  const bodyMat = M(0xffffff, { map: batik }); batik.repeat.set(3, 2);
+  const body = add(new THREE.SphereGeometry(0.62, 48, 32), bodyMat, 0, 1.5, 0); body.scale.set(1, 1.15, 0.85);
+  const tee = add(new THREE.SphereGeometry(0.62, 48, 32, -0.45, 0.9, 0.6, 1.9), M(C.tee), 0, 1.5, 0.012); tee.scale.set(1, 1.15, 0.85); tee.rotation.y = 0;
+  add(cap(0.16, 0.5), bodyMat, -0.7, 1.45, 0).rotation.z = -0.35;
+  add(new THREE.SphereGeometry(0.17, 24, 16), M(C.skin), -0.83, 1.08, 0);
+  const arm = add(cap(0.16, 0.5), bodyMat, 0.72, 2.0, 0); arm.rotation.z = -2.5;
+  add(new THREE.SphereGeometry(0.17, 24, 16), M(C.skin), 0.92, 2.38, 0);
+  // head
+  // full-wrap head texture: skin everywhere, face drawn at u = 0.25 (the +z front of a SphereGeometry)
+  const fcv = document.createElement('canvas'); fcv.width = 1024; fcv.height = 512; const fg = fcv.getContext('2d');
+  fg.fillStyle = '#b9784f'; fg.fillRect(0, 0, 1024, 512);
+  const ft = faceTex(320, 240, true).image; fg.drawImage(ft, 256 - 160, 170, 320, 240);
+  const htex = new THREE.CanvasTexture(fcv); htex.colorSpace = THREE.SRGBColorSpace;
+  const head = add(new THREE.SphereGeometry(0.95, 64, 48), M(0xffffff, { map: htex }), 0, 2.95, 0); head.scale.set(1.05, 0.95, 0.95);
+  for (const s of [-1, 1]) add(new THREE.SphereGeometry(0.2, 24, 16), M(C.skin), s * 0.98, 2.92, 0).scale.set(0.5, 1, 0.8);
+  // hair: smooth helmet with tufts
+  const hair = add(new THREE.SphereGeometry(1.0, 64, 32, 0, Math.PI * 2, 0, 1.25), M(C.hair), 0, 3.0, -0.05); hair.scale.set(1.07, 1.0, 1.0); hair.rotation.x = -0.35;
+  for (let i = -2; i <= 2; i++) { const t = add(new THREE.ConeGeometry(0.17, 0.4, 16), M(C.hair), i * 0.3, 3.62 - Math.abs(i) * 0.08, 0.62 - Math.abs(i) * 0.06); t.rotation.x = 1.9; t.rotation.z = -i * 0.25; }
+  const cow = add(new THREE.ConeGeometry(0.1, 0.45, 12), M(C.hair), 0.15, 3.98, 0); cow.rotation.z = -0.5;
+  cam.position.set(2.2, 2.8, 11); cam.lookAt(0, 2.05, 0);
+}
+r.render(scene, cam);
+window.done = true;
+</script></body></html>
