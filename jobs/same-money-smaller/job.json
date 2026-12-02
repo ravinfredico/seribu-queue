@@ -1,6 +1,7 @@
 {
   "slug": "same-money-smaller",
   "number": 2,
+  "priority": 1,
   "title": "Same Money, Smaller",
   "compositionId": "KrismonShort",
   "outputFolder": "2026-12-09_same-money-smaller",

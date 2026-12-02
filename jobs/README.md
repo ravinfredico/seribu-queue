@@ -20,6 +20,7 @@ jobs/<slug>/
 {
   "slug": "same-money-smaller",
   "number": 2,
+  "priority": 1,
   "title": "Same Money, Smaller",
   "compositionId": "KrismonShort",
   "outputFolder": "2026-12-09_same-money-smaller",
@@ -34,7 +35,7 @@ jobs/<slug>/
   "render": { "codec": "h264", "crf": 16, "scale": 1.3333333333333333, "gl": "angle", "concurrency": 2, "retryConcurrency": 1, "timeoutMs": 120000 }
 }
 ```
-The composition must be registered in `pipeline/remotion/src/Root.tsx`. The worker renders it from this repo's
+Higher `priority` renders first (default 0), then lower `number`. The composition must be registered in `pipeline/remotion/src/Root.tsx`. The worker renders it from this repo's
 `pipeline/remotion/src` with the Remotion runtime bundled in the app, muxes `mix` onto the silent video and saves
 `final.mp4`, `caption.txt`, `script.md` and `sources.md` to `Videos\Seribu\<outputFolder>\`.
 

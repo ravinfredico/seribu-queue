@@ -126,7 +126,8 @@ class WorkerHost extends EventEmitter {
 
   planRenders() {
     if (!this.getSettings().autoRender) return;
-    for (const item of this.queue.read().jobs) {
+    const jobs = [...this.queue.read().jobs].sort((a, b) => (b.job.priority || 0) - (a.job.priority || 0) || (a.job.number || 0) - (b.job.number || 0));
+    for (const item of jobs) {
       if (this.needsRender(item)) {
         this.pending.push({ kind: 'render', slug: item.slug, requestId: this.requestIdOf(item) });
         this.addLog(this.logKey('render', item.slug), `Queued render of ${item.job.title}`);
