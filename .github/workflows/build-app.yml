@@ -71,8 +71,9 @@ jobs:
         run: |
           $setup = (Get-Item dist/Shorts-Studio-Setup-*.exe).FullName
           Start-Process -FilePath $setup -ArgumentList "/S" -Wait
-          $exe = Join-Path $env:LOCALAPPDATA "Programs\Shorts Studio\Shorts Studio.exe"
-          if (!(Test-Path $exe)) { throw "Installer did not create $exe" }
+          $found = Get-ChildItem (Join-Path $env:LOCALAPPDATA "Programs") -Recurse -Filter "Shorts Studio.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (!$found) { throw "Installer did not create Shorts Studio.exe under %LOCALAPPDATA%\Programs" }
+          $exe = $found.FullName
           "STUDIO_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Append
           Write-Host "Installed $exe"
 
