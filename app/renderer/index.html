@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' studio: data:; media-src 'self' studio:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; connect-src 'self'">
+<title>Shorts Studio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <nav class="side" aria-label="Main">
+    <div class="brand">
+      <div class="logo">S</div>
+      <div><div class="brand-name">Shorts Studio</div><div class="brand-sub">Seribu Stories</div></div>
+    </div>
+    <a href="#pipeline" data-nav="pipeline">Pipeline</a>
+    <a href="#studio" data-nav="studio">Video studio</a>
+    <a href="#cast" data-nav="cast">Characters and sets</a>
+    <a href="#schedule" data-nav="schedule">Schedule and publish</a>
+    <a href="#insights" data-nav="insights">Analytics and autopilot</a>
+    <div class="side-bottom">
+      <div class="worker-card" id="worker-card"></div>
+      <button type="button" class="side-btn" data-act="settings">Settings</button>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

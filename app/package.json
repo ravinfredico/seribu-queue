@@ -1,0 +1,26 @@
+{
+  "name": "shorts-studio",
+  "productName": "Shorts Studio",
+  "version": "0.1.0",
+  "description": "Seribu Stories: pipeline dashboard, render queue and render worker",
+  "author": "Seribu Stories",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main/main.js",
+  "repository": { "type": "git", "url": "https://github.com/ravinfredico/seribu-queue.git" },
+  "scripts": {
+    "start": "electron .",
+    "runtime": "npm ci --prefix runtime --no-audit --no-fund",
+    "icons": "node scripts/make-icons.js",
+    "test": "node --test test/",
+    "dist": "electron-builder --win --x64 --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11",
+    "isomorphic-git": "1.44.22"
+  },
+  "devDependencies": {
+    "electron": "45.6.0",
+    "electron-builder": "26.18.0"
+  }
+}

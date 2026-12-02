@@ -1,0 +1,40 @@
+appId: com.seribu.shortsstudio
+productName: Shorts Studio
+copyright: Seribu Stories
+directories:
+  output: dist
+  buildResources: build
+files:
+  - main/**
+  - renderer/**
+  - build/icon.png
+  - build/tray.png
+  - package.json
+  - "!**/*.map"
+extraResources:
+  - from: worker
+    to: worker
+  - from: runtime
+    to: runtime
+    filter:
+      - "**/*"
+asar: true
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: build/icon.png
+  artifactName: Shorts-Studio-Setup-${version}.${ext}
+nsis:
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: Shorts Studio
+  runAfterFinish: true
+  deleteAppDataOnUninstall: false
+publish:
+  - provider: github
+    owner: ravinfredico
+    repo: seribu-queue
+    releaseType: release

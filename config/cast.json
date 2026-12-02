@@ -1,0 +1,113 @@
+{
+  "style": "The skill's 2D character style (toon.ts bodyFront): lopsided round head, plum outline, bean torso, single-line limbs.",
+  "source": "pipeline/remotion/src/videos/krismon/cast2d.ts",
+  "expressions": [
+    "grin",
+    "smile",
+    "shock",
+    "stern",
+    "laugh",
+    "neutral",
+    "blink"
+  ],
+  "characters": [
+    {
+      "id": "raka",
+      "name": "Raka",
+      "role": "Hero",
+      "image": "raka.png",
+      "colors": {
+        "shirt": "#f2c14e",
+        "pants": "#3b5ba5",
+        "shoes": "#5a3b2a",
+        "hair": "#6b4a32"
+      }
+    },
+    {
+      "id": "raka-shock",
+      "of": "raka",
+      "name": "Raka (shock)",
+      "role": "Hero, reaction pose",
+      "image": "raka-shock.png",
+      "colors": {
+        "shirt": "#f2c14e",
+        "pants": "#3b5ba5",
+        "shoes": "#5a3b2a",
+        "hair": "#6b4a32"
+      }
+    },
+    {
+      "id": "ibu",
+      "name": "Bu Sri",
+      "role": "Warung owner, hijab",
+      "image": "ibu.png",
+      "colors": {
+        "dress": "#c4508a",
+        "hijab": "#2f7d6e",
+        "pants": "#3b3f52",
+        "shoes": "#5a3b2a"
+      }
+    },
+    {
+      "id": "sales",
+      "name": "Salesman",
+      "role": "Extra: dealer, shop, money changer",
+      "image": "sales.png",
+      "colors": {
+        "shirt": "#f4f4f4",
+        "pants": "#2a2f45",
+        "buttons": "#c7343a",
+        "hair": "#241726"
+      }
+    },
+    {
+      "id": "rich",
+      "name": "Rich Raka",
+      "role": "Hero variant, suit, stout build",
+      "image": "rich.png",
+      "colors": {
+        "suit": "#2a2f45",
+        "buttons": "#e8c45a",
+        "hair": "#6b4a32"
+      }
+    },
+    {
+      "id": "kakek",
+      "name": "Kakek Raka",
+      "role": "Hero variant, grandpa",
+      "image": "kakek.png",
+      "colors": {
+        "shirt": "#f2c14e",
+        "pants": "#3b5ba5",
+        "hair": "#e9e6e0",
+        "moustache": "#e9e6e0"
+      }
+    }
+  ],
+  "sets": [
+    "Jakarta street",
+    "Warung + gorengan cart",
+    "Money changer booth with live rate board",
+    "Motorbike dealer",
+    "Mansion",
+    "Money mountain",
+    "Celengan (piggy bank)",
+    "Staircase"
+  ],
+  "templates": [
+    {
+      "name": "Day-by-day",
+      "about": "A number that grows each day, one purchase per beat",
+      "usedBy": "thousand-rupiah-doubles"
+    },
+    {
+      "name": "Then vs now",
+      "about": "Same money, two eras, side by side",
+      "usedBy": "same-money-smaller"
+    },
+    {
+      "name": "Weird true history",
+      "about": "Hook, setting, escalation, twist"
+    }
+  ]
+}
