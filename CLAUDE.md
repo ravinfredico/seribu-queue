@@ -1,0 +1,53 @@
+# Seribu Stories / Shorts Studio
+
+Ravin's automated animated-shorts pipeline: ideas, character sets, scripts, production, scheduling, auto-posting, analytics and improvement agents. Videos are made with the mromidev claude-animated-shorts skill (github.com/mromidev/claude-animated-shorts) and Remotion, using the skill's 2D character style only (Ravin rejected the 3D characters).
+
+This repo (ravinfredico/seribu-queue, private) is the home for the code, the render job queue and the Shorts Studio desktop app. The task for the next session is in PROMPT.md.
+
+## What's in this repo now
+- `pipeline/remotion/`: the Remotion project (src/videos/seribu and src/videos/krismon, Root.tsx registers SeribuShort and KrismonShort, scripts/stills-linux.mjs, package.json pinned to Remotion 4.0.548, three 0.170).
+- `pipeline/seribu-short/` and `pipeline/krismon-short/`: SCRIPT.md (facts, sources, script, caption), voice/ (make_voice.py, voice.wav, words.json), audio/ (*_audio.py, dsp.py, instruments.py from the skill's audio kit, mix.wav = final mix), events.json.
+- `pipeline/render_krismon.bat`: the last manual render script (finds the project folder, low-RAM settings).
+
+## Render facts (Ravin's laptop)
+- Windows, NVIDIA RTX, Node.js installed.
+- An older copy of the project is in Downloads\seribu-short (its package.json may be one level deeper). This repo is the newer source of truth.
+- `npx remotion` failed with "could not determine executable to run". Call `node_modules\.bin\remotion.cmd` (or the Remotion Node APIs) directly.
+- 2K render: `render src/index.ts <Comp> out/<slug>.mp4 --codec=h264 --crf=16 --scale=1.3333333333333333 --gl=angle --concurrency=2 --timeout=120000`. Retry with `--concurrency=1` on failure. At default concurrency it ran out of RAM: each tab holds a three.js scene plus a HalfFloat MSAA composer at 1440x2560, and crossfades stack two canvases. If RAM is still a problem: MSAA 4 to 2, or render at 1080p.
+- The video render has no audio. Mux the mix after: `remotion ffmpeg -y -i out/<slug>.mp4 -i <mix.wav> -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4`. Ravin asked once whether the video had audio, so make the muxed file the only one he sees.
+- Output layout: `Videos\Seribu\<date>_<slug>\` containing final.mp4, caption.txt, script.md, sources.md.
+- Effects: the skill's InkPass, LensBlur and GradeEffect run in a plain postprocessing EffectComposer inside useFrame(..., 1). @react-three/postprocessing's EffectComposer renders blank, so don't use it.
+
+## Production pipeline (how videos #1 and #2 were made, matching the dashboard)
+1. Ideas: pitch 5, score them, autopilot picks anything at 8.5 or higher.
+2. Script: research every fact with sources, use the skill's beat formula, 55-70 s, write SCRIPT.md. Never invent numbers.
+3. Voice: Kokoro-onnx am_michael at speed 1.1. Word timings come from syllable-weighted estimates snapped to quiet points. Prefix synthesis is accurate but O(n^2) slow.
+4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js: street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Reuse the 2D cast from cast2d.ts/toon.ts: raka, rich, kakek, ibu (Bu Sri, hijab), sales.
+5. Check stills at the busiest moments before rendering.
+6. Sound: <slug>_audio.py from the template kit. Voice unchanged, music ~10 LU under it, SFX lower, -15 LUFS integrated, true peak about -1 dBTP.
+7. Render on the RTX, mux, save to the output folder.
+
+## Videos so far
+- #1 "A Thousand Rupiah That Doubles" (SeribuShort, 67.8 s): Rp1,000 doubling every day.
+- #2 "Same Money, Smaller" (KrismonShort, 68.3 s, 2049 frames): the 1998 krismon vs the rupiah today. Rates: Rp2,400 (Jul 1997), Rp10,000 (Jan 1998), Rp16,800 (17 Jun 1998), Rp18,275 (19 Nov 2026, Databoks). Planned folder 2026-12-09_same-money-smaller. Its laptop render had not succeeded yet at handoff.
+
+## Dashboard design
+Demo canvas: https://claude.ai/artifact/9PGGFwxrW39d7Kob2ceA15. Five screens:
+- Pipeline: steps tagged Agent, Auto or You, and a board (Ideas, Script, Producing, Your review, Scheduled, Posted)
+- Video studio: script beats, storyboard shots, production checklist, caption and hashtags, approve and schedule
+- Characters and sets: cast library, editor, sets, story templates
+- Schedule and publish: week calendar with a 19:00 slot, platform toggles, output folder
+- Analytics and autopilot: performance table, improvement-agent proposals to apply or dismiss, autopilot rules (1 video a day, auto-approve ideas at 8.5+, always ask before posting, weekly improvement run)
+
+Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2c14e active item, white cards with border #e3e0e6 and radius 14, background #f4f5f7.
+
+## Posting (later)
+- YouTube Data API, Meta Graph API (IG Reels needs a Business or Creator account linked to a Facebook page).
+- TikTok: API posts stay private until the app passes TikTok's audit, so post through a service such as Blotato, or upload as drafts.
+- Analytics: no invented numbers. Show placeholders until accounts are connected.
+
+## Ravin's preferences
+- Concise replies. Work autonomously without step-by-step confirmation.
+- Follow the mromidev skill step by step for video production. 2D cast only.
+- Reports: no em dashes, no semicolons, never make things up, ask if unsure.
+- Show drafts before sending any message or post on his behalf.
