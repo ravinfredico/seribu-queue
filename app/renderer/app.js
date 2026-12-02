@@ -50,6 +50,13 @@ function stageOf(j) {
   if ((j.status && j.status.state === 'done') || j.hasFinal) return 'review';
   return 'producing';
 }
+// true when this computer finished a render more recently than the request in the repo (e.g. the status push failed)
+function localIsNewer(j) {
+  const loc = j.local; const s = j.status || {};
+  if (!loc || !loc.finishedAt || (loc.state !== 'done' && loc.state !== 'failed')) return false;
+  const rid = s.requestId || 'initial';
+  return loc.requestId === rid || rid === 'initial' || (s.requestedAt && loc.finishedAt > s.requestedAt) || (!s.requestedAt && loc.requestId > rid);
+}
 function isCurrent(j, kind = 'render') { const c = live.current || (S && S.worker.current); return c && c.slug === j.slug && c.kind === kind; }
 function isPending(j, kind = 'render') { return S.worker.pending.some((p) => p.slug === j.slug && p.kind === kind); }
 function renderStateText(j) {
@@ -63,6 +70,7 @@ function renderStateText(j) {
   if (isPending(j)) return 'Waiting in line on this computer';
   const s = j.status || {};
   const loc = j.local;
+  if (localIsNewer(j)) return loc.state === 'done' ? `Rendered here ${new Date(loc.finishedAt).toLocaleString()}` : `Failed here: ${loc.error}`;
   if (s.state === 'failed') return `Failed: ${s.error || 'see the log'}`;
   if (s.state === 'rendering') return s.machine && s.machine !== S.hostname ? `Rendering on ${s.machine}` : 'Rendering';
   if (s.state === 'done') return `Rendered ${s.finishedAt ? new Date(s.finishedAt).toLocaleString() : ''}${s.machine ? ' on ' + s.machine : ''}`;
@@ -78,6 +86,7 @@ function renderProgress(j) {
     if (c.stage === 'bundling') return 0.02 + 0.06 * (c.progress || 0);
     return Math.max(0, order.indexOf(c.stage)) / order.length * (c.stage === 'muxing' || c.stage === 'saving' ? 1 : 0.1);
   }
+  if (localIsNewer(j)) return j.local.state === 'done' ? 1 : 0;
   return j.status && j.status.state === 'done' ? 1 : 0;
 }
 const firstStill = (j) => (j.stills[0] ? j.stills[0].url : '');
@@ -140,7 +149,7 @@ function screenPipeline() {
     </div>`).join('') + `<button class="btn sm ghost" data-act="idea-new">+ Add an idea</button>`;
   const scriptCards = ideasApproved.map((i) => `<div class="bcard"><div class="title">${esc(i.title)}</div><div class="meta">Approved ${i.decidedAt ? new Date(i.decidedAt).toLocaleDateString() : ''}. Waiting for the script agent.</div><button class="btn sm ghost" data-act="idea-undo" data-id="${esc(i.id)}">Undo</button></div>`).join('');
   const prodCards = by.producing.map((j) => {
-    const failed = (j.status && j.status.state === 'failed') || (j.local && j.local.state === 'failed' && !isCurrent(j));
+    const failed = localIsNewer(j) ? j.local.state === 'failed' : (j.status && j.status.state === 'failed');
     const busy = isCurrent(j) || isPending(j);
     return `<div class="bcard">
       <div class="title">${esc(j.job.title)}</div>
@@ -186,7 +195,7 @@ function screenStudio() {
   const job = j.job;
   const lines = scriptLines(j.script);
   const busy = isCurrent(j) || isPending(j);
-  const rendered = j.hasFinal || (j.status && j.status.state === 'done');
+  const rendered = j.hasFinal || (j.status && j.status.state === 'done') || (localIsNewer(j) && j.local.state === 'done');
   const approved = j.review && j.review.approved;
   const stills = j.stills;
   if (ui.stillIdx >= stills.length) ui.stillIdx = 0;
@@ -240,7 +249,7 @@ function screenStudio() {
               <div class="small" style="font-weight:600;margin-bottom:6px">Render</div>
               <div class="small" data-live-text="${esc(j.slug)}">${esc(renderStateText(j))}</div>
               <div class="bar" style="margin-top:8px"><div data-live-bar="${esc(j.slug)}" style="width:${pct(renderProgress(j))}"></div></div>
-              <div class="small muted" style="margin-top:8px">2K (${esc(job.render ? job.render.scale : '')}× scale) · crf ${esc(job.render ? job.render.crf : '')} · ${esc(S.settings.gl || 'angle')} · ${esc(job.render ? job.render.concurrency : 2)} tabs, retry at ${esc(job.render ? job.render.retryConcurrency : 1)}</div>
+              <div class="small muted" style="margin-top:8px">2K ${esc(Math.round((job.width || 1080) * (job.render ? job.render.scale : 1)))}×${esc(Math.round((job.height || 1920) * (job.render ? job.render.scale : 1)))} · crf ${esc(job.render ? job.render.crf : '')} · ${esc(S.settings.gl || 'angle')} · ${esc(job.render ? job.render.concurrency : 2)} tabs, retry at ${esc(job.render ? job.render.retryConcurrency : 1)}</div>
             </div>
           </div>
         </div>

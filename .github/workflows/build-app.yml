@@ -1,0 +1,115 @@
+name: Build Shorts Studio
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths:
+      - "app/**"
+      - "pipeline/remotion/package.json"
+      - ".github/workflows/build-app.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-app
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Set version
+        working-directory: app
+        run: |
+          $v = "0.1.${{ github.run_number }}"
+          npm pkg set version=$v
+          "VERSION=$v" | Out-File -FilePath $env:GITHUB_ENV -Append
+          Write-Host "Building $v"
+
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci --no-audit --no-fund
+
+      - name: Install the bundled Remotion runtime (Windows binaries)
+        working-directory: app
+        run: |
+          npm ci --prefix runtime --no-audit --no-fund
+          node -e "for (const p of ['@remotion/renderer','@remotion/bundler','@remotion/compositor-win32-x64-msvc','@esbuild/win32-x64','three','react']) { require.resolve(p + '/package.json', { paths: ['runtime'] }); console.log('ok', p); }"
+
+      - name: Unit tests
+        working-directory: app
+        run: npm test
+
+      - name: Build installer
+        working-directory: app
+        run: npx electron-builder --win --x64 --publish never
+
+      - name: Check the packaged runtime
+        working-directory: app
+        run: |
+          $r = "dist/win-unpacked/resources"
+          foreach ($p in @("worker/render-worker.js", "runtime/node_modules/@remotion/renderer/package.json", "runtime/node_modules/@remotion/compositor-win32-x64-msvc/package.json", "runtime/node_modules/three/package.json")) {
+            if (!(Test-Path "$r/$p")) { throw "Missing $p in the packaged app" }
+            Write-Host "ok $p"
+          }
+          Get-ChildItem dist | Format-Table Name, Length
+
+      - name: Smoke test, packaged worker renders KrismonShort frames with --gl=angle
+        id: smoke
+        continue-on-error: true
+        working-directory: app
+        timeout-minutes: 25
+        run: |
+          $home2 = Join-Path $env:RUNNER_TEMP "remotion-home"
+          New-Item -ItemType Directory -Force -Path $home2 | Out-Null
+          '{"name":"smoke","private":true}' | Out-File -Encoding ascii (Join-Path $home2 "package.json")
+          $repo = (Resolve-Path "..").Path
+          $out = Join-Path $env:RUNNER_TEMP "Videos\Seribu\smoke_same-money-smaller"
+          $job = Get-Content ../jobs/same-money-smaller/job.json -Raw | ConvertFrom-Json
+          $task = @{ cmd = "render"; job = $job; repoDir = $repo; workDir = (Join-Path $env:RUNNER_TEMP "work"); outDir = $out; opts = @{ frameRange = @(0, 29) } } | ConvertTo-Json -Depth 10
+          $taskFile = Join-Path $env:RUNNER_TEMP "task.json"
+          $task | Out-File -Encoding utf8 $taskFile
+          $env:ELECTRON_RUN_AS_NODE = "1"
+          $env:STUDIO_RUNTIME_DIR = (Resolve-Path "dist/win-unpacked/resources/runtime").Path
+          Push-Location $home2
+          & "$env:GITHUB_WORKSPACE/app/dist/win-unpacked/Shorts Studio.exe" "$env:GITHUB_WORKSPACE/app/dist/win-unpacked/resources/worker/render-worker.js" $taskFile 2>&1 | Where-Object { $_ -notmatch '"type":"(progress|browser-download)"' }
+          $code = $LASTEXITCODE
+          Pop-Location
+          Get-ChildItem $out | Format-Table Name, Length
+          if ($code -ne 0) { throw "Smoke render failed ($code)" }
+
+      - name: Upload smoke output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-render
+          path: ${{ runner.temp }}/Videos/Seribu
+          if-no-files-found: ignore
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VERSION }}
+          name: Shorts Studio ${{ env.VERSION }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          body: |
+            Shorts Studio ${{ env.VERSION }} for Windows.
+            Download **Shorts-Studio-Setup-${{ env.VERSION }}.exe** below and run it. Installed copies update themselves from this page.
+            Built from ${{ github.sha }} on ${{ github.ref_name }}. Smoke render: ${{ steps.smoke.outcome }}.
+          files: |
+            app/dist/Shorts-Studio-Setup-*.exe
+            app/dist/Shorts-Studio-Setup-*.exe.blockmap
+            app/dist/latest.yml

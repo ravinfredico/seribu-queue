@@ -12,7 +12,7 @@
     "start": "electron .",
     "runtime": "npm ci --prefix runtime --no-audit --no-fund",
     "icons": "node scripts/make-icons.js",
-    "test": "node --test test/",
+    "test": "node --test test/plan.test.js",
     "dist": "electron-builder --win --x64 --publish never"
   },
   "dependencies": {

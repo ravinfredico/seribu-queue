@@ -104,7 +104,11 @@ class WorkerHost extends EventEmitter {
     const rid = this.requestIdOf(item);
     if (this.current && this.current.slug === item.slug && this.current.kind === 'render') return false;
     if (this.pending.some((p) => p.kind === 'render' && p.slug === item.slug)) return false;
-    if (loc && loc.requestId === rid && (loc.state === 'done' || loc.state === 'failed')) return false;
+    if (loc && (loc.state === 'done' || loc.state === 'failed')) {
+      // already handled here: same request, or a local run newer than the repo's request (its status push may have failed)
+      if (loc.requestId === rid) return false;
+      if (s.requestedAt ? (loc.finishedAt && loc.finishedAt > s.requestedAt) : rid === 'initial' || loc.requestId > rid) return false;
+    }
     if (s.state === 'queued') return true;
     // crash recovery: this machine said "rendering" but nothing is running now
     if (s.state === 'rendering' && s.machine === this.hostname && !(loc && loc.requestId === rid && loc.recovered)) {

@@ -47,6 +47,7 @@ h2 { font-size: 18px; }
 .side-btn:hover { background: var(--plum-2); }
 
 main { flex: 1; min-width: 0; overflow-y: auto; padding: 28px 32px 48px; display: flex; flex-direction: column; gap: 22px; }
+main > * { flex-shrink: 0; }
 .head { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between; }
 .head p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
 .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
