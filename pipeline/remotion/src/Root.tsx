@@ -1,10 +1,12 @@
 import { Composition } from "remotion";
 import { SeribuShort3D, SERIBU_FRAMES } from "./videos/seribu/Seribu";
 import { KrismonShort, KRISMON_FRAMES } from "./videos/krismon/Krismon";
+import { ShorterDayShort, SHORTERDAY_FRAMES } from "./videos/shorterday/ShorterDay";
 
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="SeribuShort" component={SeribuShort3D} durationInFrames={SERIBU_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="KrismonShort" component={KrismonShort} durationInFrames={KRISMON_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="ShorterDayShort" component={ShorterDayShort} durationInFrames={SHORTERDAY_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

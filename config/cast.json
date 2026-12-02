@@ -82,6 +82,69 @@
         "hair": "#e9e6e0",
         "moustache": "#e9e6e0"
       }
+    },
+    {
+      "id": "tor",
+      "name": "Tor",
+      "role": "Town clock, a giant Torreites rudist clam (In This Town #1)",
+      "image": "tor.png",
+      "episode": "shorter-day",
+      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+      "colors": {
+        "shell": "#e6cfa8",
+        "lid": "#d99a4a",
+        "bands": "#7a5434"
+      }
+    },
+    {
+      "id": "hadi",
+      "name": "Hadi",
+      "role": "Hadrosaur neighbour, runs the fruit stall (In This Town #1)",
+      "image": "hadi.png",
+      "episode": "shorter-day",
+      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+      "colors": {
+        "body": "#4fa58a",
+        "crest": "#e8853b",
+        "bill": "#f0c35a",
+        "apron": "#f4f1ea"
+      }
+    },
+    {
+      "id": "moon",
+      "name": "The Moon",
+      "role": "Smug, slowly backing away (In This Town #1)",
+      "image": "moon.png",
+      "episode": "shorter-day",
+      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+      "colors": {
+        "face": "#dcd7cc",
+        "craters": "#9a8fa6"
+      }
+    },
+    {
+      "id": "sci",
+      "name": "Lab scientist",
+      "role": "Counts the clam's layers 70 million years later (In This Town #1)",
+      "image": "sci.png",
+      "episode": "shorter-day",
+      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+      "colors": {
+        "coat": "#f4f6f8",
+        "goggles": "#3a8fb7",
+        "pants": "#4a5368"
+      }
+    },
+    {
+      "id": "longneck",
+      "name": "Longneck",
+      "role": "Sauropod wading in the warm sea, background extra (In This Town #1)",
+      "image": "longneck.png",
+      "episode": "shorter-day",
+      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+      "colors": {
+        "body": "#7d6fb3"
+      }
     }
   ],
   "sets": [
@@ -92,7 +155,15 @@
     "Mansion",
     "Money mountain",
     "Celengan (piggy bank)",
-    "Staircase"
+    "Staircase",
+    "Cretaceous reef town (shell huts, rudist reef, volcano)",
+    "Raka's porch with stone day tablet",
+    "Birthday stage, the morning after",
+    "Merry-go-round",
+    "Lab with laser and wall screen",
+    "Space: Sun, orbit, Earth with tide bulge",
+    "Raka's modern bedroom",
+    "Jakarta rooftop at night with telescope"
   ],
   "templates": [
     {
@@ -108,6 +179,11 @@
     {
       "name": "Weird true history",
       "about": "Hook, setting, escalation, twist"
+    },
+    {
+      "name": "In this town",
+      "about": "Raka wakes up in a different world every episode, one real fact drives the world",
+      "usedBy": "shorter-day"
     }
   ]
 }

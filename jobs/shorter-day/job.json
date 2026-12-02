@@ -1,0 +1,37 @@
+{
+  "slug": "shorter-day",
+  "number": 3,
+  "priority": 0,
+  "title": "In This Town: The Shorter Day",
+  "compositionId": "ShorterDayShort",
+  "outputFolder": "2026-12-03_shorter-day",
+  "postDate": "2026-12-03",
+  "postTime": "19:00",
+  "projectDir": "pipeline/shorter-day",
+  "mix": "pipeline/shorter-day/audio/mix.wav",
+  "events": "pipeline/shorter-day/events.json",
+  "words": "pipeline/shorter-day/voice/words.json",
+  "frames": 2468,
+  "fps": 30,
+  "durationSec": 82.3,
+  "cast": [
+    "raka",
+    "tor",
+    "hadi",
+    "moon",
+    "sci",
+    "longneck"
+  ],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "ideaId": "2026-12-02-in-this-town",
+  "createdAt": "2026-12-02T22:40:00+07:00",
+  "createdBy": "production agent"
+}
