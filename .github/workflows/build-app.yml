@@ -66,36 +66,40 @@ jobs:
           }
           Get-ChildItem dist | Format-Table Name, Length
 
-      - name: Smoke test, packaged worker renders KrismonShort frames with --gl=angle
-        id: smoke
-        continue-on-error: true
+      - name: Install it silently, like a user would
         working-directory: app
-        timeout-minutes: 25
         run: |
-          $home2 = Join-Path $env:RUNNER_TEMP "remotion-home"
-          New-Item -ItemType Directory -Force -Path $home2 | Out-Null
-          '{"name":"smoke","private":true}' | Out-File -Encoding ascii (Join-Path $home2 "package.json")
-          $repo = (Resolve-Path "..").Path
-          $out = Join-Path $env:RUNNER_TEMP "Videos\Seribu\smoke_same-money-smaller"
-          $job = Get-Content ../jobs/same-money-smaller/job.json -Raw | ConvertFrom-Json
-          $task = @{ cmd = "render"; job = $job; repoDir = $repo; workDir = (Join-Path $env:RUNNER_TEMP "work"); outDir = $out; opts = @{ frameRange = @(0, 29) } } | ConvertTo-Json -Depth 10
-          $taskFile = Join-Path $env:RUNNER_TEMP "task.json"
-          $task | Out-File -Encoding utf8 $taskFile
-          $env:ELECTRON_RUN_AS_NODE = "1"
-          $env:STUDIO_RUNTIME_DIR = (Resolve-Path "dist/win-unpacked/resources/runtime").Path
-          Push-Location $home2
-          & "$env:GITHUB_WORKSPACE/app/dist/win-unpacked/Shorts Studio.exe" "$env:GITHUB_WORKSPACE/app/dist/win-unpacked/resources/worker/render-worker.js" $taskFile 2>&1 | Where-Object { $_ -notmatch '"type":"(progress|browser-download)"' }
+          $setup = (Get-Item dist/Shorts-Studio-Setup-*.exe).FullName
+          Start-Process -FilePath $setup -ArgumentList "/S" -Wait
+          $exe = Join-Path $env:LOCALAPPDATA "Programs\Shorts Studio\Shorts Studio.exe"
+          if (!(Test-Path $exe)) { throw "Installer did not create $exe" }
+          "STUDIO_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Append
+          Write-Host "Installed $exe"
+
+      - name: End-to-end test of the installed app (browser download, pull, render 30 frames of each job, mux, save)
+        id: e2e
+        continue-on-error: true
+        timeout-minutes: 40
+        run: |
+          $dir = Join-Path $env:RUNNER_TEMP "e2e"
+          New-Item -ItemType Directory -Force -Path $dir | Out-Null
+          Copy-Item app/test/e2e-win.js $dir
+          Push-Location $dir
+          npm init -y | Out-Null
+          npm i playwright-core@1.65.2 --no-audit --no-fund | Out-Null
+          node e2e-win.js "$env:STUDIO_EXE" "${{ github.ref_name }}" (Join-Path $env:RUNNER_TEMP "e2e-shots")
           $code = $LASTEXITCODE
           Pop-Location
-          Get-ChildItem $out | Format-Table Name, Length
-          if ($code -ne 0) { throw "Smoke render failed ($code)" }
+          if ($code -ne 0) { throw "E2E failed" }
 
-      - name: Upload smoke output
+      - name: Upload test screenshots and logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: smoke-render
-          path: ${{ runner.temp }}/Videos/Seribu
+          name: e2e-windows
+          path: |
+            ${{ runner.temp }}/e2e-shots
+            ${{ runner.temp }}/Shorts Studio e2e/user data/logs
           if-no-files-found: ignore
 
       - name: Publish GitHub release
@@ -108,7 +112,7 @@ jobs:
           body: |
             Shorts Studio ${{ env.VERSION }} for Windows.
             Download **Shorts-Studio-Setup-${{ env.VERSION }}.exe** below and run it. Installed copies update themselves from this page.
-            Built from ${{ github.sha }} on ${{ github.ref_name }}. Smoke render: ${{ steps.smoke.outcome }}.
+            Built from ${{ github.sha }} on ${{ github.ref_name }}. End-to-end test on the build machine: ${{ steps.e2e.outcome }}.
           files: |
             app/dist/Shorts-Studio-Setup-*.exe
             app/dist/Shorts-Studio-Setup-*.exe.blockmap

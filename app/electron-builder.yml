@@ -17,7 +17,9 @@ extraResources:
   - from: runtime
     to: runtime
     filter:
-      - "**/*"
+      - package.json
+      - package-lock.json
+afterPack: build/afterPack.js
 asar: true
 win:
   target:

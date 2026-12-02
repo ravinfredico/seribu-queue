@@ -73,7 +73,12 @@ class WorkerHost extends EventEmitter {
   stop() { this.stopped = true; clearTimeout(this.timer); this.cancel(); }
 
   async tick() {
-    await this.queue.sync();
+    try { await this.queue.sync(); }
+    catch (e) {
+      // offline or GitHub down: keep working from the last pulled copy
+      this.addLog('sync', 'Sync failed: ' + e.message, 'warn');
+      if (!this.queue.read().ready) throw e;
+    }
     this.planRenders();
     this.next();
   }
