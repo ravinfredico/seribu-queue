@@ -103,7 +103,7 @@ async function bundleProject(projectDir, workDir) {
     rootDir: projectDir,
     publicDir: path.join(projectDir, 'public'),
     outDir: path.join(workDir, 'bundle'),
-    enableCaching: true,
+    enableCaching: false, // the webpack cache would land in the install folder (via the junction) and grow by ~900 MB
     onProgress: (p) => progress('bundling', p / 100),
     webpackOverride: (c) => ({
       ...c,

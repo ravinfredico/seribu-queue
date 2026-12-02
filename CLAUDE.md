@@ -2,14 +2,18 @@
 
 Ravin's automated animated-shorts pipeline: ideas, character sets, scripts, production, scheduling, auto-posting, analytics and improvement agents. Videos are made with the mromidev claude-animated-shorts skill (github.com/mromidev/claude-animated-shorts) and Remotion, using the skill's 2D character style only (Ravin rejected the 3D characters).
 
-This repo (ravinfredico/seribu-queue, private) is the home for the code, the render job queue and the Shorts Studio desktop app. The task for the next session is in PROMPT.md.
+This repo (ravinfredico/seribu-queue) is the home for the code, the render job queue and the Shorts Studio desktop app. Note: GitHub reports the repo as public, not private.
 
 ## What's in this repo now
 - `pipeline/remotion/`: the Remotion project (src/videos/seribu and src/videos/krismon, Root.tsx registers SeribuShort and KrismonShort, scripts/stills-linux.mjs, package.json pinned to Remotion 4.0.548, three 0.170).
 - `pipeline/seribu-short/` and `pipeline/krismon-short/`: SCRIPT.md (facts, sources, script, caption), voice/ (make_voice.py, voice.wav, words.json), audio/ (*_audio.py, dsp.py, instruments.py from the skill's audio kit, mix.wav = final mix), events.json.
-- `pipeline/render_krismon.bat`: the last manual render script (finds the project folder, low-RAM settings).
+- `jobs/<slug>/`: the render queue (see jobs/README.md). #1 thousand-rupiah-doubles (SeribuShort), #2 same-money-smaller (KrismonShort).
+- `config/`: autopilot.json (rules the agents read), cast.json (2D cast library shown in the app). `ideas/`, `improvements/`: one JSON per item.
+- `app/`: Shorts Studio, the Electron desktop app (dashboard + background render worker). See app/README.md.
+- `.github/workflows/build-app.yml`: builds the Windows installer on windows-latest for every push that touches app/ and publishes it as a GitHub release (v0.1.<run number>). Installed apps auto-update from releases.
 
 ## Render facts (Ravin's laptop)
+- Shorts Studio does all of this now (no .bat, no terminal). The notes below are what its worker implements.
 - Windows, NVIDIA RTX, Node.js installed.
 - An older copy of the project is in Downloads\seribu-short (its package.json may be one level deeper). This repo is the newer source of truth.
 - `npx remotion` failed with "could not determine executable to run". Call `node_modules\.bin\remotion.cmd` (or the Remotion Node APIs) directly.
