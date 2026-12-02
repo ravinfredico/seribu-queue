@@ -22,6 +22,11 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 - Output layout: `Videos\Seribu\<date>_<slug>\` containing final.mp4, caption.txt, script.md, sources.md.
 - Effects: the skill's InkPass, LensBlur and GradeEffect run in a plain postprocessing EffectComposer inside useFrame(..., 1). @react-three/postprocessing's EffectComposer renders blank, so don't use it.
 
+## Formats
+- **In This Town** (main series): fiction, one magical town rule, first person, clues and a twist or a loophole payoff, blocky 3D town look, word-by-word captions. Follow the skill `.claude/skills/in-this-town/SKILL.md` for ideas, scripts and production. Raka is the recurring hero. New rule, cast and places every episode.
+- **Seribu explainers** (videos #1 and #2): real facts with sources, the pipeline below.
+- Captions: every new video uses `pipeline/remotion/src/lib/WordCaptions.tsx` with its words.json.
+
 ## Production pipeline (how videos #1 and #2 were made, matching the dashboard)
 1. Ideas: pitch 5, score them, autopilot picks anything at 8.5 or higher.
 2. Script: research every fact with sources, use the skill's beat formula, 55-90 s (up to 90 s when the story needs it), write SCRIPT.md. Never invent numbers.
