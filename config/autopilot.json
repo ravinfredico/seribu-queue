@@ -28,7 +28,7 @@
       "detail": "Sundays 21:00"
     },
     "bahasa": {
-      "on": false,
+      "on": true,
       "name": "Also make a Bahasa version",
       "detail": "Same render, Indonesian voice and caption"
     }
