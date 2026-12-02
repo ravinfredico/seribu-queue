@@ -26,7 +26,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 1. Ideas: pitch 5, score them, autopilot picks anything at 8.5 or higher.
 2. Script: research every fact with sources, use the skill's beat formula, 55-70 s, write SCRIPT.md. Never invent numbers.
 3. Voice: Kokoro-onnx am_michael at speed 1.1. Word timings come from syllable-weighted estimates snapped to quiet points. Prefix synthesis is accurate but O(n^2) slow.
-4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js: street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Reuse the 2D cast from cast2d.ts/toon.ts: raka, rich, kakek, ibu (Bu Sri, hijab), sales.
+4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js only where the script fits them (otherwise build new ones): street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Reuse the 2D cast from cast2d.ts/toon.ts: raka, rich, kakek, ibu (Bu Sri, hijab), sales.
 5. Check stills at the busiest moments before rendering.
 6. Sound: <slug>_audio.py from the template kit. Voice unchanged, music ~10 LU under it, SFX lower, -15 LUFS integrated, true peak about -1 dBTP.
 7. Render on the RTX, mux, save to the output folder.
@@ -51,6 +51,7 @@ Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2
 - Analytics: no invented numbers. Show placeholders until accounts are connected.
 
 ## Ravin's preferences
+- Scripts come first and are never limited by existing assets. Write the most unique, wild story the facts allow, then build whatever characters, sets and props it needs afterward. Raka is the one fixed recurring main character. Everyone and everything else should vary per episode so videos never feel the same.
 - Concise replies. Work autonomously without step-by-step confirmation.
 - Follow the mromidev skill step by step for video production. 2D cast only.
 - Reports: no em dashes, no semicolons, never make things up, ask if unsure.
