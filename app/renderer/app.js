@@ -279,7 +279,7 @@ function screenCast() {
   const sel = chars[ui.castSel];
   const usedIn = sel ? S.jobs.filter((j) => (j.job.cast || []).includes(sel.of || sel.id)).map((j) => j.job.title) : [];
   return `${banners()}
-  <header class="head"><div><h1>Characters and sets</h1><p>The shot-plan agent picks only from this library, so every video stays on-model. 2D cast only.</p></div></header>
+  <header class="head"><div><h1>Characters and sets</h1><p>Every character and set made so far. Nothing is limited to this list: new episodes bring new characters, worlds and styles, and they get added here.</p></div></header>
   <div class="split">
     <section class="b" aria-label="Cast" style="flex:2 1 560px"><div class="cast-grid">
       ${chars.map((ch, i) => `<button type="button" class="cast-card ${i === ui.castSel ? 'on' : ''}" data-act="cast" data-i="${i}"><img src="assets/cast/${esc(ch.image)}" alt="${esc(ch.name)}"><div class="nm">${esc(ch.name)}</div><div class="small muted">${esc(ch.role)}</div></button>`).join('')}
@@ -291,7 +291,7 @@ function screenCast() {
         <div class="row">${Object.entries(sel.colors || {}).map(([k, v]) => `<div style="text-align:center"><span class="swatch" style="background:${esc(v)}"></span><div class="small muted">${esc(k)}</div></div>`).join('')}</div></div>
       <div class="small"><b>Expressions ready:</b> ${esc((c.expressions || []).join(', '))}</div>
       <div class="small"><b>In videos:</b> ${esc(usedIn.join(', ') || 'none yet')}</div>
-      <div class="small muted">Defined in <code>${esc(c.source || '')}</code>. Ask Claude to add or change a character and it updates the code and this library together.</div>
+      <div class="small muted">Defined in <code>${esc(c.source || '')}</code>. Ask Claude for any change or a brand new character, in any style.</div>
     </aside>` : ''}
   </div>
   <section class="grid cols-2">

@@ -1,6 +1,6 @@
 # Seribu Stories / Shorts Studio
 
-Ravin's automated animated-shorts pipeline: ideas, character sets, scripts, production, scheduling, auto-posting, analytics and improvement agents. Videos are made with the mromidev claude-animated-shorts skill (github.com/mromidev/claude-animated-shorts) and Remotion, using the skill's 2D character style only (Ravin rejected the 3D characters).
+Ravin's automated animated-shorts pipeline: ideas, character sets, scripts, production, scheduling, auto-posting, analytics and improvement agents. Videos are made with Remotion. The mromidev claude-animated-shorts skill (github.com/mromidev/claude-animated-shorts) is the production method (beat formula, voice, sound, render), not a limit on look: characters, sets and visual style are free and can be new for every episode (2D, 3D, blocky, knitted, anything). Style samples are in design/style-samples/.
 
 This repo (ravinfredico/seribu-queue) is the home for the code, the render job queue and the Shorts Studio desktop app. Note: GitHub reports the repo as public, not private.
 
@@ -8,7 +8,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 - `pipeline/remotion/`: the Remotion project (src/videos/seribu and src/videos/krismon, Root.tsx registers SeribuShort and KrismonShort, scripts/stills-linux.mjs, package.json pinned to Remotion 4.0.548, three 0.170).
 - `pipeline/seribu-short/` and `pipeline/krismon-short/`: SCRIPT.md (facts, sources, script, caption), voice/ (make_voice.py, voice.wav, words.json), audio/ (*_audio.py, dsp.py, instruments.py from the skill's audio kit, mix.wav = final mix), events.json.
 - `jobs/<slug>/`: the render queue (see jobs/README.md). #1 thousand-rupiah-doubles (SeribuShort), #2 same-money-smaller (KrismonShort).
-- `config/`: autopilot.json (rules the agents read), cast.json (2D cast library shown in the app). `ideas/`, `improvements/`: one JSON per item.
+- `config/`: autopilot.json (rules the agents read), cast.json (cast library shown in the app, a record of characters made so far, not a limit). `ideas/`, `improvements/`: one JSON per item.
 - `app/`: Shorts Studio, the Electron desktop app (dashboard + background render worker). See app/README.md.
 - `.github/workflows/build-app.yml`: builds the Windows installer on windows-latest for every push that touches app/ and publishes it as a GitHub release (v0.1.<run number>). Installed apps auto-update from releases.
 
@@ -26,7 +26,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 1. Ideas: pitch 5, score them, autopilot picks anything at 8.5 or higher.
 2. Script: research every fact with sources, use the skill's beat formula, 55-70 s, write SCRIPT.md. Never invent numbers.
 3. Voice: Kokoro-onnx am_michael at speed 1.1. Word timings come from syllable-weighted estimates snapped to quiet points. Prefix synthesis is accurate but O(n^2) slow.
-4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js only where the script fits them (otherwise build new ones): street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Reuse the 2D cast from cast2d.ts/toon.ts: raka, rich, kakek, ibu (Bu Sri, hijab), sales.
+4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js only where the script fits them (otherwise build new ones): street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Existing characters (cast2d.ts/toon.ts: raka, rich, kakek, ibu, sales) can be reused if the story wants them, but new characters in any style are the default.
 5. Check stills at the busiest moments before rendering.
 6. Sound: <slug>_audio.py from the template kit. Voice unchanged, music ~10 LU under it, SFX lower, -15 LUFS integrated, true peak about -1 dBTP.
 7. Render on the RTX, mux, save to the output folder.
@@ -53,6 +53,6 @@ Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2
 ## Ravin's preferences
 - Scripts come first and are never limited by existing assets. Write the most unique, wild story the facts allow, then build whatever characters, sets and props it needs afterward. Raka is the one fixed recurring main character. Everyone and everything else should vary per episode so videos never feel the same.
 - Concise replies. Work autonomously without step-by-step confirmation.
-- Follow the mromidev skill step by step for video production. 2D cast only.
+- Follow the mromidev skill's production steps. Characters and visual style are NOT limited to the skill or the existing library: design new ones whenever the story benefits.
 - Reports: no em dashes, no semicolons, never make things up, ask if unsure.
 - Show drafts before sending any message or post on his behalf.

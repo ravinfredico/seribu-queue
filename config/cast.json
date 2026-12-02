@@ -1,5 +1,5 @@
 {
-  "style": "The skill's 2D character style (toon.ts bodyFront): lopsided round head, plum outline, bean torso, single-line limbs.",
+  "style": "Characters made so far. Not a limit: every episode can bring new characters, sets and styles.",
   "source": "pipeline/remotion/src/videos/krismon/cast2d.ts",
   "expressions": [
     "grin",
