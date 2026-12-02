@@ -1,0 +1,36 @@
+{
+  "paused": false,
+  "rules": {
+    "oneADay": {
+      "on": true,
+      "name": "Make 1 video a day",
+      "detail": "Idea agent runs at 08:00"
+    },
+    "autoApproveIdeas": {
+      "on": true,
+      "threshold": 8.5,
+      "name": "Auto-approve strong ideas",
+      "detail": "Score 8.5 or higher skips your inbox"
+    },
+    "askBeforePosting": {
+      "on": true,
+      "name": "Always ask me before posting",
+      "detail": "Final review stays with you"
+    },
+    "postWhenApproved": {
+      "on": true,
+      "name": "Post as soon as approved",
+      "detail": "Into the next open 19:00 slot"
+    },
+    "weeklyImprovement": {
+      "on": true,
+      "name": "Weekly improvement run",
+      "detail": "Sundays 21:00"
+    },
+    "bahasa": {
+      "on": true,
+      "name": "Also make a Bahasa version",
+      "detail": "Same render, Indonesian voice and caption"
+    }
+  }
+}
