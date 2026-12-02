@@ -49,7 +49,7 @@ Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2
 - "Seribu daily ideas": every day 07:41 Jakarta. Scores Ravin's unscored ideas, pitches 5 new ones with real sources into ideas/, auto-approves at most 1 at score >= threshold. Respects config/autopilot.json (paused, oneADay, autoApproveIdeas).
 - "Seribu weekly hook research": Sundays 20:32 Jakarta. Researches hooks that work now, writes research/hooks/<date>.md and 2-4 proposals into improvements/ (shown in the app with Apply / Dismiss). Respects paused and weeklyImprovement.
 
-- "Seribu production agent": every day 09:36 Jakarta. Takes the oldest approved idea without a job, makes the whole episode (script with sources, new characters/world in any style, voice, shots, stills check, sound), queues jobs/<slug>/ on main. The app then renders it. One per day, respects paused and oneADay.
+- "Seribu production agent": every hour (minute 49). Takes the oldest approved idea without a job, makes the whole episode (script with sources, new characters/world in any style, voice, shots, stills check, sound), queues jobs/<slug>/ on main. The app then renders it. One per day, respects paused and oneADay.
 
 ## Posting (later)
 - YouTube Data API, Meta Graph API (IG Reels needs a Business or Creator account linked to a Facebook page).
