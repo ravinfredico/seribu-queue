@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-02-the-4am-bell",
+  "title": "The 4 A.M. Bell",
+  "rule": "In this town, you hear a tiny bell whenever someone thinks about you.",
+  "engine": "twist",
+  "pitch": "Raka's bell rings only once a day, at exactly 4 a.m., and it's ruining his sleep. He sets out to catch whoever keeps thinking about him at that hour.",
+  "hook": "In this town, you hear a tiny bell every time someone thinks about you.",
+  "twist": "The bell is his mother, working in Hong Kong (one hour ahead), who thinks of him the moment her 5 a.m. alarm goes off.",
+  "clues": [
+    "The bell rings at exactly 4:00 every day",
+    "Grandma's second clock, an hour ahead, with a 'Mama' sticker",
+    "Monthly chocolate box with foreign stamps",
+    "The only silent morning was Lebaran, when Mama was home"
+  ],
+  "finalLine": "Somewhere in Hong Kong, a bell rings.",
+  "shareReason": "Every family with a parent working abroad. Kids send it to their mom.",
+  "score": 8.9,
+  "sources": [],
+  "language": "English",
+  "scriptFile": "pipeline/four-am-bell/SCRIPT.md",
+  "scriptLocked": true,
+  "notes": "Script approved by Ravin word for word. Production: use pipeline/four-am-bell/SCRIPT.md verbatim, slug four-am-bell.",
+  "status": "new",
+  "addedBy": "you",
+  "pitchedAt": "2026-12-02T16:07:31.824751+00:00"
+}
