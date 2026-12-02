@@ -24,7 +24,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 
 ## Production pipeline (how videos #1 and #2 were made, matching the dashboard)
 1. Ideas: pitch 5, score them, autopilot picks anything at 8.5 or higher.
-2. Script: research every fact with sources, use the skill's beat formula, 55-70 s, write SCRIPT.md. Never invent numbers.
+2. Script: research every fact with sources, use the skill's beat formula, 55-90 s (up to 90 s when the story needs it), write SCRIPT.md. Never invent numbers.
 3. Voice: Kokoro-onnx am_michael at speed 1.1 (pip install kokoro-onnx soundfile; model files from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx and voices-v1.0.bin, reachable from cloud sessions). Word timings come from syllable-weighted estimates snapped to quiet points. Prefix synthesis is accurate but O(n^2) slow.
 4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js only where the script fits them (otherwise build new ones): street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Existing characters (cast2d.ts/toon.ts: raka, rich, kakek, ibu, sales) can be reused if the story wants them, but new characters in any style are the default.
 5. Check stills at the busiest moments before rendering.
