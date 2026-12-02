@@ -144,7 +144,9 @@ function screenPipeline() {
   const ideaCards = ideasNew.map((i) => `<div class="bcard">
       <div class="row small muted" style="justify-content:space-between"><span>${i.addedBy === 'you' ? 'Your idea' : 'Idea agent'}</span><b style="color:var(--ink)">${i.score != null ? 'Score ' + esc(i.score) : 'Not scored'}</b></div>
       <div class="title">${esc(i.title)}</div>
-      <div class="meta">${(i.sources || []).length} sources · ${esc(i.language || 'English')}</div>
+      ${i.hook ? `<div class="small" style="font-style:italic">"${esc(i.hook)}"</div>` : ''}
+      ${i.pitch || i.notes ? `<div class="meta">${esc(i.pitch || i.notes)}</div>` : ''}
+      <div class="meta">${(i.sources || []).length} sources${(i.sources || []).slice(0, 3).map((src, k) => ` · <a href="${esc(src.url)}" data-ext="${esc(src.url)}" style="color:var(--blue)">${k + 1}</a>`).join('')} · ${esc(i.language || 'English')}</div>
       <div class="row"><button class="btn sm primary" style="flex:1" data-act="idea-approve" data-id="${esc(i.id)}">Approve</button><button class="btn sm ghost" style="flex:1" data-act="idea-skip" data-id="${esc(i.id)}">Skip</button></div>
     </div>`).join('') + `<button class="btn sm ghost" data-act="idea-new">+ Add an idea</button>`;
   const scriptCards = ideasApproved.map((i) => `<div class="bcard"><div class="title">${esc(i.title)}</div><div class="meta">Approved ${i.decidedAt ? new Date(i.decidedAt).toLocaleDateString() : ''}. Waiting for the script agent.</div><button class="btn sm ghost" data-act="idea-undo" data-id="${esc(i.id)}">Undo</button></div>`).join('');
