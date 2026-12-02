@@ -24,10 +24,24 @@ class Store {
   constructor(userData) {
     this.file = path.join(userData, 'settings.json');
     this.tokenFile = path.join(userData, 'github-token.bin');
+    this.ytFile = path.join(userData, 'youtube-key.bin');
     this.data = DEFAULTS();
     try { Object.assign(this.data, JSON.parse(fs.readFileSync(this.file, 'utf8'))); } catch { /* first run */ }
   }
-  get() { return { ...this.data, hasToken: this.hasToken() }; }
+  get() { return { ...this.data, hasToken: this.hasToken(), hasYoutubeKey: fs.existsSync(this.ytFile) }; }
+  getYoutubeKey() { return this.readSecret(this.ytFile); }
+  setYoutubeKey(k) { this.writeSecret(this.ytFile, k); }
+  readSecret(file) {
+    try {
+      const buf = fs.readFileSync(file);
+      if (buf.subarray(0, 6).toString() === 'plain:') return buf.subarray(6).toString();
+      return safeStorage.decryptString(buf);
+    } catch { return null; }
+  }
+  writeSecret(file, v) {
+    if (!v) { fs.rmSync(file, { force: true }); return; }
+    fs.writeFileSync(file, safeStorage.isEncryptionAvailable() ? safeStorage.encryptString(v) : Buffer.from('plain:' + v));
+  }
   set(partial) {
     const allowed = Object.keys(DEFAULTS());
     for (const [k, v] of Object.entries(partial || {})) if (allowed.includes(k)) this.data[k] = v;

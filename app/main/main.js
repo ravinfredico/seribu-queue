@@ -54,7 +54,7 @@ function buildState() {
     const effectiveDate = (item.review && item.review.postDate) || item.job.postDate;
     const effectiveTime = (item.review && item.review.postTime) || item.job.postTime || s.postTime;
     return {
-      slug: item.slug, job: item.job, status: item.status, review: item.review, post: item.post,
+      slug: item.slug, job: item.job, status: item.status, review: item.review, post: item.post, stats: item.stats,
       caption: item.caption, script: item.script, sources: item.sources, shots: item.shots, has: item.has,
       stills, stillsSource: localStills.length ? 'local' : item.repoStills.length ? 'repo' : 'none',
       outDir, finalPath, hasFinal: !!finalStat, finalUrl: finalStat ? fileUrl(finalPath) + '?v=' + finalStat.mtimeMs : null,
@@ -239,6 +239,37 @@ async function postingTick() {
   pushState();
 }
 
+// ---------- analytics: real numbers only ----------
+// YouTube: public statistics via the YouTube Data API (API key). TikTok / Instagram: numbers Ravin types in from the
+// apps, stored with source "manual". Nothing is estimated.
+const ytId = (url) => { const m = /(?:youtu\.be\/|shorts\/|[?&]v=|embed\/)([A-Za-z0-9_-]{11})/.exec(String(url || '')); return m ? m[1] : null; };
+async function ytFetch(pathAndQuery) {
+  const key = store.getYoutubeKey();
+  if (!key) throw new Error('Add a YouTube API key in Settings first');
+  const res = await net.fetch(`https://www.googleapis.com/youtube/v3/${pathAndQuery}&key=${encodeURIComponent(key)}`, { cache: 'no-store' });
+  const j = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error('YouTube: ' + ((j.error && j.error.message) || res.status));
+  return j;
+}
+async function refreshStats() {
+  if (!store.getYoutubeKey() || !store.getToken()) return;
+  for (const j of queue.read().jobs) {
+    const id = ytId(j.post && j.post.links && j.post.links.youtube);
+    if (!id) continue;
+    try {
+      const r = await ytFetch(`videos?part=statistics&id=${id}`);
+      const st = r.items && r.items[0] && r.items[0].statistics;
+      if (!st) continue;
+      const now = new Date().toISOString();
+      const yt = { views: Number(st.viewCount || 0), likes: st.likeCount != null ? Number(st.likeCount) : null, comments: st.commentCount != null ? Number(st.commentCount) : null, source: 'youtube-api', fetchedAt: now };
+      const prev = j.stats || {};
+      const history = [...(prev.history || []), { at: now, platform: 'youtube', views: yt.views, likes: yt.likes, comments: yt.comments }].slice(-200);
+      await queue.writeJson(`jobs/${j.slug}/stats.json`, { ...prev, youtube: yt, history }, `studio: youtube stats ${j.slug}`);
+    } catch (e) { host.addLog('stats', `${j.slug}: ${e.message}`, 'warn'); }
+  }
+  pushState();
+}
+
 // ---------- IPC ----------
 function handle(name, fn) {
   ipcMain.handle(name, async (_e, ...args) => {
@@ -330,6 +361,31 @@ function registerIpc() {
     if (!imp) throw new Error('Unknown proposal');
     await queue.writeJson(`improvements/${id}.json`, { ...imp, status, decidedAt: new Date().toISOString() }, `studio: ${status} proposal ${id}`);
   });
+  handle('post:links', async (slug, links) => {
+    const j = findJob(slug);
+    const clean = Object.fromEntries(Object.entries(links || {}).map(([k, v]) => [k, String(v || '').trim()]).filter(([, v]) => /^https:\/\//.test(v)));
+    const any = Object.keys(clean).length > 0;
+    await queue.writeJson(`jobs/${slug}/post.json`, { ...(j.post || {}), posted: any, postedAt: (j.post && j.post.postedAt) || (any ? new Date().toISOString() : null), links: clean, by: 'manual upload' }, `studio: post links ${slug}`);
+    refreshStats().catch(() => {});
+  });
+  handle('stats:manual', async (slug, platform, nums) => {
+    const j = findJob(slug);
+    if (!['tiktok', 'instagram', 'youtube'].includes(platform)) throw new Error('Unknown platform');
+    const toNum = (v) => (v === '' || v == null ? null : Math.max(0, Math.round(Number(String(v).replace(/[.,\s]/g, '')))));
+    const now = new Date().toISOString();
+    const entry = { views: toNum(nums.views), likes: toNum(nums.likes), comments: toNum(nums.comments), shares: toNum(nums.shares), source: 'manual', enteredAt: now };
+    const prev = j.stats || {};
+    const history = [...(prev.history || []), { at: now, platform, ...entry }].slice(-200);
+    await queue.writeJson(`jobs/${slug}/stats.json`, { ...prev, [platform]: entry, history }, `studio: ${platform} numbers ${slug}`);
+  });
+  handle('stats:refresh', () => refreshStats());
+  handle('youtube:key', async (key) => {
+    const k = String(key || '').trim();
+    if (!k) { store.setYoutubeKey(null); pushState(); return { removed: true }; }
+    store.setYoutubeKey(k);
+    try { await ytFetch('videos?part=id&chart=mostPopular&maxResults=1'); pushState(); refreshStats().catch(() => {}); return { ok: true }; }
+    catch (e) { store.setYoutubeKey(null); pushState(); throw e; }
+  });
   handle('publisher:connect', (id) => publishers.byId[id].connect({ store }));
   handle('update:check', () => checkUpdates(true));
   handle('update:install', () => { quitting = true; if (autoUpdater) autoUpdater.quitAndInstall(false, true); });
@@ -374,6 +430,8 @@ app.whenReady().then(() => {
   host.on('failed', ({ slug, error }) => { if (Notification.isSupported()) new Notification({ title: 'Render failed', body: `${slug}: ${error}` }).show(); });
   host.start();
   setInterval(() => postingTick().catch(() => {}), 60 * 1000);
+  setTimeout(() => refreshStats().catch(() => {}), 30 * 1000);
+  setInterval(() => refreshStats().catch(() => {}), 6 * 3600 * 1000);
 });
 
 let trayT = 0;

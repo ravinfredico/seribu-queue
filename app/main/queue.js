@@ -85,6 +85,7 @@ class Queue extends EventEmitter {
         status: readJson(path.join(jd, 'status.json')),
         review: readJson(path.join(jd, 'review.json')),
         post: readJson(path.join(jd, 'post.json')),
+        stats: readJson(path.join(jd, 'stats.json')),
         caption: readText(path.join(jd, 'caption.txt')),
         script: readText(path.join(jd, 'script.md')),
         sources: readText(path.join(jd, 'sources.md')),

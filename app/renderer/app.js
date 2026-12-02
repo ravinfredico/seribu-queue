@@ -40,6 +40,13 @@ async function act(name, ...args) {
   catch (e) { toast(e.message, true); throw e; }
 }
 
+const fmtNum = (n) => (n == null ? null : n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e4 ? (n / 1e3).toFixed(1).replace(/\.0$/, '') + 'K' : n.toLocaleString('en-US'));
+const STAT_PLATS = [['youtube', 'YouTube'], ['tiktok', 'TikTok'], ['instagram', 'Instagram']];
+function statTotal(j, field) {
+  const st = j.stats || {}; let sum = null; const parts = [];
+  for (const [k, name] of STAT_PLATS) { const v = st[k] && st[k][field]; if (v != null) { sum = (sum || 0) + v; parts.push(`${name} ${fmtNum(v)}${st[k].source === 'manual' ? ' (typed in)' : ''}`); } }
+  return { sum, detail: parts.join(' · ') };
+}
 const PLAT_NAMES = { tiktok: 'TikTok', youtube: 'Shorts', instagram: 'Reels' };
 const platList = (p) => Object.entries(p || {}).filter(([, on]) => on).map(([k]) => PLAT_NAMES[k] || k).join(', ') || 'No platforms';
 
@@ -165,7 +172,7 @@ function screenPipeline() {
       <div style="display:flex;flex-direction:column;gap:4px"><div class="title">${esc(j.job.title)}</div><div class="meta">${esc(fmtDur(j.status && j.status.output ? j.status.output.durationSec : j.job.durationSec))}${j.hasFinal ? ' · final.mp4 saved' : ' · rendered on ' + esc((j.status && j.status.machine) || 'another computer')}</div><div class="small" style="font-weight:600;color:var(--blue)">Open to review →</div></div>
     </button>`).join('');
   const schedCards = by.scheduled.map((j) => `<div class="bcard"><div class="title">${esc(j.job.title)}</div><div class="meta">${esc(fmtDate(j.postDate))} ${esc(j.postTime)} · ${esc(platList(j.review.platforms))}</div>${j.postNote ? `<div class="small" style="color:var(--amber)">${esc(j.postNote)}</div>` : ''}</div>`).join('');
-  const postedCards = by.posted.map((j) => `<div class="bcard"><div class="title">${esc(j.job.title)}</div><div class="meta">${esc(fmtDate((j.post.postedAt || '').slice(0, 10)))} · [VIEWS] views</div></div>`).join('');
+  const postedCards = by.posted.map((j) => `<div class="bcard"><div class="title">${esc(j.job.title)}</div><div class="meta">${esc(fmtDate((j.post.postedAt || '').slice(0, 10)))} · ${statTotal(j, 'views').sum != null ? fmtNum(statTotal(j, 'views').sum) + ' views' : 'no numbers yet'}</div></div>`).join('');
 
   return `${banners()}
   <header class="head"><div><h1>Pipeline</h1><p>Every video, from idea to posted. Autopilot is <b style="color:${ap.paused ? 'var(--amber)' : 'var(--green)'}">${ap.paused ? 'paused' : 'on'}</b>: ${ap.rules.oneADay && ap.rules.oneADay.on ? '1 video a day' : 'no daily video'}, you approve ideas and finals.</p></div>
@@ -268,6 +275,19 @@ function screenStudio() {
           <div class="row"><button class="btn sm ghost" data-act="open-out" data-path="${esc(j.outDir)}">Open folder</button>${j.hasFinal ? `<button class="btn sm ghost" data-act="show-final" data-path="${esc(j.finalPath)}">Show final.mp4</button>` : ''}</div>
         </div>
       </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:12px">
+        <div class="row" style="justify-content:space-between"><h2 style="margin:0">Posted and numbers</h2>${j.post && j.post.posted ? '<span class="pill ok">Posted</span>' : '<span class="pill grey">Not posted yet</span>'}</div>
+        <div class="small muted">After you upload the video, paste its links here. YouTube numbers update by themselves every 6 hours (needs a YouTube API key in Settings). For TikTok and Instagram, type the numbers from the app.</div>
+        <div class="grid cols-2" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+          ${STAT_PLATS.map(([k, name]) => `<label class="f">${name} link<input type="text" data-link="${k}" placeholder="https://..." value="${esc((j.post && j.post.links && j.post.links[k]) || '')}"></label>`).join('')}
+        </div>
+        <div class="row"><button class="btn sm primary" data-act="links-save" data-slug="${esc(j.slug)}">Save links</button>${S.settings.hasYoutubeKey ? `<button class="btn sm ghost" data-act="stats-refresh">Update YouTube numbers now</button>` : ''}</div>
+        ${['tiktok', 'instagram'].filter((k) => j.post && j.post.links && j.post.links[k]).map((k) => { const cur = (j.stats && j.stats[k]) || {}; return `<div style="border-top:1px solid var(--line);padding-top:10px">
+          <div class="small" style="font-weight:600;margin-bottom:6px">${k === 'tiktok' ? 'TikTok' : 'Instagram'} numbers ${cur.enteredAt ? `<span class="muted">· last typed ${esc(new Date(cur.enteredAt).toLocaleString())}</span>` : ''}</div>
+          <div class="row" style="flex-wrap:nowrap">${['views', 'likes', 'comments', 'shares'].map((f) => `<label class="f" style="flex:1">${f}<input type="text" inputmode="numeric" data-num="${k}:${f}" value="${cur[f] != null ? cur[f] : ''}"></label>`).join('')}
+          <button class="btn sm primary" style="align-self:flex-end" data-act="stats-save" data-slug="${esc(j.slug)}" data-p="${k}">Save</button></div></div>`; }).join('')}
+        ${j.stats && j.stats.youtube ? `<div class="small">YouTube: <b>${fmtNum(j.stats.youtube.views)}</b> views · ${fmtNum(j.stats.youtube.likes) ?? '-'} likes · ${fmtNum(j.stats.youtube.comments) ?? '-'} comments <span class="muted">(read ${esc(new Date(j.stats.youtube.fetchedAt).toLocaleString())})</span></div>` : ''}
+      </div>
       <div class="card"><div class="row" style="justify-content:space-between;margin-bottom:10px"><h2 style="margin:0">Render log</h2><button class="btn sm ghost" data-act="open-logs">Open log files</button></div>
         <pre class="log" id="log" data-key="${esc(logKey)}">${esc((logs[logKey] || []).join('\n') || (j.status && j.status.logTail ? j.status.logTail.join('\n') : 'No log yet. It fills in live while this video renders.'))}</pre></div>
     </section>
@@ -356,20 +376,21 @@ function screenInsights() {
   const rows = S.jobs.filter((j) => j.post && j.post.posted);
   const imps = S.improvements || [];
   return `${banners()}
-  <header class="head"><div><h1>Analytics and autopilot</h1><p>Numbers sync from each platform once the accounts are connected. Every Sunday the improvement agent reads them and proposes changes to the playbook.</p></div></header>
+  <header class="head"><div><h1>Analytics and autopilot</h1><p>Real numbers for every posted video. Every Sunday the improvement agent reads them, researches hooks that work right now, and proposes changes to the playbook.</p></div></header>
   <section class="card" aria-label="Video performance">
-    <h2>Video performance</h2>
-    <div style="overflow-x:auto"><table><thead><tr><th>Video</th><th>Posted</th><th>Views</th><th>Avg watched</th><th>Watched to end</th><th>Shares</th></tr></thead><tbody>
-      ${(rows.length ? rows : S.jobs).map((j) => `<tr><td>${esc(j.job.title)}</td><td>${j.post && j.post.posted ? esc(fmtDate(j.post.postedAt.slice(0, 10))) : '<span class="muted">Not posted</span>'}</td><td class="ph">[views]</td><td class="ph">[%]</td><td class="ph">[%]</td><td class="ph">[shares]</td></tr>`).join('')}
+    <div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 style="margin:0">Video performance</h2>${S.settings.hasYoutubeKey ? '<button class="btn sm ghost" data-act="stats-refresh">Update YouTube numbers</button>' : '<button class="btn sm ghost" data-act="settings">Add YouTube API key</button>'}</div>
+    <div style="overflow-x:auto"><table><thead><tr><th>Video</th><th>Posted</th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Avg watched</th></tr></thead><tbody>
+      ${(rows.length ? rows : S.jobs).map((j) => { const cell = (f) => { const t = statTotal(j, f); return t.sum == null ? '<td class="ph">[none yet]</td>' : `<td title="${esc(t.detail)}"><b>${fmtNum(t.sum)}</b><div class="small muted">${esc(t.detail)}</div></td>`; };
+        return `<tr><td><a href="#studio" data-act="open-studio" data-slug="${esc(j.slug)}">${esc(j.job.title)}</a></td><td>${j.post && j.post.posted ? esc(fmtDate((j.post.postedAt || '').slice(0, 10))) : '<span class="muted">Not posted</span>'}</td>${cell('views')}${cell('likes')}${cell('comments')}${cell('shares')}<td class="ph" title="Needs YouTube Analytics (account sign-in), added with posting">[needs account access]</td></tr>`; }).join('') || '<tr><td colspan="7" class="muted">No videos yet.</td></tr>'}
     </tbody></table></div>
-    <p class="small muted" style="margin:10px 0 0">Fills in from TikTok, YouTube and Instagram once the accounts are connected. No numbers are shown until then.</p>
+    <p class="small muted" style="margin:10px 0 0">Only real numbers: YouTube read from the YouTube API, TikTok and Instagram as you typed them (marked "typed in"). Paste a video's links in Video studio to start tracking it. The weekly improvement agent reads these numbers.</p>
   </section>
   <div class="split">
     <section class="card b" aria-label="Proposals" style="flex:2 1 520px">
       <h2>Improvement agent · proposals</h2>
       ${imps.length ? imps.map((p) => `<div class="rule"><div><div class="small muted">${esc(p.area)}</div><div style="font-weight:600">${esc(p.change)}</div><div class="small muted">${esc(p.why)}</div></div>
         ${p.status === 'applied' ? '<span class="pill ok">Added to the playbook</span>' : p.status === 'dismissed' ? '<span class="pill grey">Dismissed</span>' : `<div class="row"><button class="btn sm primary" data-act="imp" data-id="${esc(p.id)}" data-s="applied">Apply</button><button class="btn sm ghost" data-act="imp" data-id="${esc(p.id)}" data-s="dismissed">Dismiss</button></div>`}</div>`).join('')
-        : '<div class="empty">No proposals yet. The weekly run needs real analytics first, so it starts after the accounts are connected.</div>'}
+        : '<div class="empty">No proposals yet. The weekly hook research runs Sundays at 20:32 and adds its proposals here.</div>'}
     </section>
     <section class="card a" aria-label="Autopilot rules">
       <div class="row" style="justify-content:space-between"><h2 style="margin:0">Autopilot rules</h2><button class="btn sm ghost" data-act="autopilot-pause">${ap.paused ? 'Resume' : 'Pause all'}</button></div>
@@ -436,6 +457,16 @@ function settingsModal() {
       <label class="f" for="tok">Token</label>
       <div class="row" style="flex-wrap:nowrap"><input id="tok" type="password" placeholder="${s.hasToken ? 'Saved. Paste a new one to replace it.' : 'github_pat_...'}" autocomplete="off"><button class="btn primary" data-act="token-save">Save</button></div>
       ${s.hasToken ? '<button class="btn sm ghost" data-act="token-remove" style="align-self:flex-start">Disconnect GitHub</button>' : ''}
+    </div>
+    <div class="card" style="display:flex;flex-direction:column;gap:10px">
+      <div class="row" style="justify-content:space-between"><b>YouTube numbers</b><span class="pill ${s.hasYoutubeKey ? 'ok' : 'grey'}">${s.hasYoutubeKey ? 'Key saved' : 'No key'}</span></div>
+      <div class="small muted">A free key lets the app read views, likes and comments of your YouTube videos. It cannot post or change anything.</div>
+      <ol>
+        <li><a href="https://console.cloud.google.com/apis/library/youtube.googleapis.com" data-ext="https://console.cloud.google.com/apis/library/youtube.googleapis.com">Open YouTube Data API v3</a> in Google Cloud (create a project if asked) and click <b>Enable</b>.</li>
+        <li>Go to <a href="https://console.cloud.google.com/apis/credentials" data-ext="https://console.cloud.google.com/apis/credentials">Credentials</a>, click <b>Create credentials</b>, <b>API key</b>, and copy it.</li>
+        <li>Paste it below and click Save.</li>
+      </ol>
+      <div class="row" style="flex-wrap:nowrap"><input id="ytkey" type="password" placeholder="${s.hasYoutubeKey ? 'Saved. Paste a new one to replace it.' : 'AIza...'}" autocomplete="off"><button class="btn primary" data-act="ytkey-save">Save</button></div>
     </div>
     <div class="grid cols-2">
       <label class="f">Queue branch<input id="set-branch" type="text" value="${esc(s.branch)}"></label>
@@ -540,6 +571,22 @@ document.addEventListener('click', async (e) => {
         el.disabled = true; el.textContent = 'Checking…';
         try { await act('token:set', v); toast('GitHub connected'); settingsModal(); } catch { el.disabled = false; el.textContent = 'Save'; }
         break;
+      }
+      case 'links-save': {
+        const links = {}; document.querySelectorAll('[data-link]').forEach((i) => { links[i.dataset.link] = i.value; });
+        const bad = Object.values(links).filter((v) => v.trim() && !/^https:\/\//.test(v.trim()));
+        if (bad.length) { toast('Links must start with https://', true); break; }
+        await act('post:links', el.dataset.slug, links); toast('Links saved'); break;
+      }
+      case 'stats-save': {
+        const k = el.dataset.p; const nums = {};
+        document.querySelectorAll(`[data-num^="${k}:"]`).forEach((i) => { nums[i.dataset.num.split(':')[1]] = i.value.trim(); });
+        await act('stats:manual', el.dataset.slug, k, nums); toast('Numbers saved'); break;
+      }
+      case 'stats-refresh': await act('stats:refresh'); toast('YouTube numbers updated'); break;
+      case 'ytkey-save': {
+        const v = $('#ytkey').value.trim(); if (!v) { toast('Paste the key first', true); break; }
+        await act('youtube:key', v); toast('YouTube key saved'); settingsModal(); break;
       }
       case 'token-remove': await act('token:set', ''); settingsModal(); break;
       case 'set-toggle': { const k = el.dataset.k; await act('settings:set', { [k]: !S.settings[k] }); settingsModal(); break; }

@@ -52,7 +52,7 @@ Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2
 ## Posting (later)
 - YouTube Data API, Meta Graph API (IG Reels needs a Business or Creator account linked to a Facebook page).
 - TikTok: API posts stay private until the app passes TikTok's audit, so post through a service such as Blotato, or upload as drafts.
-- Analytics: no invented numbers. Show placeholders until accounts are connected.
+- Analytics: no invented numbers. Built: paste a posted video's links in Video studio. YouTube views, likes and comments come from the YouTube Data API (API key in Settings, refreshed every 6 h). TikTok and Instagram numbers are typed in and marked source "manual". Stored in jobs/<slug>/post.json (links) and stats.json (latest per platform + history). Avg watched time needs account access, added with posting.
 
 ## Ravin's preferences
 - Scripts come first and are never limited by existing assets. Write the most unique, wild story the facts allow, then build whatever characters, sets and props it needs afterward. Raka is the one fixed recurring main character. Everyone and everything else should vary per episode so videos never feel the same.
