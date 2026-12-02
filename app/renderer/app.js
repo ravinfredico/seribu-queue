@@ -482,6 +482,10 @@ document.addEventListener('click', async (e) => {
   const a = el.dataset.act;
   if (a === 'modal-close-bg' && e.target !== el) return;
   const job = (slug) => S.jobs.find((j) => j.slug === slug);
+  // one click = one action: ignore repeat clicks while a save is still running
+  if (el.dataset.busy) return;
+  const isBtn = el.tagName === 'BUTTON';
+  if (isBtn) { el.dataset.busy = '1'; el.disabled = true; }
   try {
     switch (a) {
       case 'settings': settingsModal(); break;
@@ -545,6 +549,7 @@ document.addEventListener('click', async (e) => {
       default: break;
     }
   } catch { /* toast already shown */ }
+  finally { if (isBtn && el.isConnected) { delete el.dataset.busy; el.disabled = false; } }
 });
 
 document.addEventListener('focusout', () => { setTimeout(() => { if (ui.dirty && !$('#modal-root').innerHTML) render(); }, 50); });

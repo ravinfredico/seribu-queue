@@ -109,9 +109,12 @@ class Queue extends EventEmitter {
   async api(method, p, body) {
     const token = this.getToken();
     if (!token) throw new Error('Connect GitHub first (Settings, GitHub token) so the app can save to the queue.');
-    const res = await this.fetch(`https://api.github.com${p}`, {
+    // never use a cached response: a stale GET returns an old file sha and the next PUT is refused (409)
+    const url = `https://api.github.com${p}` + (method === 'GET' ? `${p.includes('?') ? '&' : '?'}_=${Date.now()}` : '');
+    const res = await this.fetch(url, {
       method,
-      headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`, 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'ShortsStudio', ...(body ? { 'Content-Type': 'application/json' } : {}) },
+      cache: 'no-store',
+      headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`, 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'ShortsStudio', 'Cache-Control': 'no-cache', ...(body ? { 'Content-Type': 'application/json' } : {}) },
       body: body ? JSON.stringify(body) : undefined,
     });
     const text = await res.text();
@@ -126,8 +129,9 @@ class Queue extends EventEmitter {
     const b64 = Buffer.from(content).toString('base64');
     let lastErr;
     for (let attempt = 0; attempt < 4; attempt++) {
-      let sha;
-      try { sha = (await this.api('GET', `${base}?ref=${encodeURIComponent(s.branch)}`)).sha; } catch (e) { if (e.status !== 404) throw e; }
+      let sha, current = null;
+      try { const got = await this.api('GET', `${base}?ref=${encodeURIComponent(s.branch)}`); sha = got.sha; current = got.content ? Buffer.from(got.content, 'base64').toString('base64') : null; } catch (e) { if (e.status !== 404) throw e; }
+      if (current && current === b64) { this.emit('changed'); return { unchanged: true }; }
       try {
         const r = await this.api('PUT', base, { message, content: b64, branch: s.branch, ...(sha ? { sha } : {}) });
         // mirror into the local clone so the UI updates before the next pull
