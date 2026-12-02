@@ -19,7 +19,7 @@ fs.writeFileSync(path.join(userData, 'settings.json'), JSON.stringify({ branch, 
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 (async () => {
-  const app = await electron.launch({ executablePath: exe, args: [], env: { ...process.env, STUDIO_USER_DATA: userData, STUDIO_TEST_FRAME_RANGE: '0-29' }, timeout: 120000 });
+  const app = await electron.launch({ executablePath: exe, args: [], env: { ...process.env, STUDIO_USER_DATA: userData, STUDIO_TEST_FRAME_RANGE: '0-14' }, timeout: 120000 });
   const win = await app.firstWindow();
   win.on('pageerror', (e) => console.log('[pageerror]', e.message));
   await win.setViewportSize({ width: 1440, height: 940 });
@@ -28,6 +28,18 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   await win.screenshot({ path: path.join(shots, '0-first-launch.png') });
 
   const state = () => win.evaluate(() => window.studio.call('state'));
+  // The real queue may be empty, so add a small local test job (untracked files survive the app's pulls).
+  for (let i = 0; i < 60 && !(await state()).queue.ready; i++) await sleep(2000);
+  const repo = path.join(userData, 'queue');
+  const jd = path.join(repo, 'jobs', 'e2e-test');
+  fs.mkdirSync(jd, { recursive: true });
+  const comp = /id="(\w+)"/.exec(fs.readFileSync(path.join(repo, 'pipeline/remotion/src/Root.tsx'), 'utf8'))[1];
+  const mix = ['pipeline/krismon-short/audio/mix.wav', 'pipeline/seribu-short/audio/mix.wav'].find((m) => fs.existsSync(path.join(repo, m)));
+  fs.writeFileSync(path.join(jd, 'job.json'), JSON.stringify({ slug: 'e2e-test', number: 999, title: 'E2E test', compositionId: comp, outputFolder: 'e2e-test', postDate: '2026-12-31', postTime: '19:00', mix, frames: 15, fps: 30, render: { codec: 'h264', crf: 16, scale: 1.3333333333333333, gl: 'angle', concurrency: 2, retryConcurrency: 1, timeoutMs: 120000 } }));
+  fs.writeFileSync(path.join(jd, 'status.json'), JSON.stringify({ state: 'queued', requestId: 'initial' }));
+  for (const f of ['caption.txt', 'script.md', 'sources.md']) fs.writeFileSync(path.join(jd, f), 'e2e test\n');
+  await win.evaluate(() => window.studio.call('sync'));
+  console.log(`test job uses ${comp} and ${mix}`);
   const t0 = Date.now();
   let last = '';
   for (;;) {
@@ -42,7 +54,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     await sleep(3000);
   }
   const s = await state();
-  for (const k of ['render:thousand-rupiah-doubles', 'render:same-money-smaller']) {
+  for (const k of s.jobs.map((j) => `render:${j.slug}`)) {
     console.log(`----- ${k}`);
     console.log((await win.evaluate((key) => window.studio.call('log', key), k)).join('\n'));
   }

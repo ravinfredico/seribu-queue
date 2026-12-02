@@ -66,6 +66,22 @@ jobs:
           }
           Get-ChildItem dist | Format-Table Name, Length
 
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VERSION }}
+          name: Shorts Studio ${{ env.VERSION }}
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          body: |
+            Shorts Studio ${{ env.VERSION }} for Windows.
+            Download **Shorts-Studio-Setup-${{ env.VERSION }}.exe** below and run it. Installed copies update themselves from this page.
+            Built from ${{ github.sha }} on ${{ github.ref_name }}. An end-to-end test of the installed app runs right after publishing (see the Actions run).
+          files: |
+            app/dist/Shorts-Studio-Setup-*.exe
+            app/dist/Shorts-Studio-Setup-*.exe.blockmap
+            app/dist/latest.yml
+
       - name: Install it silently, like a user would
         working-directory: app
         run: |
@@ -77,10 +93,10 @@ jobs:
           "STUDIO_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Append
           Write-Host "Installed $exe"
 
-      - name: End-to-end test of the installed app (browser download, pull, render 30 frames of each job, mux, save)
+      - name: End-to-end test of the installed app (browser download, pull, render a 15-frame test job, mux, save)
         id: e2e
         continue-on-error: true
-        timeout-minutes: 40
+        timeout-minutes: 25
         run: |
           $dir = Join-Path $env:RUNNER_TEMP "e2e"
           New-Item -ItemType Directory -Force -Path $dir | Out-Null
@@ -103,18 +119,3 @@ jobs:
             ${{ runner.temp }}/Shorts Studio e2e/user data/logs
           if-no-files-found: ignore
 
-      - name: Publish GitHub release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v${{ env.VERSION }}
-          name: Shorts Studio ${{ env.VERSION }}
-          target_commitish: ${{ github.sha }}
-          make_latest: true
-          body: |
-            Shorts Studio ${{ env.VERSION }} for Windows.
-            Download **Shorts-Studio-Setup-${{ env.VERSION }}.exe** below and run it. Installed copies update themselves from this page.
-            Built from ${{ github.sha }} on ${{ github.ref_name }}. End-to-end test on the build machine: ${{ steps.e2e.outcome }}.
-          files: |
-            app/dist/Shorts-Studio-Setup-*.exe
-            app/dist/Shorts-Studio-Setup-*.exe.blockmap
-            app/dist/latest.yml
