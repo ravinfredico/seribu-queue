@@ -46,7 +46,7 @@ jobs:
         working-directory: app
         run: |
           npm ci --prefix runtime --no-audit --no-fund
-          node -e "for (const p of ['@remotion/renderer','@remotion/bundler','@remotion/compositor-win32-x64-msvc','@esbuild/win32-x64','three','react']) { require.resolve(p + '/package.json', { paths: ['runtime'] }); console.log('ok', p); }"
+          node -e "const fs = require('fs'); for (const p of ['@remotion/renderer','@remotion/bundler','@remotion/compositor-win32-x64-msvc','@esbuild/win32-x64','three','react']) { if (!fs.existsSync('runtime/node_modules/' + p + '/package.json')) throw new Error('missing ' + p); console.log('ok', p); }"
 
       - name: Unit tests
         working-directory: app
