@@ -276,7 +276,7 @@ function house(root, name, x, z, ry, o = {}) {
   const w = o.w || 4, d = o.d || 3.6, h = o.h || 3.6;
   begin(name, g, { lo: 0, hi: h + 2.4, ringR: Math.max(w, d) * 0.6, color: o.roof || '#e06b5c', center: V3(0, h * 0.6, 0) });
   mesh(new THREE.BoxGeometry(w, h, d), knit(o.wall || '#fbe3c8', { rep: [w / 1.4, h / 1.4], ns: 1.2 }), g, [0, h / 2, 0]);
-  mesh(new THREE.BoxGeometry(1, 1, 1), knit(o.roof || '#e06b5c', { tex: 'poly_wool_herringbone', rep: [3, 2], ns: 1.3 }), g, [0, h + 0.95, 0], [0, 0, PI / 4], [w * 0.62, w * 0.62, d + 0.5]).scale.set(w * 0.6, w * 0.6, d + 0.5);
+  { const r = w * 0.6; const rg = new THREE.CylinderGeometry(r, r, d + 0.5, 3); rg.rotateX(-PI / 2); mesh(rg, knit(o.roof || '#e06b5c', { tex: 'poly_wool_herringbone', rep: [3, 2], ns: 1.3 }), g, [0, h + r / 2, 0]); }
   // windows and door (felt)
   const win = knit('#5b7fb3', { tex: 'wool_boucle', rep: [1, 1], ns: 0.3 }), fr = knit('#fbf6ea', { rep: [1, 1] });
   for (const sx of (o.door === false ? [-0.9, 0.9] : [-1.1, 1.1])) { mesh(new THREE.BoxGeometry(0.8, 0.8, 0.08), fr, g, [sx * w / 4, h * 0.68, d / 2 + 0.02]); mesh(new THREE.BoxGeometry(0.62, 0.62, 0.1), win, g, [sx * w / 4, h * 0.68, d / 2 + 0.03]); }

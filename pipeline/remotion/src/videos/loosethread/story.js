@@ -214,10 +214,10 @@ const SHOTDEFS = [
   S(15, F.newb - 3, std({ more: (api, lf, f, sf) => {
     const P = api.cast.granny; const n = api.wpos(P.needles); const e = api.ents.newbridge; const cut = e.cut || api.wpos(api.newbridge);
     if (sf < F.nine + 26) api.thread('granny', [n.toArray(), [(n.x + cut.x) / 2, 1.2, (n.z + cut.z) / 2], cut.toArray()], '#f2c14e', 0.05);
-  } }), K([[0, [2.5, 6, 6], [1.5, 1.6, -14], 55, 0], [90, [2.0, 6.4, 4.5], [1.0, 1.8, -15], 55, 3]]), 0),
+  } }), K([[0, [3.9, 2.0, 3.2], [5.7, 1.6, 0.9], 40, 0], [30, [3.6, 2.2, 3.0], [5.6, 1.6, 0.9], 40, 2], [62, [-8, 6.5, 0], [0.5, 1.5, -15], 50, -2], [96, [-8.6, 6.8, -0.6], [0.5, 1.6, -15], 50, 3]]), 6),
   S(16, F.lasts - 3, std({}), K([[0, [5, 2.6, -9], [0, 2, -17], 44, 0], [56, [4.2, 2.9, -10.2], [0, 1.8, -17], 44, -4]]), 0),
   // "YOU SEE": a knitted wall comes apart loop by loop, then pull back to Raka hauling it
-  S(17, F.yousee - 3, std({}), K([[0, [-11.4, 2.6, -3.4], [-13.4, 3.4, -6.6], 40, 0], [F.pullE - F.yousee - 4, [-11.9, 2.2, -4.2], [-13.4, 2.4, -6.6], 40, 2]]), 12),
+  S(17, F.yousee - 3, std({}), K([[0, [-8.8, 3.2, -0.4], [-14, 2.8, -8], 42, 0], [F.pullE - F.yousee - 4, [-9.6, 2.8, -1.6], [-14, 2.2, -8], 42, 2]]), 6),
   S(18, F.pullE - 3, std({}), K([[0, [3.6, 2.4, 9.2], [-4, 1.8, -1], 46, 0], [70, [4.4, 3.0, 11], [-6, 2.0, -3], 48, -3]]), 0),
   // CONSEQUENCE: hills, forest, whisker (CLUE 4), the sky
   S(19, F.hillsR - 3, std({}), K([[0, [0, 17, 22], [0, 8, -60], 44, 0], [F.pompom - F.hillsR - 4, [-4, 10, 12], [-14, 4, -40], 44, -2], [F.whisker - F.hillsR - 10, [-7, 4.4, 4.5], [-24, 4.4, -14], 46, 2]]), 0),

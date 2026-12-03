@@ -149,7 +149,7 @@ mix = v + music + sfx
 G = -15.0 - integrated(mix); mix *= dbg(G)
 for it in range(3):  # look-ahead peak limiter, ceiling ~ -1.2 dBTP (4x oversampled peak detection)
     up = np.abs(signal.resample_poly(mix, 4, 1, axis=-1)).max(0)[::4][:mix.shape[1]]
-    g = np.minimum(1, dbg(-1.4) / (up + 1e-9))
+    g = np.minimum(1, dbg(-1.9) / (up + 1e-9))
     g = ndimage.minimum_filter1d(g, ns(0.004))
     g = np.minimum(g, np.convolve(g, np.ones(ns(0.004)) / ns(0.004), 'same'))
     mix *= g
