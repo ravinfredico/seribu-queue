@@ -106,14 +106,16 @@ Each idea JSON adds: "rule", "engine" ("twist", "loophole", "mystery", "escalati
 ("everyday" or "new world"), "setting", "rakaRole", "opening" ("rule" or "image"), "twist" (the ending in one sentence, hidden from the hook),
 "clues" (list), "finalLine", "shareReason". Reject ideas whose twist is guessable from the rule.
 Every idea also names its look, so Ravin sees the style before approving:
-- "style": short label, e.g. "blocky 3D", "2D flat cartoon", "3D toon", "3D clay", "paper cutout", "knitted",
-  "watercolor 2D", "pixel art". Pick the style that serves this story best and vary it between episodes.
+- "style": short label, e.g. "blocky 3D", "2D cartoon characters in a painted 3D world", "3D toon", "3D clay",
+  "knitted 3D", "felt 3D", "low-poly 3D", "voxel 3D". Pick the style that serves this story best and vary it between episodes.
+- **No "2D in 2D" (Ravin, 3 Dec 2026): the world is always 3D.** 2D characters (flat cartoon, chalk, paper cutout,
+  doodle) are allowed only standing in a 3D world (the cartoon-3d-short look). Never a fully flat 2D world or backdrop.
 - "styleNotes": one sentence on palette, materials and why the style fits the rule.
 - "cast": [{"name","role","look"}] for Raka and every new character, "look" in a few words in that style.
 If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only fill it when it is empty.
 
 ## 6. Look and production
-- **Style: the idea's "style", "styleNotes" and "cast"** decide the look. Build every character in that style.
+- **Style: the idea's "style", "styleNotes" and "cast"** decide the look. Build every character in that style. The world is always 3D (no "2D in 2D").
   If the idea has no style, use the default blocky 3D town (design/style-samples/round2/blocky.html): rounded box
   characters with a drawn face decal, bright saturated houses, brick paths, trees, sky gradient, strong sun with soft
   shadows, warm grade. Raka is redrawn in the episode's style. Write "style" into job.json and into every new

@@ -21,8 +21,8 @@
   ],
   "finalLine": "Two sets of prints. One cake.",
   "shareReason": "Kids who like solving it first, and anyone whose parent works hard for everyone else.",
-  "style": "chalkboard 2D",
-  "styleNotes": "Chalk drawings on a dark green-black board, glowing footprints in bright yellow chalk so the double-stamped prints are the brightest thing on screen, which keeps the clue fair and readable.",
+  "style": "2D chalk characters in a 3D night town",
+  "styleNotes": "Chalk-drawn 2D characters (white chalk lines, soft smudge) standing in a dark painted 3D night town with ink outlines, glowing footprints in bright yellow on the 3D pavement so the double-stamped prints are the brightest thing on screen, which keeps the clue fair and readable. Restyled 3 Dec: no 2D in 2D.",
   "cast": [
     {
       "name": "Raka",
@@ -32,27 +32,27 @@
     {
       "name": "Mr. Novak",
       "role": "the baker, gentle and always floury",
-      "look": "big chalk figure, tall hat, giant boots"
+      "look": "big 2D chalk figure, tall hat, giant boots"
     },
     {
       "name": "Leo",
       "role": "the baker's little son",
-      "look": "tiny chalk boy, oversized apron"
+      "look": "tiny 2D chalk boy, oversized apron"
     },
     {
       "name": "Sunny",
       "role": "window cleaner, suspect one",
-      "look": "lanky chalk figure, ladder, squeegee"
+      "look": "lanky 2D chalk figure, ladder, squeegee"
     },
     {
       "name": "Old Farouk",
       "role": "pigeon man, suspect two",
-      "look": "chalk old man, bench, pigeons on his hat"
+      "look": "2D chalk old man, bench, pigeons on his hat"
     },
     {
       "name": "Greta",
       "role": "rival baker, suspect three",
-      "look": "sharp chalk lines, pointed chef hat"
+      "look": "2D chalk, sharp lines, pointed chef hat"
     }
   ],
   "assets": "code shapes",
