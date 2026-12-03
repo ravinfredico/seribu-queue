@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-03-remote-weather",
+  "title": "The Remote Control Sky",
+  "rule": "In this town, whoever holds the TV remote controls the weather.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A bright hillside town where the weather follows living rooms: the Raka family's crowded sofa under a window that shows the sky, Grandma's foggy soap-opera hour, a rooftop street with laundry blowing on volume-up wind, the school yard with the big test notice, a mirror-lined barber shop, and the sledding hill that has never seen snow. Little details: weather vanes on every TV antenna, puddles that ripple when someone changes the channel, a remote in a lockbox on Dad's armrest.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "narrator",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In Raka's town the sky changes every time someone presses a button on the family TV remote, and with four older siblings he has never held it once. Tomorrow is the test he will fail, and only a snow day can save him.",
+  "hook": "In this town, whoever holds the TV remote controls the weather. I've never held it.",
+  "twist": "Raka learns the remote is just an invisible flashlight, so he bounces its beam off the barber's mirrors from outside the window, presses snow on every TV in town at once, and gets the first snow day in town history.",
+  "clues": [
+    "Proof: sister's music video turns the street into a heat wave, Dad's football match brings thunder, Grandma's soap opera brings fog",
+    "The remote only works when pointed at the TV, never through the wall",
+    "A phone camera in the barber shop shows a purple blink when someone presses a button",
+    "Plan one: grab it while Dad sleeps (caught), plan two: a fake remote (it does nothing)",
+    "The barber shop's mirrors face every living-room window on the street"
+  ],
+  "finalLine": "Snow day. Remote stays mine.",
+  "shareReason": "Anyone who fought siblings for the TV remote, and kids who want a snow day before a test.",
+  "style": "2D cartoon characters in a painted 3D world",
+  "styleNotes": "The mromidev reference look: flat 2D bean-head characters with thin ink outlines, lit by the scene with ground shadows, in a painted 3D town with ink outlines on geometry, a saturated sky that the remote keeps changing (heat-wave orange, thunder purple, fog grey, snow blue-white), depth-of-field backgrounds, warm key light and blue-purple shadows, rich painted Canvas2D textures built in code per the skill's paint.ts (this arm keeps code shapes, Poly Haven waits for the 10 Dec assets test).",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, speaks his own lines",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Dad",
+      "role": "keeper of the remote",
+      "look": "big bean head, moustache, remote on a wrist strap"
+    },
+    {
+      "name": "Maya",
+      "role": "oldest sister, heat-wave fan",
+      "look": "tall bean, headphones, sunglasses"
+    },
+    {
+      "name": "Grandma Ines",
+      "role": "soap-opera fog",
+      "look": "tiny bean, huge glasses, knitting"
+    },
+    {
+      "name": "Mr. Tanaka",
+      "role": "barber with the mirrors",
+      "look": "round bean, comb behind ear, striped apron"
+    },
+    {
+      "name": "Ms. Okoro",
+      "role": "teacher with the big test",
+      "look": "tall bean, red pen, stack of papers"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 9, twist 8, stakes 8.5, visual variety 9, shareability 9. Control arm for 5 Dec: every default (everyday, loophole, global, underdog, rule opening, code shapes, am_michael narrator plus Raka on am_puck). The real infrared fact is the 'You see,' line and solves the loophole.",
+  "sources": [
+    {
+      "fact": "Home remote controls mainly use infrared light, invisible to the human eye but visible through a phone camera.",
+      "url": "https://en.wikipedia.org/wiki/Remote_control"
+    },
+    {
+      "fact": "We cannot see infrared with our eyes, but many phone cameras show a TV remote's signal as a flashing light.",
+      "url": "https://www.scienceweek.net.au/?p=7838"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T15:30:00+00:00",
+  "test": {
+    "postDate": "2026-12-05",
+    "variable": "world",
+    "arm": "control",
+    "slot": "12:00"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-03-miss-me-number",
+  "title": "Four Hundred People",
+  "rule": "In this town, a number over your head shows how many people would miss you.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "An ordinary town where everyone wears a floating number: the school corridor with numbers bobbing over lockers, the bus stop, the corner shop where the owner's number is huge, the riverside old people's home with a reading room, the empty playground at 3:15, and Raka's bedroom mirror. Little details: numbers that flicker when someone gets a text, a dog with a 1, a mayor with a suspiciously small number.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "narrator",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "Everyone in town walks around with a number showing how many people would miss them, and Raka's says two. The rudest kid in school, who never talks to anyone, somehow has four hundred.",
+  "hook": "In this town, a number over your head shows who'd miss you. Raka's says two.",
+  "twist": "Dex, the rude loner, spends every afternoon reading aloud at the old people's home, and the last clue shows Raka that one of his own two was Dex all along, the boy who walked behind him every day to make sure nobody picked on him.",
+  "clues": [
+    "Dex leaves school at exactly 3:15 every day without a word",
+    "Large-print library books in Dex's bag",
+    "A hearing-aid battery falls out of his pocket",
+    "Dex's number jumps by one when an old lady's window opens across the river",
+    "Dex always walks ten steps behind Raka on the way home"
+  ],
+  "finalLine": "Three now. I'm counting him.",
+  "shareReason": "Everyone who has felt invisible, and anyone with a friend who acts tough but is kind.",
+  "style": "risograph-print 3D",
+  "styleNotes": "A 3D toon town and cast shaded like a grainy two-colour risograph print in pink and teal, with misregistered ink edges and bold yellow numbers, so the floating numbers are the brightest thing in every frame and feel like a printed label everyone is stuck with (world fully 3D, no 2D in 2D).",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, speaks his own lines",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Dex",
+      "role": "the rude loner, 400",
+      "look": "tall teal-printed kid, hood up, scowl, battered backpack"
+    },
+    {
+      "name": "Mrs. Adeyemi",
+      "role": "oldest reader at the home",
+      "look": "pink-printed old lady, big cardigan, hearing aid"
+    },
+    {
+      "name": "Mum",
+      "role": "one of Raka's two",
+      "look": "pink-printed, work uniform, tired smile"
+    },
+    {
+      "name": "Mr. Petrov",
+      "role": "corner shop owner, 900",
+      "look": "round teal-printed man, apron, pencil behind ear"
+    },
+    {
+      "name": "Zoe",
+      "role": "popular girl, 60",
+      "look": "pink-printed, phone in hand, ponytail"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 8.5, twist 9, stakes 9, visual variety 7.5, shareability 9. Control for 6 Dec (pairs with glowing-footsteps): every default (everyday, twist, global, underdog, rule opening, code shapes, am_michael narrator plus Raka on am_puck). Not the family-sacrifice shape. Dunbar's 150 is the 'You see,' line ('Four hundred is more than a brain can hold').",
+  "sources": [
+    {
+      "fact": "Oxford psychologist Robin Dunbar found humans can maintain about 150 stable relationships, inside circles of about 5, 15 and 50.",
+      "url": "https://www.scientificamerican.com/article/with-a-little-help-from-my-friends/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T15:30:00+00:00",
+  "test": {
+    "postDate": "2026-12-06",
+    "variable": "engine",
+    "arm": "control",
+    "slot": "19:00"
+  }
+}

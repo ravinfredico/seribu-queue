@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-03-scared-streetlights",
+  "title": "The Lights That Follow",
+  "rule": "In this town, streetlights lean over whoever is the most scared.",
+  "engine": "horror-lite",
+  "world": "everyday",
+  "environment": "A quiet seaside town at night: a lane of tall lamp posts that bend like curious necks, the closing fairground with a dark ghost train, the bridge over a black canal, a lighthouse, Raka's house with a porch lamp, and his bedroom with a bedside lamp. Little details: moths spiralling in every lamp cone, a cat that never gets a light, leaves blowing through the beams.",
+  "setting": "global",
+  "rakaRole": "older Raka looking back",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "am_puck",
+  "rakaVoice": "am_puck",
+  "pitch": "In this town the streetlights bend over the most frightened person on the street, so you always know who is scared. One night, walking home alone from the fair, every light on the road turns toward Raka, and then one light with no pole starts following him.",
+  "hook": "In this town, streetlights follow whoever is most scared. Tonight, every one followed me.",
+  "twist": "The pole-less light is his big sister's bike lamp, sneaking behind him to make sure he gets home, but in the last shot, safe in bed, his bedside lamp slowly turns to face the closet.",
+  "clues": [
+    "Proof: a kid before a test gets one lamp, the ghost-train guy gets none",
+    "His sister's bike is gone from the porch",
+    "The pole-less light wobbles like a bicycle",
+    "A bell rings once on the bridge"
+  ],
+  "finalLine": "Then my lamp turned.",
+  "shareReason": "Cosy spooky story with a soft heart and one last chill, perfect for a night scroll.",
+  "style": "gouache-painted 3D toon",
+  "styleNotes": "Rounded 3D toon characters and a 3D seaside town with thick hand-painted gouache textures, deep blue-black nights and warm amber lamp pools with visible brush strokes, so the bending lights glow like a picture book come to life and the scare stays kid-safe (world fully 3D, no 2D in 2D).",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, speaks his own lines",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Older Raka",
+      "role": "narrator looking back",
+      "look": "same face, grown up, scarf"
+    },
+    {
+      "name": "Nadia",
+      "role": "big sister with the bike lamp",
+      "look": "tall, curly hair, red raincoat"
+    },
+    {
+      "name": "Ghost-train Gus",
+      "role": "fearless fair worker",
+      "look": "bald, tattoo of a moon, broom"
+    },
+    {
+      "name": "Pip",
+      "role": "the cat no light follows",
+      "look": "black cat, yellow eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 7.9,
+  "scoreNotes": "Hook 8.5, twist 7.5, stakes 8, visual variety 8, shareability 7.5. Not a test arm. Moth fact is the 'You see,' line: moths don't love lamps, they keep their backs to the light, which they mistake for the sky.",
+  "sources": [
+    {
+      "fact": "Insects keep their backs toward artificial lights because they mistake them for the sky, which makes them circle (Fabian et al. 2024).",
+      "url": "https://www.floridamuseum.ufl.edu/science/millennia-old-mystery-about-insects-and-light-at-night-gets-a-new-explanation/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T15:30:00+00:00"
+}
