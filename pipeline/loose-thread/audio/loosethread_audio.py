@@ -6,7 +6,7 @@
 # beat before the final beat), then a low drone, the eye-blink shimmer and a final hit on "woke".
 # Every unravel is a yarn "zip" (a fast filtered noise sweep with plucky stitch ticks). Pops for the pom-pom trees.
 # Mix like the template: voice unchanged, music ducked -3 dB under speech sitting ~10 LU under the voice, SFX under the
-# bed with transients poking out, master to -15 LUFS, limiter ceiling about -1 dBTP, 48 kHz stereo.
+# bed with transients poking out (cartoon-3d-short standard mix: music +3 dB), master to -15 LUFS, limiter ceiling about -1 dBTP, 48 kHz stereo.
 import json, os, numpy as np
 from scipy import signal, ndimage
 from dsp import SR, ns, st, rng, pan, place, fades, dbg, make_ir, convolve_st, integrated, true_peak, read_wav, write_wav, lp, hp, bp, modal
@@ -142,7 +142,7 @@ for a, b_ in spans: duck[ns(max(0, a - 0.08)):ns(min(DUR, b_ + 0.12))] = 1
 k = signal.windows.hann(ns(0.25)); duck = np.convolve(duck, k / k.sum(), 'same')
 music *= dbg(-3.0 * duck)
 Lv = integrated(v); Lm = integrated(music); Ls = integrated(sfx)
-music *= dbg((Lv - 10.0) - Lm)          # music ~10 LU under the voice
+music *= dbg((Lv - 7.0) - Lm)           # music ~7 LU under the voice (standard mix: template level +3 dB)
 sfx *= dbg((Lv - 10.0 - 6.0) - Ls + 6)  # SFX stem near the bed level, transients poke out
 mix = v + music + sfx
 G = -15.0 - integrated(mix); mix *= dbg(G)
