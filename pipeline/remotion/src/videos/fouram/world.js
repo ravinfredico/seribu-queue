@@ -172,8 +172,8 @@ cyl(0.09, 0.12, 0.35, '#f2c14e', bedroom, -2.25, 0.98, -2.4, 12);
 // desk + chair + notebook + lamp (right)
 box(1.6, 0.08, 0.8, '#d9a46a', bedroom, 3.2, 0.95, -2.4); for (const [x, z] of [[2.5, -2.7], [3.9, -2.7], [2.5, -2.1], [3.9, -2.1]]) box(0.08, 0.95, 0.08, '#8a5a3a', bedroom, x, 0.47, z);
 box(0.6, 0.06, 0.6, '#5d79b8', bedroom, 3.0, 0.55, -1.6); box(0.6, 0.7, 0.06, '#5d79b8', bedroom, 3.0, 0.9, -1.3);
-for (let i = 0; i < 6; i++) box(0.12, 0.42 + (i % 3) * 0.06, 0.32, ['#e36f4c', '#4c7aa8', '#f2c14e', '#4c7a5a', '#a86fd0', '#e89aa8'][i], bedroom, 2.6 + i * 0.14, 1.2, -2.6);
-box(1.4, 0.08, 0.35, '#c98f5a', bedroom, 3.2, 2.3, -2.82); for (let i = 0; i < 4; i++) cyl(0.12, 0.12, 0.3, ['#7fd1c7', '#f2c14e', '#e36f4c', '#9fcf8a'][i], bedroom, 2.7 + i * 0.33, 2.5, -2.8, 10);
+for (let i = 0; i < 6; i++) box(0.12, 0.3 + (i % 3) * 0.04, 0.24, ['#e36f4c', '#4c7aa8', '#f2c14e', '#4c7a5a', '#a86fd0', '#e89aa8'][i], bedroom, 2.6 + i * 0.14, 2.5, -2.8);
+box(1.6, 0.08, 0.35, '#c98f5a', bedroom, 3.2, 2.3, -2.82); for (let i = 0; i < 3; i++) cyl(0.12, 0.12, 0.3, ['#7fd1c7', '#f2c14e', '#e36f4c'][i], bedroom, 3.5 + i * 0.25, 2.5, -2.8, 10);
 const noteTex = {};
 function noteFace(state) { if (!noteTex[state]) noteTex[state] = canvasTex(512, 384, (g) => { g.fillStyle = '#fffdf6'; g.fillRect(0, 0, 512, 384); g.strokeStyle = '#a9c4ea'; g.lineWidth = 3; for (let i = 0; i < 9; i++) { g.beginPath(); g.moveTo(0, 80 + i * 36); g.lineTo(512, 80 + i * 36); g.stroke(); } g.strokeStyle = '#f08a8a'; g.beginPath(); g.moveTo(50, 0); g.lineTo(50, 384); g.stroke(); g.fillStyle = '#d9433a'; g.font = `900 52px ${FONT}`; g.fillText('SUSPECTS', 70, 62); g.fillStyle = '#2b3a7a'; g.font = `700 38px ${FONT}`; const rows = ['1. the baker', '2. mosque cat', '3. a ghost??']; const n = state === 'title' ? 0 : state === 'one' ? 1 : 3; rows.slice(0, n).forEach((t, i) => g.fillText(t, 70, 140 + i * 72)); if (state === 'cross') { g.strokeStyle = '#d9433a'; g.lineWidth = 8; g.lineCap = 'round'; for (let i = 0; i < 2; i++) { g.beginPath(); g.moveTo(64, 128 + i * 72); g.lineTo(330, 122 + i * 72); g.stroke(); } } g.lineWidth = 10; g.strokeStyle = INK; g.strokeRect(5, 5, 502, 374); }); return noteTex[state]; }
 const note = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.75), new THREE.MeshBasicMaterial({ map: noteFace('title') })); note.rotation.x = -Math.PI / 2; note.rotation.z = 0.12; note.position.set(3.15, 1.0, -2.35); bedroom.add(note);
@@ -214,8 +214,8 @@ const mouthMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#ff9a3a')
 const om = new THREE.Mesh(new THREE.CircleGeometry(0.6, 24, 0, Math.PI), mouthMat); om.position.set(0, 1.3, 0.61); oven.add(om); const om2 = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.4), mouthMat); om2.position.set(0, 1.1, 0.61); oven.add(om2);
 box(1.0, 0.8, 0.8, '#9a9488', oven, 0, 3.8, 0);
 for (const y of [1.6, 2.6]) { box(3.6, 0.1, 0.5, '#8a5a3a', bakery, -2.4, y, -2.7); for (let i = 0; i < 5; i++) { const b = mesh(new THREE.CapsuleGeometry(0.16, 0.36, 4, 10), i % 2 ? '#d9954a' : '#e6a85a', bakery); b.rotation.z = Math.PI / 2; b.position.set(-3.8 + i * 0.7, y + 0.2, -2.7); } }
-box(4.5, 1.0, 1.0, '#ffffff', bakery, -0.6, 0.5, -0.2, { map: planks('#b07a46', '#7a4a2a', [2, 1]) }); box(4.7, 0.1, 1.1, '#d9a46a', bakery, -0.6, 1.05, -0.2);
-const dough = mesh(new THREE.SphereGeometry(0.35, 20, 10), '#fbf1dd', bakery); dough.scale.set(1.4, 0.45, 1); dough.position.set(-0.6, 1.15, -0.1);
+box(4.5, 0.85, 1.0, '#ffffff', bakery, -0.6, 0.42, -0.2, { map: planks('#b07a46', '#7a4a2a', [2, 1]) }); box(4.7, 0.1, 1.1, '#d9a46a', bakery, -0.6, 0.9, -0.2);
+const dough = mesh(new THREE.SphereGeometry(0.3, 20, 10), '#fbf1dd', bakery); dough.scale.set(1.4, 0.45, 1); dough.position.set(-1.9, 1.0, -0.1);
 for (let i = 0; i < 3; i++) { const s = mesh(new THREE.CylinderGeometry(0.35, 0.4, 0.8, 10), '#e8dcc4', bakery); s.position.set(-4.2 + i * 0.5, 0.4, 1.0 + (i % 2) * 0.3); }
 wallClock(bakery, 0, 3.4, -2.85, 3, 0, '#4c7a5a', 0.45);
 
@@ -240,7 +240,7 @@ box(2.6, 0.08, 1.4, '#d98f4a', kitchen, -1.2, 0.95, 0.2); for (const [x, z] of [
 const stampTex = canvasTex(512, 320, (g) => { g.fillStyle = '#c9925a'; g.fillRect(0, 0, 512, 320); g.fillStyle = '#e8d6b8'; g.fillRect(230, 0, 50, 320); const st = (x, y, rot, kind) => { g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = '#fffaf2'; g.fillRect(-55, -68, 110, 136); g.fillStyle = ['#ffe9b0', '#cfe8ff', '#ffd2dc'][kind]; g.fillRect(-44, -56, 88, 112); if (kind === 0) { g.fillStyle = '#4c5a9a'; for (let i = 0; i < 5; i++) g.fillRect(-40 + i * 17, -10 - (i * 23) % 40, 13, 50 + (i * 23) % 40); g.fillStyle = '#5fb1d9'; g.fillRect(-44, 38, 88, 18); g.fillStyle = '#d9584a'; g.beginPath(); g.moveTo(-10, 36); g.lineTo(0, 4); g.lineTo(16, 34); g.fill(); } else if (kind === 1) { g.fillStyle = '#5f9a6a'; g.beginPath(); g.moveTo(-44, 40); g.lineTo(-14, -20); g.lineTo(10, 10); g.lineTo(44, -30); g.lineTo(44, 56); g.lineTo(-44, 56); g.fill(); g.fillStyle = '#ffb347'; g.beginPath(); g.arc(24, -36, 12, 0, 7); g.fill(); } else { g.fillStyle = '#e0465a'; g.beginPath(); g.moveTo(0, 20); g.bezierCurveTo(-34, -6, -26, -40, 0, -26); g.bezierCurveTo(26, -40, 34, -6, 0, 20); g.fill(); } g.strokeStyle = 'rgba(58,58,106,.6)'; g.lineWidth = 4; g.beginPath(); g.arc(40, -50, 34, 0, 7); g.stroke(); g.restore(); }; st(390, 150, 0.06, 0); st(110, 160, -0.08, 1); st(250, 175, 0.04, 2); g.lineWidth = 10; g.strokeStyle = INK; g.strokeRect(5, 5, 502, 310); });
 const choco = box(0.9, 0.22, 0.56, '#c9925a', kitchen, -0.7, 1.1, 0.2); const ctop = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.56), new THREE.MeshBasicMaterial({ map: stampTex })); ctop.rotation.x = -Math.PI / 2; ctop.position.set(-0.7, 1.215, 0.2); kitchen.add(ctop);
 const chocs = new THREE.Group(); kitchen.add(chocs); for (let i = 0; i < 5; i++) { const c = mesh(new THREE.SphereGeometry(0.07, 12, 8), '#5a2f22', chocs); c.scale.y = 0.6; c.position.set(-1.0 + i * 0.15, 1.24, 0.42); }
-box(0.5, 0.5, 0.5, '#e8d6b8', kitchen, -2.0, 1.24, 0.1);
+
 
 // ---------- HOME at last Lebaran (x 6000)
 const home = new THREE.Group(); home.position.set(6000, 0, 0); root.add(home);

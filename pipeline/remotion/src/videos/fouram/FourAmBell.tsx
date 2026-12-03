@@ -75,8 +75,8 @@ const Canvas3D: React.FC<{ id: number }> = ({ id }) => (
 const ShotView: React.FC<{ id: number; alpha: number }> = ({ id, alpha }) => {
   if (isSplit(id)) return (
     <AbsoluteFill style={{ opacity: alpha }}>
-      <AbsoluteFill style={{ clipPath: "inset(0 0 50% 0)", transform: "translateY(-25%)" }}><Canvas3D id={100} /></AbsoluteFill>
-      <AbsoluteFill style={{ clipPath: "inset(50% 0 0 0)", transform: "translateY(20%)" }}><Canvas3D id={101} /></AbsoluteFill>
+      <AbsoluteFill style={{ clipPath: "inset(25% 0 25% 0)", transform: "translateY(-25%)" }}><Canvas3D id={100} /></AbsoluteFill>
+      <AbsoluteFill style={{ clipPath: "inset(25% 0 25% 0)", transform: "translateY(25%)" }}><Canvas3D id={101} /></AbsoluteFill>
       <div style={{ position: "absolute", left: 0, right: 0, top: 940, height: 14, background: "#fff6d8", borderTop: "5px solid #241726", borderBottom: "5px solid #241726" }} />
     </AbsoluteFill>
   );

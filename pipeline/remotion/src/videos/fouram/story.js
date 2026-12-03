@@ -67,7 +67,7 @@ const PLAN = [
     const fx = bell([BUS - 1.25, 2.05, -7.9], 0.36, f - F.ladyBell - 4);
     if (wed) { const a = f - F.married; fx.push({ kind: 'heart', pos: [BUS - 1.25, 2.2 + a * 0.004, -6.8], size: 0.6 * pop(a) }, { kind: 'confetti', pos: [BUS - 0.6, 2.2 - a * 0.012, -6.6], size: 2.4 }); }
     api.fx(fx);
-  }, C([BUS + 0.5, 1.45, -10.8], [BUS - 1.0, 1.1, -6.9], 46), C([BUS + 0.4, 1.4, -10.3], [BUS - 1.0, 1.1, -6.9], 44), 10),
+  }, C([BUS - 0.2, 1.9, -10.8], [BUS - 1.25, 1.25, -7.4], 44), C([BUS - 0.25, 1.85, -10.3], [BUS - 1.25, 1.25, -7.4], 42), 10),
   // 3 proof: when the mayor walks by, the whole street jingles
   S('town', 'predawn', (api, lf, f) => {
     const j = f - F.jingle;
@@ -80,71 +80,71 @@ const PLAN = [
   // 4 me: Raka, twelve
   S('bedroom', 'nightLamp', (api, lf, f) => {
     api.lampAt([B + 2.2, 1.6, -1.6]); api.clock('8:15');
-    api.chars([P('raka', [B + 1.1, 0, -0.6], 1.7, { expr: 'happy', arms: 'wave', wave: Math.sin(f * 0.35), blink: blink(f) })]);
+    api.chars([P('raka', [B + 1.1, 0, -0.6], 2.0, { expr: 'happy', arms: 'wave', wave: Math.sin(f * 0.35), blink: blink(f) })]);
   }, C([B + 0.7, 1.35, 3.4], [B + 0.8, 1.15, -1.2], 40), C([B + 0.8, 1.3, 2.7], [B + 0.9, 1.15, -1.2], 38), 10),
   // 5 my bell rings once a day
   S('bedroom', 'night', (api, lf, f) => {
-    api.clock('3:59'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'lie', expr: 'sleep' }, shadow: false }]);
+    api.clock('3:59'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'lie', expr: 'sleep' }, shadow: false }]);
     api.fx([{ kind: 'bell', pos: [B - 1.3, 1.75, -1.7], size: 0.34, o: 0.55 }, { kind: 'zzz', pos: [B - 0.6, 1.5, -1.8], size: 0.5 + (lf % 40) / 400 }]);
     api.skyMoon([200, 150, -400], 30);
   }, C([B - 0.6, 1.4, 1.8], [B - 1.0, 1.0, -2.0], 40), C([B - 0.7, 1.35, 1.2], [B - 1.1, 1.05, -2.0], 38), 10),
   // 6 at four in the morning: the clock flips, the bell rings
   S('bedroom', 'night', (api, lf, f) => {
     const r = f - F.clock4; api.clock(r < 0 ? '3:59' : '4:00', r >= 0 && r < 20 ? Math.sin(r * 2.6) * 0.08 * (1 - r / 20) : 0);
-    api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'lie', expr: r > 6 ? 'shock' : 'sleep' }, shadow: false }]);
+    api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'lie', expr: r > 6 ? 'shock' : 'sleep' }, shadow: false }]);
     api.fx(r < 0 ? [{ kind: 'bell', pos: [B - 1.3, 1.75, -1.7], size: 0.34, o: 0.55 }] : bell([B - 1.3, 1.75, -1.7], 0.4, r));
-  }, C([B - 1.8, 1.45, 2.2], [B - 1.9, 1.3, -1.9], 40), C([B - 1.85, 1.4, 1.8], [B - 1.9, 1.3, -1.9], 38), 12, { glide: true }),
+  }, C([B - 1.5, 1.45, 2.3], [B - 1.6, 1.3, -1.9], 46), C([B - 1.55, 1.4, 1.9], [B - 1.6, 1.3, -1.9], 44), 12, { glide: true }),
   // 7 exactly four, never four oh one (CLUE 1)
   S('bedroom', 'night', (api, lf, f) => {
     api.clock('4:00'); api.chars([]);
     const fx = []; const n = f - F.never;
-    if (n >= 0) { fx.push({ kind: 'four01', pos: [B - 2.45, 1.42, -2.1], size: 0.18 * pop(n), ar: 2 }); if (f >= W(7, 4)) fx.push({ kind: 'cross', pos: [B - 2.45, 1.42, -2.05], size: 0.22 * pop(f - W(7, 4)) }); }
+    if (n >= 0) { fx.push({ kind: 'four01', pos: [B - 2.45, 1.42, -2.1], size: 0.3 * pop(n), ar: 2 }); if (f >= W(7, 4)) fx.push({ kind: 'cross', pos: [B - 2.45, 1.42, -2.05], size: 0.34 * pop(f - W(7, 4)) }); }
     fx.push(...bell([B - 2.05, 1.2, -2.1], 0.12, (lf + 10) % 40));
     api.fx(fx);
   }, C([B - 2.4, 1.28, -0.6], [B - 2.45, 1.2, -2.2], 36), C([B - 2.42, 1.26, -0.8], [B - 2.45, 1.2, -2.2], 34), 14, { glide: true }),
   // 8 who thinks about a kid at four in the morning?
   S('bedroom', 'night', (api, lf, f) => {
-    api.clock('4:00'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'sit', expr: 'shock', look: 0.6 }, shadow: false }]);
+    api.clock('4:00'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'sit', expr: 'shock', look: 0.6 }, shadow: false }]);
     api.fx([{ kind: 'bell', pos: [B - 0.9, 2.15, -1.8], size: 0.3 }]); api.skyMoon([200, 150, -400], 30);
   }, C([B - 0.75, 1.5, 2.3], [B - 0.9, 1.3, -1.7], 40), C([B - 0.8, 1.45, 1.8], [B - 0.9, 1.3, -1.7], 38), 10),
   // 9 I made a list of suspects
   S('bedroom', 'nightLamp', (api, lf, f) => {
     api.lampAt([B + 3.6, 1.6, -2.0]); api.clock('4:20'); api.note(f < F.suspects ? 'title' : f < F.suspects + 10 ? 'one' : 'all'); api.chars([]);
     api.fx([{ kind: 'lampGlow', pos: [B + 3.15, 1.05, -2.3], size: 1.6, o: 0.7 }]);
-  }, C([B + 3.15, 2.75, -0.9], [B + 3.15, 1.0, -2.3], 40), C([B + 3.15, 2.6, -1.05], [B + 3.15, 1.0, -2.3], 38), 12),
+  }, C([B + 3.15, 2.55, -1.5], [B + 3.15, 1.0, -2.32], 40), C([B + 3.15, 2.4, -1.55], [B + 3.15, 1.0, -2.32], 38), 12),
   // 10 Pak Ujang, the baker, wakes up at three
   S('bakery', 'bakery', (api, lf, f) => {
     api.lampAt([BK + 2.6, 1.4, -1.4]);
-    api.chars([P('ujang', [BK - 0.6, 0, -0.95], 2.35, { expr: 'tired', blink: blink(f, 4), arms: 'down' })]);
+    api.chars([P('ujang', [BK - 0.6, 0.25, -0.95], 2.35, { expr: 'tired', blink: blink(f, 4), arms: 'down' })]);
     api.fx([{ kind: 'lampGlow', pos: [BK + 2.6, 1.3, -1.6], size: 3.2, o: 0.8 }]);
-  }, C([BK - 0.2, 1.75, 3.4], [BK - 0.6, 1.6, -1], 42), C([BK - 0.3, 1.7, 2.8], [BK - 0.6, 1.6, -1], 40), 0),
+  }, C([BK - 0.2, 1.75, 3.4], [BK - 0.6, 1.75, -1], 42), C([BK - 0.3, 1.75, 2.8], [BK - 0.6, 1.75, -1], 40), 0),
   // 11 wrong: his bell rings for his bread
   S('bakery', 'bakery', (api, lf, f) => {
     api.lampAt([BK + 2.6, 1.4, -1.4]); const b = f - F.breadBell;
-    api.chars([P('ujang', [BK - 0.6, 0, -0.95], 2.35, { expr: 'proud', arms: 'up', blink: blink(f, 4) })]);
+    api.chars([P('ujang', [BK - 0.6, 0.25, -0.95], 2.35, { expr: 'proud', arms: 'up', blink: blink(f, 4) })]);
     const fx = []; for (let i = 0; i < 10; i++) fx.push(...bell([BK - 3.8 + (i % 5) * 0.7, (i < 5 ? 1.6 : 2.6) + 0.62, -2.6], 0.2, (b - i * 2) >= 0 ? (b - i * 2) % 24 : -1));
     api.fx(fx);
   }, C([BK - 1.6, 2.0, 2.6], [BK - 2.2, 2.0, -2.5], 42), C([BK - 1.7, 2.05, 2.1], [BK - 2.3, 2.05, -2.5], 40), 8),
   // 12 the mosque cat, it stares at me a lot
   S('town', 'predawn', (api, lf, f) => {
-    api.chars([{ kind: 'cat', pos: [T + 1.4, 2.42, -63.8], h: 1.15, pose: { t: 1 } }, P('raka', [T - 1.4, 0, -59.5], 1.5, { expr: 'stare', look: 0.8 })]);
+    api.chars([{ kind: 'cat', pos: [T + 1.4, 2.42, -63.8], h: 1.15, pose: { t: 1 } }, P('raka', [T - 1.4, 0, -59.5], 2.0, { expr: 'stare', look: 0.8 })]);
   }, C([T - 2.6, 1.3, -54.5], [T + 0.4, 2.2, -64], 44), C([T + 0.9, 2.95, -60.8], [T + 1.4, 2.95, -63.8], 34, 4), 0),
   // 13 cats don't count
   S('bedroom', 'nightLamp', (api) => {
     api.lampAt([B + 3.6, 1.6, -2.0]); api.note('cross'); api.chars([]);
     api.fx([{ kind: 'lampGlow', pos: [B + 3.15, 1.05, -2.3], size: 1.6, o: 0.7 }]);
-  }, C([B + 3.15, 2.45, -1.15], [B + 3.12, 1.0, -2.3], 38), C([B + 3.15, 2.35, -1.25], [B + 3.12, 1.0, -2.3], 36), 12),
+  }, C([B + 3.15, 2.3, -1.6], [B + 3.12, 1.0, -2.32], 38), C([B + 3.15, 2.2, -1.65], [B + 3.12, 1.0, -2.32], 36), 12),
   // 14 a ghost, probably a ghost
   S('bedroom', 'night', (api, lf, f) => {
     api.clock('4:00'); const y = Math.sin(lf * 0.12) * 0.1;
-    api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'sit', expr: 'shock', look: 1 }, shadow: false }, { kind: 'ghost', pos: [B + 0.6, 0.5 + y, -1.4], h: 1.7, pose: { t: lf }, shadow: false }]);
+    api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'sit', expr: 'shock', look: 1 }, shadow: false }, { kind: 'ghost', pos: [B + 0.6, 0.5 + y, -1.4], h: 1.7, pose: { t: lf }, shadow: false }]);
     api.fx(bell([B + 0.6, 2.35 + y, -1.4], 0.26, lf % 30)); api.skyMoon([200, 150, -400], 30);
   }, C([B - 0.15, 1.5, 4.6], [B - 0.15, 1.35, -1.6], 42), C([B - 0.15, 1.5, 4.0], [B - 0.15, 1.35, -1.6], 40), 9),
   // 15 Grandma just laughs and stirs the rice (the two clocks are planted on the wall)
   S('kitchen', 'kitchen', (api, lf, f) => {
-    api.lampAt([K, 3.8, 0]); api.chars([P('grandma', [K + 1.8, 0, -1.6], 1.8, { expr: 'laugh', blink: blink(f, 6) })]);
+    api.lampAt([K, 3.8, 0]); api.chars([P('grandma', [K + 1.2, 0, -1.6], 1.8, { expr: 'laugh', blink: blink(f, 6) })]);
     api.fx([{ kind: 'steam', pos: [K + 3.0, 2.3 + (lf % 40) / 200, -2.4], size: 0.9, ar: 0.5, o: 0.7 }]);
-  }, C([K + 0.8, 1.9, 6.0], [K + 0.8, 2.1, -1.5], 52), C([K + 0.8, 1.9, 5.4], [K + 0.8, 2.1, -1.5], 50), 0),
+  }, C([K + 0.4, 1.9, 4.6], [K + 0.4, 2.1, -1.5], 50), C([K + 0.4, 1.9, 4.1], [K + 0.4, 2.1, -1.5], 48), 0),
   // 16 her kitchen has two clocks (CLUE 2)
   S('kitchen', 'kitchen', (api, lf, f) => { api.lampAt([K, 3.8, 0]); api.chars([P('grandma', [K + 1.8, 0, -1.6], 1.8, { expr: 'smile', blink: blink(f, 6) })]); },
     C([K, 3.1, 3.8], [K, 3.15, -2.85], 40), C([K, 3.1, 3.3], [K, 3.15, -2.85], 40), 8, { glide: true }),
@@ -156,30 +156,30 @@ const PLAN = [
     C([K + 0.92, 2.85, -0.9], [K + 0.92, 2.85, -2.8], 38), C([K + 0.92, 2.8, -1.2], [K + 0.92, 2.8, -2.8], 36), 12, { glide: true }),
   // 19 Grandma says the fast one is for Mama's work
   S('kitchen', 'kitchen', (api, lf, f) => { api.lampAt([K, 3.8, 0]); api.chars([P('grandma', [K + 0.2, 0, -1.7], 1.8, { expr: 'smile', arms: 'point', look: 0.5, blink: blink(f, 6) })]); },
-    C([K + 0.1, 1.9, 3.6], [K + 0.3, 2.3, -2.0], 44), C([K + 0.15, 1.9, 3.1], [K + 0.35, 2.3, -2.0], 42), 8),
+    C([K + 0.1, 1.9, 3.9], [K + 0.3, 2.0, -2.0], 44), C([K + 0.15, 1.9, 3.4], [K + 0.35, 2.0, -2.0], 42), 8),
   // 20 every month a box of chocolates comes in the mail (CLUE 3)
-  S('kitchen', 'kitchen', (api, lf, f) => { api.lampAt([K, 3.8, 0]); api.chars([P('raka', [K - 1.7, 0, -0.55], 1.55, { expr: 'happy', blink: blink(f, 1) })]); },
-    C([K - 1.2, 1.7, 3.6], [K - 1.2, 1.25, -0.3], 40), C([K - 1.2, 1.6, 3.0], [K - 1.2, 1.25, -0.3], 38), 10),
+  S('kitchen', 'kitchen', (api, lf, f) => { api.lampAt([K, 3.8, 0]); api.chars([P('raka', [K - 2.15, 0, 1.0], 2.0, { expr: 'happy', blink: blink(f, 1) })]); },
+    C([K - 1.6, 1.6, 4.4], [K - 1.6, 1.15, 0.4], 44), C([K - 1.6, 1.55, 3.9], [K - 1.6, 1.15, 0.4], 42), 10),
   // 21 strange stamps, I never read them, I eat the chocolate
-  S('kitchen', 'kitchen', (api, lf, f) => { api.lampAt([K, 3.8, 0]); api.chocolates(true); api.chars([P('raka', [K - 1.7, 0, -0.55], 1.55, { expr: f >= F.eat ? 'happy' : 'smile', blink: blink(f, 1) })]); },
-    C([K - 0.7, 3.1, 0.65], [K - 0.7, 1.12, 0.2], 36), C([K - 1.6, 1.5, 2.4], [K - 1.7, 1.3, -0.55], 38), 12, { glide: true }),
+  S('kitchen', 'kitchen', (api, lf, f) => { api.lampAt([K, 3.8, 0]); api.chocolates(true); api.chars([P('raka', [K - 2.15, 0, 1.0], 2.0, { expr: f >= F.eat ? 'happy' : 'smile', blink: blink(f, 1) })]); },
+    C([K - 0.7, 3.1, 0.65], [K - 0.7, 1.12, 0.2], 36), C([K - 1.9, 1.35, 3.4], [K - 1.95, 1.2, 1.0], 40), 12, { glide: true }),
   // 22 then I remembered
-  S('kitchen', 'kitchen', (api) => { api.lampAt([K, 3.8, 0]); api.chocolates(true); api.chars([P('raka', [K - 1.7, 0, -0.55], 1.55, { expr: 'shock' })]); },
-    C([K - 1.7, 1.42, 1.5], [K - 1.7, 1.33, -0.55], 36), C([K - 1.7, 1.4, 1.05], [K - 1.7, 1.33, -0.55], 32), 14, { glide: true }),
+  S('kitchen', 'kitchen', (api) => { api.lampAt([K, 3.8, 0]); api.chocolates(true); api.chars([P('raka', [K - 2.15, 0, 1.0], 2.0, { expr: 'shock' })]); },
+    C([K - 2.15, 1.28, 2.7], [K - 2.15, 1.2, 1.0], 36), C([K - 2.15, 1.26, 2.35], [K - 2.15, 1.2, 1.0], 32), 14, { glide: true }),
   // 23 there was one day the bell didn't ring (memory grade starts)
   S('bedroom', 'night', (api, lf, f) => {
-    api.clock('4:00'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'sit', expr: 'stare', look: 0 }, shadow: false }]);
+    api.clock('4:00'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'sit', expr: 'stare', look: 0 }, shadow: false }]);
     api.fx([{ kind: 'bellGhost', pos: [B - 0.9, 2.2, -1.8], size: 0.42 }]);
   }, C([B - 0.85, 1.5, 2.2], [B - 0.9, 1.35, -1.7], 40), C([B - 0.85, 1.5, 1.8], [B - 0.9, 1.35, -1.7], 38), 10, { xf: 12, memory: 1 }),
   // 24 last Lebaran
   S('home', 'memory', (api, lf, f) => {
     api.lampAt([H, 3.4, 1]); api.ketupat(f);
-    api.chars([P('grandma', [H - 1.7, 0, -1.0], 1.8, { expr: 'happy', blink: blink(f, 1), look: 0.4 }), P('mamaHome', [H - 0.2, 0, -0.8], 1.85, { expr: 'happy', arms: 'wave', wave: Math.sin(f * 0.3), blink: blink(f, 5) }), P('raka', [H + 1.2, 0, -0.5], 1.55, { expr: 'laugh', arms: 'up' })]);
-  }, C([H - 0.2, 1.7, 6.2], [H - 0.2, 1.6, -1], 50), C([H - 0.2, 1.7, 5.6], [H - 0.2, 1.6, -1], 48), 0, { xf: 8, memory: 1 }),
+    api.chars([P('grandma', [H - 1.15, 0, -1.0], 1.8, { expr: 'happy', blink: blink(f, 1), look: 0.4 }), P('mamaHome', [H - 0.2, 0, -0.8], 1.85, { expr: 'happy', arms: 'wave', wave: Math.sin(f * 0.3), blink: blink(f, 5) }), P('raka', [H + 0.75, 0, -0.5], 2.0, { expr: 'laugh', arms: 'up' })]);
+  }, C([H - 0.2, 1.6, 5.4], [H - 0.2, 1.45, -1], 54), C([H - 0.2, 1.6, 4.9], [H - 0.2, 1.45, -1], 52), 0, { xf: 8, memory: 1 }),
   // 25 the only morning Mama was home
   S('home', 'memory', (api, lf, f) => {
     api.lampAt([H, 3.4, 1]); api.ketupat(f);
-    api.chars([P('mamaHome', [H + 0.1, 0, -1.6], 1.85, { expr: 'laugh', blink: blink(f, 3) }), P('raka', [H - 0.6, 0, -1.1], 1.55, { expr: 'laugh', arms: 'up' })]);
+    api.chars([P('mamaHome', [H + 0.1, 0, -1.6], 1.85, { expr: 'laugh', blink: blink(f, 3) }), P('raka', [H - 0.6, 0, -1.1], 2.0, { expr: 'laugh', arms: 'up' })]);
   }, C([H - 0.25, 1.5, 3.1], [H - 0.25, 1.4, -1.5], 40), C([H - 0.25, 1.45, 2.6], [H - 0.25, 1.4, -1.5], 38), 10, { memory: 1 }),
   // 26 asleep on the mat, right next to me (CLUE 4, seen from above, the clock at 4:00)
   S('home', 'memory', (api, lf, f) => { api.lampAt([H, 3.4, 1]); api.mat('smile'); api.chars([]); api.fx([{ kind: 'bellGhost', pos: [H - 0.61, 0.55, 0.15], size: 0.32 }]); },
@@ -200,7 +200,7 @@ const PLAN = [
   S('hkroom', 'hk', (api, lf, f) => {
     api.phone('5:00', true, lf % 6 < 3 ? 0.012 : 0); api.chars([P('mama', [HR - 1.4, 0.35, -1.05], 1.75, { mode: 'sit', expr: lf > 20 ? 'smile' : 'tired', blink: blink(f, 2), look: 0.6 })]);
     api.fx([{ kind: 'phoneGlow', pos: [HR + 0.4, 0.75, -1.4], size: 1.0, o: 0.8 }]);
-  }, C([HR - 0.5, 1.35, 3.2], [HR - 0.5, 1.0, -1.3], 48), C([HR - 0.2, 1.2, 2.4], [HR + 0.1, 0.9, -1.3], 46), 10, { xf: 8 }),
+  }, C([HR - 0.8, 1.35, 3.4], [HR - 0.8, 1.0, -1.3], 56), C([HR - 0.6, 1.25, 2.9], [HR - 0.55, 0.95, -1.3], 54), 10, { xf: 8 }),
   // 32 here, that's four (split screen: her phone at 5:00 above, my clock at 4:00 below)
   S('split', 'hk', () => {}, C([0, 0, 0], [0, 0, -1]), C([0, 0, 0], [0, 0, -1]), 0),
   // 33 before she makes anyone's breakfast
@@ -213,15 +213,15 @@ const PLAN = [
   S('hkroom', 'hk', (api, lf, f) => {
     api.phone('5:00', false); api.chars([P('mama', [HR - 1.4, 0.35, -1.05], 1.75, { mode: 'sit', expr: 'sleep' })]);
     const o = Math.min(1, Math.max(0, (lf - 8) / 8));
-    api.fx([{ kind: 'thinkRaka', pos: [HR - 0.55, 2.0, -0.9], size: 1.05 * o, o }, ...bell([HR - 0.45, 2.75, -0.88], 0.2, f - F.thinkMe)]);
-  }, C([HR - 1.0, 1.6, 3.1], [HR - 1.0, 1.6, -1.1], 40), C([HR - 1.0, 1.65, 2.6], [HR - 1.0, 1.65, -1.1], 38), 10),
+    api.fx([{ kind: 'thinkRaka', pos: [HR - 0.8, 2.05, -0.9], size: 1.05 * o, o }, ...bell([HR - 0.7, 2.8, -0.88], 0.2, f - F.thinkMe)]);
+  }, C([HR - 1.1, 1.65, 3.4], [HR - 1.1, 1.7, -1.1], 42), C([HR - 1.1, 1.7, 2.9], [HR - 1.1, 1.75, -1.1], 40), 10),
   // 36 every day, for three years (three calendars, every day crossed)
   S('hkroom', 'hk', (api) => { api.phone('5:00', false); api.chars([]); },
     C([HR + 1.6, 2.5, -0.4], [HR - 3.4, 2.55, -0.4], 40), C([HR + 1.0, 2.5, -0.4], [HR - 3.4, 2.55, -0.4], 40), 8),
   // 37 tonight, I set my own alarm
   S('bedroom', 'nightLamp', (api, lf, f) => {
     api.lampAt([B - 2.2, 1.4, -1.6]); api.clock(f < F.alarm4 - 6 ? '9:30' : '4:00');
-    api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'sit', expr: 'neutral', arms: 'point', look: -0.8, blink: blink(f) }, shadow: false, flip: true }]);
+    api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'sit', expr: 'neutral', arms: 'point', look: -0.8, blink: blink(f) }, shadow: false, flip: true }]);
   }, C([B - 1.4, 1.5, 4.4], [B - 1.4, 1.1, -1.9], 44), C([B - 1.5, 1.45, 3.8], [B - 1.5, 1.1, -1.9], 42), 10, { xf: 8 }),
   // 38 four a.m.
   S('bedroom', 'night', (api, lf, f) => {
@@ -229,8 +229,8 @@ const PLAN = [
   }, C([B - 2.42, 1.2, -0.9], [B - 2.47, 1.08, -2.2], 34), C([B - 2.44, 1.18, -1.1], [B - 2.47, 1.08, -2.2], 32), 14, { glide: true }),
   // 39 I sit up in the dark, and I think about her
   S('bedroom', 'night', (api, lf, f) => {
-    api.clock('4:00'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.62], h: 1.55, pose: { mode: 'sit', expr: f >= F.thinkHer - 10 ? 'sleep' : 'neutral' }, shadow: false }]);
-    const o = Math.min(1, Math.max(0, (f - F.thinkHer + 8) / 8)); api.fx(o > 0 ? [{ kind: 'thinkMama', pos: [B - 0.05, 2.35, -1.7], size: 1.0 * o, o }] : []);
+    api.clock('4:00'); api.chars([{ kind: 'rakabed', pos: [B - 0.9, 0.35, -1.5], h: 1.55, ry: 0, pose: { mode: 'sit', expr: f >= F.thinkHer - 10 ? 'sleep' : 'neutral' }, shadow: false }]);
+    const o = Math.min(1, Math.max(0, (f - F.thinkHer + 8) / 8)); api.fx(o > 0 ? [{ kind: 'thinkMama', pos: [B - 0.3, 2.35, -1.7], size: 1.0 * o, o }] : []);
     api.skyMoon([200, 150, -400], 30);
   }, C([B - 0.5, 1.7, 3.0], [B - 0.5, 1.7, -1.8], 40), C([B - 0.5, 1.75, 2.5], [B - 0.5, 1.75, -1.8], 38), 10),
   // 40 somewhere in Hong Kong, a bell rings
@@ -238,12 +238,12 @@ const PLAN = [
     const r = f - F.finalBell; api.phone('5:00', r < 0, lf % 6 < 3 && r < 0 ? 0.012 : 0);
     api.chars([P('mama', [HR - 1.4, 0.35, -1.05], 1.75, { mode: 'sit', expr: r >= 0 ? 'happy' : 'smile', blink: blink(f, 2), look: r >= 0 ? 0 : 0.5 })]);
     api.fx([...bell([HR - 1.4, 2.35, -1.0], 0.34, r), { kind: 'phoneGlow', pos: [HR + 0.4, 0.75, -1.4], size: 0.9, o: 0.6 }]);
-  }, C([HR - 0.6, 1.5, 3.2], [HR - 0.6, 1.4, -1.2], 46), C([HR - 0.8, 1.6, 2.6], [HR - 1.0, 1.6, -1.2], 44), 9, { xf: 10 }),
+  }, C([HR - 1.0, 1.5, 3.3], [HR - 1.1, 1.45, -1.2], 46), C([HR - 1.2, 1.6, 2.7], [HR - 1.35, 1.7, -1.2], 44), 9, { xf: 10 }),
 ];
 // the split screen's two halves
 export const SPLIT = [
-  S('hkroom', 'hk', (api, lf, f) => { api.phone('5:00', true, f % 6 < 3 ? 0.008 : 0); api.chars([]); api.fx([{ kind: 'phoneGlow', pos: [HR + 0.4, 0.75, -1.4], size: 0.8, o: 0.6 }]); }, C([HR + 0.4, 1.35, -1.05], [HR + 0.4, 0.64, -1.4], 36), C([HR + 0.4, 1.3, -1.1], [HR + 0.4, 0.64, -1.4], 34), 0),
-  S('bedroom', 'night', (api, lf, f) => { api.clock('4:00'); api.chars([]); api.fx(bell([B - 2.05, 1.2, -2.1], 0.1, (f + 10) % 30)); }, C([B - 2.45, 1.12, -1.25], [B - 2.5, 1.0, -2.2], 34), C([B - 2.46, 1.1, -1.35], [B - 2.5, 1.0, -2.2], 32), 0),
+  S('hkroom', 'hk', (api, lf, f) => { api.phone('5:00', true, f % 6 < 3 ? 0.008 : 0); api.chars([]); api.fx([{ kind: 'phoneGlow', pos: [HR + 0.4, 0.75, -1.4], size: 0.8, o: 0.6 }]); }, C([HR + 0.4, 1.9, -0.4], [HR + 0.4, 0.64, -1.4], 36), C([HR + 0.4, 1.8, -0.5], [HR + 0.4, 0.64, -1.4], 34), 0),
+  S('bedroom', 'night', (api, lf, f) => { api.clock('4:00'); api.chars([]); api.fx(bell([B - 2.05, 1.2, -2.1], 0.1, (f + 10) % 30)); }, C([B - 2.45, 1.3, 0.0], [B - 2.5, 1.14, -2.12], 34), C([B - 2.46, 1.28, -0.2], [B - 2.5, 1.14, -2.12], 32), 0),
 ];
 
 export const SHOTS = PLAN.map((s, i) => ({ ...s, id: i, line: i, a: i === 0 ? 0 : W(i, 0) - 4, xf: s.xf || 0, memory: s.memory || 0, glide: !!s.glide }));
