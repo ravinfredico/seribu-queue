@@ -1,6 +1,6 @@
 # Seribu Stories / Shorts Studio
 
-Ravin's automated animated-shorts pipeline: ideas, character sets, scripts, production, scheduling, auto-posting, analytics and improvement agents. Videos are made with Remotion. The mromidev claude-animated-shorts skill (github.com/mromidev/claude-animated-shorts) is the production method (beat formula, voice, sound, render), not a limit on look: characters, sets and visual style are free and can be new for every episode (2D, 3D, blocky, knitted, anything). Style samples are in design/style-samples/.
+Ravin's automated animated-shorts pipeline: ideas, character sets, scripts, production, scheduling, auto-posting, analytics and improvement agents. Videos are made with Remotion. The mromidev claude-animated-shorts skill (github.com/mromidev/claude-animated-shorts, vendored at .claude/skills/cartoon-3d-short/, MIT) is the production method (beat formula, voice, sound, render), not a limit on look: characters, sets and visual style are free and can be new for every episode (2D, 3D, blocky, knitted, anything). Style samples are in design/style-samples/.
 
 This repo (ravinfredico/seribu-queue) is the home for the code, the render job queue and the Shorts Studio desktop app. Note: GitHub reports the repo as public, not private.
 
