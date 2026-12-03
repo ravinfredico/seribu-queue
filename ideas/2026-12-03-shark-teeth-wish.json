@@ -21,8 +21,8 @@
   "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T00:43:14+00:00",
-  "style": "2D cartoon characters in a painted 3D world",
-  "styleNotes": "Ravin's pick, matching the mromidev reference look: flat 2D bean-head cartoon characters with thin black ink outlines, lit by the scene and casting ground shadows, standing in a painted 3D town with ink outlines on the geometry, saturated sky, depth-of-field backgrounds, warm key light with blue-purple shadows, window light pools. Follow cartoon-3d-short world method and its side-by-side check against references/frames. Bright aquarium blues for the idea moment.",
+  "style": "3D toon",
+  "styleNotes": "Proposed: glossy rounded 3D toon look, bright aquarium blues for the idea moment.",
   "cast": [
     {
       "name": "Raka",
@@ -32,17 +32,17 @@
     {
       "name": "Rich kid",
       "role": "gold bike from his wishes",
-      "look": "2D flat cartoon, ink outline, gold everything"
+      "look": "3D toon, gold everything"
     },
     {
       "name": "Aquarium guide",
       "role": "says the shark fact",
-      "look": "2D flat cartoon, ink outline, cap and lanyard"
+      "look": "3D toon, cap and lanyard"
     },
     {
       "name": "Mom",
       "role": "still makes him floss",
-      "look": "2D flat cartoon, ink outline"
+      "look": "3D toon"
     }
   ],
   "decidedAt": "2026-12-03T07:09:32.509Z"
