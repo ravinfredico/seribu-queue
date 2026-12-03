@@ -111,14 +111,26 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
   shadows, warm grade. Raka is redrawn in the episode's style. Write "style" into job.json and into every new
   config/cast.json entry so the app shows it.
   Every episode builds NEW places for its story (shops, school, station, park, rooftop, house interiors).
-- **Set dressing (little details)**: every set is dressed, never bare boxes on a flat floor. Per set at least:
-  a textured or patterned ground (never one flat colour or plain tiles), 8 to 15 small props that belong to that
-  world (signs with readable invented text, plants, lamps, crates, laundry, cups, posters, bikes, birds), one
-  living layer (smoke, leaves, dust, bubbles, flags, steam, flickering lights, background extras doing something),
-  a far background layer (hills, skyline, sky objects) and lighting that changes with the beat. The world's own
-  logic shows in the props (in Woolbridge even the lamp posts are knitted). Close-ups get extra detail where the
-  camera looks. Check every still against this list and add props before rendering. Use CC0 assets per
-  pipeline/remotion/ASSETS.md where code shapes would look too plain.
+- **Set dressing (little details)**: follow the cartoon-3d-short skill's world method (SKILL.md steps 5 and 9,
+  templates/bridge/build.ts, paint.ts, story.ts, references/reports/textures.md, depth.md), translated into the
+  episode's style:
+  - **Built detail** (build.ts): buildings get real parts, not bare boxes: plinth, cornice, sills, window hoods, door
+    step, chimney and pot, varied heights. Translate the parts to the world (knitted cuffs and seams in Woolbridge,
+    fins and antennas on a space station).
+  - **Kit props, recoloured** (build.ts): trees, bushes, lanterns, stalls, hedges from a CC0 kit, converted to one
+    lighting model and recoloured to the episode palette, with sight-line culling of anything blocking a camera.
+    The skill used Kenney, which refuses cloud downloads, so use Poly Haven or code-built props (ASSETS.md).
+  - **Painted textures** (paint.ts, textures.md section 5): HD Canvas2D textures as a few flat colour fields with
+    thin painted lines (gaps, mortar, joints about 3 to 5 px at 1080p) and seams as dark tints. Never a flat colour
+    ground or plain tiles. Keep surfaces bright and saturated per textures.md (no L* under about 19).
+  - **Foreground props** (story.ts FOREGROUND) framing about 1 in 3 shots.
+  - **Props carry the joke**: every sentence is illustrated literally, and the props tell it.
+  - **Effect sprites** where they fit: dust puffs, sparkles on impacts, splashes, speed lines, light shafts.
+  - **Depth** per depth.md: fog in the horizon colour, lens blur on close-ups and mediums, wides sharp.
+  - Minimum per set on top of that: 8 to 15 world props, one living layer (smoke, leaves, flags, extras doing
+    something), a far background layer, lighting that changes with the beat.
+  - **Look check** (step 9): stills at the busiest moments, scored for textures, depth and composition against
+    this list, fixed before the render.
 - **Captions are mandatory**: `pipeline/remotion/src/lib/WordCaptions.tsx`, fed with `voice/words.json` words.
   One word at a time, big white with dark outline, highlight the motif word in yellow.
 - **Cuts**: a new shot roughly every 2 to 4 s, one shot per beat line. Camera pushes and quick reaction close-ups.
