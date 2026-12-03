@@ -69,3 +69,4 @@ Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2
 - Follow the mromidev skill's production steps. Characters and visual style are NOT limited to the skill or the existing library: design new ones whenever the story benefits.
 - Reports: no em dashes, no semicolons, never make things up, ask if unsure.
 - Show drafts before sending any message or post on his behalf.
+- When Ravin asks how something is or should be done, look it up in the mromidev skill first (.claude/skills/cartoon-3d-short: SKILL.md, references/, templates/). Answer with what that skill says next to anything we made ourselves (in-this-town skill, agent prompts), point out where they differ, and let him choose.
