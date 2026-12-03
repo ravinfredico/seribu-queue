@@ -1,0 +1,6 @@
+Asset: Wool Boucle (wool_boucle)
+Source: https://polyhaven.com/a/wool_boucle
+Licence: CC0 1.0 (Poly Haven, https://polyhaven.com/license)
+Downloaded: 2026-12-03 (1k)
+Used in: In This Town #3 The Loose Thread (LooseThreadShort)
+Derived file: wool_boucle_grey_1k.jpg is the diffuse map converted to a bright grey detail map (same CC0 licence).

@@ -1,0 +1,51 @@
+{
+  "slug": "loose-thread",
+  "number": 5,
+  "priority": 2,
+  "title": "In This Town: The Loose Thread",
+  "compositionId": "LooseThreadShort",
+  "outputFolder": "2026-12-03_loose-thread",
+  "postDate": "2026-12-03",
+  "postTime": "19:00",
+  "projectDir": "pipeline/loose-thread",
+  "mix": "pipeline/loose-thread/audio/mix.wav",
+  "events": "pipeline/loose-thread/events.json",
+  "words": "pipeline/loose-thread/voice/words.json",
+  "frames": 2046,
+  "fps": 30,
+  "durationSec": 68.2,
+  "cast": [
+    "raka-knit",
+    "granny-purl",
+    "mayor-bobble",
+    "ash",
+    "lina",
+    "gruff",
+    "mia"
+  ],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "ideaId": "2026-12-03-loose-thread",
+  "style": "knitted",
+  "test": {
+    "arm": "combined",
+    "postDate": "2026-12-03",
+    "slot": "19:00"
+  },
+  "createdAt": "2026-12-03T14:04:11+07:00",
+  "createdBy": "production agent",
+  "series": "In this town",
+  "episode": 3,
+  "assets": [
+    "Poly Haven knitted_fleece, wool_boucle, poly_wool_herringbone (1k textures)",
+    "Poly Haven wicker_basket_01, spinning_wheel_01 (1k glTF)",
+    "Poly Haven sunflowers_puresky (1k HDRI)"
+  ]
+}

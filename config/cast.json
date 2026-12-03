@@ -254,6 +254,97 @@
         "sash": "#f2c14e"
       },
       "style": "blocky 3D"
+    },
+    {
+      "id": "raka-knit",
+      "name": "Raka (knitted)",
+      "role": "Knitted boy doll in a striped jumper and a too-long red scarf with one loose thread (In This Town #3)",
+      "image": "raka-knit.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "jumper": "#2f9c95",
+        "scarf": "#d8343c"
+      },
+      "style": "knitted"
+    },
+    {
+      "id": "granny-purl",
+      "name": "Granny Purl",
+      "role": "Plump felt grandma with silver needles and spectacles, tries to knit the town back (In This Town #3)",
+      "image": "granny-purl.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "cardigan": "#b49ad6",
+        "hair": "#d9dde3"
+      },
+      "style": "knitted"
+    },
+    {
+      "id": "mayor-bobble",
+      "name": "Mayor Bobble",
+      "role": "Knitted mayor with a giant striped bobble hat and a felt sash, leads the parade (In This Town #3)",
+      "image": "mayor-bobble.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "coat": "#2d3a6b",
+        "sash": "#c8323c",
+        "hat": "#e04f5f"
+      },
+      "style": "knitted"
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "role": "Crochet drummer twin with a pom-pom drum, unravels mid-beat (In This Town #3)",
+      "image": "ash.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "jumper": "#7cc9b0",
+        "drum": "#f2c14e"
+      },
+      "style": "knitted"
+    },
+    {
+      "id": "lina",
+      "name": "Lina",
+      "role": "Crochet drummer twin with pigtail buns and a pom-pom drum (In This Town #3)",
+      "image": "lina.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "jumper": "#f08a7a",
+        "drum": "#7cb7e8"
+      },
+      "style": "knitted"
+    },
+    {
+      "id": "gruff",
+      "name": "Mr. Gruff",
+      "role": "Grumpy knitted old man with a pom beard who pulled the thread on his sock (In This Town #3)",
+      "image": "gruff.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "jumper": "#8a7a68",
+        "sock": "#d8343c"
+      },
+      "style": "knitted"
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "role": "Girl in a yellow knit dress whose kite rained yarn (In This Town #3)",
+      "image": "mia.png",
+      "episode": "loose-thread",
+      "source": "pipeline/remotion/src/videos/loosethread/world.js",
+      "colors": {
+        "dress": "#f2c14e"
+      },
+      "style": "knitted"
     }
   ],
   "sets": [
@@ -278,7 +369,8 @@
     "Beach-chair corner with palm and pool (In This Town #2)",
     "Town hall BALAI KOTA (In This Town #2)",
     "Warung Bu Wati (In This Town #2)",
-    "Raka's house: coat hook, dinner table, rice jar, payday calendar, kitchen door (In This Town #2)"
+    "Raka's house: coat hook, dinner table, rice jar, payday calendar, kitchen door (In This Town #2)",
+    "Woolbridge, a knitted town: cable-stitch hills, felt bakery with a sign on one stitch, crochet river with button fish, pom-pom forest, orange mohair sun, knitted sky over floorboards, Granny Purl's yarn shop (In This Town #3)"
   ],
   "templates": [
     {
