@@ -1,6 +1,11 @@
 # Sources: In This Town #3, The Loose Thread
 
-Fiction. The town, the rule and every character are made up. No real facts or numbers are used, so there are no fact sources.
+Fiction with three real facts (the story itself is made up).
+
+## Facts
+- Knitting interloops one continuous length of yarn, and a whole weft-knitted piece can be made from a single yarn. https://en.wikipedia.org/wiki/Knitting
+- Knitted loops come undone when their yarn is pulled. https://en.wikipedia.org/wiki/Knitting
+- Cats usually sleep 12 to 16 hours a day (Wikipedia: "usually between 12 and 16 hours, with 13 to 14 being the average"). https://en.wikipedia.org/wiki/Cat
 
 ## CC0 assets (Poly Haven, polyhaven.com/license)
 - Knitted Fleece: https://polyhaven.com/a/knitted_fleece
@@ -10,4 +15,4 @@ Fiction. The town, the rule and every character are made up. No real facts or nu
 - Spinning Wheel 01: https://polyhaven.com/a/spinning_wheel_01
 - Sunflowers (Pure Sky) HDRI: https://polyhaven.com/a/sunflowers_puresky
 
-Music and sound effects are synthesized in pipeline/loose-thread/audio/loosethread_audio.py. Voices: Kokoro TTS (af_heart, bf_emma).
+Music and sound effects are synthesized in pipeline/loose-thread/audio/loosethread_audio.py. Voices: Kokoro TTS (af_heart narrator, am_puck Raka, bf_emma Granny Purl).

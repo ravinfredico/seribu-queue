@@ -227,7 +227,7 @@ const SHOTDEFS = [
   S(22, F.justme - 4, std({ ry: 0, raka: (sf) => ({ expr: sf > F.hush ? 'shock' : 'worry', arms: 'hold', grannyPeek: sf > F.hush - 4, blink: false }) }), K([[0, [5, 3.2, 14], [0, 1.4, 4], 40, 0], [F.hush - F.justme - 6, [2.2, 2.2, 10.5], [0, 1.4, 4.6], 38, 2], [F.hush - F.justme + 14, [0.4, 1.5, 8.6], [0.1, 1.3, 6.0], 34, 0], [F.fact - F.justme, [0.35, 1.45, 8.2], [0.1, 1.3, 6.0], 34, -2]]), 14),
   // fact: cats sleep 12 to 16 hours, glide up from Raka to the sleeping cat
   S(23, F.fact - 4, std({ ry: 0, raka: () => ({ expr: 'worry', arms: 'hold', headX: -0.4 }) }), K([[0, [1.6, 1.6, 9.5], [0, 1.6, 4], 40, 0], [50, [0, 0.9, 14], [0, 30, -60], 58, 2], [F.cat - F.fact, [0, 0.8, 14.6], [0, 33, -60], 58, 0]]), 0),
-  S(24, F.cat - 2, std({ ry: 0, raka: () => ({ expr: 'shock', arms: 'hold', headX: -0.5, blink: false }) }), K([[0, [0, 0.8, 14.6], [0, 33, -60], 58, 0], [F.woke - F.cat, [0, 0.8, 14.8], [0, 33, -60], 56, 0], [F.woke - F.cat + 14, [8.5, 1.6, 9.5], [-1, 4, 0], 55, -4]]), 0),
+  S(24, F.cat - 2, std({ ry: 0, raka: () => ({ expr: 'shock', arms: 'hold', headX: -0.5, blink: false }) }), K([[0, [0, 0.8, 14.6], [0, 33, -60], 58, 0], [F.woke - F.cat, [0, 0.8, 14.8], [0, 33, -60], 56, 0], [F.woke - F.cat + 14, [7.8, 1.6, 10.6], [0.4, 3.0, 4.4], 55, -4]]), 0),
 ];
 export const SHOTS = SHOTDEFS.map((s, i) => ({ ...s, id: i + 1, b: i + 1 < SHOTDEFS.length ? SHOTDEFS[i + 1].a : TOTAL }));
 export const shotAt = (f) => SHOTS.find((s) => f >= s.a && f < s.b) || SHOTS[SHOTS.length - 1];

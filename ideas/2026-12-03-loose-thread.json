@@ -9,6 +9,7 @@
   "opening": "image",
   "voice": "af_heart",
   "voices": {
+    "Raka": "am_puck",
     "Granny Purl": "bf_emma"
   },
   "environment": "Woolbridge, a whole town knitted from yarn: cable-stitch hills, a felt bakery, a crochet river with button fish, a pom-pom forest and a sun made of orange mohair.",
@@ -70,5 +71,6 @@
     "slot": "19:00"
   },
   "decidedAt": "2026-12-03T06:33:58+00:00",
-  "productionClaimedAt": "2026-12-03T06:36:06+00:00"
+  "productionClaimedAt": "2026-12-03T06:36:06+00:00",
+  "jobSlug": "loose-thread"
 }

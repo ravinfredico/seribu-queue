@@ -11,9 +11,9 @@
   "mix": "pipeline/loose-thread/audio/mix.wav",
   "events": "pipeline/loose-thread/events.json",
   "words": "pipeline/loose-thread/voice/words.json",
-  "frames": 2046,
+  "frames": 2144,
   "fps": 30,
-  "durationSec": 68.2,
+  "durationSec": 71.5,
   "cast": [
     "raka-knit",
     "granny-purl",
@@ -47,5 +47,11 @@
     "Poly Haven knitted_fleece, wool_boucle, poly_wool_herringbone (1k textures)",
     "Poly Haven wicker_basket_01, spinning_wheel_01 (1k glTF)",
     "Poly Haven sunflowers_puresky (1k HDRI)"
-  ]
+  ],
+  "voices": {
+    "narrator": "af_heart",
+    "raka": "am_puck",
+    "Granny Purl": "bf_emma"
+  },
+  "method": "mromidev cartoon-3d-short (beats, camera, mix)"
 }

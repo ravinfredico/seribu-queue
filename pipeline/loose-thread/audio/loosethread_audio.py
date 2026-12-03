@@ -2,7 +2,7 @@
 # synthesized SFX and an original score for an escalation comedy: bouncy pizzicato plucks + glockenspiel in C major,
 # a parade snare for the march, and the key steps UP a semitone and the tempo creeps up at every new disaster
 # (bakery, bridge, drummers, hills, sky) so the music climbs with the chaos. A low cat purr hides under the bed from the
-# parade on (clue 4, heard before it is seen). Music stops dead after Granny's "Hold very still, dear." (the silence
+# parade on (clue 4, heard before it is seen). Music stops dead before "Then the cat woke up." (the silence
 # beat before the final beat), then a low drone, the eye-blink shimmer and a final hit on "woke".
 # Every unravel is a yarn "zip" (a fast filtered noise sweep with plucky stitch ticks). Pops for the pom-pom trees.
 # Mix like the template: voice unchanged, music ducked -3 dB under speech sitting ~10 LU under the voice, SFX under the
@@ -20,12 +20,12 @@ fr = lambda f: f / FPS
 SH = {s['id']: (fr(s['a']), fr(s['b'])) for s in E['shots']}
 F_ = E['F']
 m2f = lambda m: 440 * 2 ** ((m - 69) / 12)
-hush_end = max(w['e'] for w in WD['words'] if w['line'] == 22)
-SIL0, SIL1 = hush_end + 0.05, fr(F_['blinks'])          # the silence beat before the final beat
+pre_end = max(w['e'] for w in WD['words'] if w['line'] == 24)
+SIL0, SIL1 = pre_end + 0.05, fr(F_['cat'])          # the silence beat before the final line
 
 # ---------------- music: stages (start time, transpose, bpm, energy)
 STAGES = [(0.0, 0, 112, 0.5), (fr(F_['raka']), 0, 116, 0.6), (fr(F_['zip']), 1, 120, 0.7), (fr(F_['bridge']), 2, 124, 0.78),
-          (fr(F_['drummers']), 3, 128, 0.84), (fr(F_['hillsR']), 4, 132, 0.9), (fr(F_['sky']), 5, 136, 1.0)]
+          (fr(F_['drummers']), 3, 128, 0.84), (fr(F_['yousee']), 3, 112, 0.55), (fr(F_['hillsR']), 4, 132, 0.9), (fr(F_['sky']), 5, 136, 1.0), (fr(F_['justme']), 5, 100, 0.4)]
 def stage(t):
     s = STAGES[0]
     for x in STAGES:
@@ -58,7 +58,7 @@ k0 = ns(SIL0); music[:, max(0, k0 - ns(0.05)):k0] *= np.linspace(1, 0, min(k0, n
 d0 = SIL1 - 0.1; dl = DUR - d0
 drone = I.pad([m2f(36), m2f(43), m2f(48)], dl, vel=0.5, r=R, att=0.6, rel=0.3, warm=500)
 place(music, drone, d0)
-for i, n in enumerate([84, 88, 91, 96]): place(music, pan(I.glock(m2f(n), 0.4, R, dur=1.4), -0.3 + 0.2 * i), fr(F_['blinkW']) + i * 0.06)
+for i, n in enumerate([84, 88, 91, 96]): place(music, pan(I.glock(m2f(n), 0.4, R, dur=1.4), -0.3 + 0.2 * i), fr(F_['blinkW'] + 4) + i * 0.06)
 hit = fr(F_['woke'])
 place(music, I.timpani(m2f(36), vel=0.9, r=R, dur=1.6), hit)
 place(music, I.cymbal(vel=0.5, r=R, dur=1.6, bright=0.8), hit)
@@ -102,28 +102,29 @@ for s in E['shots'][1:]:
     place(sfx, pan(whoosh(0.3, seed=s['id']), 0.3 if s['id'] % 2 else -0.3), a - 0.12, 0.28)
 # unravels
 for key, off, d, g in [('pulled', 6, 0.7, 0.6), ('tugged', 4, 0.75, 0.6), ('tugW', 8, 1.0, 0.8), ('zip', 0, 2.0, 1.0), ('bridge', 2, 1.1, 0.9), ('river', 2, 1.1, 0.9),
-                       ('ash', 0, 0.75, 0.8), ('lina', 0, 0.75, 0.8), ('hat', 0, 0.9, 0.8), ('lasts', 4, 0.75, 0.8), ('hillsR', 0, 1.4, 1.0), ('sky', 2, 2.2, 1.1)]:
+                       ('ash', 0, 0.75, 0.8), ('lina', 0, 0.75, 0.8), ('hat', 0, 0.9, 0.8), ('lasts', 4, 0.75, 0.8), ('yousee', 20, 3.0, 0.6), ('hillsR', 0, 1.4, 1.0), ('sky', 2, 2.2, 1.1)]:
     place(sfx, pan(zip_(d, seed=sum(map(ord, key)), lo=600 if key in ('sky', 'hillsR', 'zip') else 900), 0.1), fr(F_[key] + off), g)
 # Granny's new bridge knits up: needle clicks; her needles faster and faster
 for i in range(int((fr(F_['nine']) + 0.9 - fr(F_['newb'])) * 9)): place(sfx, click(i), fr(F_['newb']) + 0.15 + i / 9, 0.6)
 tk = fr(F_['needles']); i = 0
-while tk < fr(F_['cant']) - 0.1:
+while tk < fr(F_['bridge']) - 0.1:
     place(sfx, click(100 + i), tk, 0.6); i += 1
-    tk += max(0.06, 0.28 - 0.22 * (tk - fr(F_['needles'])) / 2.2)
+    tk += max(0.06, 0.28 - 0.22 * (tk - fr(F_['needles'])) / 3.0)
 # Mr. Gruff hops
 for k in range(5): place(sfx, boing() * 0.6, fr(F_['hops']) + 0.12 + k * 0.33, 0.5)
 # yarn rain patter
-place(sfx, patter(SH[9][1] - SH[9][0]), SH[9][0], 0.8)
+place(sfx, patter(2.0), fr(F_['rained']), 0.8)
 # fish flop
 for k in range(8): place(sfx, pan(flop(k), (-1) ** k * 0.3), fr(F_['fish']) + k * 0.2, 0.6)
 # trees pop
 for k in range(16): place(sfx, pan(pop(k), -0.5 + (k % 5) * 0.25), fr(F_['pompom'] + 6 + k * 2), 0.55)
 # the mayor shivers
-place(sfx, shiver(1.4), fr(F_['cold']) + 0.2, 0.7)
+place(sfx, shiver(1.2), fr(F_['cold']), 0.7)
 # the cat: a purr hidden under the bed from the parade on, louder as the sky goes, rumble on the eyes
 place(sfx, purr(fr(F_['sky']) - fr(F_['raka']) + 1, 0.35), fr(F_['raka']), 1.0)
+place(sfx, purr(fr(F_['cat']) - fr(F_['fact']), 1.2), fr(F_['fact']), 1.0)
 place(sfx, purr(DUR - fr(F_['sky']) - 0.5, 0.8), fr(F_['sky']), 1.0)
-place(sfx, rumble(1.6), fr(F_['blinkW']) - 0.1, 0.7)
+place(sfx, rumble(1.6), fr(F_['blinkW'] + 4) - 0.1, 0.7)
 place(sfx, rumble(1.2), fr(F_['woke']) - 0.2, 0.9)
 sfx[:, ns(SIL0):ns(SIL1)] *= 0.25  # keep only the soft purr in the silence beat
 
