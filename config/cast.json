@@ -345,6 +345,83 @@
         "dress": "#f2c14e"
       },
       "style": "knitted"
+    },
+    {
+      "id": "mama",
+      "name": "Mama",
+      "role": "Raka's mother, works in Hong Kong, thinks of him at 5 a.m. (In This Town: The 4 A.M. Bell)",
+      "image": "mama.png",
+      "episode": "four-am-bell",
+      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+      "colors": {
+        "uniform": "#8ec5d6",
+        "hair": "#231a22"
+      },
+      "style": "2D cards in 3D world"
+    },
+    {
+      "id": "grandma",
+      "name": "Grandma",
+      "role": "Keeps the second clock with the Mama sticker (The 4 A.M. Bell)",
+      "image": "grandma.png",
+      "episode": "four-am-bell",
+      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+      "colors": {
+        "batik": "#b8743a",
+        "hair": "#d9d4d2"
+      },
+      "style": "2D cards in 3D world"
+    },
+    {
+      "id": "ujang",
+      "name": "Pak Ujang",
+      "role": "The baker who wakes at three, his bell rings for his bread (The 4 A.M. Bell)",
+      "image": "ujang.png",
+      "episode": "four-am-bell",
+      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+      "colors": {
+        "jacket": "#fbf6ee",
+        "hat": "chef"
+      },
+      "style": "2D cards in 3D world"
+    },
+    {
+      "id": "popstar",
+      "name": "The Pop Star",
+      "role": "Cannot sleep, the ears ring all night (The 4 A.M. Bell)",
+      "image": "popstar.png",
+      "episode": "four-am-bell",
+      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+      "colors": {
+        "shirt": "#ff4f8b",
+        "hair": "#9b5de5"
+      },
+      "style": "2D cards in 3D world"
+    },
+    {
+      "id": "jingle-mayor",
+      "name": "The Jingling Mayor",
+      "role": "When he walks by the whole street jingles (The 4 A.M. Bell)",
+      "image": "jingle-mayor.png",
+      "episode": "four-am-bell",
+      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+      "colors": {
+        "jacket": "#3b3f78",
+        "sash": "#f2c14e"
+      },
+      "style": "2D cards in 3D world"
+    },
+    {
+      "id": "mosque-cat",
+      "name": "The Mosque Cat",
+      "role": "Stares at Raka a lot. Cats don't count (The 4 A.M. Bell)",
+      "image": "mosque-cat.png",
+      "episode": "four-am-bell",
+      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+      "colors": {
+        "fur": "#e8973e"
+      },
+      "style": "2D cards in 3D world"
     }
   ],
   "sets": [
@@ -370,7 +447,8 @@
     "Town hall BALAI KOTA (In This Town #2)",
     "Warung Bu Wati (In This Town #2)",
     "Raka's house: coat hook, dinner table, rice jar, payday calendar, kitchen door (In This Town #2)",
-    "Woolbridge, a knitted town: cable-stitch hills, felt bakery with a sign on one stitch, crochet river with button fish, pom-pom forest, orange mohair sun, knitted sky over floorboards, Granny Purl's yarn shop (In This Town #3)"
+    "Woolbridge, a knitted town: cable-stitch hills, felt bakery with a sign on one stitch, crochet river with button fish, pom-pom forest, orange mohair sun, knitted sky over floorboards, Granny Purl's yarn shop (In This Town #3)",
+    "Pre-dawn street with the bakery front and the mosque wall, Raka's bedroom with the red 4:00 clock, Grandma's kitchen with the two clocks, the Lebaran mat, Mama's room in Hong Kong (The 4 A.M. Bell)"
   ],
   "templates": [
     {

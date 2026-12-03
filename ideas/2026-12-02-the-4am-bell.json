@@ -24,8 +24,8 @@
   "addedBy": "you",
   "pitchedAt": "2026-12-02T16:07:31.824751+00:00",
   "decidedAt": "2026-12-03T05:32:18.420Z",
-  "style": "2D flat cartoon",
-  "styleNotes": "Proposed: soft pre-dawn blues and warm lamp light, plum ink outlines, two-tone fills.",
+  "style": "2D cards in 3D world",
+  "styleNotes": "mromidev cartoon-3d-short look (Ravin, 3 Dec): flat 2D cartoon characters with plum ink standing in a toon-shaded, ink-lined 3D world. Pre-dawn blues and warm lamp light.",
   "cast": [
     {
       "name": "Raka",
@@ -45,5 +45,5 @@
   ],
   "productionClaimedAt": "2026-12-03T09:56:44+00:00",
   "wipBranch": "claude/eloquent-edison-ql95dl",
-  "wipNote": "2D flat draft done (voice, timing, shot plan, stills, mix). Left: rebuild the world in 3D with 2D characters (no 2D in 2D), fix cut-off hair and hat and mismatched shoes, queue for 4 Dec 12:00."
+  "jobSlug": "four-am-bell"
 }

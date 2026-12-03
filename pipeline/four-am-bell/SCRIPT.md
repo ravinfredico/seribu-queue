@@ -64,9 +64,9 @@ In this town, you hear a bell every time someone thinks about you. Raka's rings 
 ## Production notes (production agent, 3 Dec 2026)
 Idea: ideas/2026-12-02-the-4am-bell.json (score 8.9, added by Ravin). Series "In this town". Engine: twist. Raka's role: detective (he hunts a suspect).
 Script above is used word for word for voice, captions and subtitles. Slug: four-am-bell. Composition: FourAmBellShort.
-Look: 2D flat cartoon, drawn as layered SVG in Remotion. Soft pre-dawn blues and warm lamp light, plum ink outlines (#241726), two-tone fills (flat base plus one shade tone), parallax layers and camera pushes, gold flash when a bell rings.
+Look (Ravin, 3 Dec): the mromidev cartoon-3d-short style, flat 2D cartoon cards (skill toon.ts bean bodies, plum ink) standing in a toon-shaded, ink-lined 3D world with lens blur, bloom and grade. Pre-dawn blues and warm lamp light, a gold flash and ding rings when a bell rings, a warm memory grade for last Lebaran, a split screen for "Here, that's four.".
 Narrator: am_michael, speed 1.1. Motif word highlighted in captions: bell (also bells, rings, ring, ding).
-Setting: an everyday town with a bakery, a mosque with a cat on its wall, Grandma's kitchen, Raka's bedroom, and a Hong Kong apartment for the reveal. Lebaran (Eid) is shown in the picture with ketupat decorations so global viewers read it as a holiday.
+Raka's role: detective. Narrator am_michael. Setting: an everyday town with a bakery, a mosque with a cat on its wall, Grandma's kitchen, Raka's bedroom, and a Hong Kong apartment for the reveal. Lebaran (Eid) is shown in the picture with ketupat decorations so global viewers read it as a holiday.
 
 ### Clues, each shown on screen before the reveal
 - CLUE 1 (lines 6-8): Raka's bedside clock reads 4:00 exactly every time the bell rings, never 4:01.
