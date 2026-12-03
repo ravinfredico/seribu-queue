@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-03-cats-choose",
+  "title": "The Cats Choose",
+  "rule": "In this ancient Egypt, the cats choose the next pharaoh.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Ancient Egypt on the Nile: a busy riverside fish market with reed baskets and fishing boats, mud-brick houses with flat roofs, palm groves, a temple with painted columns and a long staircase, the high priest's courtyard with perfume jars, and the golden throne hall full of torchlight, with cats on every wall and step.",
+  "setting": "historical: ancient Egypt",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "narrator",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "Every twenty years, every cat in this Egypt walks to the temple and sits in front of the next pharaoh. The high priest has a sneaky plan for his son, and Raka, the fish boy by the Nile, is not even in the running.",
+  "hook": "In this ancient Egypt, the cats choose the next pharaoh. I sell fish.",
+  "twist": "Ten thousand cats ignore the priest's son soaked in fish oil and sit around Raka, who has no fish at all, because the scruffy one-eared stray he fed his last fish every night is the queen of the temple cats, testing who shares when nobody is watching.",
+  "clues": [
+    "Every evening Raka gives his last fish to a skinny one-eared cat he calls Ears",
+    "Market cats always step aside for Ears",
+    "Ears is seen sitting on the temple steps at dawn",
+    "Raka keeps giving even on days he goes hungry",
+    "Kamose's fish-oil plan works on nobody"
+  ],
+  "finalLine": "Not the fish. The friend.",
+  "shareReason": "A funny history world with a kind-hearted twist, cat lovers share it everywhere.",
+  "style": "3D clay",
+  "styleNotes": "Matte clay figures and buildings in warm sand, turquoise, lapis blue and gold, like museum clay figurines brought to life, with soft sunset light on the Nile, so ten thousand clay cats can fill the temple steps.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "fish boy by the Nile, speaks his own lines",
+      "look": "clay Raka, linen tunic, fish basket"
+    },
+    {
+      "name": "Ears",
+      "role": "scruffy one-eared cat, secretly queen of the temple cats",
+      "look": "thin grey clay cat, one ear, faint gold mark on her forehead"
+    },
+    {
+      "name": "Sennu",
+      "role": "high priest",
+      "look": "tall clay man, shaved head, leopard-spot sash, perfume jar"
+    },
+    {
+      "name": "Kamose",
+      "role": "priest's son",
+      "look": "clay boy dripping with fish oil, gold collar, miserable face"
+    },
+    {
+      "name": "The baker-pharaoh",
+      "role": "last chosen pharaoh, flashback joke",
+      "look": "round clay man, crown, loaf of bread"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 8.5, twist 8.5, stakes 8, visual variety 9, shareability 9. New world (historical). Raka underdog. Real fact in the proof beat: households shaved their eyebrows when a cat died (Herodotus).",
+  "sources": [
+    {
+      "fact": "Herodotus wrote that in an Egyptian household where a cat dies naturally, everyone shaves their eyebrows (Histories 2.66).",
+      "url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/2.66.3-2.66.4"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T18:00:00+00:00",
+  "scriptFile": "pipeline/cats-choose/SCRIPT.md",
+  "scriptStatus": "review"
+}

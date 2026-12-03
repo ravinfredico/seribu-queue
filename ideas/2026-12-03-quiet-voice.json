@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-03-quiet-voice",
+  "title": "The Quietest Voice",
+  "rule": "In this town, your voice is as loud as your bank account.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A bright blocky town: Main Street with windows that crack when rich people sneeze, rooftops full of pigeons, a tiny flat with a coin jar, the only park with a wobbly swing and an old oak, the town hall with a huge round dome and a narrow balcony running around it, and the packed meeting hall with shaking chandeliers.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "narrator",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In Raka's town the richer you are, the louder your voice, and his family has eleven coins, so nobody has ever heard him speak. Tomorrow the richest man in town wants to pave the only park, and at the meeting whoever is heard wins.",
+  "hook": "In this town, your voice is as loud as your bank account. I have eleven coins.",
+  "twist": "Raka climbs to the balcony under the town hall dome and whispers into the curved wall, which carries his whisper to every ear in the room, and the park is saved by the quietest voice in town.",
+  "clues": [
+    "Proof: Mr. Grand's sneeze cracks every window on Main Street, Mrs. Gold's good morning knocks pigeons off roofs",
+    "Plan one: shouting scares off one moth",
+    "Plan two: a megaphone makes him as loud as a moth with a megaphone",
+    "Cleaning the town hall with Mum, she hears his whisper from across the dome",
+    "The narrow balcony running around the dome"
+  ],
+  "finalLine": "Quietest voice. Loudest room.",
+  "shareReason": "Everyone who has felt unheard because they had less, with a real science trick as the win.",
+  "style": "blocky 3D",
+  "styleNotes": "Rounded-box people with face decals in a bright saturated town, voices shown as visible sound rings (huge gold rings for the rich, a tiny wobbling ring for Raka), so the money-volume rule reads instantly.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, speaks in a tiny whisper",
+      "look": "blocky Raka, patched hoodie"
+    },
+    {
+      "name": "Mr. Grand",
+      "role": "richest man, booming voice",
+      "look": "blocky, gold waistcoat, giant moustache"
+    },
+    {
+      "name": "Mrs. Gold",
+      "role": "proof, pigeon-dropping greeting",
+      "look": "blocky, pearls, big hat"
+    },
+    {
+      "name": "Mum",
+      "role": "town hall cleaner",
+      "look": "blocky, mop, headscarf"
+    },
+    {
+      "name": "Mr. Grand's kids",
+      "role": "play in the park",
+      "look": "two small blocky kids with kites"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.7,
+  "scoreNotes": "Hook 9, twist 8.5, stakes 9, visual variety 8, shareability 9. Control arm for 7 Dec: every default (everyday, loophole, global, underdog, rule opening, code shapes, am_michael narrator plus Raka on am_puck). Strong simple core: the kid nobody can hear wins by whispering.",
+  "sources": [
+    {
+      "fact": "In the Whispering Gallery of St Paul's Cathedral, London, a whisper travels along the curved wall and is heard on the far side, more than 33 metres away.",
+      "url": "https://londonist.com/2016/05/how-does-the-whispering-gallery-at-st-paul-s-actually-work"
+    },
+    {
+      "fact": "Whispering-gallery waves travel around the circumference clinging to the walls, first identified at St Paul's.",
+      "url": "https://en.wikipedia.org/wiki/Whispering_gallery"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T18:00:00+00:00",
+  "scriptFile": "pipeline/quiet-voice/SCRIPT.md",
+  "scriptStatus": "review",
+  "test": {
+    "postDate": "2026-12-07",
+    "variable": "engine",
+    "arm": "control",
+    "slot": "12:00"
+  }
+}

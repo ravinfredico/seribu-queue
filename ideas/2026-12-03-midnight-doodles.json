@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-03-midnight-doodles",
+  "title": "Midnight Doodles",
+  "rule": "In this town, every doodle comes alive at midnight.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "An ordinary town at night with a 3D school (Class 4B with desks full of doodled notebooks), Raka's kitchen with an emptied fridge, the bakery with a brick wall, the church with bells, the bus stop, the hill above town and the town hall with its clock, all slowly getting erased into white paper patches.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "narrator",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In this town anything you doodle walks off the page at midnight, so good artists have pet unicorns. Raka is the worst drawer in school, and every doodle he makes to fix the last one is bigger and worse.",
+  "hook": "In this town, every doodle comes alive at midnight. I'm the worst drawer in school.",
+  "twist": "No twist, escalation: potato, giant six-legged cat, bus-sized dog, a town-eating eraser, a giant loaf of bread to stop it, and finally a mountain-sized potato sitting on the town hall.",
+  "clues": [
+    "Proof: Priya's unicorn trots to school, Ben's race car parks in the teacher's spot",
+    "Monday potato eats every snack",
+    "Tuesday cat is three metres tall with six legs",
+    "Wednesday dog is the size of a bus",
+    "Thursday eraser erases half the town",
+    "Bread erases the eraser, the potato eats the bread"
+  ],
+  "finalLine": "Pens can't be erased.",
+  "shareReason": "Fast, absurd and visual, every kid who doodles in class sends it.",
+  "style": "2D crayon doodles in a 3D toon town",
+  "styleNotes": "Raka and the townsfolk are rounded 3D toon people, every doodle is a wobbly flat 2D crayon drawing with thick outlines that stands, casts shadows and stomps through the solid 3D town, and erased places turn to blank white paper, so each escalation is a new clash of 2D chaos against a 3D world.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, worst drawer in Class 4B",
+      "look": "3D toon Raka, pencil behind ear"
+    },
+    {
+      "name": "The Potato",
+      "role": "first doodle",
+      "look": "wobbly crayon potato with stick legs and a big grin"
+    },
+    {
+      "name": "The Cat",
+      "role": "second doodle",
+      "look": "three-metre crayon cat, six legs, crooked whiskers"
+    },
+    {
+      "name": "The Dog",
+      "role": "third doodle",
+      "look": "bus-sized crayon dog, scribbled spots"
+    },
+    {
+      "name": "The Eraser",
+      "role": "fourth doodle",
+      "look": "pink crayon eraser with angry eyebrows"
+    },
+    {
+      "name": "Mayor Plum",
+      "role": "the mayor",
+      "look": "3D toon, round, sash"
+    },
+    {
+      "name": "Priya",
+      "role": "best drawer, unicorn owner",
+      "look": "3D toon girl, braids, perfect sketchbook"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.4,
+  "scoreNotes": "Hook 8.5, twist 8 (escalation payoff), stakes 7.5, visual variety 9.5, shareability 8.5. Test arm for 7 Dec: only engine changes to escalation, every other default (everyday, global, underdog, rule opening, code shapes, am_michael plus Raka on am_puck).",
+  "sources": [
+    {
+      "fact": "Before rubber erasers, people used bread or bread crumbs to rub out pencil marks.",
+      "url": "https://spectrum.ieee.org/electric-eraser"
+    },
+    {
+      "fact": "Snopes on the same history (rated a mixture because the 1770 inventor story is disputed, the bread part is true).",
+      "url": "https://snopes.com/fact-check/bread-erase-pencil-marks/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T18:00:00+00:00",
+  "scriptFile": "pipeline/midnight-doodles/SCRIPT.md",
+  "scriptStatus": "review",
+  "test": {
+    "postDate": "2026-12-07",
+    "variable": "engine",
+    "arm": "test",
+    "slot": "19:00"
+  }
+}
