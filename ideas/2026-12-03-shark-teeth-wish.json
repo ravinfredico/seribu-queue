@@ -18,7 +18,7 @@
   "scoreNotes": "Hook 9, loophole strength 9, stakes 7, visual variety 9, shareability 8",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T00:43:14+00:00",
   "style": "3D toon",
@@ -44,5 +44,6 @@
       "role": "still makes him floss",
       "look": "3D toon"
     }
-  ]
+  ],
+  "decidedAt": "2026-12-03T07:09:33.165Z"
 }
