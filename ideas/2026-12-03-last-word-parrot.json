@@ -18,7 +18,7 @@
   "scoreNotes": "Hook 8, loophole strength 9, stakes 7, visual variety 8, shareability 8",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T00:43:14+00:00",
   "style": "paper cutout",
@@ -44,5 +44,6 @@
       "role": "final argument",
       "look": "paper cutout, sash"
     }
-  ]
+  ],
+  "decidedAt": "2026-12-03T07:09:27.212Z"
 }
