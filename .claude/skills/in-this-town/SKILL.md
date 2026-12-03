@@ -17,6 +17,21 @@ Studied from two references Ravin liked (a "guardian angel" twist story and a "y
 story). NEVER reuse their rules, objects, twists or lines. Learn the structure only. They are a starting point, not
 the only shapes allowed: section 2 lists five engines.
 
+## 0. What Ravin taught us (3 Dec 2026, confirmed by him). Read before pitching.
+1. Strong simple core beats a clever rule. An idea must be explainable in one line with real emotion. Model: his
+   "F Tier" (everyone has superpowers, Raka got the F-tier one and is bullied, but it hides something special).
+   Clear underdog, a power everyone laughs at, a hidden strength that pays off.
+2. Choice stories are one shape he likes (see section 2): the rule pushes Raka into a hard choice the viewer feels
+   they must make too, the ending changes what the choice meant. Model: "The Green Door". They stay In This Town
+   stories, never a separate safety-tip format. Some ideas, not all.
+3. Not everything is an everyday town. Only test-week controls must be everyday, everything else mixes worlds.
+4. New worlds include real historical ages and real countries today, not only fantasy (section 1).
+5. The world is always 3D. 2D characters only inside a 3D world, never 2D in 2D.
+6. His pick "2D cartoon characters in a painted 3D world" (the mromidev look) should appear regularly.
+7. Avoid the "family member secretly sacrificed for me" twist, it got skipped repeatedly.
+8. Never reuse a premise he skipped (status "skipped" in ideas/). Pitch fresh.
+9. He approves every idea and every script himself. New ideas stay "new".
+
 ## 1. The rule (the premise)
 - Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.
 - Two kinds of world, set in the idea's "world" field:
