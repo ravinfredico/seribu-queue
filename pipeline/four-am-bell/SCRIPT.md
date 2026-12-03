@@ -52,7 +52,27 @@ Every clue must be visible on screen before the reveal (the 4:00 clock face, the
 ## Facts
 - Hong Kong time is UTC+8 and Jakarta (WIB) is UTC+7, so Hong Kong is one hour ahead. Everything else is fiction.
 
+## Sources
+- Hong Kong time zone, UTC+8, no daylight saving: https://www.timeanddate.com/time/zone/hong-kong (opened 3 Dec 2026)
+- Jakarta time zone, WIB, UTC+7: https://www.timeanddate.com/time/zone/indonesia/jakarta (opened 3 Dec 2026)
+
 ## Caption
 In this town, you hear a bell every time someone thinks about you. Raka's rings every day at 4 a.m. 🔔 Send this to your mom.
 
 #InThisTown #SeribuStories #mama #hongkong #animation #shorts
+
+## Production notes (production agent, 3 Dec 2026)
+Idea: ideas/2026-12-02-the-4am-bell.json (score 8.9, added by Ravin). Series "In this town". Engine: twist. Raka's role: detective (he hunts a suspect).
+Script above is used word for word for voice, captions and subtitles. Slug: four-am-bell. Composition: FourAmBellShort.
+Look: 2D flat cartoon, drawn as layered SVG in Remotion. Soft pre-dawn blues and warm lamp light, plum ink outlines (#241726), two-tone fills (flat base plus one shade tone), parallax layers and camera pushes, gold flash when a bell rings.
+Narrator: am_michael, speed 1.1. Motif word highlighted in captions: bell (also bells, rings, ring, ding).
+Setting: an everyday town with a bakery, a mosque with a cat on its wall, Grandma's kitchen, Raka's bedroom, and a Hong Kong apartment for the reveal. Lebaran (Eid) is shown in the picture with ketupat decorations so global viewers read it as a holiday.
+
+### Clues, each shown on screen before the reveal
+- CLUE 1 (lines 6-8): Raka's bedside clock reads 4:00 exactly every time the bell rings, never 4:01.
+- CLUE 2 (lines 17-20): Grandma's kitchen has two clocks side by side. The right one says 4:00, the fast one says 5:00 and carries a "Mama" sticker.
+- CLUE 3 (lines 21-22): a monthly box of chocolates on the table with foreign stamps (a stamp with a skyline and a junk boat, invented design, no real postal marks).
+- CLUE 4 (lines 24-29): last Lebaran, the one silent morning. Mama asleep on the mat next to Raka, his clock at 4:00 and no bell.
+
+### Shot plan (one shot per line, 2-4 s each)
+0 rule: the town at night, little gold bells pop above people's heads. 1 pop star in bed with ringing ears, bells everywhere. 2 bus: a lady turns to a man, one bell, hearts. 3 the mayor walking, the whole street jingles. 4 Raka intro card in his room. 5-7 bed at night, the clock flips 4:00, bell, Raka bolts up. 8 Raka at his window in the dark. 9 suspect list on a notebook. 10-11 the bakery at 3 a.m., Pak Ujang, bells over the bread. 12-13 the mosque wall, the cat staring, a red cross. 14 a ghost doodle on the list. 15 Grandma laughing, stirring rice. 16-19 the two clocks, the Mama sticker, push in. 20-21 the chocolate box, stamps close-up. 22-28 last Lebaran: ketupat, Mama on the mat next to Raka, clock 4:00, silence. Silence beat before line 29. 29-36 Hong Kong apartment before dawn, Mama's alarm at 5:00, she thinks of Raka, a bell over the town far away, three years of calendars. 37-40 Raka's alarm at 4:00, he sits up, thinks of her, and a bell rings above Mama in Hong Kong. Cut on "rings."
