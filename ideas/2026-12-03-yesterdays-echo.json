@@ -62,10 +62,11 @@
   "scoreNotes": "Hook 8, mystery strength 8, stakes 7, visual variety 9, shareability 7",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T03:20:00+00:00",
   "test": {
     "arm": "combined"
-  }
+  },
+  "decidedAt": "2026-12-03T06:33:54.992Z"
 }
