@@ -33,7 +33,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 3. Voice: Kokoro-onnx am_michael at speed 1.1 (pip install kokoro-onnx soundfile; model files from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx and voices-v1.0.bin, reachable from cloud sessions). Word timings come from syllable-weighted estimates snapped to quiet points. Prefix synthesis is accurate but O(n^2) slow.
 4. Shot plan: copy src/videos/seribu to src/videos/<slug>, write story.js against words.json, register it in Root.tsx. Reuse sets from world.js only where the script fits them (otherwise build new ones): street, warung + gorengan cart, money changer booth with live rate board (setRate), dealer, mansion, money mountain, celengan, staircase. Existing characters (cast2d.ts/toon.ts: raka, rich, kakek, ibu, sales) can be reused if the story wants them, but new characters in any style are the default.
 5. Check stills at the busiest moments before rendering.
-6. Sound: <slug>_audio.py from the template kit. Voice unchanged, music ~10 LU under it, SFX lower, -15 LUFS integrated, true peak about -1 dBTP.
+6. Sound: <slug>_audio.py from the template kit. mromidev standard mix: music +3 dB, SFX -6 dB, voice unchanged, -15 LUFS integrated, true peak about -1 dBTP.
 7. Render on the RTX, mux, save to the output folder.
 
 ## Videos so far

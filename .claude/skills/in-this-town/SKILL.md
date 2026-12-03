@@ -7,8 +7,11 @@ description: Write and produce an "In this town" episode for Seribu Stories. A f
 
 Each episode is a self-contained fiction story. Every episode has a NEW rule, new side characters and new places.
 Raka is the recurring main character unless Ravin says otherwise. His ROLE changes per episode (see section 3).
-Audience: global, English-speaking. Settings are neutral or invented by default (section 4). Facts are not required: nothing in
-the episode is presented as real fact. If an episode does use a real fact, it still needs a real source (CLAUDE.md rules).
+Audience: global, English-speaking. Settings are neutral or invented by default (section 4). The story is fiction, but
+1 or 2 researched real facts are woven in as jokes or the "You see," explanation (cartoon-3d-short: "jokes are researched
+real facts"). Every real fact needs a real source in SCRIPT.md (CLAUDE.md rules). Never invent a fact or a number.
+Where this skill and .claude/skills/cartoon-3d-short (the mromidev method) overlap, Ravin chose on 3 Dec 2026: his method
+for story beats, camera, mix and QA, ours for length (long episodes), captions, look and Raka speaking.
 
 Studied from two references Ravin liked (a "guardian angel" twist story and a "your name pays you money" loophole
 story). NEVER reuse their rules, objects, twists or lines. Learn the structure only. They are a starting point, not
@@ -62,7 +65,9 @@ Do not lean on one twist shape. "A family member secretly sacrificed for me" is 
    the most striking image or line of the story, then the rule as line 2 within 4 s.
 2. **Proof x2-3** (3 to 15 s): quick, spectacular, specific examples of the rule working on other people. Each one is a
    new visual. For loophole stories these are the lucky winners (the funny names, the rich kid).
-3. **Me** (15 to 22 s): first person. Who I am in 1 to 2 short lines, with one concrete number. Raka's role is set
+3. **Me** (15 to 22 s): who Raka is in 1 to 2 short lines, with one concrete number. Narration is either first person
+   (Raka tells it) or the cartoon-3d-short style: a narrator in third person ("he", present tense) or "Imagine you're...".
+   Either way Raka SPEAKS his own in-scene lines in his own voice (short dialogue, reactions, the final line if it fits). Raka's role is set
    per idea in "rakaRole": underdog (default), detective, rule-breaker, accidental villain, the lucky one, older
    Raka looking back, a newcomer. Do not use the same role two episodes in a row.
 4. **The anomaly / the want**: someone or something that does not fit (eleven of something when most get one), or the
@@ -70,8 +75,11 @@ Do not lean on one twist shape. "A family member secretly sacrificed for me" is 
 5. **Montage of small odd details** (3 to 5 of them). In a twist story these are the CLUES: each looks like a cute
    quirk now and must be shown on screen, not only said. In a loophole story these are failed attempts (plan one,
    plan two) that escalate.
-6. **The crisis / the turn**: the rule fires at the worst moment, or the hero notices the loophole (often from one
-   small sound or line).
+6. **The crisis / the turn / the snap**: the rule fires at the worst moment, or the hero notices the loophole (often
+   from one small sound or line). Right after it, the deadpan double line from cartoon-3d-short:
+   "Luckily, ... / Unluckily, ...".
+6b. **"You see,"**: one pivot line that explains how the rule really works through an everyday analogy ("Ever ...?",
+   "think about the last time ..."). This is the best place for a researched real fact.
 7. **The reveal / the payoff**: twist: replay at least 3 clues, one short line each, each reinterpreted ("She never let
    me get a word in, because..."). Loophole: rapid escalation to an absurd result ("by Monday, one million").
 8. **Final line + final image**: one object callback, 3 to 6 words, lands the emotion or the joke. Cut right after it.
@@ -133,15 +141,28 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
     this list, fixed before the render.
 - **Captions are mandatory**: `pipeline/remotion/src/lib/WordCaptions.tsx`, fed with `voice/words.json` words.
   One word at a time, big white with dark outline, highlight the motif word in yellow.
-- **Cuts**: a new shot roughly every 2 to 4 s, one shot per beat line. Camera pushes and quick reaction close-ups.
+- **Camera** (cartoon-3d-short grammar, replaces "a cut every 2 to 4 s"): hard cuts only on big jumps in place or
+  time. Everything else is a smootherstep glide of 18 to 40 frames. Every hold creeps in (0.15 to 0.35 % a frame,
+  0.6 % on punch words, no static hold of 4 frames or more). Impact kicks flip sign each frame and decay over 7
+  frames. Rolls of 4 to 5 degrees for drama. Foreground props in about 1 in 3 shots. Visual reactions land 0 to 3
+  frames before their word. A new picture idea about every line, carried by the camera move rather than a cut.
 - **Magic moments** (the rule firing): a bright flash (white or gold) plus a sound hit.
-- **Voice**: set in the idea's "voice" (narrator) and optional "voices" (one key character). Kokoro voices, speed 1.1.
-  Default am_michael. For a young narrator try am_puck or af_heart. One extra voice for one key character is
-  allowed (for example bm_george, af_bella), never more than two voices in an episode.
+- **Voice**: narrator from the idea's "voice" (default am_michael), Raka's speaking voice from "rakaVoice" (default
+  am_puck, keep it the same across episodes), and optional "voices" for one more key character (for example
+  bm_george, af_bella). At most three voices. Kokoro, speed 1.1, one steady tone per voice. When Raka narrates in
+  first person, narrator and Raka are the same voice.
 - **Assets**: code-built shapes are the default. For richer worlds, use CC0 assets (see
   pipeline/remotion/ASSETS.md): Poly Haven models, textures and HDRIs, or other packs that state CC0. Keep a
   LICENSE.txt with source URLs next to every asset folder. Never use assets without a clear CC0 licence.
-- **Music**: soft emotional piano or bell bed for twist stories, bouncy pizzicato for loophole stories, 10 LU under the
-  voice, a silence beat right before the reveal.
-- **Length**: follow the engine's runtime. Never pad.
+- **Music and mix** (cartoon-3d-short standard mix): start from the template kit levels (templates/audio/mix.py),
+  then music +3 dB, SFX -6 dB, voice unchanged, -15 LUFS integrated, -1 dBTP, a -3 dB speech duck keyed from
+  words.json. The studied channel keeps the bed only 5 to 10 dB under the speech. Music style by engine: soft piano or
+  bells for twist, bouncy pizzicato for loophole, a ticking pulse for mystery, a building march for escalation, a
+  music-box creep for horror-lite. A silence beat right before the reveal.
+- **QA** (cartoon-3d-short steps 9 and 10): stills at the busiest moments, side-by-side sheets
+  (templates/scripts/sbs_sheet.py) reviewed by a verifier for textures, depth, characters and composition, then after
+  the render templates/scripts/short_qa.py on final.mp4 (black, white, frozen and pop frames, loudness). Fix what
+  it finds before queueing.
+- **Length**: long episodes by Ravin's choice (cartoon-3d-short says 55 to 70 s, we keep the engine runtimes above:
+  twist 80 to 140 s, others 45 to 95 s, at about 3.7 words a second). Long means more story, never padding.
 - Everything else (render, mux, output folder, job.json) follows CLAUDE.md and jobs/README.md.

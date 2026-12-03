@@ -11,15 +11,50 @@
     "rakaRole": "underdog",
     "opening": "rule",
     "assets": "code shapes",
-    "voice": "am_michael"
+    "voice": "am_michael narrator + Raka speaking (am_puck)"
   },
   "days": [
-    { "postDate": "2026-12-05", "variable": "world", "test": "new world", "testSlot": "19:00" },
-    { "postDate": "2026-12-06", "variable": "engine", "test": "mystery", "testSlot": "12:00" },
-    { "postDate": "2026-12-07", "variable": "engine", "test": "escalation", "testSlot": "19:00" },
-    { "postDate": "2026-12-08", "variable": "opening", "test": "image", "testSlot": "12:00" },
-    { "postDate": "2026-12-09", "variable": "rakaRole", "test": "a new role (detective, rule-breaker, accidental villain ...)", "testSlot": "19:00" },
-    { "postDate": "2026-12-10", "variable": "assets", "test": "CC0 models and textures (pipeline/remotion/ASSETS.md)", "testSlot": "12:00" },
-    { "postDate": "2026-12-11", "variable": "voice", "test": "younger narrator (am_puck or af_heart) plus one character voice", "testSlot": "19:00" }
+    {
+      "postDate": "2026-12-05",
+      "variable": "world",
+      "test": "new world",
+      "testSlot": "19:00"
+    },
+    {
+      "postDate": "2026-12-06",
+      "variable": "engine",
+      "test": "mystery",
+      "testSlot": "12:00"
+    },
+    {
+      "postDate": "2026-12-07",
+      "variable": "engine",
+      "test": "escalation",
+      "testSlot": "19:00"
+    },
+    {
+      "postDate": "2026-12-08",
+      "variable": "opening",
+      "test": "image",
+      "testSlot": "12:00"
+    },
+    {
+      "postDate": "2026-12-09",
+      "variable": "rakaRole",
+      "test": "a new role (detective, rule-breaker, accidental villain ...)",
+      "testSlot": "19:00"
+    },
+    {
+      "postDate": "2026-12-10",
+      "variable": "assets",
+      "test": "CC0 models and textures (pipeline/remotion/ASSETS.md)",
+      "testSlot": "12:00"
+    },
+    {
+      "postDate": "2026-12-11",
+      "variable": "voice",
+      "test": "narrator only, no character voices (mromidev one steady voice)",
+      "testSlot": "19:00"
+    }
   ]
 }
