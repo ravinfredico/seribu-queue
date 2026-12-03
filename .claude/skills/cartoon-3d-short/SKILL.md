@@ -3,6 +3,12 @@ name: cartoon-3d-short
 description: Make a ~55-70 s vertical cartoon story short in the "2D characters in a colourful 3D world" style (flat bean-head cartoon cards with ink outlines, painted 3D town/world with black ink lines, saturated sky, depth-of-field backgrounds, gliding cameras, voice narration, synthesized SFX + march-style music), rendered with three.js inside Remotion. Proven on "The Bridge That Fell for a Song" (2026-10-31). Use when the user asks for another video "like the bridge video", "like the soldiers/bridge short", "in that cartoon 3D style", a history/science story short with cartoon characters in 3D, or says "use the cartoon short skill".
 ---
 
+> **Seribu Stories note (added 3 Dec 2026):** in this repo, use this skill for its production METHOD only (beat
+> formula, camera grammar, pacing, voice, sound, effects, stills checks, render). The LOOK is not fixed to the
+> 2D-cards-in-3D style below: every episode uses the style, environment and cast written in its idea
+> (blocky 3D, knitted, clay, paper cutout, pixel art, anything). Length and story come from the in-this-town skill.
+> Where this file and the idea disagree on look, length or story, the idea wins.
+
 # Cartoon 3D story short (three.js + Remotion)
 
 Proven example: **The Bridge That Fell for a Song**. It is an original 67 s short about the 1831 Broughton bridge and 74 soldiers marching in step.
