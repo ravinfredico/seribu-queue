@@ -43,5 +43,7 @@
       "look": "flat 2D, batik, reading glasses"
     }
   ],
-  "productionClaimedAt": "2026-12-03T06:50:51+00:00"
+  "productionClaimedAt": "2026-12-03T06:50:51+00:00",
+  "wipBranch": "claude/eloquent-edison-ql95dl",
+  "wipNote": "2D flat draft done (voice, timing, shot plan, stills, mix). Left: rebuild the world in 3D with 2D characters (no 2D in 2D), fix cut-off hair and hat and mismatched shoes, queue for 4 Dec 12:00."
 }
