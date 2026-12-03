@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-03-laugh-gravity",
+  "title": "The Lightest Kid on the Moon",
+  "rule": "On this moon, every laugh aimed at you makes you a little lighter.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "A pastel moon colony under a striped gas giant: a domed school with a bolted-down cafeteria, a crater playground with low-gravity hopscotch, the greenhouse ring with floating tomatoes, an airlock market, and a tall comms tower whose dish is stuck pointing the wrong way.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "voice": "am_michael",
+  "pitch": "Raka wakes up on a moon where being laughed at makes you float, and he is the kid everyone laughs at, so he wears ankle weights to stay on the ground. When the colony's only radio dish jams at the top of a tower nobody can climb, the joke of the moon gets an idea.",
+  "hook": "On this moon, every laugh at you makes you lighter. Everyone laughs at me.",
+  "twist": "Raka turns the rule into a lift, telling worse and worse jokes about himself until the whole colony is laughing and he floats to the top of the tower to fix the dish, and now they laugh with him.",
+  "clues": [
+    "Plan one: one friend's giggle lifts him one step and drops him",
+    "Plan two: the cafeteria laughs and he gets stuck on the ceiling fan",
+    "Plan three: a school assembly sends him halfway up the tower",
+    "The rich kid tries to copy him but nobody laughs at her",
+    "Final plan: he broadcasts his worst joke to every dome at once"
+  ],
+  "finalLine": "Laugh all you want. Please.",
+  "shareReason": "Every kid who was ever laughed at, and anyone who turned it into a superpower.",
+  "style": "vinyl toy 3D",
+  "styleNotes": "Glossy designer-vinyl toy figures with soft plastic highlights in a candy pastel space colony, weightless toys bob like bath toys, which suits a rule about floating.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator, underdog",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Juno",
+      "role": "colony mechanic who needs the dish fixed",
+      "look": "chunky vinyl figure, orange jumpsuit, giant wrench"
+    },
+    {
+      "name": "Priya",
+      "role": "rich kid who never gets laughed at, stays heavy",
+      "look": "shiny vinyl, silver helmet with a bow"
+    },
+    {
+      "name": "Commander Baako",
+      "role": "colony boss, laughs last and loudest",
+      "look": "tall vinyl figure, round visor, medals"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.5,
+  "scoreNotes": "Hook 9, twist 8, stakes 8, visual variety 9, shareability 9. Test arm: only world changes to new world, everything else is the default (loophole, global audience with an invented setting, underdog, rule opening, code shapes, am_michael).",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T09:30:00+00:00",
+  "test": {
+    "postDate": "2026-12-05",
+    "variable": "world",
+    "arm": "test",
+    "slot": "19:00"
+  }
+}

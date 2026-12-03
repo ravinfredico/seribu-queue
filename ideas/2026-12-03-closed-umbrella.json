@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-03-closed-umbrella",
+  "title": "The Umbrella That Never Opens",
+  "rule": "In this town, your umbrella only opens if someone at home is waiting for you.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A rainy hillside town: the school gate with a lost-and-found bin full of open umbrellas, a steep cobbled street with a bakery awning, a bus shelter with a flickering sign, the night laundry where Raka's sister works, and a tiny top-floor flat with one pair of shoes by the door.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "voice": "am_michael",
+  "pitch": "Every kid's umbrella pops open at the school gate except Raka's, so he walks home soaked and decides nobody is waiting for him. His big sister Mara works late and always says she just got home, but small things in the flat do not add up.",
+  "hook": "In this town, umbrellas only open if someone's waiting for you. Mine never opens.",
+  "twist": "Mara leaves work early every rainy day and walks ten steps behind Raka holding her umbrella over his head, so nobody is home to wait for him, and the ending flips it when Raka goes home early and waits for her, and her umbrella opens for the first time.",
+  "clues": [
+    "Mara's shoes by the door are soaked though she says she took the bus",
+    "Raka's backpack is always dry on top while his sleeves drip",
+    "Footsteps behind him stop when he stops",
+    "Hot soup is already on the table when she 'just got home'",
+    "Her own umbrella has never been seen open"
+  ],
+  "finalLine": "Her umbrella opened. Finally.",
+  "shareReason": "Anyone with an older sibling or parent who looked after them without saying a word.",
+  "style": "felt 3D",
+  "styleNotes": "Soft felt puppets in a 3D felt town, felt turns a darker shade when wet so the dry patch on Raka's backpack reads instantly, cool blue rain palette with one warm yellow umbrella as the motif.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator, underdog",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Mara",
+      "role": "Raka's big sister, works late at the laundry",
+      "look": "tall felt puppet, yellow raincoat, messy bun, always damp shoes"
+    },
+    {
+      "name": "Mr. Osei",
+      "role": "school gate guard, umbrella proof beat",
+      "look": "round felt man, peaked cap, umbrella that bursts open like a flower"
+    },
+    {
+      "name": "Lina and Tomas",
+      "role": "classmates whose umbrellas pop open first",
+      "look": "small felt kids, striped and polka-dot umbrellas"
+    }
+  ],
+  "assets": "code shapes with a procedural felt texture",
+  "score": 8.8,
+  "scoreNotes": "Hook 8.5, twist 9, stakes 9, visual variety 8, shareability 9. Control arm: everyday, twist, global, underdog, rule opening, code shapes, am_michael. Not a secret sacrifice twist: the ending is Raka waiting for her.",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T09:30:00+00:00",
+  "test": {
+    "postDate": "2026-12-05",
+    "variable": "world",
+    "arm": "control",
+    "slot": "12:00"
+  }
+}

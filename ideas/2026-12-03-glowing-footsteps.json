@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-03-glowing-footsteps",
+  "title": "The Thief Who Left No Footprints",
+  "rule": "In this town, every footstep glows on the ground for a whole day.",
+  "engine": "mystery",
+  "world": "everyday",
+  "environment": "A small town at night where every pavement shines with yesterday's glowing footprints: the bakery with its huge fair cake in the window, the square with the fair tent, the window cleaner's ladder alley, the pigeon man's bench, and the baker's flat upstairs with tiny shoes beside giant boots.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "voice": "am_michael",
+  "pitch": "In a town where every step glows for a day, nobody can sneak anywhere, yet the giant cake for tomorrow's fair vanishes from the bakery and no new footprints lead in or out. Raka, the smallest kid on the street whom nobody listens to, has three suspects and one night.",
+  "hook": "In this town, every footstep glows for a whole day. The cake thief left none.",
+  "twist": "The thief is the baker's little son Leo, who walked in exactly inside his dad's morning footprints so no new trail appeared, and hid the cake for his dad's birthday because his dad bakes for everyone and never gets a cake himself.",
+  "clues": [
+    "Early on, Leo is shown hopping from one of his dad's big prints to the next",
+    "Dad's morning prints by the back door glow brighter than all the others, stepped in twice",
+    "A tiny smear of frosting on Leo's sleeve",
+    "The baker's calendar has today circled with no note",
+    "Suspects ruled out: the window cleaner's ladder leaves glowing dots, the pigeon man never left his bench"
+  ],
+  "finalLine": "Two sets of prints. One cake.",
+  "shareReason": "Kids who like solving it first, and anyone whose parent works hard for everyone else.",
+  "style": "chalkboard 2D",
+  "styleNotes": "Chalk drawings on a dark green-black board, glowing footprints in bright yellow chalk so the double-stamped prints are the brightest thing on screen, which keeps the clue fair and readable.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator, underdog",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Mr. Novak",
+      "role": "the baker, gentle and always floury",
+      "look": "big chalk figure, tall hat, giant boots"
+    },
+    {
+      "name": "Leo",
+      "role": "the baker's little son",
+      "look": "tiny chalk boy, oversized apron"
+    },
+    {
+      "name": "Sunny",
+      "role": "window cleaner, suspect one",
+      "look": "lanky chalk figure, ladder, squeegee"
+    },
+    {
+      "name": "Old Farouk",
+      "role": "pigeon man, suspect two",
+      "look": "chalk old man, bench, pigeons on his hat"
+    },
+    {
+      "name": "Greta",
+      "role": "rival baker, suspect three",
+      "look": "sharp chalk lines, pointed chef hat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.3,
+  "scoreNotes": "Hook 8.5, twist 8.5, stakes 8, visual variety 8, shareability 8. Test arm: only engine changes to mystery, everything else is the default (everyday, global, underdog, rule opening, code shapes, am_michael). Audience can spot the bright double prints one beat before Raka.",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T09:30:00+00:00",
+  "test": {
+    "postDate": "2026-12-06",
+    "variable": "engine",
+    "arm": "test",
+    "slot": "12:00"
+  }
+}

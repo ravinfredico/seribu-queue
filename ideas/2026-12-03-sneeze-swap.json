@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-03-sneeze-swap",
+  "title": "Bless Me",
+  "rule": "In this town, every sneeze swaps you with the nearest person.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A busy riverside town on race day: Raka's allergy-filled bedroom with a cat on the pillow, a flower market, a pepper-heavy noodle stall, the bus with a sneezing driver, the bridge over the river, and the big city fun-run finish line with a giant ribbon.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "voice": "am_michael",
+  "pitch": "Raka is allergic to 43 things, so in a town where a sneeze swaps you with whoever is closest, he spends his days popping up in strangers' seats. On the day of the city fun-run, the slowest kid in school starts to wonder what his nose could do.",
+  "hook": "In this town, every sneeze swaps you with the nearest person. I'm allergic to everything.",
+  "twist": "Raka plans a chain of sneezes, cat hair, pollen and pepper, swapping forward runner by runner until he crosses the finish line first, then one last sneeze swaps him onto the winner's podium with the mayor's medal.",
+  "clues": [
+    "Plan one: a single sneeze swaps him only one runner ahead",
+    "Plan two: the flower market sends him into the river on a pedal boat",
+    "Plan three: the noodle stall pepper swaps him onto a moving bus",
+    "He learns the swap takes the closest person, so he picks his spots",
+    "Big finish: a pocket of pollen and a cat at the finish line"
+  ],
+  "finalLine": "Bless you. Actually, bless me.",
+  "shareReason": "Anyone with allergies, and the friend who always sneezes at the worst time.",
+  "style": "marker doodle 2D",
+  "styleNotes": "Thick wobbly marker outlines with boiling lines on notebook-paper colours, every swap is a scribble poof, so the chaotic chain reads like a kid's drawing come alive.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator, underdog",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Coach Delgado",
+      "role": "PE teacher who calls Raka the slowest",
+      "look": "marker doodle, whistle, huge moustache"
+    },
+    {
+      "name": "Mittens",
+      "role": "the cat Raka is most allergic to",
+      "look": "scribbly grey fluffball"
+    },
+    {
+      "name": "Ada",
+      "role": "fastest runner, keeps getting swapped",
+      "look": "tall doodle girl, headband, number 1 bib"
+    },
+    {
+      "name": "The Mayor",
+      "role": "hands out the medal",
+      "look": "round doodle, tall hat, sash"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.5,
+  "scoreNotes": "Hook 9.5, twist 8, stakes 7, visual variety 9, shareability 9. Control arm: everyday, loophole, global, underdog, rule opening, code shapes, am_michael.",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T09:30:00+00:00",
+  "test": {
+    "postDate": "2026-12-06",
+    "variable": "engine",
+    "arm": "control",
+    "slot": "19:00"
+  }
+}
