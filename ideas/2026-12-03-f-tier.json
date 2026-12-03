@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-03-f-tier",
+  "title": "F Tier",
+  "notes": "Ravin: in this town everyone has superpowers, I have the F tier power and people bully me, but no one knows this power has a special thing.",
+  "rule": "In this town, everyone gets a superpower at ten, ranked S to F.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A bright 3D superhero suburb where powers are ordinary: kids flying to school, a Power Ranking board outside the school gate, a cafeteria where the S-tier table floats, a cracked playground, the anthill behind the bike shed, and Hero Day in the town square under a giant hero statue on the clock tower.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "am_puck",
+  "rakaVoice": "am_puck",
+  "pitch": "Every kid in town gets a superpower on their tenth birthday, and Raka got the worst one ever ranked: he can talk to ants. The S-tier kids call him Ant Boy, but nobody has ever asked how many ants are listening.",
+  "hook": "In this town, everyone gets a superpower. Mine is F tier: I can talk to ants.",
+  "twist": "On Hero Day the giant statue breaks and falls toward the crowd, the S-tier heroes panic, and Raka whispers one word: the ground turns black as billions of ants lift it, and every small 'lucky' thing in his life turns out to have been them protecting him all along.",
+  "clues": [
+    "Proof: a girl flies to school, a boy lifts a bus, the bully Blaze melts lunch trays with his hands",
+    "Raka's lost pencil always comes back to his desk the next morning",
+    "Blaze's shoelaces keep getting tied together whenever he corners Raka",
+    "The crumbs Raka drops at lunch vanish in a neat line",
+    "The anthill behind the bike shed is shaped like a tiny thumbs-up"
+  ],
+  "finalLine": "F tier. Twenty quadrillion friends.",
+  "shareReason": "Everyone who was ranked last at something, and anyone who loves an underdog comeback.",
+  "style": "comic-book 3D toon",
+  "styleNotes": "Rounded 3D toon kids and town with bold ink outlines, halftone dots in the shadows and punchy primary colours like a comic page, so the superpower flashes pop and the ants read as a sea of tiny shiny black dots that floods the square at the end.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, F tier, talks to ants",
+      "look": "recurring hero in toon 3D, too-big hero cape, F badge"
+    },
+    {
+      "name": "Blaze",
+      "role": "S-tier bully, fire hands",
+      "look": "tall, spiky orange hair, glowing palms"
+    },
+    {
+      "name": "Nova",
+      "role": "A-tier flyer, the only kid who says hi",
+      "look": "small, goggles, jet-trail scarf"
+    },
+    {
+      "name": "Principal Strand",
+      "role": "reads the rankings",
+      "look": "stretchy neck, clipboard"
+    },
+    {
+      "name": "Queen Pip",
+      "role": "the ant who answers first",
+      "look": "thumb-sized glossy ant with a tiny crown"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.7,
+  "scoreNotes": "Hook 9, twist 8, stakes 9, visual variety 9, shareability 9. Your idea, kept as written. The ant-count fact is the 'You see,' line: 2.5 million ants for every person on Earth. Original powers and designs only, no franchise heroes.",
+  "sources": [
+    {
+      "fact": "A 2022 PNAS study estimated about 20 quadrillion ants on Earth, about 2.5 million for every person.",
+      "url": "https://news.mongabay.com/2022/12/how-many-ants-live-on-earth-at-least-20-quadrillion-scientists-say/"
+    },
+    {
+      "fact": "Schultheiss et al. 2022, The abundance, biomass, and distribution of ants on Earth (PNAS).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546634"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "you",
+  "pitchedAt": "2026-12-03T16:00:00+00:00"
+}
