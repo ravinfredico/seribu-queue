@@ -145,6 +145,97 @@
       "colors": {
         "body": "#7d6fb3"
       }
+    },
+    {
+      "id": "dad",
+      "name": "Dad",
+      "role": "Raka's dad, honest, quiet, heavy olive work coat (In This Town #2)",
+      "image": "dad.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "coat": "#6d7a3e",
+        "shirt": "#e9e1cf",
+        "pants": "#4a4f5e",
+        "hair": "#2b2230"
+      }
+    },
+    {
+      "id": "nisa",
+      "name": "Nisa",
+      "role": "Raka's little sister, pigtails (In This Town #2)",
+      "image": "nisa.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "shirt": "#f3a6b8",
+        "skirt": "#e0457b",
+        "hair": "#2b2230"
+      }
+    },
+    {
+      "id": "wati",
+      "name": "Bu Wati",
+      "role": "Warung owner, hijab and apron, sells tea (In This Town #2)",
+      "image": "wati.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "blouse": "#e8803a",
+        "hijab": "#2f8a7e",
+        "apron": "#fff6e0"
+      }
+    },
+    {
+      "id": "dodi",
+      "name": "Dodi",
+      "role": "Schoolkid in uniform who did not do his homework (In This Town #2)",
+      "image": "dodi.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "shirt": "#ffffff",
+        "shorts": "#d23a3a",
+        "bag": "#3b6fd9"
+      }
+    },
+    {
+      "id": "guru",
+      "name": "Bu Guru",
+      "role": "Teacher at the school gate, glasses, hair bun (In This Town #2)",
+      "image": "guru.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "uniform": "#a8865a",
+        "skirt": "#7a5e3e",
+        "glasses": "#7a2e2e"
+      }
+    },
+    {
+      "id": "beni",
+      "name": "Om Beni",
+      "role": "Calls in sick from a beach chair, flower shirt, sunglasses (In This Town #2)",
+      "image": "beni.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "shirt": "#ff8a3d",
+        "pants": "#f2e19a"
+      }
+    },
+    {
+      "id": "mayor",
+      "name": "The Mayor",
+      "role": "Trousers so full of pebbles he needs a wheelbarrow (In This Town #2)",
+      "image": "mayor.png",
+      "episode": "heaviest-coat",
+      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+      "colors": {
+        "jacket": "#3b3f52",
+        "trousers": "#6a7fae",
+        "sash": "#f2c14e"
+      }
     }
   ],
   "sets": [
@@ -163,7 +254,13 @@
     "Lab with laser and wall screen",
     "Space: Sun, orbit, Earth with tide bulge",
     "Raka's modern bedroom",
-    "Jakarta rooftop at night with telescope"
+    "Jakarta rooftop at night with telescope",
+    "Kampung street with house No. 7 (In This Town #2)",
+    "School gate SEKOLAH (In This Town #2)",
+    "Beach-chair corner with palm and pool (In This Town #2)",
+    "Town hall BALAI KOTA (In This Town #2)",
+    "Warung Bu Wati (In This Town #2)",
+    "Raka's house: coat hook, dinner table, rice jar, payday calendar, kitchen door (In This Town #2)"
   ],
   "templates": [
     {

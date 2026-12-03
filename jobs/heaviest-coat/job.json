@@ -1,0 +1,41 @@
+{
+  "slug": "heaviest-coat",
+  "number": 4,
+  "priority": 0,
+  "title": "In This Town: The Heaviest Coat",
+  "compositionId": "HeaviestCoatShort",
+  "outputFolder": "2026-12-04_heaviest-coat",
+  "postDate": "2026-12-04",
+  "postTime": "19:00",
+  "projectDir": "pipeline/heaviest-coat",
+  "mix": "pipeline/heaviest-coat/audio/mix.wav",
+  "events": "pipeline/heaviest-coat/events.json",
+  "words": "pipeline/heaviest-coat/voice/words.json",
+  "frames": 2490,
+  "fps": 30,
+  "durationSec": 83.0,
+  "cast": [
+    "raka",
+    "dad",
+    "nisa",
+    "wati",
+    "dodi",
+    "guru",
+    "beni",
+    "mayor"
+  ],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "ideaId": "2026-12-03-pebble-pockets",
+  "createdAt": "2026-12-03T08:22:14+07:00",
+  "createdBy": "production agent",
+  "series": "In this town",
+  "episode": 2
+}

@@ -40,6 +40,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 - #1 "A Thousand Rupiah That Doubles" (SeribuShort, 67.8 s): Rp1,000 doubling every day.
 - #2 "Same Money, Smaller" (KrismonShort, 68.3 s, 2049 frames): the 1998 krismon vs the rupiah today. Rates: Rp2,400 (Jul 1997), Rp10,000 (Jan 1998), Rp16,800 (17 Jun 1998), Rp18,275 (19 Nov 2026, Databoks). Planned folder 2026-12-09_same-money-smaller. Its laptop render had not succeeded yet at handoff.
 - #3 "In This Town: The Shorter Day" (ShorterDayShort, 82.3 s, 2468 frames, series "In this town" ep 1): Raka wakes up in a Late Cretaceous reef town where a day lasts 23.5 hours (Torreites clam, 372 days a year, de Winter et al. 2020). New cast: tor, hadi, moon, sci, longneck. Code in src/videos/shorterday, project in pipeline/shorter-day. Stills with scripts/stills-swangle.mjs, events with scripts/sd_events.mjs.
+- #4 "In This Town: The Heaviest Coat" (HeaviestCoatShort, 83.0 s, 2490 frames, ep 2, twist): every lie drops a pebble in your pocket, Dad's only lie is "I already ate". First fully blocky 3D episode (rounded-box people with face decals, all in src/videos/heaviestcoat/world.js). New cast: dad, nisa, wati, dodi, guru, beni, mayor. Project in pipeline/heaviest-coat, events with scripts/hc_events.mjs, cast portraits via inputProps {portrait: id}.
 
 ## Dashboard design
 Demo canvas: https://claude.ai/artifact/9PGGFwxrW39d7Kob2ceA15. Five screens:
