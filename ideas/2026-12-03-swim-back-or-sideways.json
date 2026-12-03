@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-03-swim-back-or-sideways",
+  "title": "Swim Back or Swim Sideways?",
+  "rule": "Imagine the sea is pulling you away from the beach. The shore is right there.",
+  "environment": "A sunny beach in a 3D clay world: striped umbrellas, a lifeguard tower, sand castles, waves with clay foam, and from above a narrow dark channel of water cutting out through the bright surf.",
+  "pitch": "One minute you are splashing, the next the beach is getting smaller. Swimmer Raka swims straight home, Clever Raka goes sideways.",
+  "hook": "The sea is pulling you away from the beach. Do you swim straight back?",
+  "twist": "Swimming straight back loses, because a rip current can move faster than an Olympic swimmer but is usually narrow, so Clever Raka swims parallel to the shore, slips out of the channel and rides the waves back in.",
+  "clues": [
+    "A drone view shows a dark gap in the waves",
+    "Straight-Back Raka swims hard and goes nowhere",
+    "A lifeguard waves arms sideways",
+    "Clever Raka floats, breathes, then swims along the beach",
+    "Once free he angles back to shore"
+  ],
+  "finalLine": "Sideways is the way home.",
+  "shareReason": "Every family beach trip, people send it before holidays.",
+  "style": "3D clay",
+  "styleNotes": "Matte clay sand, foam and people with thumbprints, so the dark rip channel reads clearly against bright clay waves.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "'you', the one who has to choose",
+      "look": "recurring hero in the episode's style"
+    },
+    {
+      "name": "Straight-Back Raka",
+      "role": "the version who fights it",
+      "look": "clay Raka with floaties, puffing"
+    },
+    {
+      "name": "Kai",
+      "role": "lifeguard",
+      "look": "clay, red shorts, whistle, sunhat"
+    }
+  ],
+  "score": 8.1,
+  "scoreNotes": "Hook 8.5, surprise 8, stakes 8, visual variety 7, shareability 8.5.",
+  "sources": [
+    {
+      "fact": "NOAA: swim parallel to shore to escape a rip current, then angle back to shore.",
+      "url": "https://www.nhc.noaa.gov/rip-currents/survive.html"
+    },
+    {
+      "fact": "Most rip currents are under 80 feet wide, and they have been measured at 8 feet per second, faster than an Olympic swimmer.",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal3.html"
+    }
+  ],
+  "format": "hard choice",
+  "engine": "choice",
+  "world": "everyday",
+  "setting": "global",
+  "rakaRole": "the one who chooses",
+  "opening": "image",
+  "narration": "narrator ('Imagine you're...')",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T16:30:00+00:00",
+  "assets": "code shapes"
+}

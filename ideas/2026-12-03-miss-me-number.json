@@ -67,13 +67,7 @@
     }
   ],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
-  "pitchedAt": "2026-12-03T15:30:00+00:00",
-  "test": {
-    "postDate": "2026-12-06",
-    "variable": "engine",
-    "arm": "control",
-    "slot": "19:00"
-  }
+  "pitchedAt": "2026-12-03T15:30:00+00:00"
 }

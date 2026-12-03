@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-03-run-or-table",
+  "title": "Run or Hide?",
+  "rule": "Imagine the ground starts shaking while you sit in a cafe. The door is ten steps away.",
+  "environment": "A busy corner cafe in a blocky 3D town: wobbling cake display, hanging lamps, a big front window, a sturdy wooden table, the doorway everyone thinks is safe, and the street outside with shop signs and brick fronts.",
+  "pitch": "The cups start rattling and every instinct says run for the door. We follow Runner Raka and Table Raka through the same ten seconds.",
+  "hook": "The ground starts shaking. The door is ten steps away. Do you run?",
+  "twist": "Running is the wrong move, because the shaking can knock you down before the door and the outer walls, windows and fronts of buildings are what fall first, so Table Raka, who dropped, covered and held on, is the one who walks out with crumbs on his head.",
+  "clues": [
+    "Runner Raka gets knocked over on step three",
+    "The front window and the shop sign outside come down first",
+    "Table Raka drops, gets under the table and holds a leg",
+    "The doorway turns out no stronger than the wall",
+    "Most injuries come from falling things, so the table takes them"
+  ],
+  "finalLine": "Drop. Cover. Then cake.",
+  "shareReason": "People argue about doorway versus table, this settles it.",
+  "style": "blocky 3D",
+  "styleNotes": "Rounded-box people and chunky shops in bright colours, so falling things read as big friendly blocks and the danger stays cartoon-safe.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "'you', the one who has to choose",
+      "look": "recurring hero in the episode's style"
+    },
+    {
+      "name": "Runner Raka",
+      "role": "the version who runs",
+      "look": "blocky Raka mid-sprint"
+    },
+    {
+      "name": "Bea",
+      "role": "cafe owner",
+      "look": "blocky, striped apron, tray of cups"
+    }
+  ],
+  "score": 8.2,
+  "scoreNotes": "Hook 8.5, surprise 8, stakes 8.5, visual variety 7.5, shareability 8.5.",
+  "sources": [
+    {
+      "fact": "Official advice is drop, cover and hold on, because the outer walls, windows and facades of buildings are the most dangerous place and doorways in modern buildings are no stronger than other parts.",
+      "url": "https://www.earthquakecountry.org/dropcoverholdon/"
+    },
+    {
+      "fact": "USGS: during an earthquake, drop, cover and hold on.",
+      "url": "https://www.usgs.gov/faqs/what-should-i-do-during-earthquake"
+    }
+  ],
+  "format": "hard choice",
+  "engine": "choice",
+  "world": "everyday",
+  "setting": "global",
+  "rakaRole": "the one who chooses",
+  "opening": "image",
+  "narration": "narrator ('Imagine you're...')",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T16:30:00+00:00",
+  "assets": "code shapes"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-03-crouch-or-run",
+  "title": "Crouch or Run?",
+  "rule": "Imagine you're in the middle of a football field and lightning starts.",
+  "environment": "A big open football pitch in a voxel 3D town: goal posts, a lonely tree at the edge, a metal bench, the clubhouse with a solid roof, a parked car, and purple storm clouds rolling in over blocky hills.",
+  "pitch": "Thunder cracks over the pitch and everyone remembers a trick from school. We follow Crouch Raka, Tree Raka and Run Raka.",
+  "hook": "Lightning hits the field. Do you crouch down low?",
+  "twist": "The famous crouch does not really protect you and lying flat is worse, so the winner is Run Raka, who keeps moving to the clubhouse or a hard-topped car.",
+  "clues": [
+    "Tree Raka hides under the lonely tree",
+    "Crouch Raka balls up on the grass like the old poster says",
+    "Flat Raka lies down and the ground shimmers",
+    "Run Raka sprints to the clubhouse",
+    "The weather service stopped recommending the crouch in 2008"
+  ],
+  "finalLine": "No safe spot outside. Run.",
+  "shareReason": "Many people still learned the crouch, so they send the update.",
+  "style": "voxel 3D",
+  "styleNotes": "Chunky voxel pitch, players and clouds in bright greens and storm purples, so the lightning flashes read as clean blocky bolts.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "'you', the one who has to choose",
+      "look": "recurring hero in the episode's style"
+    },
+    {
+      "name": "Coach Dara",
+      "role": "blows the whistle",
+      "look": "voxel, tracksuit, whistle"
+    },
+    {
+      "name": "Tree Raka and Crouch Raka",
+      "role": "the wrong choices",
+      "look": "voxel Raka copies"
+    }
+  ],
+  "score": 7.9,
+  "scoreNotes": "Hook 8, surprise 8.5, stakes 7.5, visual variety 7, shareability 8.",
+  "sources": [
+    {
+      "fact": "The National Weather Service stopped recommending the lightning crouch in 2008 because it does not give significant protection.",
+      "url": "https://www.weather.gov/safety/lightning-crouch"
+    },
+    {
+      "fact": "NWS: you are not safe anywhere outdoors, and lying flat increases the risk from ground current.",
+      "url": "https://www.weather.gov/safety/lightning-myths"
+    }
+  ],
+  "format": "hard choice",
+  "engine": "choice",
+  "world": "everyday",
+  "setting": "global",
+  "rakaRole": "the one who chooses",
+  "opening": "image",
+  "narration": "narrator ('Imagine you're...')",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T16:30:00+00:00",
+  "assets": "code shapes"
+}

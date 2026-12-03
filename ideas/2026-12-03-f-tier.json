@@ -55,7 +55,7 @@
   ],
   "assets": "code shapes",
   "score": 8.7,
-  "scoreNotes": "Hook 9, twist 8, stakes 9, visual variety 9, shareability 9. Your idea, kept as written. The ant-count fact is the 'You see,' line: 2.5 million ants for every person on Earth. Original powers and designs only, no franchise heroes.",
+  "scoreNotes": "Hook 9, twist 8, stakes 9, visual variety 9, shareability 9. Your idea, kept as written. The ant-count fact is the 'You see,' line: 2.5 million ants for every person on Earth. Original powers and designs only, no franchise heroes. Control arm for 5 Dec: everyday, twist, global, underdog, rule opening, code shapes. Voice: first person on am_puck, the default would be am_michael narrator plus Raka on am_puck, so the producer should switch to that to keep the control clean.",
   "sources": [
     {
       "fact": "A 2022 PNAS study estimated about 20 quadrillion ants on Earth, about 2.5 million for every person.",
@@ -69,5 +69,11 @@
   "language": "English",
   "status": "new",
   "addedBy": "you",
-  "pitchedAt": "2026-12-03T16:00:00+00:00"
+  "pitchedAt": "2026-12-03T16:00:00+00:00",
+  "test": {
+    "postDate": "2026-12-05",
+    "variable": "world",
+    "arm": "control",
+    "slot": "12:00"
+  }
 }

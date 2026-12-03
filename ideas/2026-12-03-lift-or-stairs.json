@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-03-lift-or-stairs",
+  "title": "Lift or Stairs?",
+  "rule": "Imagine you're on floor 20 and the fire alarm rings. The lift is right there.",
+  "environment": "A tall glass office tower at sunset in a painted 3D city: floor 20 with desks and a water cooler, the shiny lift lobby, the echoing concrete stairwell with glowing exit signs, the street below with fire trucks, and a lift car paused between floors.",
+  "pitch": "The alarm rings, the stairs are 20 floors of pain, and the lift doors are already open. We play both choices side by side and see which Raka makes it out.",
+  "hook": "The fire alarm rings on floor 20. The lift is open. Do you step in?",
+  "twist": "The tiring stairs are the right choice, because in a fire a normal lift can stop working or be taken over by firefighters, so stairs-Raka walks out while lift-Raka is stuck waiting between floors.",
+  "clues": [
+    "Split screen: Lift Raka smiles at the open doors, Stairs Raka groans at 20 floors",
+    "Lift Raka's ride stops, the lights flicker",
+    "Firefighters on the street use their key to call the lifts down for themselves",
+    "Stairs Raka passes floor 5, floor 1, out into fresh air",
+    "Only lifts clearly marked for emergency use are the exception"
+  ],
+  "finalLine": "Twenty floors. Zero regrets.",
+  "shareReason": "Everyone who works or lives up high has wondered this, so they send it to coworkers.",
+  "style": "2D cartoon characters in a painted 3D world",
+  "styleNotes": "The mromidev look: flat 2D bean-head characters with thin ink outlines, lit by the scene with ground shadows, in a painted 3D tower with ink outlines on geometry, a saturated orange sky, depth-of-field city behind, warm key light and blue-purple shadows in the stairwell.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "'you', the one who has to choose",
+      "look": "recurring hero in the episode's style"
+    },
+    {
+      "name": "Lift Raka",
+      "role": "the version who takes the lift",
+      "look": "same Raka, smug grin, coffee cup"
+    },
+    {
+      "name": "Ms. Halvorsen",
+      "role": "fire warden with the orange vest",
+      "look": "tall bean, whistle, clipboard"
+    },
+    {
+      "name": "Captain Ruiz",
+      "role": "firefighter at the lift key",
+      "look": "round bean, helmet, big gloves"
+    }
+  ],
+  "score": 8.6,
+  "scoreNotes": "Hook 9, surprise 8, stakes 9, visual variety 8, shareability 9.",
+  "sources": [
+    {
+      "fact": "NFPA advises using the stairs in a fire, not the lift, unless it is a lift clearly marked for emergency use or the fire department directs otherwise.",
+      "url": "https://www.nfpa.org/education-and-research/building-and-life-safety/high-rise-buildings"
+    },
+    {
+      "fact": "In a fire, lifts may become disabled or be taken over by first responders for their rescues.",
+      "url": "https://www.usfa.fema.gov/blog/protecting-people-who-live-or-work-in-high-rises/"
+    }
+  ],
+  "format": "hard choice",
+  "engine": "choice",
+  "world": "everyday",
+  "setting": "global",
+  "rakaRole": "the one who chooses",
+  "opening": "image",
+  "narration": "narrator ('Imagine you're...')",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T16:30:00+00:00",
+  "assets": "code shapes"
+}
