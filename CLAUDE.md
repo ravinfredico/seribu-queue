@@ -8,7 +8,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 - `pipeline/remotion/`: the Remotion project (src/videos/seribu and src/videos/krismon, Root.tsx registers SeribuShort and KrismonShort, scripts/stills-linux.mjs, package.json pinned to Remotion 4.0.548, three 0.170).
 - `pipeline/seribu-short/` and `pipeline/krismon-short/`: SCRIPT.md (facts, sources, script, caption), voice/ (make_voice.py, voice.wav, words.json), audio/ (*_audio.py, dsp.py, instruments.py from the skill's audio kit, mix.wav = final mix), events.json.
 - `jobs/<slug>/`: the render queue (see jobs/README.md). #1 thousand-rupiah-doubles (SeribuShort), #2 same-money-smaller (KrismonShort).
-- `config/`: autopilot.json (rules the agents read), cast.json (cast library shown in the app, a record of characters made so far, not a limit). `ideas/`, `improvements/`: one JSON per item.
+- `config/`: autopilot.json (rules the agents read), cast.json (cast library shown in the app, a record of characters made so far with each one's "style", not a limit). `ideas/`, `improvements/`: one JSON per item. Every idea names its look ("style", "styleNotes", "cast"), shown on the idea card, and production follows it.
 - `app/`: Shorts Studio, the Electron desktop app (dashboard + background render worker). See app/README.md.
 - `.github/workflows/build-app.yml`: builds the Windows installer on windows-latest for every push that touches app/ and publishes it as a GitHub release (v0.1.<run number>). Installed apps auto-update from releases.
 

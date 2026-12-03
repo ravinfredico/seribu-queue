@@ -20,5 +20,29 @@
   "language": "English",
   "status": "new",
   "addedBy": "idea agent",
-  "pitchedAt": "2026-12-03T00:43:14+00:00"
+  "pitchedAt": "2026-12-03T00:43:14+00:00",
+  "style": "paper cutout",
+  "styleNotes": "Proposed: layered paper puppets, speech bubbles as paper strips that pile up.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "recurring hero, drawn in the episode's style"
+    },
+    {
+      "name": "The parrot",
+      "role": "never stops talking back",
+      "look": "paper cutout, loud green and red"
+    },
+    {
+      "name": "Landlord",
+      "role": "wants to raise the rent",
+      "look": "paper cutout, tall, moustache"
+    },
+    {
+      "name": "The Mayor",
+      "role": "final argument",
+      "look": "paper cutout, sash"
+    }
+  ]
 }

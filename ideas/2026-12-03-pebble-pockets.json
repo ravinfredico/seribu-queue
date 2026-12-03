@@ -23,5 +23,29 @@
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T00:43:14+00:00",
   "decidedAt": "2026-12-03T00:43:14+00:00",
-  "jobSlug": "heaviest-coat"
+  "jobSlug": "heaviest-coat",
+  "style": "blocky 3D",
+  "styleNotes": "As made: rounded-box people with drawn face decals, bright houses, brick paths, warm sun (src/videos/heaviestcoat/world.js).",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "recurring hero, drawn in the episode's style"
+    },
+    {
+      "name": "Dad",
+      "role": "quiet father",
+      "look": "blocky, heavy olive work coat"
+    },
+    {
+      "name": "Nisa",
+      "role": "little sister",
+      "look": "blocky, pigtails"
+    },
+    {
+      "name": "Bu Wati",
+      "role": "warung owner",
+      "look": "blocky, hijab and apron"
+    }
+  ]
 }

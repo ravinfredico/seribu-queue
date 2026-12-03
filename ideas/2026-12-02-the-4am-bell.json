@@ -22,5 +22,24 @@
   "notes": "Script approved by Ravin word for word. Production: use pipeline/four-am-bell/SCRIPT.md verbatim, slug four-am-bell.",
   "status": "new",
   "addedBy": "you",
-  "pitchedAt": "2026-12-02T16:07:31.824751+00:00"
+  "pitchedAt": "2026-12-02T16:07:31.824751+00:00",
+  "style": "2D flat cartoon",
+  "styleNotes": "Proposed: soft pre-dawn blues and warm lamp light, plum ink outlines, two-tone fills.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "recurring hero, drawn in the episode's style"
+    },
+    {
+      "name": "Mama",
+      "role": "mother working in Hong Kong",
+      "look": "flat 2D, uniform, phone glow on her face"
+    },
+    {
+      "name": "Grandma",
+      "role": "keeps the second clock",
+      "look": "flat 2D, batik, reading glasses"
+    }
+  ]
 }

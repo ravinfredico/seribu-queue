@@ -1,6 +1,6 @@
 ---
 name: in-this-town
-description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and a twist or loophole ending, blocky 3D town look and word-by-word captions. Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
+description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and a twist or loophole ending, a look set per idea and word-by-word captions. Style is set per idea (default blocky 3D). Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
 ---
 
 # In This Town
@@ -60,10 +60,19 @@ Score each 0 to 10, total = weighted average:
 - Shareability: who would you send this to? (x1)
 Each idea JSON adds: "rule", "engine" ("twist" or "loophole"), "twist" (one sentence, hidden from the hook),
 "clues" (list), "finalLine", "shareReason". Reject ideas whose twist is guessable from the rule.
+Every idea also names its look, so Ravin sees the style before approving:
+- "style": short label, e.g. "blocky 3D", "2D flat cartoon", "3D toon", "3D clay", "paper cutout", "knitted",
+  "watercolor 2D", "pixel art". Pick the style that serves this story best and vary it between episodes.
+- "styleNotes": one sentence on palette, materials and why the style fits the rule.
+- "cast": [{"name","role","look"}] for Raka and every new character, "look" in a few words in that style.
+If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only fill it when it is empty.
 
 ## 6. Look and production
-- **Style: blocky 3D town** (see design/style-samples/round2/blocky.html): rounded box characters with a drawn face
-  decal, bright saturated houses, brick paths, trees, sky gradient, strong sun with soft shadows, warm grade.
+- **Style: the idea's "style", "styleNotes" and "cast"** decide the look. Build every character in that style.
+  If the idea has no style, use the default blocky 3D town (design/style-samples/round2/blocky.html): rounded box
+  characters with a drawn face decal, bright saturated houses, brick paths, trees, sky gradient, strong sun with soft
+  shadows, warm grade. Raka is redrawn in the episode's style. Write "style" into job.json and into every new
+  config/cast.json entry so the app shows it.
   Every episode builds NEW places for its story (shops, school, station, park, rooftop, house interiors).
 - **Captions are mandatory**: `pipeline/remotion/src/lib/WordCaptions.tsx`, fed with `voice/words.json` words.
   One word at a time, big white with dark outline, highlight the motif word in yellow.
