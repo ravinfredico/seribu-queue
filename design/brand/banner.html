@@ -1,0 +1,55 @@
+<!doctype html><html><head><style>
+@font-face{font-family:SG;src:url(space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:IN;src:url(inter-latin-500-normal.woff2)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="2560" height="1440"></canvas>
+<script src="cast.js"></script>
+<script>
+async function go(){
+await document.fonts.load('200px SG');await document.fonts.load('60px IN');
+const c=document.getElementById('c'),g=c.getContext('2d'),W=2560,H=1440,INK='#2a1a2e';
+// sky
+let sk=g.createLinearGradient(0,0,0,900);sk.addColorStop(0,'#8a6fa8');sk.addColorStop(.45,'#c99ab8');sk.addColorStop(.8,'#f2b77e');sk.addColorStop(1,'#f6c98c');
+g.fillStyle=sk;g.fillRect(0,0,W,H);
+// sun
+let sun=g.createRadialGradient(1700,860,10,1700,860,520);sun.addColorStop(0,'rgba(255,236,190,.95)');sun.addColorStop(.25,'rgba(255,214,150,.55)');sun.addColorStop(1,'rgba(255,214,150,0)');
+g.fillStyle=sun;g.fillRect(0,0,W,H);
+// volcano silhouette
+g.fillStyle='rgba(110,80,120,.45)';g.beginPath();g.moveTo(180,900);g.lineTo(420,700);g.lineTo(470,705);g.lineTo(720,900);g.fill();
+// sea
+let sea=g.createLinearGradient(0,880,0,H);sea.addColorStop(0,'#3d8f8a');sea.addColorStop(1,'#1f5a62');
+g.fillStyle=sea;g.fillRect(0,880,W,H-880);
+g.strokeStyle='rgba(255,255,255,.18)';g.lineWidth=6;g.lineCap='round';
+for(let i=0;i<40;i++){const x=(i*397)%W,y=920+((i*131)%480);g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+40,y-12,x+80,y);g.stroke();}
+// reef shells (small orange rudists)
+function shell(x,y,s){g.save();g.translate(x,y);g.scale(s,s);
+ g.beginPath();g.moveTo(-28,0);g.lineTo(-40,-110);g.lineTo(40,-110);g.lineTo(28,0);g.closePath();
+ let lg=g.createLinearGradient(-40,0,40,0);lg.addColorStop(0,'#f2a65a');lg.addColorStop(1,'#c9773a');g.fillStyle=lg;g.fill();
+ g.beginPath();g.ellipse(0,-110,40,10,0,0,7);g.fillStyle='#8a4f2a';g.fill();g.restore();}
+[[120,1080,1.1],[260,1010,.8],[380,1200,1.4],[2200,1050,1.0],[2330,1180,1.5],[2460,1010,.7],[620,980,.6],[1980,975,.55],[90,1330,1.8],[2500,1380,1.9]].forEach(a=>shell(...a));
+// Tor, drawn from the episode code at 2x
+const tc=document.createElement('canvas');tc.width=1400;tc.height=2000;const tg=tc.getContext('2d');
+const small=document.createElement('canvas');small.width=700;small.height=1000;
+tg.scale(2,2);
+// call drawer on scaled ctx: wrap drawCard by passing a canvas proxy
+Cast.drawCard({getContext:()=>tg,width:700,height:1000},'tor',{expr:'smug',bands:14});
+// place Tor: crop to upper body, inside safe area (y 508-932), right side
+const scale=0.62; // card px -> banner px (2x canvas)
+g.save();g.shadowColor='rgba(40,20,50,.35)';g.shadowBlur=40;
+g.drawImage(tc,0,0,1400,2000,1550,364,560,800);
+g.restore();
+// text block in safe area
+g.fillStyle='#fff';g.font='700 142px SG';g.textBaseline='alphabetic';
+g.lineJoin='round';g.strokeStyle=INK;g.lineWidth=22;
+g.strokeText('Seribu Stories',560,700);g.fillText('Seribu Stories',560,700);
+g.font='500 54px IN';g.lineWidth=12;
+const tag='In this town, every story has a rule.';
+g.strokeText(tag,566,792);g.fillStyle='#fff3c9';g.fillText(tag,566,792);
+// pill
+g.font='700 46px SG';const p='NEW SHORTS 19:00 WIB';const pw=g.measureText(p).width+64;
+g.fillStyle='#f2c14e';g.strokeStyle=INK;g.lineWidth=8;g.beginPath();g.roundRect(566,836,pw,70,35);g.fill();g.stroke();
+g.fillStyle=INK;g.fillText(p,598,887);
+document.title='done';
+}
+go();
+</script></body></html>
