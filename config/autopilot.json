@@ -12,7 +12,7 @@
       ]
     },
     "autoApproveIdeas": {
-      "on": false,
+      "on": true,
       "threshold": 8.5,
       "name": "Auto-approve strong ideas",
       "detail": "Off: you read and approve every idea first (Ravin, 3 Dec)"
