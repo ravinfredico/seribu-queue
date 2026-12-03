@@ -1,19 +1,19 @@
 {
   "id": "2026-12-03-one-lost-thing",
   "title": "One Thing Back",
-  "rule": "In this town, the lost-and-found gives you back one lost thing, once in your life.",
+  "rule": "In 1890s London, the Lost Property Office gives you back one lost thing, once in your life.",
   "choiceMoment": "Raka has lost two things he loves: his dog Mango, gone for a week, and Grandpa's old watch. The lost-and-found will give back only one, ever.",
   "engine": "twist",
-  "world": "everyday",
-  "environment": "A rainy town of narrow streets: the huge old lost-and-found building with shelves to the ceiling of umbrellas, teddy bears and single shoes, the clerk's brass bell, the park where Mango ran off, Grandpa's workshop full of clocks, and Raka's porch with an empty dog bowl.",
-  "setting": "global",
+  "world": "new world",
+  "environment": "Foggy 1890s London: the towering Lost Property Office with gas lamps and shelves to the ceiling of umbrellas, top hats and single boots, cobbled streets with horse-drawn cabs, a Thames bridge in the fog, Grandpa's clock repair shop on a crooked lane, and Raka's tiny attic room with an empty dog bowl.",
+  "setting": "historical: Victorian London",
   "rakaRole": "underdog",
   "opening": "rule",
   "narration": "narrator",
   "voice": "am_michael",
   "rakaVoice": "am_puck",
-  "pitch": "Everyone in this town gets exactly one thing back from the lost-and-found in their whole life, so people save their claim for something huge. Raka has to choose between his dog and Grandpa's watch.",
-  "hook": "In this town, you get back one lost thing in your life. I lost two.",
+  "pitch": "In foggy Victorian London everyone gets exactly one thing back from the Lost Property Office in their whole life, so people save their claim for something huge. Raka, a newsboy, has to choose between his dog and Grandpa's pocket watch.",
+  "hook": "In this London, you get back one lost thing in your whole life. I lost two.",
   "twist": "Raka picks the watch for Grandpa, and Mango walks home on his own that night, following Raka's smell across town, and Grandpa reveals he spent his own one claim years ago on the day Raka was lost at the fair.",
   "clues": [
     "Proof: a woman gets her wedding ring back, a man wastes his on a lost sock",
@@ -25,17 +25,17 @@
   "finalLine": "He spent his on me.",
   "shareReason": "Viewers choose dog or watch in their heads, and the ending makes them call their grandparents.",
   "style": "3D toon",
-  "styleNotes": "Rounded 3D toon characters in a rainy town of warm window light and wet cobbles, with towering shelves of lost things as the big set piece, so the choice feels huge against a building full of other people's losses.",
+  "styleNotes": "Rounded 3D toon characters in a foggy gas-lit London of wet cobbles and warm window light, with towering shelves of Victorian lost things as the big set piece, so the choice feels huge against a building full of other people's losses.",
   "cast": [
     {
       "name": "Raka",
-      "role": "hero, has to choose, speaks his own lines",
-      "look": "recurring hero, rebuilt in the episode's style"
+      "role": "newsboy hero, has to choose, speaks his own lines",
+      "look": "toon Raka in a flat cap and oversized coat"
     },
     {
       "name": "Grandpa Teo",
-      "role": "watchmaker",
-      "look": "toon old man, magnifier glasses, cardigan"
+      "role": "clockmaker",
+      "look": "toon old man, magnifier glasses, waistcoat"
     },
     {
       "name": "Mango",
@@ -43,14 +43,14 @@
       "look": "scruffy orange toon dog, one floppy ear"
     },
     {
-      "name": "Ms. Quill",
-      "role": "lost-and-found clerk",
-      "look": "thin toon lady, giant ledger, brass bell"
+      "name": "Mrs. Quill",
+      "role": "Lost Property clerk",
+      "look": "thin toon lady, giant ledger, brass bell, lace collar"
     }
   ],
   "assets": "code shapes",
   "score": 8.5,
-  "scoreNotes": "Hook 8.5, twist 8.5, stakes 9, visual variety 8, shareability 8.5. Choice story, not a test arm. Dog smell fact is the 'You see,' line.",
+  "scoreNotes": "Hook 8.5, twist 8.5, stakes 9, visual variety 8, shareability 8.5. Choice story, not a test arm, rewritten as a new world (3 Dec). Dog smell fact is the 'You see,' line.",
   "sources": [
     {
       "fact": "Dogs have up to 300 million olfactory receptors, people about six million (PBS NOVA).",

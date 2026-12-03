@@ -24,7 +24,9 @@ the only shapes allowed: section 2 lists five engines.
     looks, phones, promises, birthdays).
   - "new world": Raka wakes up somewhere completely different, with its own rule: a dinosaur age, a space station, a
     desert planet, a city of superheroes, an underwater kingdom, a town inside a clock, anything. Ravin's original
-    series note asked for this. Worlds are ORIGINAL: genres are fine, franchise names, characters, designs, logos,
+    series note asked for this. A new world can also be a real historical age (ancient Egypt, a medieval village,
+    Victorian London, the 1920s) or a real country today (Japan, Morocco, Brazil, ...) with the magic rule added
+    (Ravin, 3 Dec 2026). Real times and places are drawn with researched, respectful details, never stereotypes. Worlds are ORIGINAL: genres are fine, franchise names, characters, designs, logos,
     places and plots (Star Wars, Dune, Avengers, ...) are never used.
 - The rule must carry a hidden consequence the audience will not see coming. Test: can you write the twist from the
   rule alone? If not, the rule is too thin. If the twist is obvious from line 1, it is too thin too.
@@ -95,8 +97,9 @@ Do not lean on one twist shape. "A family member secretly sacrificed for me" is 
 - Every clue is fair: visible earlier, never invented at the reveal.
 - Escalate numbers or stakes in every beat. No beat repeats a beat.
 - The audience is global and English-speaking. Set "setting" per idea: "global" (default: names, food, money and
-  places any viewer knows, or neutral ones), "fantastical" (invented world, invented names) or "indonesian" (only when
-  the story needs it, and then explain anything local in the picture). Side character names vary in origin.
+  places any viewer knows, or neutral ones), "fantastical" (invented world, invented names) or a named real place or
+  time such as "historical: Victorian London" or "country: Japan" (for new worlds of that kind), or "indonesian"
+  (only when the story needs it). Explain anything local in the picture. Side character names vary in origin.
 - The first 3 seconds decide everything: the rule must be weird enough to stop the scroll.
 
 ## 5. Idea scoring (idea agent)

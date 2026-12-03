@@ -1,56 +1,56 @@
 {
   "id": "2026-12-03-enemy-wish",
   "title": "Wish for Your Enemy",
-  "rule": "In this town, every wish you make comes true, for the person you like least.",
-  "choiceMoment": "Mum's bakery oven breaks the week of the big order, and Raka has one shooting-star wish. If he wishes for a new oven, Dex, the kid he hates, gets it.",
+  "rule": "In this medieval village, every wish comes true, for the person you like least.",
+  "choiceMoment": "The bakery oven cracks the week the lord orders a feast, and Raka has one shooting-star wish. If he wishes for a new oven, Edmund, the lord's son he can't stand, gets it.",
   "engine": "loophole",
-  "world": "everyday",
-  "environment": "A small hillside town at night: Mum's tiny bakery with a broken oven, the hill where everyone watches shooting stars, Dex's house with a perfect lawn, the school yard, the night market, and a sky full of falling stars.",
-  "setting": "global",
+  "world": "new world",
+  "environment": "A medieval village around 1300: Mum's stone bakery with a cracked bread oven, the hill above the wheat fields where everyone watches shooting stars, the lord's castle with banners and a moat, the muddy market square with a well, the mill by the river, and thatched cottages glowing with candlelight.",
+  "setting": "historical: medieval village",
   "rakaRole": "underdog",
   "opening": "rule",
   "narration": "narrator",
   "voice": "am_michael",
   "rakaVoice": "am_puck",
-  "pitch": "Here wishes work perfectly, but they land on the person you like least, so nobody wishes anymore. Raka's family needs one wish badly, and the person he likes least is the kid next door.",
-  "hook": "In this town, every wish comes true. For the person you hate most.",
-  "twist": "Raka wishes for a best friend, so Dex gets one, and the only person standing next to Dex on that hill is Raka, who now has a friend with a working oven.",
+  "pitch": "In this medieval village wishes work perfectly, but they land on the person you like least, so nobody wishes anymore. Raka, the baker's boy, needs one wish badly, and the person he likes least is the lord's son.",
+  "hook": "In my village, every wish comes true. For the person you hate most.",
+  "twist": "Raka wishes for a best friend, so Edmund gets one, and the only person standing next to Edmund on that hill is Raka, who now has a friend with the castle's giant oven.",
   "clues": [
-    "Proof: a girl wishes for a pony and her rival gets it, a man wishes for rain and his neighbour's garden floods",
-    "Dex is always alone at lunch",
-    "Dex's family has the shiniest oven in town",
-    "Raka and Dex both sneak up the hill to watch stars",
-    "Dex already wished once, and Raka got a new bike he never asked for"
+    "Proof: a milkmaid wishes for a cow and her rival gets it, a farmer wishes for rain and his neighbour's field floods",
+    "Edmund always eats alone at the castle window",
+    "The castle kitchen has the biggest oven in the land",
+    "Raka and Edmund both sneak up the hill to watch stars",
+    "Edmund already wished once, and Raka got new boots he never asked for"
   ],
   "finalLine": "Worst wish. Best friend.",
   "shareReason": "Makes viewers ask what they would wish for, and it lands on friendship.",
   "style": "vinyl toy 3D",
-  "styleNotes": "Glossy designer-toy characters and a soft plastic town under a deep blue night with bright star streaks, so every wish lands with a shiny sparkle burst.",
+  "styleNotes": "Glossy designer-toy characters in a soft plastic medieval village of stone, thatch and banners under a deep blue night with bright star streaks, so every wish lands with a shiny sparkle burst.",
   "cast": [
     {
       "name": "Raka",
-      "role": "hero, has to choose, speaks his own lines",
-      "look": "recurring hero, rebuilt in the episode's style"
+      "role": "baker's boy, has to choose, speaks his own lines",
+      "look": "glossy toy kid in a tunic and flour-dusted cap"
     },
     {
-      "name": "Dex",
-      "role": "the kid next door Raka can't stand",
-      "look": "glossy toy kid, slicked hair, too-clean sneakers"
+      "name": "Edmund",
+      "role": "the lord's son Raka can't stand",
+      "look": "glossy toy kid, velvet cape, too-shiny boots"
     },
     {
       "name": "Mum",
-      "role": "baker with the broken oven",
-      "look": "round toy mum, flour cap"
+      "role": "village baker",
+      "look": "round toy mum, linen headscarf"
     },
     {
-      "name": "Priya",
-      "role": "pony girl in the proof",
-      "look": "toy girl, pigtails"
+      "name": "Agnes",
+      "role": "milkmaid in the proof",
+      "look": "toy girl, braids, milk pail"
     }
   ],
   "assets": "code shapes",
   "score": 8.4,
-  "scoreNotes": "Hook 9, twist 8, stakes 8.5, visual variety 8, shareability 8.5. Choice story, not a test arm.",
+  "scoreNotes": "Hook 9, twist 8, stakes 8.5, visual variety 8, shareability 8.5. Choice story, not a test arm, rewritten as a new world (3 Dec).",
   "sources": [
     {
       "fact": "NASA: most comet debris that makes shooting stars is between the size of a grain of sand and a pea.",
