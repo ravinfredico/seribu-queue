@@ -61,10 +61,13 @@
   "scoreNotes": "Hook 9, consequence strength 8, stakes 6, visual variety 10, shareability 9",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "approved",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T03:21:00+00:00",
   "test": {
-    "arm": "combined"
-  }
+    "arm": "combined",
+    "postDate": "2026-12-03",
+    "slot": "19:00"
+  },
+  "decidedAt": "2026-12-03T06:33:58+00:00"
 }
