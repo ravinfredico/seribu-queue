@@ -28,6 +28,24 @@ the only shapes allowed: section 2 lists five engines.
 - Good rule shapes: "every time X happens, you get/lose Y", "everyone has a Z, except...", "you can see A, but not B",
   "the thing you say most becomes...", "at midnight, ... swaps".
 
+## 1b. The hook (learned from the cartoon-3d-short skill and its 20-video style bible)
+The first sentence decides the video. Rules, from .claude/skills/cartoon-3d-short (SKILL.md "Hook" and
+references/STYLE_BIBLE.md "Script formula", which 20 of 20 studied videos follow):
+- **Paradox stated as fact, sentence 1, no setup.** It sounds dumb or impossible and has stakes. 10 to 16 words.
+  Proven shapes: "<someone> did <impossible thing> just by <tiny action>", "If you X, you'd Y", "X is illegal, yet ...".
+  Ours: "In this town, every lie drops a pebble in your pocket." / "I'm holding my whole town in one hand."
+- **The rule line must pass the same test.** "In this town, <rule>" alone is not enough when the rule sounds calm.
+  Add the stakes or the absurd consequence in the same breath ("..., and my dad's coat weighs more than me").
+- **Voice starts on frame 1 to 4.** No intro, no logo, no title card, no CTA.
+- **Hook shot is a flash-forward or the rule firing**, the most absurd image of the episode, never an establishing view.
+- **White 4-frame flash plus a music button right after the hook**, then the music drops to the story bed.
+- **Fast, steady narration**, about 3.7 words per second, almost no pauses (gaps over 0.25 s add up to under 1 s),
+  except the one silence beat before the reveal.
+- Keep from the same formula: one mystery beat ("Wait, ...?") per video, short in-character lines when others react,
+  1 or 2 exaggeration jokes, end on the last word of the payoff. Never describe on screen what the viewer already sees.
+- Hook test before writing the rest: would a stranger stop scrolling for this line with the sound off, reading only the
+  caption? If not, rewrite it. The idea's "hook" field is this line, and it is scored as "Rule hook" in section 5.
+
 ## 2. Story engines (pick one per episode, set in "engine")
 **A. twist (emotional).** The ending recontextualizes what we saw. Runtime 80 to 140 s.
 **B. loophole (comedy / satisfying).** The hero finds a clever use of the rule. Fast escalation, big payoff. Runtime 60 to 95 s.
@@ -71,7 +89,7 @@ Do not lean on one twist shape. "A family member secretly sacrificed for me" is 
 
 ## 5. Idea scoring (idea agent)
 Score each 0 to 10, total = weighted average:
-- Rule hook, "wait, what?" in 3 s (x3)
+- Rule hook, "wait, what?" in 3 s, judged with section 1b (x3)
 - Hidden consequence / twist strength (x3)
 - Relatable stakes: money, family, friends, school (x2)
 - Visual variety: at least 6 different places or set pieces (x1)
