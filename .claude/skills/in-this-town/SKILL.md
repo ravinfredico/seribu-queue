@@ -111,6 +111,14 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
   shadows, warm grade. Raka is redrawn in the episode's style. Write "style" into job.json and into every new
   config/cast.json entry so the app shows it.
   Every episode builds NEW places for its story (shops, school, station, park, rooftop, house interiors).
+- **Set dressing (little details)**: every set is dressed, never bare boxes on a flat floor. Per set at least:
+  a textured or patterned ground (never one flat colour or plain tiles), 8 to 15 small props that belong to that
+  world (signs with readable invented text, plants, lamps, crates, laundry, cups, posters, bikes, birds), one
+  living layer (smoke, leaves, dust, bubbles, flags, steam, flickering lights, background extras doing something),
+  a far background layer (hills, skyline, sky objects) and lighting that changes with the beat. The world's own
+  logic shows in the props (in Woolbridge even the lamp posts are knitted). Close-ups get extra detail where the
+  camera looks. Check every still against this list and add props before rendering. Use CC0 assets per
+  pipeline/remotion/ASSETS.md where code shapes would look too plain.
 - **Captions are mandatory**: `pipeline/remotion/src/lib/WordCaptions.tsx`, fed with `voice/words.json` words.
   One word at a time, big white with dark outline, highlight the motif word in yellow.
 - **Cuts**: a new shot roughly every 2 to 4 s, one shot per beat line. Camera pushes and quick reaction close-ups.

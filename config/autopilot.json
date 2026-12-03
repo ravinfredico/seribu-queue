@@ -12,10 +12,10 @@
       ]
     },
     "autoApproveIdeas": {
-      "on": true,
+      "on": false,
       "threshold": 8.5,
       "name": "Auto-approve strong ideas",
-      "detail": "Score 8.5 or higher skips your inbox, up to the daily video count"
+      "detail": "Off: you read and approve every idea first (Ravin, 3 Dec)"
     },
     "askBeforePosting": {
       "on": true,
@@ -36,6 +36,11 @@
       "on": true,
       "name": "Also make a Bahasa version",
       "detail": "Same render, Indonesian voice and caption"
+    },
+    "reviewScripts": {
+      "on": true,
+      "name": "I read every script first",
+      "detail": "Production waits until you approve the script in the Script column"
     }
   }
 }
