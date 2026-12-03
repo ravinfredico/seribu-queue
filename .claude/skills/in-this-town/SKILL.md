@@ -58,6 +58,10 @@ references/STYLE_BIBLE.md "Script formula", which 20 of 20 studied videos follow
    than the last, ending on the biggest image. Runtime 45 to 75 s.
 **E. horror-lite.** Spooky but kid-safe. The rule has a creepy side that builds, the scare turns out harmless or funny,
    with one last small chill. No gore, no real danger to children. Runtime 50 to 85 s.
+**Choice stories (Ravin, 3 Dec 2026), a shape any engine can take:** the rule pushes Raka into a hard choice the viewer
+feels they must make too (lift or stairs in a fire, which one lost thing to get back). Set up both options so viewers pick
+in their heads, then the ending shows what the choice really meant. Write it in the idea's "choiceMoment". Use it for
+some ideas, not all.
 Do not lean on one twist shape. "A family member secretly sacrificed for me" is one shape among many.
 
 ## 3. Beat sheet

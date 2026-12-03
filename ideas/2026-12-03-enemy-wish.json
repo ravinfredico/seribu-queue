@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-03-enemy-wish",
+  "title": "Wish for Your Enemy",
+  "rule": "In this town, every wish you make comes true, for the person you like least.",
+  "choiceMoment": "Mum's bakery oven breaks the week of the big order, and Raka has one shooting-star wish. If he wishes for a new oven, Dex, the kid he hates, gets it.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A small hillside town at night: Mum's tiny bakery with a broken oven, the hill where everyone watches shooting stars, Dex's house with a perfect lawn, the school yard, the night market, and a sky full of falling stars.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "narrator",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "Here wishes work perfectly, but they land on the person you like least, so nobody wishes anymore. Raka's family needs one wish badly, and the person he likes least is the kid next door.",
+  "hook": "In this town, every wish comes true. For the person you hate most.",
+  "twist": "Raka wishes for a best friend, so Dex gets one, and the only person standing next to Dex on that hill is Raka, who now has a friend with a working oven.",
+  "clues": [
+    "Proof: a girl wishes for a pony and her rival gets it, a man wishes for rain and his neighbour's garden floods",
+    "Dex is always alone at lunch",
+    "Dex's family has the shiniest oven in town",
+    "Raka and Dex both sneak up the hill to watch stars",
+    "Dex already wished once, and Raka got a new bike he never asked for"
+  ],
+  "finalLine": "Worst wish. Best friend.",
+  "shareReason": "Makes viewers ask what they would wish for, and it lands on friendship.",
+  "style": "vinyl toy 3D",
+  "styleNotes": "Glossy designer-toy characters and a soft plastic town under a deep blue night with bright star streaks, so every wish lands with a shiny sparkle burst.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, has to choose, speaks his own lines",
+      "look": "recurring hero, rebuilt in the episode's style"
+    },
+    {
+      "name": "Dex",
+      "role": "the kid next door Raka can't stand",
+      "look": "glossy toy kid, slicked hair, too-clean sneakers"
+    },
+    {
+      "name": "Mum",
+      "role": "baker with the broken oven",
+      "look": "round toy mum, flour cap"
+    },
+    {
+      "name": "Priya",
+      "role": "pony girl in the proof",
+      "look": "toy girl, pigtails"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.4,
+  "scoreNotes": "Hook 9, twist 8, stakes 8.5, visual variety 8, shareability 8.5. Choice story, not a test arm.",
+  "sources": [
+    {
+      "fact": "NASA: most comet debris that makes shooting stars is between the size of a grain of sand and a pea.",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/meteor-showers/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T17:00:00+00:00"
+}
