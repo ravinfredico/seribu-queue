@@ -1,54 +1,63 @@
 # In This Town #3: The Loose Thread
 
-Series: "In this town". Engine: escalation (comedy, no twist). World: new world (Woolbridge, a town knitted from yarn).
+Series: "In this town". Engine: escalation (comedy). World: new world (Woolbridge, a town knitted from yarn).
 Rule: pulling any loose thread unravels whatever it is attached to. Opening: image first, rule as line 2.
-Raka's role: accidental villain. Narrator: Raka (af_heart). Character voice: Granny Purl (bf_emma).
-Idea: ideas/2026-12-03-loose-thread.json (idea agent, all-combined test arm, score 8.2).
-Fiction: the town, the rule and every character are made up. No real facts or numbers are used, so there are no sources.
+Raka's role: accidental villain. Method: mromidev cartoon-3d-short (hook, setting, escalation, snap, "Luckily / Unluckily",
+"You see," explanation with a real fact, callback ending), length and look from the in-this-town skill and the idea.
+Voices (Kokoro, speed 1.1): narrator af_heart (third person, one steady tone), Raka am_puck, Granny Purl bf_emma.
+Idea: ideas/2026-12-03-loose-thread.json (all-combined test arm). v2 rewritten on 3 Dec after Ravin's review of v1.
 Style: knitted. Soft yarn and felt in cosy pastels, visible stitches that unravel on screen.
 
-Motif object: the loose thread (and the ball of yarn it becomes). Highlighted caption words: thread, yarn, stitch, unravel.
+Motif object: the loose thread (and the ball of yarn it becomes). Highlighted caption words: thread, yarn, stitch, loop.
 
-## Script v1
-0. I'm holding my whole town in one hand.
-1. In this town, you never pull a loose thread.
+## Facts (real, with sources)
+1. Knitting interloops one continuous length of yarn, and a whole weft-knitted piece can be made from a single yarn.
+   Wikipedia, "Knitting": "the process of interlooping a continuous length of yarn" and "the entire fabric may be produced
+   from a single yarn". https://en.wikipedia.org/wiki/Knitting (opened 3 Dec 2026)
+2. Unsecured knitted loops come apart when their yarn is pulled. Wikipedia, "Knitting": "the loops of a knitted course will
+   come undone when their yarn is pulled." https://en.wikipedia.org/wiki/Knitting (opened 3 Dec 2026)
+3. Cats usually sleep 12 to 16 hours a day. Wikipedia, "Cat": "The daily duration of sleep varies, usually between 12 and
+   16 hours, with 13 to 14 being the average." https://en.wikipedia.org/wiki/Cat (opened 3 Dec 2026)
+Everything else (the town, the rule, the characters) is fiction.
+
+## Script v2
+0. Raka is holding his whole town in one hand.
+1. In this town, there is one rule. Never pull a loose thread.
 2. Everything here is knitted. The hills, the bread, even the sun.
-3. Mr. Gruff pulled one thread on his sock. Now he hops.
+3. Mr. Gruff pulled a thread on his sock. Now he hops everywhere.
 4. A girl tugged her kite. It rained yarn for an hour.
-5. I'm Raka. Today I march in the parade, ten steps behind the mayor.
-6. Then I see it. One tiny thread, on my scarf.
-7. Just one little tug.
-8. My scarf is gone. But the thread keeps coming.
-9. Across the square, the bakery sign hangs by one stitch.
-10. Zip. The bakery goes. Forty felt loaves, gone.
+5. Today is the big parade, and Raka marches ten steps behind the mayor.
+6. Then he spots it. One tiny thread, on his scarf.
+7. RAKA: "Just one little tug."
+8. The scarf is gone. But the thread keeps coming.
+9. It runs across the square, to the bakery sign, hanging by one stitch.
+10. Zip. Forty felt loaves, gone.
 11. GRANNY PURL: "Raka! Let go, dear!"
-12. Granny Purl's needles click faster and faster.
-13. I can't. It's wound around my fingers.
-14. The bridge goes. Then the river. The button fish flop on the grass.
-15. The drummers unravel mid-beat. Ash first, then Lina.
-16. Mayor Bobble's hat goes last. He looks very cold.
-17. Granny knits a new bridge in nine seconds. It lasts three.
-18. The hills roll up. The pom-pom forest pops.
-19. Way up high, a giant whisker drifts past the sun.
+12. RAKA: "I can't! It's wrapped around my fingers!"
+13. The bridge goes. Then the river. The button fish flop on the grass.
+14. The drummers unravel mid-beat. Mayor Bobble's hat goes last.
+15. Luckily, Granny Purl can knit a new bridge in nine seconds.
+16. Unluckily, it unravels in three.
+17. You see, anything knitted is one long thread, looped through itself again and again.
+18. Pull the end, and every loop lets go of the next one.
+19. The hills roll up. The pom-pom forest pops. A giant whisker drifts past the sun.
 20. Then the sky comes down, stitch by stitch.
-21. Now it's just me, and one ball of yarn.
+21. Now there is only Raka, and one ball of yarn.
 22. GRANNY PURL (inside the ball): "Hold very still, dear."
-23. Something huge blinks above us.
-24. Then the cat woke up.
+23. Cats sleep twelve to sixteen hours a day.
+24. This one just hit sixteen.
+25. Then the cat woke up.
 
-## Beats (skill beat sheet, escalation engine)
-1. Image first: line 0. Raka stands on bare floorboards holding a ball of yarn with tiny roofs poking out of it (flash-forward of the end).
-2. Rule: line 1, within 4 s.
-3. Proof x2: lines 2-4. Establishing wide of Woolbridge (cable-stitch hills, felt bakery, crochet river with button fish, pom-pom forest, orange mohair sun). Mr. Gruff hopping on one bare foot, a girl under a shower of yarn with an empty kite frame.
-4. Me: line 5 (the parade, "ten steps behind the mayor").
-5. The want and the small problem: lines 6-8. CLUE 1: the single loose thread on Raka's scarf, close up. The tug, the scarf unravels, the thread keeps coming.
-6. Escalation, each beat bigger: lines 9-18.
-   - CLUE 2: the bakery sign hanging by one stitch (already visible tilted in the line 2 establishing shot, then close up on line 9). The bakery unravels (line 10).
-   - CLUE 3: Granny Purl's needles clicking faster and faster (her needles already click in the parade shot, line 5, then fast on line 12).
-   - The bridge, the river, the button fish, the drummers Ash and Lina, Mayor Bobble's bobble hat, Granny's nine-second bridge, the hills, the pom-pom forest.
-   - CLUE 4: a giant whisker drifts past the mohair sun (line 19). A low purr rumbles under the music from the parade onward.
-7. Biggest image: lines 20-21. The sky unravels stitch by stitch, leaving Raka on bare wooden floorboards with one huge ball of yarn. Silence beat before line 23.
-8. Final line and image: lines 22-24. Granny's voice from inside the ball, a huge amber eye blinks open above, a giant ginger paw reaches down for the ball. Cut right after "woke up."
+## Beats (mromidev formula with the in-this-town clues)
+- Hook (image first): line 0, Raka on bare floorboards with a ball of yarn, tiny roofs poking out (flash-forward).
+- Setting and rule: lines 1-2. Woolbridge wide: cable-stitch hills, felt bakery (sign already tilted, CLUE 2), mohair sun.
+- Proof: lines 3-4 (Mr. Gruff hopping on a bare foot, yarn rain over the girl and her empty kite frame).
+- Action, escalating: lines 5-14. CLUE 1 the loose thread on the scarf (line 6, macro). Raka hauls the thread hand over
+  hand: scarf, bakery, bridge, river, drummers, the mayor's bobble hat. CLUE 3 Granny Purl's needles clicking faster.
+- Snap and deadpan double line: lines 15-16.
+- "You see," explanation with real facts 1 and 2: lines 17-18, a knitted wall coming apart loop by loop.
+- Consequence: lines 19-21. CLUE 4 the whisker past the sun (line 19). The sky unravels and only floorboards are left.
+- Callback ending: lines 22-25. Real fact 3, a giant sleeping cat above the room, the eyes blink open, the paw comes down.
 
 ## Caption
 In this town, you never pull a loose thread. 🧶 Raka pulled one. In This Town, episode 3. Send this to someone who can't stop pulling threads.
