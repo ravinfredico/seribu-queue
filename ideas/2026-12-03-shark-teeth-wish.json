@@ -20,5 +20,29 @@
   "language": "English",
   "status": "new",
   "addedBy": "idea agent",
-  "pitchedAt": "2026-12-03T00:43:14+00:00"
+  "pitchedAt": "2026-12-03T00:43:14+00:00",
+  "style": "3D toon",
+  "styleNotes": "Proposed: glossy rounded 3D toon look, bright aquarium blues for the idea moment.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "recurring hero, drawn in the episode's style"
+    },
+    {
+      "name": "Rich kid",
+      "role": "gold bike from his wishes",
+      "look": "3D toon, gold everything"
+    },
+    {
+      "name": "Aquarium guide",
+      "role": "says the shark fact",
+      "look": "3D toon, cap and lanyard"
+    },
+    {
+      "name": "Mom",
+      "role": "still makes him floss",
+      "look": "3D toon"
+    }
+  ]
 }

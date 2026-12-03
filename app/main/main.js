@@ -323,12 +323,12 @@ function registerIpc() {
   handle('browser:retry', () => { host.browser.ready = false; return host.ensureBrowser(); });
   handle('worker:pause', (paused) => { store.set({ autoRender: !paused }); if (!paused) host.tick().catch(() => {}); pushState(); });
 
-  handle('idea:add', async ({ title, notes, language }) => {
+  handle('idea:add', async ({ title, notes, style, language }) => {
     if (!title || !String(title).trim()) throw new Error('Give the idea a title');
     let id = `${new Date().toISOString().slice(0, 10)}-${slugify(title)}`;
     const taken = new Set(queue.read().ideas.map((i) => i.id));
     for (let n = 2; taken.has(id); n++) id = `${new Date().toISOString().slice(0, 10)}-${slugify(title)}-${n}`;
-    const idea = { id, title: String(title).trim(), notes: String(notes || '').trim(), language: language || 'English', score: null, sources: [], status: 'new', addedBy: 'you', pitchedAt: new Date().toISOString() };
+    const idea = { id, title: String(title).trim(), notes: String(notes || '').trim(), language: language || 'English', ...(String(style || '').trim() ? { style: String(style).trim(), styleBy: 'you' } : {}), score: null, sources: [], status: 'new', addedBy: 'you', pitchedAt: new Date().toISOString() };
     await queue.writeJson(`ideas/${id}.json`, idea, `studio: new idea ${id}`);
     return idea;
   });

@@ -1,5 +1,5 @@
 {
-  "style": "Characters made so far. Not a limit: every episode can bring new characters, sets and styles.",
+  "style": "Characters made so far, each with its style. Not a limit: every episode can bring new characters, sets and styles.",
   "source": "pipeline/remotion/src/videos/krismon/cast2d.ts",
   "expressions": [
     "grin",
@@ -21,7 +21,8 @@
         "pants": "#3b5ba5",
         "shoes": "#5a3b2a",
         "hair": "#6b4a32"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "raka-shock",
@@ -34,7 +35,8 @@
         "pants": "#3b5ba5",
         "shoes": "#5a3b2a",
         "hair": "#6b4a32"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "ibu",
@@ -46,7 +48,8 @@
         "hijab": "#2f7d6e",
         "pants": "#3b3f52",
         "shoes": "#5a3b2a"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "sales",
@@ -58,7 +61,8 @@
         "pants": "#2a2f45",
         "buttons": "#c7343a",
         "hair": "#241726"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "rich",
@@ -69,7 +73,8 @@
         "suit": "#2a2f45",
         "buttons": "#e8c45a",
         "hair": "#6b4a32"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "kakek",
@@ -81,7 +86,8 @@
         "pants": "#3b5ba5",
         "hair": "#e9e6e0",
         "moustache": "#e9e6e0"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "tor",
@@ -94,7 +100,8 @@
         "shell": "#e6cfa8",
         "lid": "#d99a4a",
         "bands": "#7a5434"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "hadi",
@@ -108,7 +115,8 @@
         "crest": "#e8853b",
         "bill": "#f0c35a",
         "apron": "#f4f1ea"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "moon",
@@ -120,7 +128,8 @@
       "colors": {
         "face": "#dcd7cc",
         "craters": "#9a8fa6"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "sci",
@@ -133,7 +142,8 @@
         "coat": "#f4f6f8",
         "goggles": "#3a8fb7",
         "pants": "#4a5368"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "longneck",
@@ -144,7 +154,8 @@
       "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
       "colors": {
         "body": "#7d6fb3"
-      }
+      },
+      "style": "2D flat cartoon"
     },
     {
       "id": "dad",
@@ -158,7 +169,8 @@
         "shirt": "#e9e1cf",
         "pants": "#4a4f5e",
         "hair": "#2b2230"
-      }
+      },
+      "style": "blocky 3D"
     },
     {
       "id": "nisa",
@@ -171,7 +183,8 @@
         "shirt": "#f3a6b8",
         "skirt": "#e0457b",
         "hair": "#2b2230"
-      }
+      },
+      "style": "blocky 3D"
     },
     {
       "id": "wati",
@@ -184,7 +197,8 @@
         "blouse": "#e8803a",
         "hijab": "#2f8a7e",
         "apron": "#fff6e0"
-      }
+      },
+      "style": "blocky 3D"
     },
     {
       "id": "dodi",
@@ -197,7 +211,8 @@
         "shirt": "#ffffff",
         "shorts": "#d23a3a",
         "bag": "#3b6fd9"
-      }
+      },
+      "style": "blocky 3D"
     },
     {
       "id": "guru",
@@ -210,7 +225,8 @@
         "uniform": "#a8865a",
         "skirt": "#7a5e3e",
         "glasses": "#7a2e2e"
-      }
+      },
+      "style": "blocky 3D"
     },
     {
       "id": "beni",
@@ -222,7 +238,8 @@
       "colors": {
         "shirt": "#ff8a3d",
         "pants": "#f2e19a"
-      }
+      },
+      "style": "blocky 3D"
     },
     {
       "id": "mayor",
@@ -235,7 +252,8 @@
         "jacket": "#3b3f52",
         "trousers": "#6a7fae",
         "sash": "#f2c14e"
-      }
+      },
+      "style": "blocky 3D"
     }
   ],
   "sets": [

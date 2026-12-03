@@ -18,5 +18,14 @@
   ],
   "finalLine": "Set per episode",
   "shareReason": "Fans of each world (dinosaurs, space, sci-fi) send it to friends who love that world.",
-  "scoreNotes": "Hook 8, twist 7 (depends on episode), stakes 6, visual variety 10, shareability 8. Scored as a series concept, not a single episode."
+  "scoreNotes": "Hook 8, twist 7 (depends on episode), stakes 6, visual variety 10, shareability 8. Scored as a series concept, not a single episode.",
+  "style": "per episode",
+  "styleNotes": "Series concept. Each episode idea sets its own style.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "recurring hero, drawn in the episode's style"
+    }
+  ]
 }

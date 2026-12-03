@@ -137,6 +137,11 @@ function banners() {
 // ---------- screens ----------
 const STEPS = [['Ideas', 'Agent'], ['Approve idea', 'You'], ['Script + fact-check', 'Agent'], ['Cast and set', 'You'], ['Voice + timing', 'Auto'], ['Shot plan', 'Agent'], ['Render + sound', 'Auto'], ['Critic + QA', 'Agent'], ['Final review', 'You'], ['Schedule + post', 'Auto'], ['Analytics + improve', 'Agent']];
 
+function ideaLook(i) {
+  const cast = (i.cast || []).map((c) => (typeof c === 'string' ? c : c.name + (c.look ? ` (${c.look})` : ''))).join(', ');
+  return `<div class="small"><span class="pill grey">Style: ${esc(i.style || 'agent picks')}</span>${i.styleNotes ? ` <span class="muted">${esc(i.styleNotes)}</span>` : ''}</div>${cast ? `<div class="meta">Cast: ${esc(cast)}</div>` : ''}`;
+}
+
 function screenPipeline() {
   const jobs = S.jobs;
   const ideasNew = S.ideas.filter((i) => i.status === 'new' || !i.status).sort((a, b) => (b.score || 0) - (a.score || 0));
@@ -153,10 +158,11 @@ function screenPipeline() {
       <div class="title">${esc(i.title)}</div>
       ${i.hook ? `<div class="small" style="font-style:italic">"${esc(i.hook)}"</div>` : ''}
       ${i.pitch || i.notes ? `<div class="meta">${esc(i.pitch || i.notes)}</div>` : ''}
+      ${ideaLook(i)}
       <div class="meta">${(i.sources || []).length} sources${(i.sources || []).slice(0, 3).map((src, k) => ` · <a href="${esc(src.url)}" data-ext="${esc(src.url)}" style="color:var(--blue)">${k + 1}</a>`).join('')} · ${esc(i.language || 'English')}</div>
       <div class="row"><button class="btn sm primary" style="flex:1" data-act="idea-approve" data-id="${esc(i.id)}">Approve</button><button class="btn sm ghost" style="flex:1" data-act="idea-skip" data-id="${esc(i.id)}">Skip</button></div>
     </div>`).join('') + `<button class="btn sm ghost" data-act="idea-new">+ Add an idea</button>`;
-  const scriptCards = ideasApproved.map((i) => `<div class="bcard"><div class="title">${esc(i.title)}</div><div class="meta">Approved ${i.decidedAt ? new Date(i.decidedAt).toLocaleDateString() : ''}. Waiting for the script agent.</div><button class="btn sm ghost" data-act="idea-undo" data-id="${esc(i.id)}">Undo</button></div>`).join('');
+  const scriptCards = ideasApproved.map((i) => `<div class="bcard"><div class="title">${esc(i.title)}</div><div class="meta">Approved ${i.decidedAt ? new Date(i.decidedAt).toLocaleDateString() : ''}. Waiting for the script agent.</div>${ideaLook(i)}<button class="btn sm ghost" data-act="idea-undo" data-id="${esc(i.id)}">Undo</button></div>`).join('');
   const prodCards = by.producing.map((j) => {
     const failed = localIsNewer(j) ? j.local.state === 'failed' : (j.status && j.status.state === 'failed');
     const busy = isCurrent(j) || isPending(j);
@@ -304,16 +310,17 @@ function screenCast() {
   <header class="head"><div><h1>Characters and sets</h1><p>Every character and set made so far. Nothing is limited to this list: new episodes bring new characters, worlds and styles, and they get added here.</p></div></header>
   <div class="split">
     <section class="b" aria-label="Cast" style="flex:2 1 560px"><div class="cast-grid">
-      ${chars.map((ch, i) => `<button type="button" class="cast-card ${i === ui.castSel ? 'on' : ''}" data-act="cast" data-i="${i}"><img src="assets/cast/${esc(ch.image)}" alt="${esc(ch.name)}"><div class="nm">${esc(ch.name)}</div><div class="small muted">${esc(ch.role)}</div></button>`).join('')}
+      ${chars.map((ch, i) => `<button type="button" class="cast-card ${i === ui.castSel ? 'on' : ''}" data-act="cast" data-i="${i}"><img src="assets/cast/${esc(ch.image)}" alt="${esc(ch.name)}"><div class="nm">${esc(ch.name)}</div><div class="small muted">${esc(ch.role)}</div>${ch.style ? `<span class="pill grey" style="margin-top:4px">${esc(ch.style)}</span>` : ''}</button>`).join('')}
     </div></section>
     ${sel ? `<aside class="card a" aria-label="Character" style="display:flex;flex-direction:column;gap:14px">
       <h2 style="margin:0;font-size:20px">${esc(sel.name)}</h2>
+      <div class="small"><b>Style:</b> ${esc(sel.style || 'not recorded')}</div>
       <div class="small muted">${esc(c.style || '')}</div>
       <div><div class="small" style="font-weight:600;color:var(--muted);margin-bottom:8px">Colours</div>
         <div class="row">${Object.entries(sel.colors || {}).map(([k, v]) => `<div style="text-align:center"><span class="swatch" style="background:${esc(v)}"></span><div class="small muted">${esc(k)}</div></div>`).join('')}</div></div>
       <div class="small"><b>Expressions ready:</b> ${esc((c.expressions || []).join(', '))}</div>
       <div class="small"><b>In videos:</b> ${esc(usedIn.join(', ') || 'none yet')}</div>
-      <div class="small muted">Defined in <code>${esc(c.source || '')}</code>. Ask Claude for any change or a brand new character, in any style.</div>
+      <div class="small muted">Defined in <code>${esc(sel.source || c.source || '')}</code>. Ask Claude for any change or a brand new character, in any style.</div>
     </aside>` : ''}
   </div>
   <section class="grid cols-2">
@@ -484,6 +491,7 @@ function ideaModal() {
   modal(`<h2>New idea</h2>
     <label class="f">Title<input id="idea-title" type="text" placeholder="What the video is about"></label>
     <label class="f">Notes and sources (optional)<textarea id="idea-notes" rows="4"></textarea></label>
+    <label class="f">Style (optional)<input id="idea-style" type="text" list="idea-styles" placeholder="Leave empty and the agent picks one that fits the story"><datalist id="idea-styles"><option>blocky 3D</option><option>2D flat cartoon</option><option>3D toon</option><option>3D clay</option><option>paper cutout</option><option>knitted</option><option>watercolor 2D</option><option>pixel art</option><option>anime 2D</option></datalist></label>
     <label class="f">Language<select id="idea-lang"><option>English</option><option>Bahasa</option></select></label>
     <div class="small muted">Saved to ideas/ in the queue. The script agent picks up approved ideas.</div>
     <div class="row" style="justify-content:flex-end"><button class="btn ghost" data-act="modal-close">Cancel</button><button class="btn primary" data-act="idea-save">Add idea</button></div>`);
@@ -538,7 +546,7 @@ document.addEventListener('click', async (e) => {
       case 'week': ui.weekOffset = Number(el.dataset.d) === 0 ? 0 : ui.weekOffset + Number(el.dataset.d); render(true); break;
       case 'idea-new': ideaModal(); break;
       case 'idea-save': {
-        await act('idea:add', { title: $('#idea-title').value, notes: $('#idea-notes').value, language: $('#idea-lang').value });
+        await act('idea:add', { title: $('#idea-title').value, notes: $('#idea-notes').value, style: $('#idea-style').value, language: $('#idea-lang').value });
         closeModal(); toast('Idea added'); break;
       }
       case 'idea-approve': await act('idea:approve', el.dataset.id); toast('Approved. The script agent picks it up next.'); break;

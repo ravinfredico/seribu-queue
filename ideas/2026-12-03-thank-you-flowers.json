@@ -21,5 +21,19 @@
   "language": "English",
   "status": "new",
   "addedBy": "idea agent",
-  "pitchedAt": "2026-12-03T00:43:14+00:00"
+  "pitchedAt": "2026-12-03T00:43:14+00:00",
+  "style": "watercolor 2D",
+  "styleNotes": "Proposed: soft watercolor washes, flowers bloom as paint blooms.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "recurring hero, drawn in the episode's style"
+    },
+    {
+      "name": "Grandpa",
+      "role": "grumpy, never says thank you",
+      "look": "watercolor, slippers, flat cap"
+    }
+  ]
 }
