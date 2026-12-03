@@ -1,0 +1,40 @@
+{
+  "slug": "four-am-bell",
+  "number": 6,
+  "priority": 0,
+  "title": "In This Town: The 4 A.M. Bell",
+  "compositionId": "FourAmBellShort",
+  "outputFolder": "2026-12-04_four-am-bell",
+  "postDate": "2026-12-04",
+  "postTime": "12:00",
+  "projectDir": "pipeline/four-am-bell",
+  "mix": "pipeline/four-am-bell/audio/mix.wav",
+  "events": "pipeline/four-am-bell/events.json",
+  "words": "pipeline/four-am-bell/voice/words.json",
+  "frames": 2600,
+  "fps": 30,
+  "durationSec": 86.7,
+  "cast": [
+    "raka",
+    "mama",
+    "grandma",
+    "ujang",
+    "popstar",
+    "jingle-mayor",
+    "mosque-cat"
+  ],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "ideaId": "2026-12-02-the-4am-bell",
+  "style": "2D cards in 3D world",
+  "createdAt": "2026-12-03T17:07:52+07:00",
+  "createdBy": "production agent",
+  "series": "In this town"
+}
