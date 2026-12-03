@@ -1,35 +1,52 @@
 ---
 name: in-this-town
-description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and a twist or loophole ending, a look set per idea and word-by-word captions. Style is set per idea (default blocky 3D). Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
+description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and an ending from one of five engines (twist, loophole, mystery, escalation, horror-lite), an everyday town or a whole new world, a look set per idea and word-by-word captions. Style is set per idea (default blocky 3D). Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
 ---
 
 # In This Town
 
-Each episode is a self-contained fiction story. Every episode has a NEW town rule, new side characters and new places.
-Raka is the recurring main character (narrator or hero) unless Ravin says otherwise. Facts are not required: nothing in
+Each episode is a self-contained fiction story. Every episode has a NEW rule, new side characters and new places.
+Raka is the recurring main character unless Ravin says otherwise. His ROLE changes per episode (see section 3).
+Audience: global, English-speaking. Settings are neutral or invented by default (section 4). Facts are not required: nothing in
 the episode is presented as real fact. If an episode does use a real fact, it still needs a real source (CLAUDE.md rules).
 
 Studied from two references Ravin liked (a "guardian angel" twist story and a "your name pays you money" loophole
-story). NEVER reuse their rules, objects, twists or lines. Learn the structure only.
+story). NEVER reuse their rules, objects, twists or lines. Learn the structure only. They are a starting point, not
+the only shapes allowed: section 2 lists five engines.
 
 ## 1. The rule (the premise)
-- Line 1 is always: "In this town, <one rule>." The rule fits in about 12 words and a kid could explain it.
-- The rule touches everyday life: money, names, food, school, family, time, luck, looks, phones, promises, birthdays.
+- Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.
+- Two kinds of world, set in the idea's "world" field:
+  - "everyday": a normal town with one magic rule touching daily life (money, names, food, school, family, time, luck,
+    looks, phones, promises, birthdays).
+  - "new world": Raka wakes up somewhere completely different, with its own rule: a dinosaur age, a space station, a
+    desert planet, a city of superheroes, an underwater kingdom, a town inside a clock, anything. Ravin's original
+    series note asked for this. Worlds are ORIGINAL: genres are fine, franchise names, characters, designs, logos,
+    places and plots (Star Wars, Dune, Avengers, ...) are never used.
 - The rule must carry a hidden consequence the audience will not see coming. Test: can you write the twist from the
   rule alone? If not, the rule is too thin. If the twist is obvious from line 1, it is too thin too.
 - Good rule shapes: "every time X happens, you get/lose Y", "everyone has a Z, except...", "you can see A, but not B",
   "the thing you say most becomes...", "at midnight, ... swaps".
 
-## 2. Two story engines (pick one per episode)
-**A. Twist (emotional).** The ending recontextualizes what we saw. Runtime 80 to 140 s.
-**B. Loophole (comedy / satisfying).** The hero finds a clever use of the rule. Fast escalation, big payoff. Runtime 60 to 95 s.
+## 2. Story engines (pick one per episode, set in "engine")
+**A. twist (emotional).** The ending recontextualizes what we saw. Runtime 80 to 140 s.
+**B. loophole (comedy / satisfying).** The hero finds a clever use of the rule. Fast escalation, big payoff. Runtime 60 to 95 s.
+**C. mystery.** Something happened that the rule should make impossible. Raka investigates, 3 suspects or 3 clues, the
+   rule itself solves it. The audience can solve it one beat before Raka. Runtime 60 to 95 s.
+**D. escalation (comedy, no twist).** The rule causes one small problem that snowballs, each beat bigger and more absurd
+   than the last, ending on the biggest image. Runtime 45 to 75 s.
+**E. horror-lite.** Spooky but kid-safe. The rule has a creepy side that builds, the scare turns out harmless or funny,
+   with one last small chill. No gore, no real danger to children. Runtime 50 to 85 s.
+Do not lean on one twist shape. "A family member secretly sacrificed for me" is one shape among many.
 
 ## 3. Beat sheet
-1. **Rule** (0 to 3 s): "In this town, ..."
+1. **Rule** (0 to 3 s): "In this town, ..." by default. Variant "image first" (set "opening": "image"): open on
+   the most striking image or line of the story, then the rule as line 2 within 4 s.
 2. **Proof x2-3** (3 to 15 s): quick, spectacular, specific examples of the rule working on other people. Each one is a
    new visual. For loophole stories these are the lucky winners (the funny names, the rich kid).
-3. **Me** (15 to 22 s): first person. Who I am in 1 to 2 short lines, with one concrete number ("I'm twelve",
-   "three dollars in twelve years"). Make the narrator the exception or the underdog of the rule.
+3. **Me** (15 to 22 s): first person. Who I am in 1 to 2 short lines, with one concrete number. Raka's role is set
+   per idea in "rakaRole": underdog (default), detective, rule-breaker, accidental villain, the lucky one, older
+   Raka looking back, a newcomer. Do not use the same role two episodes in a row.
 4. **The anomaly / the want**: someone or something that does not fit (eleven of something when most get one), or the
    hero's goal and plan.
 5. **Montage of small odd details** (3 to 5 of them). In a twist story these are the CLUES: each looks like a cute
@@ -47,8 +64,9 @@ story). NEVER reuse their rules, objects, twists or lines. Learn the structure o
 - One recurring object motif (the thing that comes back in the final image).
 - Every clue is fair: visible earlier, never invented at the reveal.
 - Escalate numbers or stakes in every beat. No beat repeats a beat.
-- Indonesian flavour is welcome (warung, angkot, gorengan, rupiah, sekolah, kampung) but the story must work for
-  any viewer. English voice by default.
+- The audience is global and English-speaking. Set "setting" per idea: "global" (default: names, food, money and
+  places any viewer knows, or neutral ones), "fantastical" (invented world, invented names) or "indonesian" (only when
+  the story needs it, and then explain anything local in the picture). Side character names vary in origin.
 - The first 3 seconds decide everything: the rule must be weird enough to stop the scroll.
 
 ## 5. Idea scoring (idea agent)
@@ -58,7 +76,8 @@ Score each 0 to 10, total = weighted average:
 - Relatable stakes: money, family, friends, school (x2)
 - Visual variety: at least 6 different places or set pieces (x1)
 - Shareability: who would you send this to? (x1)
-Each idea JSON adds: "rule", "engine" ("twist" or "loophole"), "twist" (one sentence, hidden from the hook),
+Each idea JSON adds: "rule", "engine" ("twist", "loophole", "mystery", "escalation" or "horror-lite"), "world"
+("everyday" or "new world"), "setting", "rakaRole", "opening" ("rule" or "image"), "twist" (the ending in one sentence, hidden from the hook),
 "clues" (list), "finalLine", "shareReason". Reject ideas whose twist is guessable from the rule.
 Every idea also names its look, so Ravin sees the style before approving:
 - "style": short label, e.g. "blocky 3D", "2D flat cartoon", "3D toon", "3D clay", "paper cutout", "knitted",
@@ -78,8 +97,12 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
   One word at a time, big white with dark outline, highlight the motif word in yellow.
 - **Cuts**: a new shot roughly every 2 to 4 s, one shot per beat line. Camera pushes and quick reaction close-ups.
 - **Magic moments** (the rule firing): a bright flash (white or gold) plus a sound hit.
-- **Voice**: Kokoro am_michael speed 1.1 (CLAUDE.md), or a younger voice if the narrator is a kid (try am_puck or
-  af_heart) and keep it for the whole episode.
+- **Voice**: set in the idea's "voice" (narrator) and optional "voices" (one key character). Kokoro voices, speed 1.1.
+  Default am_michael. For a young narrator try am_puck or af_heart. One extra voice for one key character is
+  allowed (for example bm_george, af_bella), never more than two voices in an episode.
+- **Assets**: code-built shapes are the default. For richer worlds, use CC0 assets (see
+  pipeline/remotion/ASSETS.md): Poly Haven models, textures and HDRIs, or other packs that state CC0. Keep a
+  LICENSE.txt with source URLs next to every asset folder. Never use assets without a clear CC0 licence.
 - **Music**: soft emotional piano or bell bed for twist stories, bouncy pizzicato for loophole stories, 10 LU under the
   voice, a silence beat right before the reveal.
 - **Length**: follow the engine's runtime. Never pad.

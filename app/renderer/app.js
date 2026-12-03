@@ -139,7 +139,9 @@ const STEPS = [['Ideas', 'Agent'], ['Approve idea', 'You'], ['Script + fact-chec
 
 function ideaLook(i) {
   const cast = (i.cast || []).map((c) => (typeof c === 'string' ? c : c.name + (c.look ? ` (${c.look})` : ''))).join(', ');
-  return `<div class="small"><span class="pill grey">Style: ${esc(i.style || 'agent picks')}</span>${i.styleNotes ? ` <span class="muted">${esc(i.styleNotes)}</span>` : ''}</div>${cast ? `<div class="meta">Cast: ${esc(cast)}</div>` : ''}`;
+  const tags = [i.engine, i.world, i.setting, i.rakaRole && 'Raka: ' + i.rakaRole].filter(Boolean).map((t) => `<span class="pill grey">${esc(t)}</span>`).join(' ');
+  const test = i.test ? `<span class="pill ${i.test.arm === 'test' ? 'info' : 'grey'}">${esc(i.test.arm === 'test' ? 'Test: ' + i.test.variable : 'Control')} · ${esc(i.test.postDate || '')}</span> ` : '';
+  return `${test || tags ? `<div class="small" style="display:flex;flex-wrap:wrap;gap:4px">${test}${tags}</div>` : ''}<div class="small"><span class="pill grey">Style: ${esc(i.style || 'agent picks')}</span>${i.styleNotes ? ` <span class="muted">${esc(i.styleNotes)}</span>` : ''}</div>${cast ? `<div class="meta">Cast: ${esc(cast)}</div>` : ''}`;
 }
 
 function screenPipeline() {

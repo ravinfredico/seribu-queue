@@ -1,0 +1,25 @@
+{
+  "name": "Winning formula test week",
+  "on": true,
+  "start": "2026-12-05",
+  "end": "2026-12-11",
+  "how": "Each post date has two episodes. 'control' uses the defaults below. 'test' changes ONLY the listed variable and keeps every other default. Slots swap daily so time of day does not decide the result. Compare views and likes at 48 hours from jobs/<slug>/stats.json. Never invent numbers.",
+  "defaults": {
+    "world": "everyday",
+    "engine": "twist or loophole",
+    "setting": "global",
+    "rakaRole": "underdog",
+    "opening": "rule",
+    "assets": "code shapes",
+    "voice": "am_michael"
+  },
+  "days": [
+    { "postDate": "2026-12-05", "variable": "world", "test": "new world", "testSlot": "19:00" },
+    { "postDate": "2026-12-06", "variable": "engine", "test": "mystery", "testSlot": "12:00" },
+    { "postDate": "2026-12-07", "variable": "engine", "test": "escalation", "testSlot": "19:00" },
+    { "postDate": "2026-12-08", "variable": "opening", "test": "image", "testSlot": "12:00" },
+    { "postDate": "2026-12-09", "variable": "rakaRole", "test": "a new role (detective, rule-breaker, accidental villain ...)", "testSlot": "19:00" },
+    { "postDate": "2026-12-10", "variable": "assets", "test": "CC0 models and textures (pipeline/remotion/ASSETS.md)", "testSlot": "12:00" },
+    { "postDate": "2026-12-11", "variable": "voice", "test": "younger narrator (am_puck or af_heart) plus one character voice", "testSlot": "19:00" }
+  ]
+}

@@ -23,7 +23,7 @@ This repo (ravinfredico/seribu-queue) is the home for the code, the render job q
 - Effects: the skill's InkPass, LensBlur and GradeEffect run in a plain postprocessing EffectComposer inside useFrame(..., 1). @react-three/postprocessing's EffectComposer renders blank, so don't use it.
 
 ## Formats
-- **In This Town** (main series): fiction, one magical town rule, first person, clues and a twist or a loophole payoff, blocky 3D town look, word-by-word captions. Follow the skill `.claude/skills/in-this-town/SKILL.md` for ideas, scripts and production. Raka is the recurring hero. New rule, cast and places every episode.
+- **In This Town** (main series): fiction, one magical rule, first person, an everyday town or a whole new world, five engines (twist, loophole, mystery, escalation, horror-lite), look set per idea (default blocky 3D), word-by-word captions. Audience is global English (Ravin, 3 Dec 2026), settings global by default. CC0 assets allowed, see pipeline/remotion/ASSETS.md. Test week 5 to 11 Dec in config/experiment.json. Follow the skill `.claude/skills/in-this-town/SKILL.md` for ideas, scripts and production. Raka is the recurring hero, his role varies. New rule, cast and places every episode.
 - **Seribu explainers** (videos #1 and #2): real facts with sources, the pipeline below.
 - Captions: every new video uses `pipeline/remotion/src/lib/WordCaptions.tsx` with its words.json.
 
