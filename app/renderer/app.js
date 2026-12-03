@@ -164,7 +164,11 @@ function screenPipeline() {
       <div class="meta">${(i.sources || []).length} sources${(i.sources || []).slice(0, 3).map((src, k) => ` · <a href="${esc(src.url)}" data-ext="${esc(src.url)}" style="color:var(--blue)">${k + 1}</a>`).join('')} · ${esc(i.language || 'English')}</div>
       <div class="row"><button class="btn sm primary" style="flex:1" data-act="idea-approve" data-id="${esc(i.id)}">Approve</button><button class="btn sm ghost" style="flex:1" data-act="idea-skip" data-id="${esc(i.id)}">Skip</button></div>
     </div>`).join('') + `<button class="btn sm ghost" data-act="idea-new">+ Add an idea</button>`;
-  const scriptCards = ideasApproved.map((i) => `<div class="bcard"><div class="title">${esc(i.title)}</div><div class="meta">Approved ${i.decidedAt ? new Date(i.decidedAt).toLocaleDateString() : ''}. Waiting for the script agent.</div>${ideaLook(i)}<button class="btn sm ghost" data-act="idea-undo" data-id="${esc(i.id)}">Undo</button></div>`).join('');
+  const scriptState = (i) => i.scriptStatus === 'review' ? ['Script ready for you to read', 'var(--amber)']
+    : i.scriptStatus === 'changes' ? ['Rewriting with your notes', 'var(--muted)']
+    : i.scriptStatus === 'approved' ? ['Script approved. Production next.', 'var(--green)']
+    : ['Waiting for the script agent', 'var(--muted)'];
+  const scriptCards = ideasApproved.map((i) => { const [t, c] = scriptState(i); return `<div class="bcard"><div class="title">${esc(i.title)}</div><div class="meta" style="color:${c};font-weight:600">${esc(t)}</div>${ideaLook(i)}<div class="row">${i.scriptText ? `<button class="btn sm ${i.scriptStatus === 'review' ? 'primary' : 'ghost'}" style="flex:1" data-act="script-read" data-id="${esc(i.id)}">Read script</button>` : ''}${i.scriptStatus === 'approved' ? '' : `<button class="btn sm ghost" data-act="idea-undo" data-id="${esc(i.id)}">Undo</button>`}</div></div>`; }).join('');
   const prodCards = by.producing.map((j) => {
     const failed = localIsNewer(j) ? j.local.state === 'failed' : (j.status && j.status.state === 'failed');
     const busy = isCurrent(j) || isPending(j);
@@ -489,6 +493,16 @@ function settingsModal() {
     <div class="row" style="justify-content:flex-end"><button class="btn" data-act="settings-save">Save and close</button></div>`);
 }
 
+function scriptModal(id) {
+  const i = S.ideas.find((x) => x.id === id); if (!i) return;
+  modal(`<h2>${esc(i.title)}: script</h2>
+    ${ideaLook(i)}
+    <pre style="white-space:pre-wrap;max-height:52vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;font:13px/1.55 Inter,sans-serif">${esc(i.scriptText || 'No script yet.')}</pre>
+    ${i.scriptStatus === 'approved' ? '<div class="small" style="color:var(--green);font-weight:600">Approved. Production uses it word for word.</div>' : `
+    <label class="f">Changes you want (optional)<textarea id="script-note" rows="3" placeholder="e.g. make line 1 stronger, cut the bridge beat">${esc(i.scriptNotes || '')}</textarea></label>
+    <div class="row" style="justify-content:flex-end"><button class="btn ghost" data-act="modal-close">Close</button><button class="btn" data-act="script-changes" data-id="${esc(i.id)}">Ask for changes</button><button class="btn primary" data-act="script-approve" data-id="${esc(i.id)}">Approve script</button></div>`}`);
+}
+
 function ideaModal() {
   modal(`<h2>New idea</h2>
     <label class="f">Title<input id="idea-title" type="text" placeholder="What the video is about"></label>
@@ -551,9 +565,12 @@ document.addEventListener('click', async (e) => {
         await act('idea:add', { title: $('#idea-title').value, notes: $('#idea-notes').value, style: $('#idea-style').value, language: $('#idea-lang').value });
         closeModal(); toast('Idea added'); break;
       }
-      case 'idea-approve': await act('idea:approve', el.dataset.id); toast('Approved. The script agent picks it up next.'); break;
+      case 'idea-approve': await act('idea:approve', el.dataset.id); toast('Approved. The script agent writes it next, then you read it.'); break;
       case 'idea-skip': await act('idea:skip', el.dataset.id); toast('Skipped'); break;
       case 'idea-undo': await act('idea:undo', el.dataset.id); break;
+      case 'script-read': scriptModal(el.dataset.id); break;
+      case 'script-approve': await act('idea:script-approve', el.dataset.id); closeModal(); toast('Script approved. Production builds it next.'); break;
+      case 'script-changes': await act('idea:script-changes', { id: el.dataset.id, note: $('#script-note').value }); closeModal(); toast('Sent. The script agent rewrites it next run.'); break;
       case 'approve': approveModal(job(el.dataset.slug)); break;
       case 'approve-save': {
         const platforms = {}; document.querySelectorAll('[data-plat]').forEach((c) => { platforms[c.dataset.plat] = c.checked; });

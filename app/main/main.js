@@ -26,6 +26,7 @@ const DEFAULT_AUTOPILOT = {
     askBeforePosting: { on: true, name: 'Always ask me before posting', detail: 'Final review stays with you' },
     postWhenApproved: { on: true, name: 'Post as soon as approved', detail: 'Into the next open 19:00 slot' },
     weeklyImprovement: { on: true, name: 'Weekly improvement run', detail: 'Sundays 21:00' },
+    reviewScripts: { on: true, name: 'I read every script first', detail: 'Production waits until you approve the script in the Script column' },
     bahasa: { on: false, name: 'Also make a Bahasa version', detail: 'Same render, Indonesian voice and caption' },
   },
 };
@@ -335,11 +336,23 @@ function registerIpc() {
   const decideIdea = async (id, status) => {
     const idea = queue.read().ideas.find((i) => i.id === id);
     if (!idea) throw new Error('Unknown idea');
-    await queue.writeJson(`ideas/${id}.json`, { ...idea, status, decidedAt: new Date().toISOString() }, `studio: ${status} idea ${id}`);
+    const { scriptText, ...stored } = idea;
+    await queue.writeJson(`ideas/${id}.json`, { ...stored, status, decidedAt: new Date().toISOString() }, `studio: ${status} idea ${id}`);
   };
   handle('idea:approve', (id) => decideIdea(id, 'approved'));
   handle('idea:skip', (id) => decideIdea(id, 'skipped'));
   handle('idea:undo', (id) => decideIdea(id, 'new'));
+  const decideScript = async (id, patch, msg) => {
+    const idea = queue.read().ideas.find((i) => i.id === id);
+    if (!idea) throw new Error('Unknown idea');
+    const { scriptText, ...stored } = idea;
+    await queue.writeJson(`ideas/${id}.json`, { ...stored, ...patch, scriptDecidedAt: new Date().toISOString() }, `studio: ${msg} ${id}`);
+  };
+  handle('idea:script-approve', (id) => decideScript(id, { scriptStatus: 'approved', scriptLocked: true }, 'approved script'));
+  handle('idea:script-changes', ({ id, note }) => {
+    if (!note || !String(note).trim()) throw new Error('Write what to change');
+    return decideScript(id, { scriptStatus: 'changes', scriptNotes: String(note).trim(), scriptLocked: false }, 'script changes for');
+  });
 
   handle('caption:save', async (slug, text) => { findJob(slug); await queue.putFile(`jobs/${slug}/caption.txt`, String(text).replace(/\r\n/g, '\n').trimEnd() + '\n', `studio: caption ${slug}`); });
   const writeReview = async (slug, patch, msg) => {

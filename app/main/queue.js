@@ -99,7 +99,8 @@ class Queue extends EventEmitter {
         },
       };
     }).filter(Boolean).sort((a, b) => (a.job.number || 0) - (b.job.number || 0));
-    const ideas = listFiles(path.join(dir, 'ideas'), /\.json$/).map((f) => readJson(path.join(dir, 'ideas', f))).filter(Boolean);
+    const ideas = listFiles(path.join(dir, 'ideas'), /\.json$/).map((f) => readJson(path.join(dir, 'ideas', f))).filter(Boolean)
+      .map((i) => (i.scriptFile && !/\.\./.test(i.scriptFile) ? { ...i, scriptText: readText(path.join(dir, i.scriptFile)) } : i));
     const improvements = listFiles(path.join(dir, 'improvements'), /\.json$/).map((f) => readJson(path.join(dir, 'improvements', f))).filter(Boolean);
     const autopilot = readJson(path.join(dir, 'config', 'autopilot.json'), null);
     const cast = readJson(path.join(dir, 'config', 'cast.json'), null);
