@@ -181,7 +181,7 @@ function screenPipeline() {
   const postedCards = by.posted.map((j) => `<div class="bcard"><div class="title">${esc(j.job.title)}</div><div class="meta">${esc(fmtDate((j.post.postedAt || '').slice(0, 10)))} · ${statTotal(j, 'views').sum != null ? fmtNum(statTotal(j, 'views').sum) + ' views' : 'no numbers yet'}</div></div>`).join('');
 
   return `${banners()}
-  <header class="head"><div><h1>Pipeline</h1><p>Every video, from idea to posted. Autopilot is <b style="color:${ap.paused ? 'var(--amber)' : 'var(--green)'}">${ap.paused ? 'paused' : 'on'}</b>: ${ap.rules.oneADay && ap.rules.oneADay.on ? '1 video a day' : 'no daily video'}, you approve ideas and finals.</p></div>
+  <header class="head"><div><h1>Pipeline</h1><p>Every video, from idea to posted. Autopilot is <b style="color:${ap.paused ? 'var(--amber)' : 'var(--green)'}">${ap.paused ? 'paused' : 'on'}</b>: ${ap.rules.oneADay && ap.rules.oneADay.on ? ((ap.rules.oneADay.perDay || 1) + (ap.rules.oneADay.perDay > 1 ? ' videos' : ' video') + ' a day') : 'no daily video'}, you approve ideas and finals.</p></div>
     <div class="row"><button class="btn" data-act="autopilot-pause">${ap.paused ? 'Resume autopilot' : 'Pause autopilot'}</button><button class="btn primary" data-act="idea-new">+ New idea</button></div></header>
   <section class="grid cols-4" aria-label="This week">
     <div class="card stat"><div class="k">Ideas waiting</div><div class="v">${ideasNew.length}</div></div>

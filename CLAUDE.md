@@ -53,10 +53,10 @@ Demo canvas: https://claude.ai/artifact/9PGGFwxrW39d7Kob2ceA15. Five screens:
 Look: Space Grotesk headings, Inter body, plum sidebar #241726 with a yellow #f2c14e active item, white cards with border #e3e0e6 and radius 14, background #f4f5f7.
 
 ## Scheduled agents (Claude scheduled tasks, fresh session each run, push to main)
-- "Seribu daily ideas": every day 07:41 Jakarta. Scores Ravin's unscored ideas, pitches 5 new ones with real sources into ideas/, auto-approves at most 1 at score >= threshold. Respects config/autopilot.json (paused, oneADay, autoApproveIdeas).
+- "Seribu daily ideas": every day 07:41 Jakarta. Scores Ravin's unscored ideas, pitches 5 new ones with real sources into ideas/, auto-approves up to rules.oneADay.perDay (now 2) at score >= threshold. Respects config/autopilot.json (paused, oneADay, autoApproveIdeas).
 - "Seribu weekly hook research": Sundays 20:32 Jakarta. Researches hooks that work now, writes research/hooks/<date>.md and 2-4 proposals into improvements/ (shown in the app with Apply / Dismiss). Respects paused and weeklyImprovement.
 
-- "Seribu production agent": every hour (minute 49). Takes the oldest approved idea without a job, makes the whole episode (script with sources, new characters/world in any style, voice, shots, stills check, sound), queues jobs/<slug>/ on main. The app then renders it. One per day, respects paused and oneADay.
+- "Seribu production agent": every hour (minute 49). Takes the oldest approved idea without a job, makes the whole episode (script with sources, new characters/world in any style, voice, shots, stills check, sound), queues jobs/<slug>/ on main. The app then renders it. Up to rules.oneADay.perDay a day (now 2, experiment week 4 to 10 Dec, slots 12:00 and 19:00 WIB), respects paused and oneADay.
 
 ## Posting (later)
 - YouTube Data API, Meta Graph API (IG Reels needs a Business or Creator account linked to a Facebook page).

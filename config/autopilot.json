@@ -3,14 +3,19 @@
   "rules": {
     "oneADay": {
       "on": true,
-      "name": "Make 1 video a day",
-      "detail": "Idea agent runs at 08:00"
+      "name": "Make 2 videos a day",
+      "detail": "Experiment week 4 to 10 Dec. Slots 12:00 and 19:00 WIB",
+      "perDay": 2,
+      "slots": [
+        "12:00",
+        "19:00"
+      ]
     },
     "autoApproveIdeas": {
       "on": true,
       "threshold": 8.5,
       "name": "Auto-approve strong ideas",
-      "detail": "Score 8.5 or higher skips your inbox"
+      "detail": "Score 8.5 or higher skips your inbox, up to the daily video count"
     },
     "askBeforePosting": {
       "on": true,
@@ -20,7 +25,7 @@
     "postWhenApproved": {
       "on": true,
       "name": "Post as soon as approved",
-      "detail": "Into the next open 19:00 slot"
+      "detail": "Into the next open slot (12:00 or 19:00)"
     },
     "weeklyImprovement": {
       "on": true,
