@@ -1,18 +1,19 @@
-# Kokoro-onnx at speed 1.1. Narrator Raka = af_heart, Granny Purl = bf_emma (lines tagged GRANNY PURL).
+# Kokoro-onnx at speed 1.1, one steady tone per voice. Narrator af_heart (third person), Raka am_puck (lines tagged
+# RAKA), Granny Purl bf_emma (lines tagged GRANNY PURL).
 # Model: github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ (kokoro-v1.0.onnx -> /tmp/tts/kokoro.onnx,
 # voices-v1.0.bin -> /tmp/tts/voices.bin). Word timings: syllable-weighted estimates snapped to quiet points.
-# Silence beat (1.2 s) before line 23 ("Something huge blinks above us.").
+# Silence beat (0.9 s) before the final line 25 ("Then the cat woke up.").
 import json, re, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 ROOT = "/home/user/seribu-queue/pipeline/loose-thread"
 k = Kokoro("/tmp/tts/kokoro.onnx", "/tmp/tts/voices.bin")
-NARR, GRANNY, SPEED = "af_heart", "bf_emma", 1.1
-txt = open(f"{ROOT}/SCRIPT.md").read().split("## Script v1")[1].split("##")[0]
+NARR, RAKA, GRANNY, SPEED = "af_heart", "am_puck", "bf_emma", 1.1
+txt = open(f"{ROOT}/SCRIPT.md").read().split("## Script v2")[1].split("##")[0]
 raw = [re.sub(r"^\d+\.\s*", "", l.strip()) for l in txt.strip().splitlines() if l.strip()]
 lines, voices = [], []
 for l in raw:
-    m = re.match(r"GRANNY PURL[^:]*:\s*(.*)", l)
-    if m: lines.append(m.group(1).strip('"')); voices.append(GRANNY)
+    m = re.match(r"(GRANNY PURL|RAKA)[^:]*:\s*(.*)", l)
+    if m: lines.append(m.group(2).strip('"')); voices.append(GRANNY if m.group(1).startswith("GRANNY") else RAKA)
     else: lines.append(l); voices.append(NARR)
 SAY = {"Mr. Gruff": "Mister Gruff", "Lina": "Leena"}
 def synth(t, voice):
@@ -37,10 +38,11 @@ for li, line in enumerate(lines):
     for w, en in zip(toks, ends):
         words.append({"w": w, "s": round(t + st, 3), "e": round(t + en, 3), "line": li}); st = en
     out.append(a)
-    g = 1.2 if li == 22 else 0.45 if li == 0 else (0.3 if line.endswith((".", "?", "!", '"')) else 0.2)
+    nxt = voices[li + 1] if li + 1 < len(voices) else NARR
+    g = 0.9 if li == 24 else 0.35 if li == 0 else 0.22 if nxt != voices[li] else 0.12
     out.append(np.zeros(int(g * sr))); t += len(a) / sr + g
     print(li, voices[li], round(len(a) / sr, 2), flush=True)
-out.append(np.zeros(int(1.3 * 24000)))
+out.append(np.zeros(int(0.9 * 24000)))
 v = np.concatenate(out); sf.write(f"{ROOT}/voice/voice.wav", v, 24000)
 json.dump({"dur": round(len(v) / 24000, 3), "lines": lines, "voices": voices, "words": words}, open(f"{ROOT}/voice/words.json", "w"), indent=0)
 print("dur", len(v) / 24000, "words", len(words), "wps", len(words) / (len(v) / 24000))

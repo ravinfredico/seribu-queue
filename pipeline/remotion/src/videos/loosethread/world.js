@@ -131,7 +131,7 @@ function poseDoll(P, o = {}, f = 0) {
   P.legs.forEach((l, i) => { l.rotation.x = step !== null ? Math.sin(step + i * PI) * 0.45 : 0; l.rotation.z = 0; });
   if (o.liftLeg !== undefined) { P.legs[o.liftLeg].rotation.x = -0.9; }
   const arms = o.arms || 'down';
-  const A = { down: [[0, 0.12], [0, 0.12]], wave: [[0, 0.12], [-0.2, 2.5 + Math.sin(f * 0.5) * 0.3]], up: [[0, 2.6], [0, 2.6]], march: [[Math.sin((step || 0) + PI) * 0.6, 0.15], [Math.sin(step || 0) * 0.6, 0.15]], pinch: [[0, 0.12], [-1.2, 0.35]], hold: [[-1.15, 0.25], [-1.15, 0.25]], holdUp: [[-1.9, 0.2], [-1.9, 0.2]], knit: [[-1.1, 0.5], [-1.1, 0.5]], drum: [[-0.9 - Math.max(0, Math.sin(f * 0.9)) * 0.6, 0.35], [-0.9 - Math.max(0, Math.sin(f * 0.9 + PI)) * 0.6, 0.35]], hug: [[-0.4, 0.6], [-0.4, 0.6]], point: [[0, 0.12], [-1.5, 0.1]], kite: [[0, 0.12], [-2.2, 0.15]], tug: [[0, 0.12], [-0.6 + (o.tugK || 0) * 0.6, 0.2]] }[arms] || [[0, 0.12], [0, 0.12]];
+  const A = { down: [[0, 0.12], [0, 0.12]], wave: [[0, 0.12], [-0.2, 2.5 + Math.sin(f * 0.5) * 0.3]], up: [[0, 2.6], [0, 2.6]], march: [[Math.sin((step || 0) + PI) * 0.6, 0.15], [Math.sin(step || 0) * 0.6, 0.15]], pinch: [[0, 0.12], [-1.2, 0.35]], hold: [[-1.15, 0.25], [-1.15, 0.25]], holdUp: [[-1.9, 0.2], [-1.9, 0.2]], knit: [[-1.1, 0.5], [-1.1, 0.5]], drum: [[-0.9 - Math.max(0, Math.sin(f * 0.9)) * 0.6, 0.35], [-0.9 - Math.max(0, Math.sin(f * 0.9 + PI)) * 0.6, 0.35]], hug: [[-0.4, 0.6], [-0.4, 0.6]], point: [[0, 0.12], [-1.5, 0.1]], kite: [[0, 0.12], [-2.2, 0.15]], tug: [[0, 0.12], [-0.6 + (o.tugK || 0) * 0.6, 0.2]], haul: [[-1.25 + Math.sin(f * 0.45) * 0.45, 0.32], [-1.25 - Math.sin(f * 0.45) * 0.45, 0.32]] }[arms] || [[0, 0.12], [0, 0.12]];
   P.arms.forEach((a, i) => { const sd = i ? 1 : -1; a.rotation.set(A[i][0], 0, sd * A[i][1]); });
   const e = o.expr || 'smile';
   P.smile.visible = e === 'smile' || e === 'happy'; P.frown.visible = e === 'worry' || e === 'cold' || e === 'stern'; P.oh.visible = e === 'shock';
@@ -295,18 +295,18 @@ export function buildWorld(root, camera) {
   const api = { ents };
 
   // lights
-  const hemi = new THREE.HemisphereLight('#fff4e6', '#b7c9a8', 0.7); root.add(hemi);
-  const sun = new THREE.DirectionalLight('#fff1d6', 2.4); sun.position.set(30, 60, 40); sun.castShadow = true;
+  const hemi = new THREE.HemisphereLight('#dceaff', '#a7c48f', 0.55); root.add(hemi);
+  const sun = new THREE.DirectionalLight('#fff0d8', 3.0); sun.position.set(42, 46, 34); sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, near: 1, far: 200 }); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.03;
   root.add(sun, sun.target);
-  const lamp = new THREE.PointLight('#ffb36b', 0, 0, 0); lamp.position.set(-10, 40, 30); root.add(lamp);
+  const lamp = new THREE.PointLight('#ffc48a', 0, 0, 0); lamp.position.set(30, 70, 70); root.add(lamp);
   api.fog = new THREE.Fog('#cfe6f5', 60, 320);
 
   // floorboards (the room under the town) and the room wall
   const planks = canvasTex(1024, 1024, (x, w, h) => { const cols = ['#8a5a3a', '#94633f', '#7f5233', '#9a6a45']; for (let i = 0; i < 8; i++) { x.fillStyle = cols[i % 4]; x.fillRect(i * w / 8, 0, w / 8, h); x.fillStyle = 'rgba(40,20,10,.55)'; x.fillRect(i * w / 8, 0, 5, h); x.fillRect(i * w / 8, ((i * 37) % 8) * h / 8, w / 8, 4); for (let k = 0; k < 30; k++) { x.fillStyle = 'rgba(60,30,15,.12)'; x.fillRect(i * w / 8 + 10 + (k * 13) % (w / 8 - 20), 0, 2, h); } } });
   planks.wrapS = planks.wrapT = THREE.RepeatWrapping; planks.repeat.set(60, 60);
   mesh(new THREE.PlaneGeometry(3000, 3000), new THREE.MeshStandardMaterial({ map: planks, roughness: 0.7 }), root, [0, -0.32, 0], [-PI / 2, 0, 0]);
-  const wall = mesh(new THREE.CylinderGeometry(900, 900, 900, 40, 1, true), new THREE.MeshStandardMaterial({ color: '#6b4a3a', side: THREE.BackSide, roughness: 1 }), root, [0, 449, 0]); wall.receiveShadow = false;
+  const wall = mesh(new THREE.CylinderGeometry(900, 900, 900, 40, 1, true), new THREE.MeshStandardMaterial({ color: '#c89a6e', side: THREE.BackSide, roughness: 1 }), root, [0, 449, 0]); wall.receiveShadow = false;
 
   // knitted sky dome (entity: unravels from the top)
   const skyG = new THREE.Group(); root.add(skyG);
@@ -456,7 +456,7 @@ export function buildWorld(root, camera) {
     mesh(new THREE.ConeGeometry(55, 110, 4), knit('#e07c30', furTex), cat, [sd * 105, 135, -20], [0, 0, -sd * 0.42]);
     mesh(new THREE.ConeGeometry(36, 70, 4), knit('#f2b6a0', { tex: 'wool_boucle', rep: [3, 2], ns: 2 }), cat, [sd * 101, 128, 8], [0, 0, -sd * 0.42]);
   }
-  for (let i = 0; i < 5; i++) mesh(new THREE.BoxGeometry(14, 60, 6), knit('#c9621f', furTex), cat, [(i - 2) * 26, 100 - Math.abs(i - 2) * 6, 120], [-0.5, 0, (i - 2) * 0.12]);
+  for (let i = 0; i < 3; i++) mesh(new THREE.TorusGeometry(70 + i * 14, 5, 8, 30, 1.2), knit('#c9621f', furTex), cat, [0, 40 + i * 12, 105 - i * 12], [-0.6, 0, PI / 2 - 0.6]);
   mesh(new THREE.SphereGeometry(55, 24, 16), knit('#fbf1e4', furTex), cat, [-35, -50, 115]); mesh(new THREE.SphereGeometry(55, 24, 16), knit('#fbf1e4', furTex), cat, [35, -50, 115]);
   mesh(new THREE.SphereGeometry(14, 16, 12), plain('#e88a9a', { rough: 0.4 }), cat, [0, -22, 158], [0, 0, 0], [1.3, 0.8, 0.8]);
   api.catEyes = [-1, 1].map((sd) => {
@@ -476,7 +476,7 @@ export function buildWorld(root, camera) {
   for (let i = 0; i < 4; i++) mesh(new THREE.SphereGeometry(2.6, 12, 10), plain('#ef9aa8', { rough: 0.5 }), paw, [(i - 1.5) * 5, -2.5, 6 - Math.abs(i - 1.5) * 1.6], [0, 0, 0], [1, 0.6, 1]);
   mesh(new THREE.SphereGeometry(5, 14, 12), plain('#ef9aa8', { rough: 0.5 }), paw, [0, -1.5, -1.5], [0, 0, 0], [1.4, 0.6, 1]);
   for (let i = 0; i < 5; i++) mesh(new THREE.BoxGeometry(4, 22, 2), knit('#c9621f', furTex), paw, [Math.cos(i) * 9.5, 30 + i * 8, Math.sin(i) * 9.5], [0, i, 0]);
-  paw.visible = false;
+  paw.scale.setScalar(0.42); paw.visible = false;
 
   // yarn threads (rebuilt per frame) and cut rings
   api.threadMats = {}; api.threads = new THREE.Group(); root.add(api.threads);
@@ -529,10 +529,11 @@ export function buildWorld(root, camera) {
   };
   api.clearThreads = () => { for (const k in api.threadMats) api.threadMats[k].visible = false; };
   api.light = (k) => { // k = 0 day in Woolbridge, 1 room (sky gone)
-    sun.intensity = 2.4 * (1 - k) + 0.5 * k; hemi.intensity = 0.7 * (1 - k) + 0.25 * k; lamp.intensity = 2.2 * k; lamp.decay = 0; lamp.distance = 0;
-    sun.color.set('#fff1d6').lerp(new THREE.Color('#ffc68a'), k);
-    api.fog.color.set('#cfe6f5').lerp(new THREE.Color('#4a3024'), k);
-    api.envK = 1 - k * 0.75; api.fog.near = 60 + k * 300; api.fog.far = 320 + k * 1200;
+    sun.intensity = 3.0 * (1 - k) + 0.6 * k; hemi.intensity = 0.55 * (1 - k) + 0.5 * k; lamp.intensity = 3.2 * k; lamp.decay = 0; lamp.distance = 0;
+    sun.color.set('#fff0d8').lerp(new THREE.Color('#ffc68a'), k);
+    hemi.color.set('#dceaff').lerp(new THREE.Color('#ffd9b0'), k); hemi.groundColor.set('#a7c48f').lerp(new THREE.Color('#8a5a3a'), k);
+    api.fog.color.set('#d4e7f6').lerp(new THREE.Color('#c89a6e'), k);
+    api.envK = 0.55 * (1 - k) + 0.25 * k; api.fog.near = 70 + k * 500; api.fog.far = 380 + k * 3000;
   };
   api.handPos = (P) => { P.root.updateWorldMatrix(true, true); return P.arms[1].userData.hand.getWorldPosition(V3(0, 0, 0)); };
   api.ballPos = (P) => { P.root.updateWorldMatrix(true, true); return P.ball.getWorldPosition(V3(0, 0, 0)); };
