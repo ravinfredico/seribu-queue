@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-03-pebble-pockets",
+  "title": "The Heaviest Coat",
+  "rule": "In this town, every lie you tell drops a pebble into your pocket.",
+  "engine": "twist",
+  "pitch": "Raka's pockets are almost empty, but his dad's work coat is so heavy that Raka can't even lift it off the hook. Raka decides to find out what his honest, quiet dad has been lying about.",
+  "hook": "In this town, every lie you tell drops a pebble into your pocket.",
+  "twist": "Dad's only lie, told every single night, is \"I already ate,\" so Raka and his sister get his share of dinner.",
+  "clues": [
+    "Dad's coat hangs low and he walks bent on the way home",
+    "Dad gets home after dinner is served and his plate is always 'already clean'",
+    "A pebble clicks into his pocket every evening at the dinner table",
+    "The warung owner says Dad only ever buys tea, never food",
+    "The pebbles stopped only on payday week, when there was enough rice"
+  ],
+  "finalLine": "Tonight, Dad's pocket stayed empty.",
+  "shareReason": "Anyone who grew up with a parent who skipped meals for them. Kids send it to their dad.",
+  "score": 8.9,
+  "scoreNotes": "Hook 9, twist 8.5, stakes 10, visual variety 7, shareability 9",
+  "sources": [],
+  "language": "English",
+  "status": "approved",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T00:43:14+00:00",
+  "decidedAt": "2026-12-03T00:43:14+00:00"
+}

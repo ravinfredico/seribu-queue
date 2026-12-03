@@ -3,11 +3,20 @@
   "title": "In this town",
   "notes": "concept , every episode is different, the main character wakes up with a different world. (it can be a dinosaur world, it can be starwars theme, can be dune, can be avengers, plot can be anything you want make it interesting",
   "language": "English",
-  "score": null,
+  "score": 7.5,
   "sources": [],
   "status": "approved",
   "addedBy": "you",
   "pitchedAt": "2026-12-02T14:27:27.228Z",
   "decidedAt": "2026-12-02T15:02:33.489Z",
-  "jobSlug": "shorter-day"
+  "jobSlug": "shorter-day",
+  "rule": "Every episode, Raka wakes up in a different world with its own rule.",
+  "engine": "twist",
+  "twist": "Series concept, so the twist is set per episode by that world's rule (ep 1: a day lasts 23.5 hours).",
+  "clues": [
+    "Set per episode"
+  ],
+  "finalLine": "Set per episode",
+  "shareReason": "Fans of each world (dinosaurs, space, sci-fi) send it to friends who love that world.",
+  "scoreNotes": "Hook 8, twist 7 (depends on episode), stakes 6, visual variety 10, shareability 8. Scored as a series concept, not a single episode."
 }
