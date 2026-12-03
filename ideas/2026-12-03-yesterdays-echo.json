@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-03-yesterdays-echo",
+  "title": "Yesterday's Echo",
+  "rule": "In this canyon, every sound comes back exactly one day later.",
+  "engine": "mystery",
+  "world": "new world",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "image",
+  "voice": "am_puck",
+  "voices": {
+    "Baker Olun": "bm_george"
+  },
+  "environment": "Echo Hollow, a town of rope bridges and cliff houses carved into a red canyon, with a bakery on a ledge, a goat path, a bell tower and one very deep cave at the bottom.",
+  "pitch": "In a canyon town where every sound returns a day late, Raka is the only kid who sneaks out to shout at night. When the whole town hears a crash and a cry about a stolen birthday cake that nobody remembers making, he is suspect number one.",
+  "hook": "Every morning, my town hears yesterday.",
+  "twist": "The crash came from the deepest cave, twice as far as any wall, so its echo took two days and points to the baker on the day he swore he was away.",
+  "clues": [
+    "Echoes from the near wall come back at breakfast, echoes from the far wall come back at dinner",
+    "The deep cave is drawn on the town map twice as far as anything else",
+    "Baker Olun has flour on his boots from the cave path",
+    "Raka's own night shouts come back late, never early"
+  ],
+  "finalLine": "Day after tomorrow, he apologizes.",
+  "shareReason": "A fair little whodunit the viewer can solve one beat early. People send it to the friend who always yells in tunnels.",
+  "style": "3D clay",
+  "styleNotes": "Chunky handmade clay in terracotta reds and dusty oranges with thumbprint textures, so sound waves can be shown as squishy clay ripples bouncing off the walls.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "clay boy with a scarf over his mouth, lantern on his belt"
+    },
+    {
+      "name": "Baker Olun",
+      "role": "suspect, the real culprit",
+      "look": "round clay baker, flour-dusted apron, tall floppy hat"
+    },
+    {
+      "name": "Goatherd Mira",
+      "role": "suspect",
+      "look": "lanky clay girl with a crook and three tiny goats"
+    },
+    {
+      "name": "Bell keeper Tamsin",
+      "role": "suspect, keeps the echo log",
+      "look": "tiny old clay woman with giant ear trumpets"
+    },
+    {
+      "name": "Grandma Ines",
+      "role": "whose birthday cake vanished",
+      "look": "clay grandma with a shawl and a candle-shaped bun"
+    }
+  ],
+  "assets": [
+    "Poly Haven models namaqualand_cliff_01, namaqualand_boulders_01 and rock_face_01 for canyon walls, restyled with matte clay materials",
+    "Poly Haven models wooden_ladder, wooden_bucket_01 and Lantern_01 for cliff houses and the cave path",
+    "Poly Haven texture red_sandstone_wall (1k) for carved house fronts",
+    "Poly Haven HDRI drakensberg_solitary_mountain_puresky for warm canyon light"
+  ],
+  "score": 7.8,
+  "scoreNotes": "Hook 8, mystery strength 8, stakes 7, visual variety 9, shareability 7",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T03:20:00+00:00",
+  "test": {
+    "arm": "combined"
+  }
+}

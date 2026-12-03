@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-03-five-seconds-ahead",
+  "title": "Five Seconds Ahead",
+  "rule": "On this island, your shadow does what you will do five seconds from now.",
+  "engine": "horror-lite",
+  "world": "new world",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "image",
+  "voice": "am_puck",
+  "voices": {
+    "Lighthouse keeper Bram": "bm_fable"
+  },
+  "environment": "Longlight Island, where the sun never sets and sits low on the sea all day, with a wooden pier, a fish market, a hedge maze, a cliff lighthouse and streets of stretched-out shadows.",
+  "pitch": "Raka moves to an island where the sun never sets and everyone's shadow runs five seconds ahead of them. On his first night that never gets dark, his shadow starts doing things he would never do.",
+  "hook": "My shadow screamed, and I hadn't yet.",
+  "twist": "The shadows were ducking from a surprise welcome party that jumps out at him, but in the last shot Raka stands still while his shadow slowly turns and waves at something behind him.",
+  "clues": [
+    "Islanders flinch five seconds before a gull steals their fish",
+    "Kids win every game of tag by watching shadows",
+    "Every shadow on the pier ducks at once while their owners keep smiling",
+    "The lighthouse keeper's shadow carries a cake he is not holding yet"
+  ],
+  "finalLine": "I haven't turned around yet.",
+  "shareReason": "A small spooky chill with a sweet middle. Kids send it to friends to creep them out, the cake clue rewards a rewatch.",
+  "style": "paper cutout shadow puppet",
+  "styleNotes": "Black paper silhouettes against glowing amber and pink paper skies, like a shadow puppet theatre, so the shadows are the brightest storytellers in every frame.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "black card silhouette with spiky hair and a backpack, outlined in warm paper light"
+    },
+    {
+      "name": "Lighthouse keeper Bram",
+      "role": "welcomes him, voice of the party",
+      "look": "tall paper silhouette with a beard, cap and long coat"
+    },
+    {
+      "name": "Wren",
+      "role": "island girl who shows him the shadow rule",
+      "look": "small cutout with braids and a kite"
+    },
+    {
+      "name": "Fish seller Oskar",
+      "role": "proof beat, gull thief",
+      "look": "round silhouette with an apron and a fish"
+    },
+    {
+      "name": "The thing behind Raka",
+      "role": "last chill, never shown",
+      "look": "only a shadow edge"
+    }
+  ],
+  "assets": [
+    "Poly Haven models modular_wooden_pier, lateral_sea_marker, ocean_buoy and wooden_lantern_01 rendered as black silhouettes for the pier",
+    "Poly Haven model fishermans_hat for islander silhouettes",
+    "Poly Haven HDRI qwantani_sunset_puresky for the low never-setting sun and long shadows"
+  ],
+  "score": 7.9,
+  "scoreNotes": "Hook 9, consequence strength 8, stakes 6, visual variety 8, shareability 8",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T03:22:00+00:00",
+  "test": {
+    "arm": "combined"
+  }
+}

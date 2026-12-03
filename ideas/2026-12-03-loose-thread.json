@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-03-loose-thread",
+  "title": "The Loose Thread",
+  "rule": "In this town, pulling any loose thread unravels whatever it is attached to.",
+  "engine": "escalation",
+  "world": "new world",
+  "setting": "fantastical",
+  "rakaRole": "accidental villain",
+  "opening": "image",
+  "voice": "af_heart",
+  "voices": {
+    "Granny Purl": "bf_emma"
+  },
+  "environment": "Woolbridge, a whole town knitted from yarn: cable-stitch hills, a felt bakery, a crochet river with button fish, a pom-pom forest and a sun made of orange mohair.",
+  "pitch": "In a town knitted from yarn, there is one rule every child learns first: never pull a loose thread. Raka finds a tiny one on his scarf on the morning of the town parade.",
+  "hook": "I'm holding my whole town in one hand.",
+  "twist": "Each pull unravels something bigger, the bakery, the bridge, the river, the sky, until the entire town is one ball of yarn in Raka's hands and a giant cat paw reaches down for it.",
+  "clues": [
+    "The single loose thread on Raka's scarf",
+    "The bakery sign hanging by one stitch",
+    "Granny Purl's needles clicking faster and faster",
+    "A huge whisker drifting past the mohair sun"
+  ],
+  "finalLine": "Then the cat woke up.",
+  "shareReason": "Pure satisfying chaos with a big last image. Anyone who knits, owns a cat or has pulled a thread on a sweater will send it on.",
+  "style": "knitted",
+  "styleNotes": "Everything is soft yarn and felt in cosy pastels, with visible stitches that can actually unravel on screen, which is the whole joke of the rule.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, narrator",
+      "look": "knitted boy doll in a striped jumper and a too-long scarf"
+    },
+    {
+      "name": "Granny Purl",
+      "role": "town knitter, tries to knit everything back",
+      "look": "plump felt grandma with silver needles and spectacles"
+    },
+    {
+      "name": "Mayor Bobble",
+      "role": "leads the parade",
+      "look": "knitted mayor with a giant bobble hat and a felt sash"
+    },
+    {
+      "name": "Twins Ash and Lina",
+      "role": "parade drummers who unravel mid-beat",
+      "look": "two crochet kids with pom-pom drums"
+    },
+    {
+      "name": "The Cat",
+      "role": "final image",
+      "look": "enormous real-looking ginger paw and whiskers"
+    }
+  ],
+  "assets": [
+    "Poly Haven textures knitted_fleece, wool_boucle and poly_wool_herringbone (1k) for yarn surfaces, tinted per building",
+    "Poly Haven models wicker_basket_01 and spinning_wheel_01 for Granny Purl's shop",
+    "Poly Haven HDRI sunflowers_puresky for soft daylight, other shapes built in code from tubes and torus knots"
+  ],
+  "score": 8.2,
+  "scoreNotes": "Hook 9, consequence strength 8, stakes 6, visual variety 10, shareability 9",
+  "sources": [],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-03T03:21:00+00:00",
+  "test": {
+    "arm": "combined"
+  }
+}
