@@ -55,7 +55,7 @@
   "scoreNotes": "Hook 9.5, twist 8, stakes 7, visual variety 9, shareability 9. Control arm: everyday, loophole, global, underdog, rule opening, code shapes, am_michael.",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T09:30:00+00:00",
   "test": {
@@ -63,5 +63,6 @@
     "variable": "engine",
     "arm": "control",
     "slot": "19:00"
-  }
+  },
+  "decidedAt": "2026-12-03T07:09:32.505Z"
 }

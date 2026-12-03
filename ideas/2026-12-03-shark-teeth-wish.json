@@ -18,7 +18,7 @@
   "scoreNotes": "Hook 9, loophole strength 9, stakes 7, visual variety 9, shareability 8",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T00:43:14+00:00",
   "style": "2D cartoon characters in a painted 3D world",
@@ -45,6 +45,5 @@
       "look": "2D flat cartoon, ink outline"
     }
   ],
-  "styleBy": "you",
-  "environment": "Painted 3D small town: Raka's bedroom, school yard, the rich kid's driveway, a big aquarium tunnel with a shark tank. Rich textures (CC0 Poly Haven brick, wood, grass where they fit), recoloured to the palette."
+  "decidedAt": "2026-12-03T07:09:32.509Z"
 }

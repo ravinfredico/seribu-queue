@@ -50,7 +50,7 @@
   "scoreNotes": "Hook 8.5, twist 9, stakes 9, visual variety 8, shareability 9. Control arm: everyday, twist, global, underdog, rule opening, code shapes, am_michael. Not a secret sacrifice twist: the ending is Raka waiting for her.",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T09:30:00+00:00",
   "test": {
@@ -58,5 +58,6 @@
     "variable": "world",
     "arm": "control",
     "slot": "12:00"
-  }
+  },
+  "decidedAt": "2026-12-03T07:09:36.954Z"
 }
