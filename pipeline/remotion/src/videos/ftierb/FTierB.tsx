@@ -25,7 +25,7 @@ import { VIEWS } from "./review.js";
 // @ts-ignore
 import { TOTAL, FLASHES, layersAt, dofAt, poseShot } from "./story.js";
 
-export const FTIER_FRAMES: number = TOTAL;
+export const FTIERB_FRAMES: number = TOTAL;
 type Props = { view?: string; post?: Partial<PostToggles>; nopost?: boolean; nocap?: boolean };
 type PostToggles = { ink: boolean; lens: boolean; bloom: boolean; grade: boolean };
 const props = () => getInputProps() as Props;
@@ -91,7 +91,7 @@ const ShotView: React.FC<{ id: number; alpha: number }> = ({ id, alpha }) => (
   </AbsoluteFill>
 );
 
-export const FTierShort: React.FC = () => {
+export const FTierBShort: React.FC = () => {
   const f = useCurrentFrame();
   const p = props();
   if (p.view) return <AbsoluteFill style={{ background: "#bfe0fb" }}><ShotView id={0} alpha={1} /></AbsoluteFill>;
