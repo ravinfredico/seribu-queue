@@ -78,7 +78,7 @@ export const untone = (target, out = new THREE.Color()) => {
 export const LIGHTS = {
   day: { az: 125, el: 42, lit: [1.62, 1.52, 1.34], shade: [0.42, 0.42, 0.66], lift: [0.05, 0.06, 0.12], term: 0.2, sat: 1.1,
     top: '#2f78d6', hor: '#bfe0fb', fog: '#bfe0fb', fogNear: 40, fogFar: 340, grade: 'day', amb: 0 },
-  golden: { az: 40, el: 16, lit: [1.75, 1.18, 0.7], shade: [0.3, 0.3, 0.62], lift: [0.05, 0.05, 0.16], term: 0.12, sat: 1.12,
+  golden: { az: 40, el: 24, lit: [1.75, 1.22, 0.78], shade: [0.44, 0.38, 0.64], lift: [0.06, 0.05, 0.14], term: 0.12, sat: 1.12,
     top: '#5a63b8', hor: '#ffd08a', fog: '#f4c08e', fogNear: 45, fogFar: 360, grade: 'golden', amb: 0 },
   indoor: { dir: [-1, 0.72, 0.38], lit: [1.7, 1.5, 1.2], shade: [0.6, 0.55, 0.66], lift: [0.06, 0.05, 0.08], term: 0.22, sat: 1.08,
     top: '#8fc6f2', hor: '#e8f4ff', fog: '#efe2c8', fogNear: 30, fogFar: 200, grade: 'day', amb: 0 },

@@ -33,9 +33,9 @@ export const VIEWS = {
     const ids = ['x0', 'x1', 'x2', 'x3', 'x4', 'x5', 'x6', 'x7', 'x8', 'x9', 'x10', 'x11'];
     a.chars(ids.map((k, i) => ({ kind: k, pos: [S - 3.6 + (i % 6) * 1.45 + (i > 5 ? 0.7 : 0), 0, 4 - Math.floor(i / 6) * 2.4], ry: (i % 6 - 2.5) * -0.08, seed: i, pose: { expr: ['smile', 'happy', 'smug', 'happy', 'smile', 'neutral'][i % 6], arms: ['down', 'cheer', 'hips', 'wave', 'down', 'cheer'][i % 6], wave: i } })), f);
   } },
-  pip: { set: 'town', light: 'day', near: 0.01, dof: 14, cam: { pos: [16.75, 0.2, -11.95], look: [16.5, 0.09, -12.75], fov: 36 }, setup(a, f) {
-    a.chars([{ kind: 'pip', pos: [16.5, 0.03, -12.7], ry: 0.35, size: 0.13, wave: true, lookUp: true }], f);
-    a.ants.begin(); a.ants.line([[16.0, 0.03, -12.2], [16.3, 0.03, -13.0], [16.9, 0.03, -13.4]], 8, f, 0.004, 0.8); a.ants.end();
+  pip: { set: 'town', light: 'day', near: 0.01, dof: 14, cam: { pos: [12.2, 0.2, -10.85], look: [11.95, 0.09, -11.65], fov: 36 }, setup(a, f) {
+    a.chars([{ kind: 'pip', pos: [11.95, 0.03, -11.6], ry: 0.35, size: 0.13, wave: true, lookUp: true }], f);
+    a.ants.begin(); a.ants.line([[11.45, 0.03, -11.1], [11.75, 0.03, -11.9], [12.35, 0.03, -12.3]], 8, f, 0.004, 0.8); a.ants.end();
   } },
   pipHi: { set: 'town', light: 'day', cam: { pos: [21, 3.5, -9.0], look: [19.0, 0.06, -12.75], fov: 50 }, setup(a, f) { a.chars([{ kind: 'pip', pos: [19.0, 0.03, -12.7], ry: 0.5, size: 0.3, wave: true, lookUp: true }], f); } },
   street: { set: 'town', light: 'day', cam: { pos: [-9, 3.2, 9.5], look: [-24, 2.2, 0], fov: 46 }, setup(a, f) {
@@ -78,7 +78,7 @@ export const VIEWS = {
   } },
   ants: { set: 'square', light: 'golden', cam: { pos: [S + 14, 7, 18], look: [S, 3, -8], fov: 50 }, setup(a, f) {
     a.carpetAt(16, [[S, -8, 1.2], [S - 16, 8, 0.8], [S + 7, 2, 0.8], [S - 6, 4, 0.7]]);
-    a.statue([S, 4.2, -6.5], 0.4, 0.1); a.pillar(0, S - 1.2, -6.5, 0, 4.3); a.pillar(1, S + 1.5, -6.2, 0, 4.3);
+    a.statue([S, 4.2, -6.5], 0.4, 0.1); a.ants.begin(); a.ants.patch(S + 9, 0.07, 9, 4.5, 1800, f, null, 2.2, 3); a.ants.end(); a.pillar(0, S - 1.2, -6.5, 0, 4.3); a.pillar(1, S + 1.5, -6.2, 0, 4.3);
     a.chars([{ kind: 'blaze', pos: [S + 0.3, 0, -4.8], ry: 0.5, pose: { expr: 'shock', arms: 'cover' } }, { kind: 'raka', pos: [S + 5, 0, -1], ry: -0.6, pose: { expr: 'determined', arms: 'down' } }], f);
   } },
   panel: { set: 'panel', light: 'panel', cam: { pos: [P - 0.5, 5.5, 19], look: [P - 0.5, 5.2, 0], fov: 50 }, setup(a, f) {

@@ -3,6 +3,7 @@
 // scene sun, never emissive except Blaze's glowing palms). Plus Mia's flying dog, Queen Pip and the instanced ant pool.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { NOINK } from './ink';
 
 const INK = '#241726';
 
@@ -61,22 +62,43 @@ function faceTex(o) {
     else if (m === 'determined') { g.beginPath(); g.moveTo(cx - 24, my + 4); g.lineTo(cx + 24, my + 2); g.stroke(); }
     else if (m === 'grit') { g.fillStyle = '#fff'; g.beginPath(); g.roundRect(cx - 32, my - 8, 64, 22, 6); g.fill(); g.lineWidth = 6; g.stroke(); g.beginPath(); g.moveTo(cx - 32, my + 3); g.lineTo(cx + 32, my + 3); g.lineWidth = 4; g.stroke(); }
     else { g.beginPath(); g.moveTo(cx - 20, my + 4); g.lineTo(cx + 20, my + 4); g.stroke(); }
+    if (o.stache) { g.fillStyle = o.stache; g.strokeStyle = INK; g.lineWidth = 5; for (const k of [-1, 1]) { g.beginPath(); g.moveTo(cx, cy + 50); g.quadraticCurveTo(cx + k * 30, cy + 40, cx + k * 58, cy + 58); g.quadraticCurveTo(cx + k * 70, cy + 72, cx + k * 62, cy + 66); g.quadraticCurveTo(cx + k * 30, cy + 70, cx, cy + 62); g.closePath(); g.fill(); g.stroke(); } }
   });
   return (faceCache[key] = t);
 }
 const badgeTex = canvasTex(256, 256, (g) => { g.fillStyle = '#ffd23a'; g.beginPath(); g.arc(128, 128, 120, 0, 7); g.fill(); g.lineWidth = 14; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#e8322e'; g.font = '900 170px Arial Black, DejaVu Sans, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('F', 132, 140); });
-const flameTex = canvasTex(256, 256, (g) => { g.fillStyle = '#d6332a'; g.fillRect(0, 0, 256, 256); g.fillStyle = '#ffb02e'; g.beginPath(); g.moveTo(128, 30); g.bezierCurveTo(200, 110, 190, 200, 128, 226); g.bezierCurveTo(66, 200, 56, 120, 96, 80); g.bezierCurveTo(100, 120, 120, 120, 128, 30); g.fill(); g.fillStyle = '#fff26b'; g.beginPath(); g.moveTo(128, 120); g.bezierCurveTo(160, 160, 156, 206, 128, 216); g.bezierCurveTo(100, 206, 100, 170, 128, 120); g.fill(); });
-const starTex = (bg, fg) => canvasTex(256, 256, (g) => { g.fillStyle = bg; g.fillRect(0, 0, 256, 256); g.fillStyle = fg; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 40 : 96; g.lineTo(128 + Math.cos(a) * r, 128 + Math.sin(a) * r); } g.fill(); });
+// shirt prints: capsule UVs start at the FRONT (u = 0), so prints are drawn centred and shifted half a turn (offset.x 0.5)
+const front = (t) => { t.wrapS = THREE.RepeatWrapping; t.offset.x = 0.5; t.needsUpdate = true; return t; };
+const flameTex = front(canvasTex(512, 256, (g) => { // black tee, flames licking up from the hem all the way round
+  g.fillStyle = '#22202c'; g.fillRect(0, 0, 512, 256);
+  const lick = (x, w, h, col) => { g.fillStyle = col; g.beginPath(); g.moveTo(x - w, 256); g.bezierCurveTo(x - w * 0.9, 256 - h * 0.45, x - w * 0.15, 256 - h * 0.55, x + w * 0.1, 256 - h); g.bezierCurveTo(x + w * 0.05, 256 - h * 0.6, x + w * 0.85, 256 - h * 0.5, x + w, 256); g.fill(); };
+  for (const [col, k] of [['#e8322e', 1], ['#ff8a1a', 0.74], ['#ffd23a', 0.46]]) for (let i = 0; i < 9; i++) { const x = i * 64 - 32 + (i % 2) * 10, h = (i % 2 ? 150 : 205) * k; lick(x, 44 * Math.max(0.55, k), h, col); }
+  g.strokeStyle = '#ffd23a'; g.lineWidth = 6; g.beginPath(); g.moveTo(0, 16); g.lineTo(512, 16); g.stroke(); // collar trim
+}));
+const suitTex = front(canvasTex(512, 256, (g) => { // principal's suit: navy jacket, white shirt V, red tie, lapels, buttons
+  g.fillStyle = '#3d4a72'; g.fillRect(0, 0, 512, 256);
+  g.fillStyle = '#fffaf0'; g.beginPath(); g.moveTo(206, 0); g.lineTo(306, 0); g.lineTo(256, 150); g.fill();
+  g.fillStyle = '#e8463a'; g.beginPath(); g.moveTo(246, 8); g.lineTo(266, 8); g.lineTo(272, 120); g.lineTo(256, 140); g.lineTo(240, 120); g.fill();
+  g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(196, 0); g.lineTo(256, 156); g.lineTo(316, 0); g.stroke();
+  g.fillStyle = '#2c3658'; for (const k of [-1, 1]) { g.beginPath(); g.moveTo(256 + k * 52, 0); g.lineTo(256 + k * 20, 100); g.lineTo(256 + k * 64, 40); g.fill(); }
+  g.fillStyle = '#ffd23a'; for (const y of [176, 214]) { g.beginPath(); g.arc(256, y, 7, 0, 7); g.fill(); }
+  g.fillStyle = '#fffaf0'; g.fillRect(150, 70, 30, 6); g.fillStyle = '#e8463a'; g.fillRect(156, 58, 18, 12); // pocket square
+}));
+const tankTex = front(canvasTex(512, 256, (g) => { // Theo's tank: green, yellow chest band, big white star
+  g.fillStyle = '#3fae5a'; g.fillRect(0, 0, 512, 256); g.fillStyle = '#ffd23a'; g.fillRect(0, 150, 512, 26);
+  g.fillStyle = '#ffffff'; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 22 : 52; g.lineTo(256 + Math.cos(a) * r, 92 + Math.sin(a) * r); } g.fill();
+}));
+const starTex = (bg, fg) => front(canvasTex(256, 256, (g) => { g.fillStyle = bg; g.fillRect(0, 0, 256, 256); g.fillStyle = fg; g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 40 : 96; g.lineTo(128 + Math.cos(a) * r, 128 + Math.sin(a) * r); } g.fill(); }));
 
 // ------------------------------------------------------------------ the cast
 const SPEC = {};
 const PEOPLE = {
   raka: { s: 1.0, skin: '#c98b5e', top: '#4a7fd8', bottom: '#3b3f62', shoes: '#e9e4d8', laces: true, hair: 'spiky', hairCol: '#2a1f22', cape: '#e8463a', capeLen: 1.18, capeW: 1.25, badge: true },
-  blaze: { s: 1.22, skin: '#f0c49e', top: '#ffffff', topMap: 'flame', bottom: '#2d2d3a', shoes: '#d6332a', laces: true, hair: 'flame', hairCol: '#ff7a1a', glow: true, jacket: '#d6332a', headK: 0.92 },
+  blaze: { s: 1.22, skin: '#f0c49e', top: '#22202c', topMap: 'flame', bottom: '#3a3a52', shoes: '#d6332a', laces: true, hair: 'flame', hairCol: '#ff7a1a', glow: true, fire: true, wrist: '#ffd23a', headK: 0.92 },
   nova: { s: 0.92, skin: '#8a5a3c', top: '#7a4fd6', bottom: '#33285c', shoes: '#ffffff', hair: 'puffs', hairCol: '#1d1418', goggles: true, scarf: '#29c4c4' },
   mia: { s: 0.94, skin: '#f2c8a8', top: '#ff6fa8', bottom: '#ff6fa8', skirt: '#e04a8a', shoes: '#ffffff', hair: 'pigtails', hairCol: '#e8b04a', cape: '#ffd23a', capeLen: 0.6, capeW: 0.9 },
-  theo: { s: 1.38, skin: '#7a4b32', top: '#3fae5a', bottom: '#4a5a7a', shoes: '#2a2a33', hair: 'buzz', hairCol: '#1d1418', belly: 1.35, headK: 0.85 },
-  strand: { s: 1.5, adult: true, skin: '#e8b892', top: '#5d6a8a', bottom: '#3b4258', shoes: '#2a1f22', hair: 'bald', hairCol: '#8a8a96', glasses: '#2a1f22', tie: '#e8463a', neck: true, headK: 0.62 },
+  theo: { s: 1.38, skin: '#7a4b32', top: '#3fae5a', topMap: 'tank', sleeveless: true, armK: 1.55, bottom: '#4a5a7a', shoes: '#e8463a', hair: 'buzz', hairCol: '#1d1418', band: '#e8463a', wrist: '#e8463a', belly: 1.3, chest: 1.22, headK: 0.82 },
+  strand: { s: 1.5, adult: true, skin: '#e8b892', top: '#3d4a72', topMap: 'suit', bottom: '#2c3658', shoes: '#2a1f22', hair: 'combover', hairCol: '#8e8e9e', glasses: '#2a1f22', mustache: '#7a7a8a', neck: true, headK: 0.62 },
   // crowd: townsfolk and kids, some in their own hero suits
   x0: { s: 1.45, adult: true, skin: '#c98b5e', top: '#e8a33a', bottom: '#3b4258', shoes: '#3a2a20', hair: 'short', hairCol: '#2a1f22', headK: 0.62 },
   x1: { s: 1.4, adult: true, skin: '#f2c8a8', top: '#3fae9a', bottom: '#5a4a6a', skirt: '#3fae9a', shoes: '#7a2e3a', hair: 'bun', hairCol: '#a8582a', headK: 0.62 },
@@ -119,7 +141,7 @@ function makePerson(id) {
   const g = new THREE.Group(); g.visible = false; root.add(g);
   const body = new THREE.Group(); body.scale.setScalar(P.s); g.add(body);
   const hk = P.headK || 1;
-  const skin = lam(P.skin), top = P.topMap === 'flame' ? lam('#ffffff', { map: flameTex }) : P.topMap === 'star' ? lam('#ffffff', { map: starTex('#2f5fbf', '#ffd23a') }) : P.topMap === 'star2' ? lam('#ffffff', { map: starTex('#e8463a', '#ffffff') }) : lam(P.top);
+  const skin = lam(P.skin), top = P.topMap === 'flame' ? lam('#ffffff', { map: flameTex }) : P.topMap === 'suit' ? lam('#ffffff', { map: suitTex }) : P.topMap === 'tank' ? lam('#ffffff', { map: tankTex }) : P.topMap === 'star' ? lam('#ffffff', { map: starTex('#2f5fbf', '#ffd23a') }) : P.topMap === 'star2' ? lam('#ffffff', { map: starTex('#e8463a', '#ffffff') }) : lam(P.top);
   const bottom = lam(P.bottom), shoe = lam(P.shoes);
   const hipY = 0.46, legs = [], laces = [];
   for (const s of [-1, 1]) {
@@ -133,6 +155,7 @@ function makePerson(id) {
   const upper = new THREE.Group(); upper.position.y = hipY; body.add(upper);
   const bl = P.belly || 1;
   const torso = add(cap(0.19, 0.2), top, 0, 0.25, 0, upper); torso.scale.set(1.08 * bl, 1, 0.78 * bl);
+  if (P.chest) { const ch = add(sph(0.2), top, 0, 0.36, 0, upper); ch.scale.set(1.15 * P.chest * bl, 0.7, 0.8 * bl); } // broad chest/shoulders
   if (P.skirt) { const sk = add(cyl(0.18, 0.3, 0.2, 20), lam(P.skirt), 0, 0.04, 0, upper); }
   if (P.jacket) { for (const s of [-1, 1]) { const j = add(G('jk', () => new THREE.CapsuleGeometry(0.12, 0.22, 4, 10)), lam(P.jacket), s * 0.12, 0.26, -0.02, upper); j.scale.set(0.9, 1, 0.95); } }
   if (P.tie) { const t = add(G('tie', () => new THREE.BoxGeometry(0.06, 0.24, 0.03)), lam(P.tie), 0, 0.3, 0.155 * bl, upper); }
@@ -151,10 +174,19 @@ function makePerson(id) {
   const arms = [];
   for (const s of [-1, 1]) {
     const arm = new THREE.Group(); arm.position.set(s * 0.215 * bl, 0.4, 0); upper.add(arm);
-    add(sph(0.075), P.jacket ? lam(P.jacket) : top, 0, -0.01, 0, arm); // shoulder joint
-    add(cap(0.058, 0.24), P.jacket ? lam(P.jacket) : top, 0, -0.15, 0, arm);
-    const hand = add(sph(0.068), P.glow ? lam('#ffd9a0', { emissive: new THREE.Color('#ff7a1a'), emissiveIntensity: 2.2 }) : skin, 0, -0.33, 0, arm);
-    arms.push({ arm, hand });
+    const ak = P.armK || 1, sleeve = P.jacket ? lam(P.jacket) : P.topMap ? lam(P.top) : top;
+    add(sph(0.075 * ak), P.sleeveless ? skin : sleeve, 0, -0.01, 0, arm); // shoulder joint
+    const ua = add(cap(0.058 * ak, 0.24), P.sleeveless ? skin : sleeve, 0, -0.15, 0, arm);
+    if (P.sleeveless) { const bi = add(sph(0.07 * ak), skin, s * 0.01, -0.12, 0.03, arm); bi.scale.set(1, 1.2, 1); } // bicep
+    if (P.wrist) { const wb = add(cyl(0.064 * ak, 0.064 * ak, 0.06), lam(P.wrist), 0, -0.27, 0, arm); }
+    const hand = add(sph(0.068 * Math.sqrt(ak)), P.glow ? lam('#ffd9a0', { emissive: new THREE.Color('#ff7a1a'), emissiveIntensity: 1.2 }) : skin, 0, -0.33, 0, arm);
+    let fire = null;
+    if (P.fire) { // palm flames: HDR basic cones (bloom picks them up), flicker in posePerson
+      fire = new THREE.Group(); fire.position.set(0, -0.36, 0); arm.add(fire);
+      const fm = [new THREE.MeshBasicMaterial({ color: new THREE.Color(1.45, 0.42, 0.06), fog: false }), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.5, 1.05, 0.3), fog: false })];
+      for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2, o = i ? 0.045 : 0; const c = new THREE.Mesh(cone(0.04 - (i ? 0.012 : 0), i ? 0.14 : 0.2), fm[i ? 0 : 1]); c.position.set(Math.cos(a) * o, (i ? 0.06 : 0.09), Math.sin(a) * o); c.userData.i = i; c.layers.set(NOINK); c.castShadow = false; fire.add(c); }
+    }
+    arms.push({ arm, hand, fire });
   }
   const neck = new THREE.Group(); neck.position.y = 0.46; upper.add(neck);
   const neckMesh = add(cyl(0.055, 0.065, 0.12, 12), skin, 0, 0.04, 0, neck);
@@ -184,6 +216,11 @@ function makePerson(id) {
   if (P.hair === 'bob') { hairCap(1.06, 0.62); }
   if (P.hair === 'long') { hairCap(1.06, 0.6); const back = add(cap(R * 0.7, R * 0.9), hc, 0, R * 0.5, -R * 0.45, head); back.scale.set(1.1, 1, 0.6); }
   if (P.hair === 'bun') { hairCap(1.04, 0.44); add(sph(R * 0.38), hc, 0, R * 1.85, -R * 0.4, head); }
+  if (P.band) { const hb = add(G('band' + R, () => new THREE.TorusGeometry(R * 0.86, R * 0.085, 8, 32)), lam(P.band), 0, R * 1.5, -R * 0.04, head); hb.rotation.x = Math.PI / 2 + 0.18; }
+  if (P.hair === 'combover') { // receding grey hair: a cap tipped far back (bald dome in front) + bushy side tufts
+    const c = hairCap(1.05, 0.46); c.rotation.x = -1.05;
+    for (const s of [-1, 1]) { const f = add(sph(R * 0.36), hc, s * R * 0.88, R * 1.0, -R * 0.12, head); f.scale.set(0.6, 0.95, 1.3); }
+  }
   if (P.hair === 'bald') { for (const s of [-1, 1]) { const f = add(sph(R * 0.3), hc, s * R * 0.85, R * 1.0, -R * 0.35, head); f.scale.set(0.6, 0.8, 1.2); } }
   if (P.goggles) { const strap = add(G('gstrap' + R, () => new THREE.TorusGeometry(R * 1.02, 0.025, 6, 32)), lam('#3b3046'), 0, R * 1.42, 0, head); strap.rotation.x = Math.PI / 2 - 0.35;
     for (const s of [-1, 1]) { const l = add(cyl(R * 0.26, R * 0.26, 0.06, 20), lam('#ffd23a'), s * R * 0.36, R * 1.62, R * 0.62, head); l.rotation.x = Math.PI / 2 - 0.6; const gl = add(cyl(R * 0.2, R * 0.2, 0.07, 20), lam('#9fe6ff', { emissive: new THREE.Color('#2a6a8a'), emissiveIntensity: 0.3 }), s * R * 0.36, R * 1.63, R * 0.64, head); gl.rotation.x = Math.PI / 2 - 0.6; } }
@@ -202,7 +239,7 @@ function makePerson(id) {
   const pencil = new THREE.Group(); pencil.position.set(0, -0.36, 0.05); arms[1].arm.add(pencil); props.pencil = pencil;
   add(G('pen', () => new THREE.CylinderGeometry(0.012, 0.012, 0.18, 6)), lam('#ffd23a'), 0, 0, 0, pencil);
   for (const k in props) props[k].visible = false;
-  return { id, g, body, upper, legs, arms, neck, neckMesh, head, faceMat, cape, scarf, badge, laces, props, P };
+  return { id, g, body, upper, legs, arms, neck, neckMesh, head, faceMat, cape, scarf, badge, laces, props, P, R };
 }
 
 const ARMS = { // [shoulder rot x, rot z] per side (left, right); negative x = forward, positive z on the right side = out
@@ -244,17 +281,21 @@ function posePerson(p, c, f) {
   p.body.position.y = sit !== undefined ? sit - 0.46 * p.P.s * (c.scale || 1) : (pose.lift || 0);
   p.body.rotation.set(fly ? (pose.flyPitch ?? 1.25) : (pose.trip || 0), 0, pose.roll || 0);
   p.neck.scale.y = 1; p.neckMesh.scale.y = 1; p.head.position.y = 0.08;
-  if (p.P.neck && pose.stretch) { const k = pose.stretch; p.neckMesh.scale.y = 1 + k * 18; p.neckMesh.position.y = 0.06 * (1 + k * 18) / 2 - 0.02; p.head.position.y = 0.08 + k * 2.1; }
-  else { p.neckMesh.position.y = 0.04; }
+  if (p.P.neck && pose.stretch) { // neck spans from inside the collar (-0.02) to inside the head (head base + 0.04)
+    const k = pose.stretch, hy = 0.08 + k * 2.1, bot = -0.02, topY = hy + 0.04;
+    p.head.position.y = hy; p.neckMesh.scale.y = (topY - bot) / 0.12; p.neckMesh.position.y = (topY + bot) / 2;
+  } else { p.neckMesh.position.y = 0.04; }
+  for (const a of p.arms) if (a.fire) { a.fire.rotation.set(-a.arm.rotation.x - (pose.bend || 0), 0, -a.arm.rotation.z, 'ZYX'); a.fire.visible = pose.fire !== false; a.fire.children.forEach((c) => { const j = c.userData.i; c.scale.set(1, 0.75 + 0.35 * Math.abs(Math.sin(f * 0.9 + j * 1.7)) * (pose.fireK ?? 1), 1); }); }
   p.head.rotation.set((pose.nod || 0) + (fly ? -1.0 : 0), pose.look || 0, pose.headTilt || 0);
   for (const k in p.props) p.props[k].visible = pose.prop === k;
+  p.props.tray.position.set(0, sit !== undefined ? 0.24 : 0.06, sit !== undefined ? 0.52 : 0.32);
   if (p.cape) flutter(p.cape, f + (c.seed || 0), pose.capeAmt ?? (fly ? 0.12 : step !== undefined ? 0.06 : 0.025), pose.capeLift ?? (fly ? 1.0 : step !== undefined ? 0.25 : 0));
   if (p.cape) p.cape.visible = pose.cape !== false;
   if (p.scarf) { const t = p.scarf.userData.tail; t.children.forEach((sg, i) => { sg.position.y = Math.sin(f * 0.3 + i * 0.9) * 0.02 * i + (fly ? 0 : -i * 0.06); sg.position.x = Math.sin(f * 0.2 + i) * 0.015 * i; }); }
   if (p.laces.length) for (const lc of p.laces) lc.scale.setScalar(pose.knot ? 1.6 : 1);
   const talk = pose.talk && Math.floor(f / 3) % 3 !== 2;
   const blink = pose.blink ?? (((f + (c.seed || 0) * 17) % 71) < 4);
-  p.faceMat.map = faceTex({ skin: p.P.skin, expr: pose.expr || 'neutral', blink: !!blink && !['shock'].includes(pose.expr), talk: !!talk, glasses: p.P.glasses || null, mask: p.P.mask || null, lookX: pose.lookX || 0, lookY: pose.lookY || 0 });
+  p.faceMat.map = faceTex({ skin: p.P.skin, expr: pose.expr || 'neutral', blink: !!blink && !['shock'].includes(pose.expr), talk: !!talk, glasses: p.P.glasses || null, mask: p.P.mask || null, stache: p.P.mustache || null, lookX: pose.lookX || 0, lookY: pose.lookY || 0 });
 }
 
 // ------------------------------------------------------------------ Mia's dog (flies after her, little cape)

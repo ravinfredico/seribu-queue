@@ -310,6 +310,59 @@ const CAFE = { x: X.cafe, sTable: [X.cafe + 3, 5.4, -2], bins: [X.cafe + 14.2, 0
   box(0.9, 0.6, 0.7, lam('#ffffff', { map: rep(woodTex, 0.5, 0.3) }), B[0] - 1.2, 0.3, B[2] + 2.6, cafe); // Raka's crate
   const cr = canvasTex(256, 256, (g) => { g.fillStyle = 'rgba(0,0,0,0)'; g.fillRect(0, 0, 256, 256); g.fillStyle = '#1a1018'; g.beginPath(); g.moveTo(100, 256); g.lineTo(118, 170); g.lineTo(104, 120); g.lineTo(128, 70); g.lineTo(150, 130); g.lineTo(138, 180); g.lineTo(160, 256); g.fill(); g.strokeStyle = '#1a1018'; g.lineWidth = 5; g.beginPath(); g.moveTo(128, 70); g.lineTo(140, 20); g.moveTo(104, 120); g.lineTo(70, 100); g.stroke(); });
   plane(cr, 0.7, 0.7, cafe, CAFE.crack[0] - 0.12, 0.35, CAFE.crack[2], -Math.PI / 2, false);
+  // ---- dressing (Ravin: cafeteria too plain): bunting, tier chart, trophies, clock, fans, vending, cooler, tray stacks, food
+  const flagCols = ['#e8463a', '#ffd23a', '#3b9ad9', '#5ad08a', '#c58aff', '#ff8a3d'];
+  const triG = new THREE.ShapeGeometry(new THREE.Shape([new THREE.Vector2(-0.28, 0), new THREE.Vector2(0.28, 0), new THREE.Vector2(0, -0.6)]));
+  const bunting = (a, b, sag, n) => { // a,b = [x,y,z]; triangles hang along a sagging string
+    const pts = []; for (let i = 0; i <= 24; i++) { const t = i / 24; pts.push(new THREE.Vector3(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t - Math.sin(t * Math.PI) * sag, a[2] + (b[2] - a[2]) * t)); }
+    const str = add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.02, 4), dark, 0, 0, 0, cafe);
+    const dir = new THREE.Vector3(b[0] - a[0], 0, b[2] - a[2]).normalize(), ry = Math.atan2(-dir.z, dir.x);
+    for (let i = 1; i < n; i++) { const t = i / n, y = a[1] + (b[1] - a[1]) * t - Math.sin(t * Math.PI) * sag;
+      const fl = add(triG, lam(flagCols[i % 6], { side: THREE.DoubleSide }), a[0] + (b[0] - a[0]) * t, y, a[2] + (b[2] - a[2]) * t, cafe); fl.rotation.y = ry; fl.castShadow = false; }
+  };
+  bunting([C - 15.6, 8.6, -12.6], [C + 15.6, 8.6, 12.6], 1.4, 26); bunting([C - 15.6, 8.6, 12.6], [C + 15.6, 8.6, -12.6], 1.4, 26);
+  bunting([C - 15.6, 8.4, 0], [C + 15.6, 8.4, 0], 1.1, 22);
+  // the cafeteria tier chart on the far wall: columns S A B C F, kid stickers, one lonely sticker under F
+  const tierT = canvasTex(1024, 640, (g) => { g.fillStyle = '#fffaf0'; g.fillRect(0, 0, 1024, 640); g.lineWidth = 14; g.strokeStyle = INK; g.strokeRect(7, 7, 1010, 626);
+    g.fillStyle = INK; g.font = `900 64px ${FONT}`; g.textAlign = 'center'; g.fillText('LUNCH TIERS', 512, 80);
+    const cols = [['S', '#ffd23a', 3], ['A', '#5ad08a', 6], ['B', '#3b9ad9', 9], ['C', '#c58aff', 8], ['F', '#e8463a', 1]];
+    cols.forEach(([L, c, n], i) => { const x = 40 + i * 192; g.fillStyle = c; g.fillRect(x, 110, 176, 90); g.strokeRect(x, 110, 176, 90); g.fillStyle = INK; g.font = `900 70px ${FONT}`; g.fillText(L, x + 88, 182);
+      for (let k = 0; k < n; k++) { const cx = x + 44 + (k % 3) * 44, cy = 250 + Math.floor(k / 3) * 64; g.fillStyle = ['#f0c49e', '#c98b5e', '#8a5a3c', '#f2c8a8'][(k + i) % 4]; g.beginPath(); g.arc(cx, cy, 20, 0, 7); g.fill(); g.lineWidth = 5; g.stroke(); g.fillStyle = INK; g.beginPath(); g.arc(cx - 6, cy - 3, 3, 0, 7); g.arc(cx + 6, cy - 3, 3, 0, 7); g.fill(); }
+      g.lineWidth = 14; });
+  });
+  plane(tierT, 5.2, 3.25, cafe, C + 15.75, 4.6, 5.2, -Math.PI / 2, false);
+  // trophy shelf + gold cups, wall clock, fire alarm, bulletin board
+  box(0.5, 0.12, 4.2, trim, C + 15.5, 2.6, -9.5, cafe);
+  for (let i = 0; i < 5; i++) { const z = -11.2 + i * 0.85, h = 0.35 + (i % 3) * 0.14; const gold = lam('#ffc93a'); cyl(0.12, 0.08, h, gold, C + 15.45, 2.66 + h / 2, z, cafe, 14); sph(0.15, gold, C + 15.45, 2.72 + h, z, cafe); box(0.24, 0.1, 0.24, lam('#5a3a2a'), C + 15.45, 2.71, z, cafe); }
+  const clk = canvasTex(256, 256, (g) => { g.fillStyle = '#fffaf0'; g.beginPath(); g.arc(128, 128, 118, 0, 7); g.fill(); g.lineWidth = 14; g.strokeStyle = '#e8463a'; g.stroke(); g.strokeStyle = INK; g.lineWidth = 6; for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; g.beginPath(); g.moveTo(128 + Math.cos(a) * 92, 128 + Math.sin(a) * 92); g.lineTo(128 + Math.cos(a) * 104, 128 + Math.sin(a) * 104); g.stroke(); } g.lineWidth = 10; g.beginPath(); g.moveTo(128, 128); g.lineTo(128, 60); g.moveTo(128, 128); g.lineTo(176, 128); g.stroke(); });
+  plane(clk, 1.3, 1.3, cafe, C + 15.75, 7.3, -9.5, -Math.PI / 2, false);
+  box(0.12, 0.45, 0.35, lam('#e8322e'), C + 15.74, 1.9, -6.2, cafe);
+  const bb = canvasTex(512, 384, (g) => { g.fillStyle = '#b8864f'; g.fillRect(0, 0, 512, 384); g.lineWidth = 16; g.strokeStyle = '#7a5230'; g.strokeRect(8, 8, 496, 368);
+    const notes = [['#fff27a', 'CAPE\nSWAP'], ['#9fe6ff', 'LOST:\nGOGGLES'], ['#ffb3c7', 'FLY\nCLUB'], ['#c8f5a8', 'NO\nLASERS'], ['#ffd8a0', 'BUS\nFLAT?\nASK THEO']];
+    notes.forEach(([c, t], i) => { const x = 40 + (i % 3) * 150, y = 40 + Math.floor(i / 3) * 170; g.save(); g.translate(x + 60, y + 60); g.rotate((i % 2 ? 1 : -1) * 0.08); g.fillStyle = c; g.fillRect(-60, -60, 120, 130); g.fillStyle = '#e8322e'; g.beginPath(); g.arc(0, -50, 8, 0, 7); g.fill(); g.fillStyle = INK; g.font = `900 22px ${FONT}`; g.textAlign = 'center'; t.split('\n').forEach((l, k) => g.fillText(l, 0, -14 + k * 26)); g.restore(); }); });
+  plane(bb, 3.2, 2.4, cafe, C + 6, 4.4, 12.75, Math.PI, false);
+  // ceiling fans
+  for (const [fx, fz] of [[-6, -4], [6, 4]]) { cyl(0.05, 0.05, 1.0, dark, C + fx, 8.5, fz, cafe, 6); cyl(0.3, 0.3, 0.2, trim, C + fx, 8.0, fz, cafe, 16); for (let i = 0; i < 4; i++) { const bl = box(1.6, 0.05, 0.36, lam('#c9a26b'), C + fx + Math.cos(i * Math.PI / 2 + 0.3) * 0.9, 7.95, fz + Math.sin(i * Math.PI / 2 + 0.3) * 0.9, cafe); bl.rotation.y = -(i * Math.PI / 2 + 0.3); } }
+  // vending machine + milk cooler in the counter corner, stacks of trays, wet floor sign
+  const vm = canvasTex(256, 512, (g) => { g.fillStyle = '#e8463a'; g.fillRect(0, 0, 256, 512); g.fillStyle = '#1d2a44'; g.fillRect(20, 40, 160, 340); for (let r = 0; r < 5; r++) for (let c = 0; c < 3; c++) { g.fillStyle = ['#ffd23a', '#5ad08a', '#3b9ad9', '#ff8a3d', '#c58aff'][(r + c) % 5]; g.fillRect(34 + c * 50, 56 + r * 64, 36, 44); } g.fillStyle = '#fffaf0'; g.fillRect(196, 120, 44, 120); g.fillStyle = INK; g.fillRect(40, 410, 140, 50); g.fillStyle = '#fffaf0'; g.font = `900 34px ${FONT}`; g.fillText('POW!', 30, 30); });
+  const vmG = new THREE.Group(); vmG.position.set(C + 12.6, 0, -12.2); cafe.add(vmG); box(1.8, 3.4, 1.2, lam('#e8463a'), 0, 1.7, 0, vmG); plane(vm, 1.7, 3.3, vmG, 0, 1.7, 0.61, 0, false);
+  const coolG = new THREE.Group(); coolG.position.set(C + 9.8, 0, -12.3); cafe.add(coolG); box(2.2, 1.6, 1.0, lam('#d8dbe6'), 0, 0.8, 0, coolG); box(2.0, 1.1, 0.05, lam('#bfe8ff', { emissive: new THREE.Color('#9fd8ff'), emissiveIntensity: 0.4 }), 0, 0.95, 0.5, coolG);
+  for (let i = 0; i < 12; i++) box(0.22, 0.32, 0.22, lam(i % 3 ? '#ffffff' : '#ffd23a'), -0.8 + (i % 6) * 0.32, 0.65 + Math.floor(i / 6) * 0.45, 0.25, coolG);
+  plane(signTex('MILK', 256, 90, '#3b9ad9', '#ffffff', 0.55), 1.0, 0.35, coolG, 0, 1.85, 0.52, 0, false);
+  const ws = new THREE.Group(); ws.position.set(C + 2, 0, 8.5); ws.rotation.y = 0.5; cafe.add(ws);
+  for (const s of [-1, 1]) { const pnl = box(0.6, 1.0, 0.04, lam('#ffd23a'), 0, 0.48, s * 0.16, ws); pnl.rotation.x = s * 0.32; }
+  const sp = add(new THREE.CircleGeometry(0.9, 24), lam('#bfe8ff', { transparent: true, opacity: 0.55 }), C + 2.6, 0.015, 9.2, cafe); sp.rotation.x = -Math.PI / 2; sp.castShadow = false;
+  // food and drinks on the long tables + a few dropped things
+  const foodCols = ['#e8a33a', '#5aa83f', '#f2e2b0', '#d6332a', '#ffd23a'];
+  for (const x of [-9, -3]) for (const z of [-4, 4]) for (let i = 0; i < 4; i++) { const tx = C + x + (i % 2 ? 0.9 : -0.9), tz = z - 2 + i * 1.3;
+    const pl = cyl(0.16, 0.13, 0.04, lam('#fffaf0'), tx - 0.05, 1.16, tz, cafe, 16); const fd = sph(0.1, lam(foodCols[(i + x + z) & 3]), tx - 0.05, 1.2, tz, cafe); fd.scale.y = 0.5;
+    box(0.09, 0.15, 0.09, lam(i % 2 ? '#ffffff' : '#ff9ec4'), tx + 0.16, 1.22, tz - 0.08, cafe); }
+  const ap = sph(0.08, lam('#e8322e'), C - 5.2, 0.08, 1.2, cafe); const nap = box(0.3, 0.01, 0.3, lam('#fffaf0'), C - 1.4, 0.012, 6.4, cafe); nap.rotation.y = 0.6;
+  // extra round tables near the windows (fills the empty floor between the long tables and the bins)
+  for (const [x, z] of [[6.5, 6.5], [9.5, -5.5], [3.5, 9.8]]) { const tg = new THREE.Group(); tg.position.set(C + x, 0, z); cafe.add(tg); cyl(1.1, 1.1, 0.1, lam('#ffffff', { map: rep(woodTex, 1, 1) }), 0, 1.0, 0, tg, 24); cyl(0.1, 0.1, 1.0, dark, 0, 0.5, 0, tg, 8); cyl(0.5, 0.5, 0.05, dark, 0, 0.03, 0, tg, 12);
+    for (let i = 0; i < 4; i++) { const a = i / 4 * Math.PI * 2 + 0.6, sx = Math.cos(a) * 1.5, sz = Math.sin(a) * 1.5; cyl(0.3, 0.3, 0.08, lam(['#e8463a', '#3b9ad9', '#ffd23a', '#5ad08a'][i]), sx, 0.62, sz, tg, 16); cyl(0.04, 0.04, 0.6, dark, sx, 0.3, sz, tg, 6); }
+    box(0.5, 0.03, 0.34, lam('#8fb3c9'), 0.3, 1.06, 0.1, tg); }
+
 }
 
 // ===================================================================================== LOCKER HALL (x 2000)
@@ -429,16 +482,30 @@ const ANT_FS = `uniform float uT; uniform float uR; uniform vec3 uSrc[12]; unifo
     float m = uSolid;
     if (uSolid < 0.5) { for (int i=0;i<12;i++){ if(i>=uN) break; float r = uR*uSrc[i].z; float d = length(vW.xz-uSrc[i].xy) + (n2(vW.xz*0.7)-.5)*2.2; m = max(m, 1.-smoothstep(r-1.2, r, d)); } }
     if (m < 0.01) discard;
-    // ants: one per 0.16 m cell, crawling
-    float cs = mix(0.16, 0.42, smoothstep(8., 40., vFogDepth)); vec2 q = p/cs; vec2 id = floor(q); float rr = h(id); float ang = rr*6.283 + sin(uT*0.05+rr*9.)*.6;
-    vec2 dir = vec2(cos(ang), sin(ang)); vec2 c = fract(q) - .5 + dir*0.18*sin(uT*0.3+rr*20.);
+    // ants (Ravin: the first carpet read as a dark sheet): warm glossy brown-black ants on a dark bed, one per cell,
+    // crawling outward; comic motion ripples travel away from the sources so the carpet reads as moving even in a still;
+    // the outer rim breaks up into single ants on the bare ground.
+    vec2 flow = vec2(0., 1.); float dmin = 1e3;
+    if (uSolid < 0.5) { for (int i=0;i<12;i++){ if(i>=uN) break; vec2 dv = vW.xz-uSrc[i].xy; float dl = length(dv); if (dl < dmin) { dmin = dl; flow = dv/max(dl,1e-3); } } }
+    float far = smoothstep(8., 40., vFogDepth);
+    float cs = mix(0.26, 0.42, far); vec2 q = p/cs; vec2 id = floor(q); float rr = h(id);
+    float ang = atan(flow.y, flow.x) + (rr-.5)*1.4 + sin(uT*0.05+rr*9.)*.3;
+    vec2 dir = vec2(cos(ang), sin(ang)); vec2 c = fract(q) - .5 + dir*0.16*sin(uT*0.3+rr*20.);
     vec2 lc = vec2(dot(c,dir), dot(c,vec2(-dir.y,dir.x)));
-    float body = smoothstep(.05,.0, length(lc*vec2(1.,2.2)-vec2(.12,0.))-.13) + smoothstep(.05,0., length(lc*vec2(1.,2.)+vec2(.16,0.))-.1);
-    float spec = smoothstep(.06,0., length(lc - vec2(.12,-.04))-.02);
-    float full = smoothstep(.55, .95, m);
-    vec3 base = vec3(.02,.018,.03) + vec3(.03,.035,.06)*n2(p*1.3+uT*0.02);
-    vec3 col = base + vec3(.75,.82,1.)*spec*(.7+.6*rr) + vec3(.03,.03,.05)*body;
-    float a = max(full, clamp(body,0.,1.)*m*1.4);
+    float body = smoothstep(.05,.0, length(lc*vec2(1.,2.2)-vec2(.12,0.))-.13) + smoothstep(.05,0., length(lc*vec2(1.,2.)+vec2(.16,0.))-.1) + smoothstep(.04,0.,length(lc*vec2(1.,1.6)-vec2(-.02,0.))-.06);
+    body = clamp(body, 0., 1.);
+    float legs = smoothstep(.025,0., abs(lc.y) - .3 + abs(fract(lc.x*9.)-.5)*.6) * step(abs(lc.x), .2) * (1.-body);
+    float spec = smoothstep(.06,0., length(lc - vec2(.13,-.05))-.025) + .6*smoothstep(.05,0., length(lc - vec2(-.15,-.04))-.02);
+    float full = smoothstep(.6, .97, m);
+    float along = (uSolid > 0.5 ? vUv.y*30. : dmin) + n2(p*0.35)*3.;
+    float rip = smoothstep(.0, .12, fract(along*0.55 - uT*0.06)) * smoothstep(.45, .2, fract(along*0.55 - uT*0.06));
+    float streak = n2(vec2(along*0.8 - uT*0.05, (uSolid > 0.5 ? vUv.x*40. : atan(flow.y, flow.x)*14.)));
+    vec3 bed = vec3(.03,.028,.045) + vec3(.03,.03,.05)*streak;
+    vec3 antC = mix(vec3(.10,.09,.14), vec3(.16,.13,.19), rr);
+    vec3 col = mix(bed, antC, body*.85) + vec3(.07,.07,.1)*legs + vec3(.85,.92,1.)*spec*body*(.7+.6*rr);
+    col += vec3(.07,.08,.12)*rip*streak*full; // travelling ripples
+    col = mix(col, antC*1.1 + vec3(.05,.05,.08)*streak + vec3(.1,.11,.16)*rip*streak + vec3(.12,.13,.16)*h(id+7.)*step(.7,h(id+3.)), far*.7); // far: keep the warm texture, no black hole
+    float a = max(full, max(body, legs*.8)*m*1.6);
     if (a < 0.05) discard;
     float fk = smoothstep(fogNear, fogFar, vFogDepth); col = mix(col, fogColor, fk);
     gl_FragColor = vec4(col, 1.);
