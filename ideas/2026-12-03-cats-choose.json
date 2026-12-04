@@ -70,5 +70,7 @@
   "decidedAt": "2026-12-04T05:52:43.455Z",
   "scriptLocked": true,
   "scriptDecidedAt": "2026-12-04T05:57:12.482Z",
-  "productionClaimedAt": "2026-12-04T07:49:53+00:00"
+  "productionClaimedAt": "2026-12-04T07:49:53+00:00",
+  "wipBranch": "wip/cats-choose",
+  "wipNote": "Run stopped early (interrupted). Done: voice/lines.json word for word with emotions, Chatterbox voice.wav + words.json (117.1 s, 2.8 words/s, slower than the 3 to 3.7 target, needs a faster re-take: lower cfg or trim pauses), new voice clip sennu_george (Kokoro bm_george), cast.ts (Egypt outfits, Ears and crowd cats, effects), machinery copied from f-tier (ink, lens blur, grade, cardshade, toon, paint, build). Left: sets.ts (clay Egypt: Nile market, street, family courtyard, priest courtyard, temple stairs and pylon, throne hall), stage.ts, story.ts, world.ts, Cats.tsx, Root.tsx, stills + verifier, sound, subtitles, preview QA, job files."
 }
