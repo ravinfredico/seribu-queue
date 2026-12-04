@@ -66,7 +66,7 @@
     }
   ],
   "language": "English",
-  "status": "new",
+  "status": "approved",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T18:00:00+00:00",
   "scriptFile": "pipeline/quiet-voice/SCRIPT.md",
@@ -76,5 +76,6 @@
     "variable": "engine",
     "arm": "control",
     "slot": "12:00"
-  }
+  },
+  "decidedAt": "2026-12-04T05:22:19.263Z"
 }
