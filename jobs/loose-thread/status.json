@@ -1,1 +1,6 @@
-{"state": "queued", "requestId": "v2-20261203100440", "requestedAt": "2026-12-03T10:04:40Z"}
+{
+  "state": "rendering",
+  "requestId": "v2-20261203100440",
+  "machine": "LAPTOP-9Q0TVFC8",
+  "startedAt": "2026-12-04T05:15:28.351Z"
+}
