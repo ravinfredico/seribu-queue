@@ -31,6 +31,17 @@ the only shapes allowed: section 2 lists five engines.
 7. Avoid the "family member secretly sacrificed for me" twist, it got skipped repeatedly.
 8. Never reuse a premise he skipped (status "skipped" in ideas/). Pitch fresh.
 9. He approves every idea and every script himself. New ideas stay "new".
+10. **Jokes (4 Dec 2026).** Episodes 3 and 4 had almost no jokes. Every script now needs a joke or visual gag about
+    every 8 to 10 seconds, plus a punch-up pass before it goes to review (section 4b).
+11. **Every build follows every step of both skills (4 Dec 2026).** No skipped steps, no "my own adjustment" in place of
+    a skill step. Section 7 is the checklist, and a job is not queued until every line passes.
+12. **The 3D must really look 3D (4 Dec 2026).** His references in design/style-refs/ravin-2026-12-04/ (and the skill's
+    references/frames/) show strong sun with long shadows, light shafts and glow, painted textures on every surface,
+    blurred backgrounds, dense detailed props and flat characters lit by the scene. Our knitted and blocky episodes
+    looked flat next to them. Section 7 makes the skill's lights, paint, ink, lens blur, bloom and grade mandatory in
+    every style.
+13. **The narrator must have feeling (4 Dec 2026).** Kokoro's flat delivery was rejected. Use the expressive voice in
+    section 6 "Voice".
 
 ## 1. The rule (the premise)
 - Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.
@@ -117,6 +128,23 @@ Do not lean on one twist shape. "A family member secretly sacrificed for me" is 
   (only when the story needs it). Explain anything local in the picture. Side character names vary in origin.
 - The first 3 seconds decide everything: the rule must be weird enough to stop the scroll.
 
+## 4b. Jokes (Ravin, 4 Dec 2026). Goes further than both skills.
+cartoon-3d-short asks for 1 or 2 exaggeration jokes, every line illustrated literally and props carrying the joke.
+Ravin wants more: the episode should be funny all the way through, even the twist stories.
+- **Density**: a joke or visual gag about every 8 to 10 seconds (an 80 s episode has 8 or more). Count them.
+- **Kinds that work**: exaggeration ("so slow that ..., and ... was"), deadpan understatement after chaos, a rule
+  taken too literally, a side character's one-line reaction, a researched real fact used as a punchline, a background
+  sight gag (a prop doing something silly in the corner), a callback to an earlier gag, the "Luckily / Unluckily" pair.
+- **Character comedy**: give 1 or 2 side characters a clear comic trait (the overconfident mayor, the uncle who
+  narrates his own life). An Indian-accented character (Indian English voice, see "Voice") is a welcome option when
+  the story has a natural role for one, for example a shopkeeper, a teacher, an uncle or a cricket coach. The joke comes
+  from the character and the situation (his confidence, his schemes, his deadpan lines), never from mocking the accent,
+  religion, food or culture. Same rule for every accent and nationality.
+- **Punch-up pass**: after the draft, go line by line and ask "where is the laugh here?". Sharpen the weakest third.
+  Kid-safe, no mean-spirited jokes, never punch down.
+- **Mark them in SCRIPT.md**: a "## Jokes" list with the line number, the joke and its kind, so Ravin can check them
+  when he reviews. Twist episodes keep the emotional reveal clean: the last 10 to 15 seconds can drop the jokes.
+
 ## 5. Idea scoring (idea agent)
 Score each 0 to 10, total = weighted average:
 - Rule hook, "wait, what?" in 3 s, judged with section 1b (x3)
@@ -171,10 +199,18 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
   frames. Rolls of 4 to 5 degrees for drama. Foreground props in about 1 in 3 shots. Visual reactions land 0 to 3
   frames before their word. A new picture idea about every line, carried by the camera move rather than a cut.
 - **Magic moments** (the rule firing): a bright flash (white or gold) plus a sound hit.
-- **Voice**: narrator from the idea's "voice" (default am_michael), Raka's speaking voice from "rakaVoice" (default
-  am_puck, keep it the same across episodes), and optional "voices" for one more key character (for example
-  bm_george, af_bella). At most three voices. Kokoro, speed 1.1, one steady tone per voice. When Raka narrates in
-  first person, narrator and Raka are the same voice.
+- **Voice** (Ravin, 4 Dec 2026, replaces Kokoro and the skill's "one steady tone"): Chatterbox, a free MIT model
+  from GitHub (resemble-ai/chatterbox) that acts the line, via `pipeline/tools/expressive_voice.py` (setup and usage in
+  its header). Write `pipeline/<slug>/voice/lines.json` from the approved script, one entry per line with the speaker and
+  an emotion level "ex" (0.3 deadpan, 0.5 normal, 0.7 lively, 0.9 big) that matches what happens in the line: excited
+  for the hook, deadpan for "Unluckily", hushed before the reveal, panic when things break. Punchlines get a short
+  pause before them (0.2 to 0.3 s on the previous line). Voices clone the clips in pipeline/tools/voices/:
+  narrator_michael (default narrator), raka_puck (Raka, the same every episode), indian_uncle (Indian English, for a
+  side character when the story has one, section 4b). A new character voice: make a 6 to 9 s Kokoro clip of the
+  wanted Kokoro voice into pipeline/tools/voices/<name>.wav and reference it. At most four voices. When Raka narrates
+  in first person, narrator and Raka are the same voice. Pace stays brisk (about 3 to 3.7 words a second overall).
+  If Chatterbox cannot be installed or downloaded in the session, stop and report it (never fall back to Kokoro
+  silently).
 - **Assets**: code-built shapes are the default. For richer worlds, use CC0 assets (see
   pipeline/remotion/ASSETS.md): Poly Haven models, textures and HDRIs, or other packs that state CC0. Keep a
   LICENSE.txt with source URLs next to every asset folder. Never use assets without a clear CC0 licence.
@@ -190,3 +226,43 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
 - **Length**: long episodes by Ravin's choice (cartoon-3d-short says 55 to 70 s, we keep the engine runtimes above:
   twist 80 to 140 s, others 45 to 95 s, at about 3.7 words a second). Long means more story, never padding.
 - Everything else (render, mux, output folder, job.json) follows CLAUDE.md and jobs/README.md.
+
+## 7. Build checklist (Ravin, 4 Dec 2026): every step of both skills, every build
+Every task A build walks these steps in order and records each in `jobs/<slug>/checklist.json`:
+`{"steps": [{"n": "4", "name": "Shot plan", "status": "pass" | "fail", "evidence": "<file paths, numbers, what was checked>"}]}`.
+A step only passes with evidence (a file, a number, a still). "Skipped", "my own adjustment" or "not possible here"
+is a fail. The job is queued (status.json "queued") only when every step passes. If a step cannot pass in the session,
+stop, push the work branch, write the reason in the idea's "wipNote" and tell Ravin. Never queue a partial build.
+The numbers are cartoon-3d-short SKILL.md "Pipeline" steps, with this skill's additions.
+
+1. **Facts**: every real fact opened and listed with its source in SCRIPT.md.
+2. **Script**: the approved SCRIPT.md word for word. Its beats follow both beat formulas (section 3 here, step 2
+   there) and it has its "## Jokes" list (section 4b).
+3. **Voice**: the expressive voice in section 6, one direction per line, word timings in voice/words.json, hand-fixed.
+   Listen check: report the pace in words per second and confirm each line's direction is audible.
+4. **Shot plan**: start from cartoon-3d-short templates/bridge/story.ts conventions. SHOTS, XFADE, FLASH_AT after the
+   hook, CAMS glides (camera grammar in section 6), KICKS, DOF, FOREGROUND props in about 1 in 3 shots, reactions 0 to
+   3 frames before their word.
+5. **World**, in the idea's style but with the skill's full machinery, ported from templates/bridge/:
+   - lights.ts: LIGHTS plus the LOOK palette per light (day, golden, night or per beat). A strong key sun with long
+     soft shadows, a cool fill, warm and blue-purple shadow split.
+   - shade.ts two-tone shading, paint.ts painted HD textures on EVERY surface (no flat colour, no bare tiles),
+     build.ts real building parts and kit props with sight-line culling.
+   - world.ts sky shader, fog in the horizon colour, a far background layer, one living layer.
+   - Set dressing minimums from section 6 (8 to 15 props per set, light pools, light shafts or glow where they fit).
+6. **Characters**: built in the idea's style, lit by the scene light (cardshade.ts or the style's equivalent), never
+   emissive or unlit. Blinks, walk cycles, faces that act every line. Portraits saved for config/cast.json.
+7. **Post**: the skill's composer chain in a plain postprocessing EffectComposer inside useFrame(..., 1): ink (outlines
+   on 3D geometry, adapted to the style), lens blur, bloom, neutral tone map, grade, MSAA. Pixel values scale with
+   output height / 1920. All of them in every style.
+8. **Sound**: the template kit (timeline, sfx_gen, sfx, music, instruments, dsp, mix), event table from the locked
+   picture, music by engine, silence beat, standard mix. Report LUFS and true peak.
+9. **Look checks**: stills at the busiest moments, every clue, every joke's visual and the reveal. Side-by-side sheets
+   (templates/scripts/sbs_sheet.py) against the skill's references/frames/ AND design/style-refs/ (Ravin's picks). A
+   separate verifier (a sub-agent that did not build it) scores lighting, depth, textures, prop density, characters and
+   composition from 0 to 10 and must give 7 or more on each. Fix and re-check until it does. Save one still per shot
+   to jobs/<slug>/stills/.
+10. **Preview QA**: render a 540p preview of the whole video in the session (gl swangle, concurrency 1 is fine), mux the
+   mix, and run templates/scripts/short_qa.py on it (black, white, frozen, pop frames, loudness). Fix what it finds.
+   The 2K render stays on Ravin's RTX.
+11. **Deliver**: subtitles, job.json, caption.txt, script.md, sources.md, checklist.json, status.json "queued", push.
