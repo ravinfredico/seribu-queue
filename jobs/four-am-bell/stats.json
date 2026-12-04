@@ -4,11 +4,18 @@
     "likes": 0,
     "comments": 0,
     "source": "youtube-api",
-    "fetchedAt": "2026-12-04T05:27:40.408Z"
+    "fetchedAt": "2026-12-04T05:29:31.528Z"
   },
   "history": [
     {
       "at": "2026-12-04T05:27:40.408Z",
+      "platform": "youtube",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "at": "2026-12-04T05:29:31.528Z",
       "platform": "youtube",
       "views": 0,
       "likes": 0,
