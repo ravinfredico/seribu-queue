@@ -1,6 +1,16 @@
 {
-  "state": "rendering",
+  "state": "done",
   "requestId": "initial",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-04T05:19:20.921Z"
+  "startedAt": "2026-12-04T05:19:20.921Z",
+  "finishedAt": "2026-12-04T05:23:14.195Z",
+  "renderSeconds": 231,
+  "output": {
+    "folder": "2026-12-04_four-am-bell",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 86.67,
+    "audio": true,
+    "bytes": 96412498
+  }
 }
