@@ -79,8 +79,10 @@
   "decidedAt": "2026-12-04T05:33:08.734Z",
   "slug": "f-tier",
   "scriptFile": "pipeline/f-tier/SCRIPT.md",
-  "scriptStatus": "review",
+  "scriptStatus": "approved",
   "voices": [
     "am_echo"
-  ]
+  ],
+  "scriptLocked": true,
+  "scriptDecidedAt": "2026-12-04T05:55:44.024Z"
 }
