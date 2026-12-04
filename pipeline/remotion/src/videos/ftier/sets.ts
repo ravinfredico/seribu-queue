@@ -255,7 +255,7 @@ export const buildBus = () => {
     const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.44, 12).rotateZ(Math.PI / 2), col("#c9ccd2"));
     w.position.set(x, 0.55, z); hub.position.copy(w.position); w.castShadow = true; g.add(w, hub); wheels.push(w);
   }
-  wheels[1].scale.set(1, 0.72, 1.18); wheels[1].position.y = 0.42; // the flat tyre (front right)
+  wheels[2].scale.set(1, 0.72, 1.18); wheels[2].position.y = 0.42; // the flat tyre (front left, toward the lens)
   g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; m.matrixAutoUpdate = true; } });
   return g;
 };
@@ -442,9 +442,9 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   ub(b, col("#c9ccd2"), cx - 12.9, cx - 11.3, 0, 1.0, cz - 6, cz + 4); ub(b, metalTex("#9aa3b5") ? lam("counterTop", () => ({ map: metalTex("#9aa3b5") })) : leg, cx - 13, cx - 11.1, 1.0, 1.08, cz - 6.1, cz + 4.1);
   for (let i = 0; i < 4; i++) for (let j = 0; j < 8; j++) ub(b, col("#22b3c7"), cx - 12.6, cx - 11.7, 1.08 + j * 0.04, 1.1 + j * 0.04, cz - 5 + i * 2.2, cz - 4.3 + i * 2.2);
   // bins corner (Raka's spot): three bins, a stool, a mop bucket, the crack at the skirting
-  for (let i = 0; i < 3; i++) { const m = col(["#3fae49", "#2f5fb3", "#9a8f9e"][i]); cyl(b, m, BINS[0] + i * 0.75 - 0.4, 0, BINS[2] + 1.0, 0.32, 0.27, 1.0, 16); b.add(new THREE.CylinderGeometry(0.36, 0.36, 0.08, 16), m, M4(BINS[0] + i * 0.75 - 0.4, 1.03, BINS[2] + 1.0)); }
+  for (let i = 0; i < 3; i++) { const m = col(["#3fae49", "#2f5fb3", "#9a8f9e"][i]); cyl(b, m, BINS[0] + i * 0.75 - 0.4, 0, BINS[2] - 1.6, 0.32, 0.27, 1.0, 16); b.add(new THREE.CylinderGeometry(0.36, 0.36, 0.08, 16), m, M4(BINS[0] + i * 0.75 - 0.4, 1.03, BINS[2] - 1.6)); }
   cyl(b, col("#e8432e"), SEAT[0], 0, SEAT[2], 0.22, 0.2, 0.5, 12); ub(b, col("#c9ccd2"), SEAT[0] - 0.6, SEAT[0] + 0.6, 0.72, 0.78, SEAT[2] - 0.9, SEAT[2] - 0.4); cyl(b, leg, SEAT[0], 0, SEAT[2] - 0.65, 0.04, 0.04, 0.72, 8);
-  cyl(b, col("#ffd23f"), BINS[0] + 1.6, 0, BINS[2] - 1.6, 0.25, 0.22, 0.35, 12);
+  cyl(b, col("#ffd23f"), BINS[0] + 1.6, 0, BINS[2] - 2.8, 0.25, 0.22, 0.35, 12);
   const wc = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 1.2), new THREE.MeshBasicMaterial({ map: crackOverlay(), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3 })); wc.position.set(WALL_CRACK[0] - 0.02, 0.4, WALL_CRACK[2]); wc.rotation.y = -Math.PI / 2; wc.layers.set(NOINK); cafe.add(wc);
   // ceiling light panels (bloom)
   for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(3, 0.8), new THREE.MeshBasicMaterial({ color: new THREE.Color(1.6, 1.55, 1.4) })); m.rotation.x = Math.PI / 2; m.position.set(cx - 8 + i * 8, 5.95, cz - 3 + j * 6); m.layers.set(NOINK); cafe.add(m); }
@@ -500,7 +500,7 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   const bus = buildBus(); bus.position.set(...BUS); out.add(bus);
   const boardFace = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 5.64), new THREE.MeshBasicMaterial({ map: boardTex(0), toneMapped: true }));
   boardFace.material.color.setScalar(0.92); boardFace.position.set(bx, 3.78, bz - 0.02 + 0.0); boardFace.layers.set(NOINK); out.add(boardFace);
-  const seesaw = new THREE.Group(); { const sb = new Batch(); ub(sb, lam("seesawPlank", () => ({ map: rep(woodTex(), 3, 1) })), -5, 5, -0.08, 0.08, -0.4, 0.4); for (const s of [-1, 1]) { ub(sb, col("#e8432e"), s * 4.6 - 0.05, s * 4.6 + 0.05, 0.08, 0.6, -0.3, 0.3); ub(sb, col("#ffd23f"), s * 4.8 - 0.4, s * 4.8 + 0.4, 0.08, 0.12, -0.45, 0.45); } sb.build(seesaw); seesaw.position.set(SEESAW[0], 1.05, SEESAW[2]); seesaw.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.matrixAutoUpdate = true; }); out.add(seesaw); }
+  const seesaw = new THREE.Group(); { const sb = new Batch(); ub(sb, lam("seesawPlank", () => ({ map: rep(woodTex(), 3, 1) })), -3.6, 3.6, -0.08, 0.08, -0.45, 0.45); for (const s of [-1, 1]) { ub(sb, col("#e8432e"), s * 3.3 - 0.05, s * 3.3 + 0.05, 0.08, 0.6, -0.3, 0.3); ub(sb, col("#ffd23f"), s * 3.0 - 0.5, s * 3.0 + 0.5, 0.08, 0.12, -0.5, 0.5); } sb.build(seesaw); seesaw.position.set(SEESAW[0], 1.05, SEESAW[2]); seesaw.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.matrixAutoUpdate = true; }); out.add(seesaw); }
   void beamHD; void leafWall; void blocked;
   return { out, cafe, hall, class: cls, statue, bus, boardFace, floatTable, pencil, trays, seesaw, crumbs };
 };

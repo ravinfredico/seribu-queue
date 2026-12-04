@@ -140,8 +140,8 @@ export const HELD: V3 = [3.4, 3.15, 100.9];
 
 const CAMS: Record<string, Key[]> = {
   hook: [
-    { f: 0, s: hold(S.hook, [13.5, 1.4, 86.0], [2.4, 3.6, 99.5], 0.0028, { fov: 48, roll: 0.07 }) },
-    { f: fa(0, "superpower"), dur: 30, s: hold(S.hook, [11.0, 1.8, 88.4], [2.6, 3.4, 99.8], 0.0025, { fov: 46, roll: 0.04 }) },
+    { f: 0, s: hold(S.hook, [17.0, 3.4, 81.0], [2.0, 3.4, 99.5], 0.0024, { fov: 44, roll: 0.06 }) },
+    { f: fa(0, "superpower"), dur: 30, s: hold(S.hook, [10.5, 1.5, 89.0], [2.6, 2.9, 99.6], 0.0026, { fov: 46, roll: 0.03 }) },
   ],
   board: [
     { f: S.board.a, s: (f) => ({ ...hold(S.board, [BOARD[0] + 1.2, 4.6, BOARD[2] + 5.6], [BOARD[0], 4.4, BOARD[2]], 0.002)(f), fov: 38 }) },
@@ -151,8 +151,8 @@ const CAMS: Record<string, Key[]> = {
     { f: S.mia.a, s: (f) => { const u = (f - S.mia.a) / (S.mia.b - S.mia.a); return { pos: [-2.4, 1.5, -6 + u * 7], look: [0.2, 3.6, 12 - u * 4], fov: 44 }; } },
   ],
   theo: [
-    { f: S.theo.a, s: hold(S.theo, [BUS[0] - 7.0, 0.9, BUS[2] + 7.5], [BUS[0] - 0.4, 2.0, BUS[2] + 2.5], 0.0025, { fov: 42 }) },
-    { f: fa(2, "flat"), dur: 20, s: hold(S.theo, [BUS[0] - 3.2, 0.5, BUS[2] + 6.2], [BUS[0] + 1.0, 0.55, BUS[2] + 3.0], 0.004, { fov: 38 }) },
+    { f: S.theo.a, s: hold(S.theo, [BUS[0] - 9.5, 1.3, BUS[2] + 9.0], [BUS[0] - 1.0, 1.9, BUS[2] + 0.8], 0.0022, { fov: 44 }) },
+    { f: fa(2, "flat"), dur: 20, s: hold(S.theo, [BUS[0] - 5.2, 0.6, BUS[2] + 7.4], [BUS[0] - 1.4, 0.8, BUS[2] + 3.4], 0.0035, { fov: 40 }) },
   ],
   trays: [
     { f: S.trays.a, s: hold(S.trays, [cx - 4.6, 1.45, cz + 2.0], [cx - 5.0, 1.1, cz - 1.4], 0.003, { fov: 40 }) },
@@ -179,7 +179,7 @@ const CAMS: Record<string, Key[]> = {
     { f: S.taunt.a, s: hold(S.taunt, [FLOAT_T[0] + 1.8, 2.0, FLOAT_T[2] + 4.2], [FLOAT_T[0] + 0.6, 4.8, FLOAT_T[2] + 0.3], 0.003, { fov: 42, roll: -0.07 }, [fa(9, "Ant"), 0.006]) },
   ],
   nova: [
-    { f: S.nova.a, s: (f) => { const u = (f - S.nova.a) / (S.nova.b - S.nova.a); return { pos: [1.8 - u * 0.6, 1.2, -36 - u * 4.5], look: [0.4, 1.15, -41.5 - u * 4.5], fov: 40 }; } },
+    { f: S.nova.a, s: (f) => { const u = (f - S.nova.a) / (S.nova.b - S.nova.a); return { pos: [2.4 - u * 0.4, 1.3, -34.2 - u * 4.5], look: [0.15, 1.0, -39.2 - u * 4.5], fov: 42 }; } },
   ],
   weird: [
     { f: S.weird.a, s: hold(S.weird, [hx + 1.4, 1.2, hz + 9.0], [hx - 0.6, 0.9, hz + 2.0], 0.002, { fov: 44, roll: 0.06 }) },
@@ -189,12 +189,12 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(12, "Next"), dur: 22, s: hold(S.pencil, [DESK[0] + 0.62, DESK_TOP + 0.2, DESK[2] + 0.5], [DESK[0] + 0.25, DESK_TOP - 0.05, DESK[2] + 0.1], 0.003, { fov: 36 }) },
   ],
   lockers: [
-    { f: S.lockers.a, s: hold(S.lockers, [hx + 1.2, 1.4, hz - 2.5], [hx - 0.3, 1.1, hz - 7.0], 0.0022, { fov: 44 }) },
-    { f: fa(13, "trips"), dur: 18, s: hold(S.lockers, [hx + 0.9, 0.6, hz - 4.6], [hx - 0.1, 0.35, hz - 7.0], 0.003, { fov: 40, roll: 0.08 }, [fa(13, "tied"), 0.006]) },
+    { f: S.lockers.a, s: hold(S.lockers, [hx + 1.3, 1.45, hz - 1.2], [hx - 0.4, 1.0, hz - 7.0], 0.0022, { fov: 44 }) },
+    { f: fa(13, "trips"), dur: 18, s: hold(S.lockers, [hx + 1.3, 1.0, hz - 1.9], [hx - 0.4, 0.55, hz - 7.0], 0.003, { fov: 44, roll: 0.08 }, [fa(13, "tied"), 0.006]) },
   ],
   crumbs: [
     { f: S.crumbs.a, s: hold(S.crumbs, [SEAT[0] - 0.6, 0.55, SEAT[2] + 0.9], [SEAT[0] + 1.6, 0.1, SEAT[2] + 0.9], 0.003, { fov: 40 }) },
-    { f: fa(14, "one"), dur: 24, s: hold(S.crumbs, [SEAT[0] + 0.5, 0.35, SEAT[2] + 1.6], [WALL_CRACK[0] - 0.5, 0.2, WALL_CRACK[2]], 0.003, { fov: 40 }) },
+    { f: fa(14, "one"), dur: 24, s: hold(S.crumbs, [SEAT[0] + 0.6, 0.38, SEAT[2] + 2.2], [WALL_CRACK[0] - 0.5, 0.2, WALL_CRACK[2]], 0.003, { fov: 40 }) },
   ],
   anthill: [
     { f: S.anthill.a, s: hold(S.anthill, [ANTHILL[0] + 2.4, 1.4, ANTHILL[2] + 4.4], [ANTHILL[0], 0.6, ANTHILL[2]], 0.0025, { fov: 40 }) },
@@ -211,7 +211,7 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(19, "giant"), dur: 36, s: hold(S.heroday, [qx - 1.0, 2.0, qz - 13], [tx, 15.5, tz], 0.002, { fov: 40, roll: -0.04 }) },
   ],
   strand: [
-    { f: S.strand.a, s: (f) => { const u = glide((f - S.strand.a) / 40); return { pos: [STAGE[0] - 4.2, 1.7, STAGE[2] - 5.4], look: [STAGE[0] + 0.2, 2.4 + u * 2.6, STAGE[2] + 0.2], fov: 44 }; } },
+    { f: S.strand.a, s: (f) => { const u = glide((f - S.strand.a) / 40); return { pos: [STAGE[0] - 3.3, 1.7, STAGE[2] - 4.9], look: [STAGE[0] + 0.1, 2.0 + u * 2.3, STAGE[2] + 0.2], fov: 48 }; } },
   ],
   bow: [
     { f: S.bow.a, s: hold(S.bow, [STAGE[0] - 3.0, 2.0, STAGE[2] - 6.0], [STAGE[0] - 1.0, 2.6, STAGE[2]], 0.0022, { fov: 44 }) },
@@ -245,14 +245,14 @@ const CAMS: Record<string, Key[]> = {
     { f: S.please.a, s: hold(S.please, [qx - 5.05, 1.0, qz - 1.25], [qx - 4.5, 0.98, qz + 0.2], 0.0035, { fov: 36 }) },
   ],
   black: [
-    { f: S.black.a, s: hold(S.black, [qx - 6, 22, qz - 22], [qx + 1, 0, qz + 2], 0.0018, { fov: 50 }) },
+    { f: S.black.a, s: hold(S.black, [qx - 9, 9, qz - 17], [qx + 1, 1.5, qz + 4], 0.0018, { fov: 50 }) },
   ],
   pour: [
     { f: S.pour.a, s: hold(S.pour, [qx - 9.5, 0.35, 90.0], [qx - 7.8, 0.15, 92.0], 0.003, { fov: 44 }) },
     { f: fa(31, "Ants"), dur: 30, s: hold(S.pour, [qx - 12, 3.5, 84], [qx + 1, 1.0, qz + 2], 0.002, { fov: 48, roll: 0.04 }) },
   ],
   stop: [
-    { f: S.stop.a, s: hold(S.stop, [BLAZE_AT[0] + 1.5, 0.35, BLAZE_AT[2] - 2.6], [HELD[0] - 0.3, 2.6, HELD[2]], 0.003, { fov: 52, roll: -0.06 }, [fa(32, "right"), 0.006]) },
+    { f: S.stop.a, s: hold(S.stop, [BLAZE_AT[0] + 8.5, 0.8, BLAZE_AT[2] - 1.2], [HELD[0], 2.1, HELD[2] - 1.4], 0.003, { fov: 50, roll: -0.06 }, [fa(32, "right"), 0.006]) },
   ],
   lower: [
     { f: S.lower.a, s: hold(S.lower, [qx - 7, 5.0, qz - 13], [HELD[0], 1.4, HELD[2]], 0.0018, { fov: 46 }) },
@@ -265,8 +265,8 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(35, "Two"), dur: 24, s: hold(S.count, [BOARD[0] + 0.6, 2.4, BOARD[2] + 4.6], [BOARD[0], 2.3, BOARD[2]], 0.0025, { fov: 42 }) },
   ],
   scale: [
-    { f: S.scale.a, s: hold(S.scale, [SEESAW[0] - 1.0, 2.0, SEESAW[2] + 11.5], [SEESAW[0], 1.6, SEESAW[2]], 0.0015, { fov: 46 }) },
-    { f: fa(36, "Combined"), dur: 14, s: hold(S.scale, [SEESAW[0] + 3.0, 0.9, SEESAW[2] + 5.0], [SEESAW[0] + 4.6, 0.7, SEESAW[2]], 0.004, { fov: 40, roll: 0.07 }, [fa(36, "Combined"), 0.007]) },
+    { f: S.scale.a, s: hold(S.scale, [SEESAW[0] - 4.0, 2.4, SEESAW[2] + 12.5], [SEESAW[0] + 0.4, 1.4, SEESAW[2]], 0.0015, { fov: 50 }) },
+    { f: fa(36, "Combined"), dur: 14, s: hold(S.scale, [SEESAW[0] + 1.6, 0.9, SEESAW[2] + 4.2], [SEESAW[0] + 2.8, 0.75, SEESAW[2]], 0.004, { fov: 40, roll: 0.07 }, [fa(36, "Combined"), 0.007]) },
   ],
   share: [
     { f: S.share.a, s: (f) => { const u = (f - S.share.a) / (S.share.b - S.share.a); return { pos: [-14 + u * 4, 34 - u * 4, 30 + u * 14], look: [0, 0, 70 + u * 8], fov: 50 }; } },
@@ -278,7 +278,7 @@ const CAMS: Record<string, Key[]> = {
     { f: S.rlaces.a, s: hold(S.rlaces, [hx - 0.3, 0.35, hz - 5.2], [hx - 1.3, 0.12, hz - 6.9], 0.003, { fov: 40 }, [fa(39, "night"), 0.006]) },
   ],
   rcrumbs: [
-    { f: S.rcrumbs.a, s: hold(S.rcrumbs, [SEAT[0] + 1.6, 0.3, SEAT[2] + 1.8], [WALL_CRACK[0] - 0.4, 0.15, WALL_CRACK[2] + 0.2], 0.003, { fov: 40 }, [fa(40, "payday"), 0.006]) },
+    { f: S.rcrumbs.a, s: hold(S.rcrumbs, [SEAT[0] + 1.2, 0.35, SEAT[2] + 2.4], [WALL_CRACK[0] - 0.4, 0.15, WALL_CRACK[2] + 0.2], 0.003, { fov: 40 }, [fa(40, "payday"), 0.006]) },
   ],
   rhill: [
     { f: S.rhill.a, s: hold(S.rhill, [ANTHILL[0] + 1.4, 1.1, ANTHILL[2] + 3.2], [ANTHILL[0] - 0.4, 0.8, ANTHILL[2]], 0.0022, { fov: 40 }) },
@@ -316,7 +316,7 @@ export const camAt = (id: number, f: number): Cam => {
 
 // ---------------- lens blur per shot (cInf px at 1080x1920; 0 = wides sharp) ----------------
 const DOFK: Record<string, number> = {
-  hook: 6, board: 8, mia: 0, theo: 7, trays: 12, rank: 6, crack: 10, pip: 15, cafewide: 0, taunt: 9, nova: 10, weird: 8, pencil: 14, lockers: 10,
+  hook: 0, board: 8, mia: 0, theo: 7, trays: 12, rank: 6, crack: 10, pip: 15, cafewide: 0, taunt: 9, nova: 10, weird: 8, pencil: 14, lockers: 10,
   crumbs: 14, anthill: 11, wait: 12, nobody: 6, heroday: 0, strand: 9, bow: 8, spark: 7, fall: 5, luckily: 9, unluckily: 0, sink: 8, grab: 11,
   shoe: 15, please: 14, black: 0, pour: 12, stop: 8, lower: 0, listen: 12, count: 6, scale: 6, share: 0, rpencil: 14, rlaces: 14, rcrumbs: 14,
   rhill: 11, thanks: 10, morning: 7, final: 13,
@@ -344,3 +344,20 @@ export const statuePose = (f: number): { pos: V3; tilt: number; yaw: number } =>
   return { pos: [held[0] - 0.4 * v, held[1] * (1 - v) + 0.05 * v, held[2] + 1.6 * v], tilt: 1.35 * (1 - v), yaw: -0.25 * (1 - v) };
 };
 export { qx, qz, tx, tz, cx, cz, hx, hz, add, BINS, SHED };
+
+/** event table for the sound (scripts/ft_events.mjs writes it to pipeline/f-tier/events.json) */
+export const EVENTS = {
+  TOTAL, FPS,
+  shots: SHOTS.map((s) => ({ id: s.id, key: s.key, set: s.set, light: s.light, a: s.a, b: s.b, xfade: XFADE[s.key] ?? 0 })),
+  F: {
+    flash: FLASHES[0][0], goldFlash: FLASHES[1][0],
+    silence0: fe(29) + 3, silence1: fa(30),
+    melts: fa(3, "melts"), forFun: fa(3, "For"), wave: fa(7, "She"), ant: fa(9, "Ant"), pencil: fa(12, "back"), trips: fa(13, "trips"), crumbs: fa(14, "vanish"),
+    thumbs: fa(15, "thumbs"), wait: fa(16, "Wait"), heroday: fa(18, "Hero"), neck: fa(20, "stretches"), bow: fa(21, "bow"), fireworks: fa(21, "Fireworks"),
+    spark: fa(22, "spark"), crack: fa(22, "crack"), snaps: fa(23, "snaps"), falling: fa(23, "falling"), panic: fa(25, "panic"), sinks: fa(26, "sinks"), hot: fa(26, "hot"),
+    grab: fa(27, "grabs"), taps: fa(28, "taps"), please: fa(29), black: fa(30, "black"), billions: fa(31, "Billions"), stops: fa(32, "stops"), floats: fa(33, "floats"),
+    lands: fe(33, "walks"), counted: fa(35, "counted"), combined: fa(36, "Combined"), carried: fa(38, "carried"), nightShift: fa(39, "night"), payday: fa(40, "payday"),
+    fine: fa(41, "fine"), thanks: fa(43, "Thanks"), board: fa(44, "F"), badge: fa(45, "badge"), final: fa(46), finalEnd: fe(46),
+    flap: fa(1, "Her"), lift: fa(2, "lifts"), flat: fa(2, "flat"),
+  },
+};

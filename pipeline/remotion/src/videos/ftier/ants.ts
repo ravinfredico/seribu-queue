@@ -18,7 +18,7 @@ const antGeo = () => {
   m.computeVertexNormals();
   return m;
 };
-export const antMat = () => twoTone(new THREE.MeshPhongMaterial({ color: "#1f1a24", specular: "#b8c0ff", shininess: 70 }), 0.6);
+export const antMat = () => twoTone(new THREE.MeshPhongMaterial({ color: "#1f1a24", specular: "#b8c0ff", shininess: 70 }), 0.0);
 
 /** instanced ants: begin(), add(...) per ant, end() */
 export class Ants {
@@ -39,12 +39,12 @@ export class Ants {
 
 /** dense ant carpet texture: glossy black ovals on near-black, tileable */
 export const carpetTex = () => ctex("antCarpet", 512, 512, (g, r) => {
-  g.fillStyle = "#17131b"; g.fillRect(0, 0, 512, 512);
+  g.fillStyle = "#2b2533"; g.fillRect(0, 0, 512, 512);
   for (let i = 0; i < 900; i++) {
     const x = r() * 512, y = r() * 512, a = r() * Math.PI, l = 7 + r() * 5;
     for (const ox of [-512, 0, 512]) for (const oy of [-512, 0, 512]) {
       g.save(); g.translate(x + ox, y + oy); g.rotate(a);
-      g.fillStyle = "#2a2430"; g.beginPath(); g.ellipse(-l * 0.5, 0, l * 0.55, l * 0.38, 0, 0, 7); g.ellipse(l * 0.5, 0, l * 0.35, l * 0.3, 0, 0, 7); g.fill();
+      g.fillStyle = "#16121b"; g.beginPath(); g.ellipse(-l * 0.5, 0, l * 0.55, l * 0.38, 0, 0, 7); g.ellipse(l * 0.5, 0, l * 0.35, l * 0.3, 0, 0, 7); g.fill();
       g.fillStyle = "rgba(190,200,255,.55)"; g.beginPath(); g.ellipse(-l * 0.6, -l * 0.12, l * 0.2, l * 0.08, 0, 0, 7); g.fill();
       g.restore();
     }
@@ -53,5 +53,5 @@ export const carpetTex = () => ctex("antCarpet", 512, 512, (g, r) => {
 /** carpet patch material: crawls by sliding its texture (offset set per frame by the world) */
 export const carpetMat = () => {
   const t = carpetTex().clone(); t.needsUpdate = true; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(6, 6);
-  return twoTone(new THREE.MeshPhongMaterial({ map: t, color: "#ffffff", specular: "#8890c0", shininess: 50, polygonOffset: true, polygonOffsetFactor: -2 }), 0.6);
+  return twoTone(new THREE.MeshPhongMaterial({ map: t, color: "#ffffff", specular: "#8890c0", shininess: 50, polygonOffset: true, polygonOffsetFactor: -2 }), 0.0);
 };

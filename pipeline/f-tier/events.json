@@ -1,0 +1,450 @@
+{
+ "TOTAL": 4093,
+ "FPS": 30,
+ "shots": [
+  {
+   "id": 1,
+   "key": "hook",
+   "set": "out",
+   "light": "golden",
+   "a": 0,
+   "b": 87,
+   "xfade": 0
+  },
+  {
+   "id": 2,
+   "key": "board",
+   "set": "out",
+   "light": "day",
+   "a": 87,
+   "b": 132,
+   "xfade": 0
+  },
+  {
+   "id": 3,
+   "key": "mia",
+   "set": "out",
+   "light": "day",
+   "a": 132,
+   "b": 225,
+   "xfade": 0
+  },
+  {
+   "id": 4,
+   "key": "theo",
+   "set": "out",
+   "light": "day",
+   "a": 225,
+   "b": 303,
+   "xfade": 0
+  },
+  {
+   "id": 5,
+   "key": "trays",
+   "set": "cafe",
+   "light": "indoor",
+   "a": 303,
+   "b": 390,
+   "xfade": 0
+  },
+  {
+   "id": 6,
+   "key": "rank",
+   "set": "out",
+   "light": "day",
+   "a": 390,
+   "b": 516,
+   "xfade": 0
+  },
+  {
+   "id": 7,
+   "key": "crack",
+   "set": "out",
+   "light": "day",
+   "a": 516,
+   "b": 564,
+   "xfade": 0
+  },
+  {
+   "id": 8,
+   "key": "pip",
+   "set": "out",
+   "light": "day",
+   "a": 564,
+   "b": 668,
+   "xfade": 0
+  },
+  {
+   "id": 9,
+   "key": "cafewide",
+   "set": "cafe",
+   "light": "indoor",
+   "a": 668,
+   "b": 777,
+   "xfade": 0
+  },
+  {
+   "id": 10,
+   "key": "taunt",
+   "set": "cafe",
+   "light": "indoor",
+   "a": 777,
+   "b": 845,
+   "xfade": 0
+  },
+  {
+   "id": 11,
+   "key": "nova",
+   "set": "out",
+   "light": "day",
+   "a": 845,
+   "b": 974,
+   "xfade": 0
+  },
+  {
+   "id": 12,
+   "key": "weird",
+   "set": "hall",
+   "light": "indoor",
+   "a": 974,
+   "b": 1032,
+   "xfade": 0
+  },
+  {
+   "id": 13,
+   "key": "pencil",
+   "set": "class",
+   "light": "indoor",
+   "a": 1032,
+   "b": 1146,
+   "xfade": 0
+  },
+  {
+   "id": 14,
+   "key": "lockers",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1146,
+   "b": 1274,
+   "xfade": 0
+  },
+  {
+   "id": 15,
+   "key": "crumbs",
+   "set": "cafe",
+   "light": "indoor",
+   "a": 1274,
+   "b": 1349,
+   "xfade": 0
+  },
+  {
+   "id": 16,
+   "key": "anthill",
+   "set": "out",
+   "light": "day",
+   "a": 1349,
+   "b": 1452,
+   "xfade": 0
+  },
+  {
+   "id": 17,
+   "key": "wait",
+   "set": "out",
+   "light": "day",
+   "a": 1452,
+   "b": 1528,
+   "xfade": 0
+  },
+  {
+   "id": 18,
+   "key": "nobody",
+   "set": "out",
+   "light": "day",
+   "a": 1528,
+   "b": 1604,
+   "xfade": 0
+  },
+  {
+   "id": 19,
+   "key": "heroday",
+   "set": "out",
+   "light": "golden",
+   "a": 1604,
+   "b": 1755,
+   "xfade": 10
+  },
+  {
+   "id": 20,
+   "key": "strand",
+   "set": "out",
+   "light": "golden",
+   "a": 1755,
+   "b": 1853,
+   "xfade": 0
+  },
+  {
+   "id": 21,
+   "key": "bow",
+   "set": "out",
+   "light": "golden",
+   "a": 1853,
+   "b": 1941,
+   "xfade": 0
+  },
+  {
+   "id": 22,
+   "key": "spark",
+   "set": "out",
+   "light": "golden",
+   "a": 1941,
+   "b": 2009,
+   "xfade": 0
+  },
+  {
+   "id": 23,
+   "key": "fall",
+   "set": "out",
+   "light": "golden",
+   "a": 2009,
+   "b": 2129,
+   "xfade": 0
+  },
+  {
+   "id": 24,
+   "key": "luckily",
+   "set": "out",
+   "light": "golden",
+   "a": 2129,
+   "b": 2192,
+   "xfade": 0
+  },
+  {
+   "id": 25,
+   "key": "unluckily",
+   "set": "out",
+   "light": "golden",
+   "a": 2192,
+   "b": 2248,
+   "xfade": 0
+  },
+  {
+   "id": 26,
+   "key": "sink",
+   "set": "out",
+   "light": "golden",
+   "a": 2248,
+   "b": 2373,
+   "xfade": 0
+  },
+  {
+   "id": 27,
+   "key": "grab",
+   "set": "out",
+   "light": "golden",
+   "a": 2373,
+   "b": 2453,
+   "xfade": 0
+  },
+  {
+   "id": 28,
+   "key": "shoe",
+   "set": "out",
+   "light": "golden",
+   "a": 2453,
+   "b": 2557,
+   "xfade": 0
+  },
+  {
+   "id": 29,
+   "key": "please",
+   "set": "out",
+   "light": "golden",
+   "a": 2557,
+   "b": 2599,
+   "xfade": 0
+  },
+  {
+   "id": 30,
+   "key": "black",
+   "set": "out",
+   "light": "golden",
+   "a": 2599,
+   "b": 2644,
+   "xfade": 0
+  },
+  {
+   "id": 31,
+   "key": "pour",
+   "set": "out",
+   "light": "golden",
+   "a": 2644,
+   "b": 2770,
+   "xfade": 0
+  },
+  {
+   "id": 32,
+   "key": "stop",
+   "set": "out",
+   "light": "golden",
+   "a": 2770,
+   "b": 2834,
+   "xfade": 0
+  },
+  {
+   "id": 33,
+   "key": "lower",
+   "set": "out",
+   "light": "golden",
+   "a": 2834,
+   "b": 2971,
+   "xfade": 0
+  },
+  {
+   "id": 34,
+   "key": "listen",
+   "set": "out",
+   "light": "golden",
+   "a": 2971,
+   "b": 3048,
+   "xfade": 0
+  },
+  {
+   "id": 35,
+   "key": "count",
+   "set": "out",
+   "light": "day",
+   "a": 3048,
+   "b": 3186,
+   "xfade": 8
+  },
+  {
+   "id": 36,
+   "key": "scale",
+   "set": "out",
+   "light": "day",
+   "a": 3186,
+   "b": 3325,
+   "xfade": 0
+  },
+  {
+   "id": 37,
+   "key": "share",
+   "set": "out",
+   "light": "golden",
+   "a": 3325,
+   "b": 3412,
+   "xfade": 8
+  },
+  {
+   "id": 38,
+   "key": "rpencil",
+   "set": "class",
+   "light": "night",
+   "a": 3412,
+   "b": 3505,
+   "xfade": 8
+  },
+  {
+   "id": 39,
+   "key": "rlaces",
+   "set": "hall",
+   "light": "night",
+   "a": 3505,
+   "b": 3599,
+   "xfade": 0
+  },
+  {
+   "id": 40,
+   "key": "rcrumbs",
+   "set": "cafe",
+   "light": "indoor",
+   "a": 3599,
+   "b": 3663,
+   "xfade": 0
+  },
+  {
+   "id": 41,
+   "key": "rhill",
+   "set": "out",
+   "light": "day",
+   "a": 3663,
+   "b": 3782,
+   "xfade": 0
+  },
+  {
+   "id": 42,
+   "key": "thanks",
+   "set": "out",
+   "light": "golden",
+   "a": 3782,
+   "b": 3897,
+   "xfade": 8
+  },
+  {
+   "id": 43,
+   "key": "morning",
+   "set": "out",
+   "light": "day",
+   "a": 3897,
+   "b": 3965,
+   "xfade": 10
+  },
+  {
+   "id": 44,
+   "key": "final",
+   "set": "out",
+   "light": "day",
+   "a": 3965,
+   "b": 4093,
+   "xfade": 0
+  }
+ ],
+ "F": {
+  "flash": 130,
+  "goldFlash": 2599,
+  "silence0": 2566,
+  "silence1": 2599,
+  "melts": 310,
+  "forFun": 375,
+  "wave": 590,
+  "ant": 783,
+  "pencil": 1119,
+  "trips": 1186,
+  "crumbs": 1303,
+  "thumbs": 1427,
+  "wait": 1452,
+  "heroday": 1612,
+  "neck": 1777,
+  "bow": 1870,
+  "fireworks": 1887,
+  "spark": 1944,
+  "crack": 1994,
+  "snaps": 2021,
+  "falling": 2096,
+  "panic": 2215,
+  "sinks": 2285,
+  "hot": 2359,
+  "grab": 2374,
+  "taps": 2463,
+  "please": 2557,
+  "black": 2626,
+  "billions": 2747,
+  "stops": 2778,
+  "floats": 2880,
+  "lands": 2965,
+  "counted": 3067,
+  "combined": 3303,
+  "carried": 3472,
+  "nightShift": 3578,
+  "payday": 3646,
+  "fine": 3758,
+  "thanks": 3882,
+  "board": 3944,
+  "badge": 4008,
+  "final": 4025,
+  "finalEnd": 4079,
+  "flap": 180,
+  "lift": 240,
+  "flat": 291
+ }
+}

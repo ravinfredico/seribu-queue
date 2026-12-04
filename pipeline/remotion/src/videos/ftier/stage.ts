@@ -108,7 +108,7 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     case "hook": {
       dyn.statue = { pos: [HELD[0], HELD[1], HELD[2] + 1.2], tilt: 1.35 + 0.02 * Math.sin(t * 3), yaw: -0.25 };
       carpets.push({ x: BLAZE_AT[0], z: BLAZE_AT[2] + 0.5, r: 9, pillar: [0, 0] }, { x: HELD[0] + 0.5, z: HELD[2] + 1.2, r: 0.9, pillar: [0, HELD[1]] }, { x: HELD[0] - 1.3, z: HELD[2] - 3.6, r: 0.8, pillar: [0, HELD[1] - 0.2] });
-      spread(BLAZE_AT[0], BLAZE_AT[2] + 0.5, 10, 2600, 0.07, 0.03, 3);
+      spread(BLAZE_AT[0], BLAZE_AT[2] + 0.5, 9, 3000, 0.14, 0.07, 3);
       person("blaze", BLAZE_AT[0], 0.03, BLAZE_AT[2], { expr: "shock", arms: "up", look: 1 }, { shadow: false });
       person("raka", qx - 1.0, 0.03, qz + 0.2, { expr: "proud", arms: "down" }, { shadow: false });
       crowd("awe");
@@ -117,7 +117,7 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     case "board": { dyn.board = f >= L(0, "dead") ? 2 : 0; break; }
     // ---------------- 1-3 proof ----------------
     case "mia": {
-      const u = (f - s.a) / FPS, mz = 13 - u * 4.6;
+      const u = (f - s.a) / (s.b - s.a), mz = 11 - u * 9;
       person("mia", 0.4, 3.7 + 0.15 * Math.sin(t * 4), mz, { expr: "happy", arms: "up", fly: true, tilt: -14 }, { shadow: false });
       fx.push({ key: "speed", cw: 400, ch: 240, draw: fxSpeed, x: 0.6, y: 4.6, z: mz + 1.2, w: 1.4, h: 0.8, soft: true });
       const dz = mz + 2.6 + 0.3 * Math.sin(t * 3);
@@ -129,11 +129,11 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     }
     case "theo": {
       const lift = easeOut((f - s.a) / 14);
-      dyn.busY = 1.5 * lift; dyn.busTilt = 0.04 * lift;
-      person("theo", BUS[0] - 0.2, 0, BUS[2] + 3.6, { expr: f > L(2, "flat") ? "proud" : "happy", arms: "up" }, { scale: 1.12, swaps: [L(2, "flat")] });
-      if (f > L(2, "flat")) bubble("bang", BUS[0] + 1.6, 1.5, BUS[2] + 3.6, 0.5, L(2, "flat"));
+      dyn.busY = 0.9 * lift; dyn.busTilt = -0.5 * lift;
+      person("theo", BUS[0] - 2.7, 0, BUS[2] + 1.2, { expr: f > L(2, "flat") ? "proud" : "happy", arms: "up" }, { scale: 1.12, swaps: [L(2, "flat")] });
+      if (f > L(2, "flat")) bubble("bang", BUS[0] - 1.6, 1.0, BUS[2] + 4.4, 0.45, L(2, "flat"));
       person("kid0", BUS[0] - 3.4, 0.12, BUS[2] + 1.0, { expr: "smile" }); person("kid2", BUS[0] - 3.0, 0.12, BUS[2] - 1.6, { expr: "neutral", look: 1 });
-      fx.push({ key: `puff${q(clamp01((f - s.a) / 18), 20)}`, cw: 400, ch: 400, draw: (p) => fxPuff(p, q(clamp01((f - s.a) / 18), 20)), x: BUS[0] - 0.4, y: 0.4, z: BUS[2] + 4.2, w: 1.6, h: 1.6, soft: true });
+      fx.push({ key: `puff${q(clamp01((f - s.a) / 18), 20)}`, cw: 400, ch: 400, draw: (p) => fxPuff(p, q(clamp01((f - s.a) / 18), 20)), x: BUS[0] - 2.2, y: 0.3, z: BUS[2] + 1.6, w: 1.6, h: 1.6, soft: true });
       break;
     }
     case "trays": {
@@ -141,8 +141,8 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
       dyn.melt = m;
       const forFun = f >= L(3, "For");
       person("blaze", cx - 5.0, 0, cz - 2.0, { expr: forFun ? "smug" : "stern", arms: forFun ? "wave" : "palms", wave: 0.3, glow: forFun ? 0.5 : 1.0 }, { swaps: [L(3, "For")] });
-      fx.push({ key: `goo${q(m, 20)}`, cw: 400, ch: 400, draw: (p) => fxGoo(p, q(m, 20)), x: cx - 5.0, y: 0.78, z: cz - 1.2, w: 0.75 * (0.5 + m), h: 0.75 * (0.5 + m) });
-      fx.push({ key: "glowT", cw: 256, ch: 256, draw: (p) => fxGlow(p), x: cx - 5.0, y: 1.0, z: cz - 1.25, w: 1.4, h: 1.4, soft: true, glow: 2.2 });
+      fx.push({ key: `goo${q(m, 20)}`, cw: 400, ch: 400, draw: (p) => fxGoo(p, q(m, 20)), x: cx - 5.0, y: 0.805, z: cz - 1.15, w: 0.5 * (0.5 + m), h: 0.5 * (0.5 + m), flat: true });
+      fx.push({ key: "glowT", cw: 256, ch: 256, draw: (p) => fxGlow(p), x: cx - 5.0, y: 0.95, z: cz - 1.3, w: 0.8, h: 0.8, soft: true, glow: 1.3 });
       person("kid4", cx - 2.6, 0, cz - 2.2, { expr: "worried", look: -1 }); person("kid1", cx - 7.4, 0, cz - 2.0, { expr: forFun ? "shock" : "neutral", look: 1 });
       break;
     }
@@ -154,14 +154,14 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     }
     case "crack": {
       person("raka", PLAY_CRACK[0] - 0.6, 0.04, PLAY_CRACK[2] - 0.5, { expr: f >= L(5, "talk") ? "smile" : "neutral", mode: "sit" }, { swaps: [L(5, "talk")] });
-      trail([[PLAY_CRACK[0] + 0.1, 0.05, PLAY_CRACK[2] + 0.05], [PLAY_CRACK[0] + 0.9, 0.05, PLAY_CRACK[2] + 0.5], [PLAY_CRACK[0] + 2.2, 0.05, PLAY_CRACK[2] + 0.4]], 22, 0.15, 0.05);
+      trail([[PLAY_CRACK[0] + 0.1, 0.05, PLAY_CRACK[2] + 0.05], [PLAY_CRACK[0] + 0.9, 0.05, PLAY_CRACK[2] + 0.5], [PLAY_CRACK[0] + 2.2, 0.05, PLAY_CRACK[2] + 0.4]], 22, 0.15, 0.06);
       ["kid0", "kid5"].forEach((k, i) => person(k, PLAY_CRACK[0] + 3 + i * 1.5, 0.04, PLAY_CRACK[2] - 6 - i, { expr: "laugh", step: Math.floor(f / 5 + i) % 4 }));
       break;
     }
     case "pip": {
       const wave = f >= L(7, "She") ? 0.5 + 0.5 * Math.sin((f - L(7, "She")) * 0.5) : 0;
       pip(PLAY_CRACK[0] + 0.08, 0.045, PLAY_CRACK[2] + 0.02, { wave: f >= L(7, "That's") ? 0 : wave, look: 0.6, happy: true }, 0.075);
-      trail([[PLAY_CRACK[0] + 0.3, 0.05, PLAY_CRACK[2] - 0.1], [PLAY_CRACK[0] + 0.6, 0.05, PLAY_CRACK[2] - 0.5]], 6, 0.05, 0.03);
+      trail([[PLAY_CRACK[0] + 0.3, 0.05, PLAY_CRACK[2] - 0.1], [PLAY_CRACK[0] + 0.7, 0.05, PLAY_CRACK[2] + 0.3]], 7, 0.05, 0.03);
       person("raka", PLAY_CRACK[0] - 0.3, 0.04, PLAY_CRACK[2] - 0.9, { expr: f >= L(7, "That's") ? "neutral" : "smile", mode: "sit", look: 1 }, { swaps: [L(7, "That's")] });
       break;
     }
@@ -179,22 +179,22 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     }
     case "nova": {
       const u = (f - s.a) / (s.b - s.a), rz = -38.5 - u * 4.5;
-      person("raka", 0.1, 0.12, rz, { expr: f > L(10, "She's") ? "smile" : "neutral", step: Math.floor(f / 5) % 4 }, { swaps: [L(10, "She's")] });
-      person("nova", 0.9, 0.55 + 0.08 * Math.sin(t * 5), rz - 0.3, { expr: "happy", arms: "wave", wave: Math.sin(t * 7), fly: true, tilt: -6 }, { shadow: false });
-      shadow(0.9, 0.12, rz - 0.3, 0.8, 0.6);
+      person("raka", -0.35, 0.12, rz, { expr: f > L(10, "She's") ? "smile" : "neutral", step: Math.floor(f / 5) % 4 }, { swaps: [L(10, "She's")] });
+      person("nova", 0.75, 0.55 + 0.08 * Math.sin(t * 5), rz - 1.1, { expr: "happy", arms: "wave", wave: Math.sin(t * 7), fly: true, tilt: -6 }, { shadow: false });
+      shadow(0.75, 0.12, rz - 1.1, 0.8, 0.6);
       person("kid2", -1.4, 0.12, -47.0, { expr: "neutral" }); person("kid3", 2.4, 0.12, -47.6, { expr: "smile", step: Math.floor(f / 5) % 4 });
       break;
     }
     case "weird": {
       person("raka", hx - 0.4, 0, hz + 4.0 - (f - s.a) / FPS * 0.7, { expr: "worried", step: Math.floor(f / 5) % 4, look: -1 });
-      trail([[hx - 1.94, 0.02, hz + 12], [hx - 1.94, 0.02, hz - 6]], 40, 0.25, 0.04);
+      trail([[hx - 1.94, 0.02, hz + 12], [hx - 1.94, 0.02, hz - 6]], 50, 0.25, 0.05);
       person("kid0", hx + 1.3, 0, hz - 3, { expr: "neutral" });
       break;
     }
     // ---------------- 12-15 clues ----------------
     case "pencil": {
       dyn.pencil = [DESK[0] + 0.1, DESK_TOP + 0.013, DESK[2] + 0.05];
-      trail([[DESK[0] + 0.22, DESK_TOP + 0.002, DESK[2] + 0.12], [DESK[0] + 0.5, DESK_TOP + 0.002, DESK[2] + 0.36], [DESK[0] + 0.56, DESK_TOP - 0.05, DESK[2] + 0.38], [DESK[0] + 0.56, 0.0, DESK[2] + 0.36], [DESK[0] + 1.2, 0.002, DESK[2] + 0.9]], 26, 0.06, 0.012, 0, 0.25, 1);
+      trail([[DESK[0] + 0.22, DESK_TOP + 0.002, DESK[2] + 0.12], [DESK[0] + 0.5, DESK_TOP + 0.002, DESK[2] + 0.36], [DESK[0] + 0.56, DESK_TOP - 0.05, DESK[2] + 0.38], [DESK[0] + 0.56, 0.0, DESK[2] + 0.36], [DESK[0] + 1.2, 0.002, DESK[2] + 0.9]], 34, 0.06, 0.02, 0, 0.0, 1);
       if (f > L(12, "Next")) bubble("dots", DESK[0] + 0.55, DESK_TOP + 0.35, DESK[2] + 0.05, 0.16, L(12, "Next") + 6);
       break;
     }
@@ -202,8 +202,8 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
       const trip = f >= L(13, "trips");
       person("raka", hx - 1.3, 0, hz - 7.6, { expr: trip ? "shock" : "worried", look: 1 }, { swaps: [L(13, "trips")] });
       if (!trip) person("blaze", hx + 0.2, 0, hz - 6.3, { expr: "smug", arms: "point" });
-      else person("blaze", hx + 0.2, 0.05, hz - 6.3, { expr: "shock", mode: "fall", laces: true }, { roll: Math.min(1.2, (f - L(13, "trips")) / 8) });
-      if (trip) { fx.push({ key: `stars${q((t * 0.9) % 1, 30)}`, cw: 420, ch: 210, draw: (p) => fxStars(p, q((t * 0.9) % 1, 30)), x: hx + 0.5, y: 0.9, z: hz - 6.2, w: 0.75, h: 0.38 }); spread(hx + 0.2, hz - 6.1, 0.2 + (f - L(13, "trips")) / FPS * 0.6, 14, 0.035, 0.01, 7); }
+      else person("blaze", hx + 0.2, 0.02, hz - 6.3, { expr: "shock", mode: "fall", laces: true }, { roll: 0.5 * Math.min(1, (f - L(13, "trips")) / 6) });
+      if (trip) { fx.push({ key: `stars${q((t * 0.9) % 1, 30)}`, cw: 420, ch: 210, draw: (p) => fxStars(p, q((t * 0.9) % 1, 30)), x: hx + 0.5, y: 0.9, z: hz - 6.2, w: 0.75, h: 0.38 }); spread(hx + 0.2, hz - 6.1, 0.2 + (f - L(13, "trips")) / FPS * 0.6, 16, 0.04, 0.01, 7); }
       break;
     }
     case "crumbs": {
@@ -212,12 +212,12 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
       person("raka", SEAT[0], 0, SEAT[2] - 0.05, { expr: "neutral", mode: "sit", look: 1 });
       // a neat dotted line of crumbs heading for the crack (the ants are too small to notice yet)
       for (let i = 0; i < 9; i++) { const u = ((i / 9 + (f - s.a) / FPS * 0.08) % 1), x = SEAT[0] + 0.4 + (WALL_CRACK[0] - SEAT[0] - 0.4) * u, z = SEAT[2] + 0.3 + (WALL_CRACK[2] - SEAT[2] - 0.3) * u; if (u * 9 < k * 12) fx.push({ key: "crumb", cw: 160, ch: 120, draw: fxCrumb, x, y: 0.035, z, w: 0.07, h: 0.05 }); }
-      trail([[SEAT[0] + 0.4, 0.004, SEAT[2] + 0.3], [WALL_CRACK[0] - 0.05, 0.004, WALL_CRACK[2]]], 30, 0.25, 0.012);
+      trail([[SEAT[0] + 0.4, 0.004, SEAT[2] + 0.3], [WALL_CRACK[0] - 0.05, 0.004, WALL_CRACK[2]]], 30, 0.25, 0.02);
       break;
     }
     case "anthill": {
       person("raka", ANTHILL[0] - 1.9, 0.02, ANTHILL[2] + 0.7, { expr: f >= L(15, "thumbs") ? "shock" : "neutral", look: 1 }, { swaps: [L(15, "thumbs")] });
-      trail([[ANTHILL[0] + 2.5, 0.03, ANTHILL[2] + 1.5], [ANTHILL[0] + 0.6, 0.03, ANTHILL[2] + 0.4], [ANTHILL[0] + 0.2, 0.5, ANTHILL[2] + 0.05]], 30, 0.1, 0.035);
+      trail([[ANTHILL[0] + 2.5, 0.03, ANTHILL[2] + 1.5], [ANTHILL[0] + 0.6, 0.03, ANTHILL[2] + 0.4], [ANTHILL[0] + 0.2, 0.5, ANTHILL[2] + 0.05]], 36, 0.1, 0.05);
       break;
     }
     case "wait": {
@@ -319,8 +319,8 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     }
     case "pour": {
       const k = clamp01((f - s.a) / 50);
-      for (const [x, z] of [[-8, 92], [-14, 100], [4, 96], [7, 88]]) { spread(qx + x, z, 0.4 + 2.6 * k, 420, 0.05, 0.08, x * 3 + z); }
-      trail([[qx - 7.2, 0.08, 92.2], [qx - 7.8, 0.08, 92.0], [qx - 8.3, 0.08, 91.7]], 60, 0.4, 0.05);
+      for (const [x, z] of [[-8, 92], [-14, 100], [4, 96], [7, 88]]) { spread(qx + x, z, 0.4 + 2.6 * k, 500, 0.08, 0.08, x * 3 + z); }
+      trail([[qx - 7.2, 0.08, 92.2], [qx - 7.8, 0.08, 92.0], [qx - 8.3, 0.08, 91.7]], 60, 0.4, 0.07);
       carpets.push({ x: qx, z: qz + 2, r: 4 + 26 * k });
       carpets.push({ x: -17, z: 88, r: 3.5 * k + 0.2, y: 0.1 });
       crowd("awe");
@@ -328,7 +328,7 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     }
     case "stop": case "lower": case "listen": {
       carpets.push({ x: qx, z: qz + 2, r: 30 });
-      spread(BLAZE_AT[0] - 1, BLAZE_AT[2], 6, 1400, 0.06, 0.05, 11);
+      spread(BLAZE_AT[0] - 1, BLAZE_AT[2], 6, 1800, 0.1, 0.07, 11);
       const lowerK = s.key === "stop" ? 0 : s.key === "lower" ? glide((f - fa(33, "slowly")) / Math.max(1, fe(33, "walks") - fa(33, "slowly"))) : 1;
       const st = dyn.statue;
       if (lowerK < 1) { carpets.push({ x: st.pos[0], z: st.pos[2], r: 0.9, pillar: [0, Math.max(0.1, st.pos[1])] }, { x: st.pos[0] - 1.3, z: st.pos[2] - 4.2 * (1 - lowerK), r: 0.8, pillar: [0, Math.max(0.1, st.pos[1] - 0.2)] }); }
@@ -341,7 +341,7 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     // ---------------- 35-37 You see ----------------
     case "count": {
       dyn.board = f >= fa(35, "Two") ? 110 : 100 + Math.min(10, Math.floor((f - s.a) / Math.max(1, (fa(35, "ants") - s.a) / 10)));
-      trail([[BOARD[0] - 2.0, 0.02, BOARD[2] + 0.6], [BOARD[0] + 2.0, 0.02, BOARD[2] + 0.6], [BOARD[0] + 4.0, 0.02, BOARD[2] + 3.0]], 120, 0.2, 0.06);
+      trail([[BOARD[0] - 2.0, 0.02, BOARD[2] + 0.6], [BOARD[0] + 2.0, 0.02, BOARD[2] + 0.6], [BOARD[0] + 4.0, 0.02, BOARD[2] + 3.0]], 120, 0.2, 0.08);
       break;
     }
     case "scale": {
@@ -350,18 +350,18 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
       const endY = (dx: number) => 1.05 + 0.12 + Math.sin(-tilt) * -dx;
       // birds and mammals on the -x end (comic cards, original drawings: lion-ish cat, elephant-ish, birds)
       // wild mammals on the -x end (original comic cards: an elephant, a deer, a bear)
-      ([[0, -4.3, -0.15, 1.1], [1, -3.3, 0.2, 0.8], [2, -2.5, -0.1, 0.75]] as const).forEach(([k, dx, dz, sc]) => {
+      ([[0, -3.0, -0.15, 0.9], [1, -2.1, 0.2, 0.7], [2, -1.4, -0.1, 0.62]] as const).forEach(([k, dx, dz, sc]) => {
         const sh = f > fa(36, "Combined") ? 1 : 0;
         places.push({ key: `MAM|${k}|${sh}`, draw: (p) => mammalCard(p, k, sh), x: sx + dx, y: endY(dx), z: sz + dz, scale: sc, size: [900, 900, 1.5], card: [600, 600] });
       });
-      for (let i = 0; i < 6; i++) fx.push({ key: `bird${i % 2}`, cw: 300, ch: 200, draw: (p) => birdCard(p, i % 2), x: sx - 4.5 + (i % 3) * 0.5, y: endY(-4) + 0.9 + Math.floor(i / 3) * 0.35 + 0.05 * Math.sin(t * 8 + i), z: sz + 0.1, w: 0.42, h: 0.28 });
-      carpets.push({ x: sx + 4.0, z: sz, r: 0.9, y: endY(4) + 0.02, pillar: [endY(4), endY(4) + 0.6] });
-      spread(sx + 4.0, sz, 0.9, 120, 0.06, endY(4) + 0.05, 13);
+      for (let i = 0; i < 6; i++) fx.push({ key: `bird${i % 2}`, cw: 300, ch: 200, draw: (p) => birdCard(p, i % 2), x: sx - 3.2 + (i % 3) * 0.5, y: endY(-3) + 1.2 + Math.floor(i / 3) * 0.35 + 0.05 * Math.sin(t * 8 + i), z: sz + 0.1, w: 0.42, h: 0.28 });
+      carpets.push({ x: sx + 2.8, z: sz, r: 0.7, y: endY(2.8) + 0.02, pillar: [endY(2.8), endY(2.8) + 0.55] });
+      spread(sx + 2.8, sz, 0.8, 160, 0.08, endY(2.8) + 0.05, 13);
       break;
     }
     case "share": {
       // rivers of ants running down the street toward the square
-      for (let r2 = 0; r2 < 4; r2++) trail([[-3 + r2 * 2, 0.15, -40], [-3 + r2 * 2, 0.15, 74], [-3 + r2 * 2.5, 0.06, 90]], 900, 3.5, 0.18, r2 * 7);
+      for (let r2 = 0; r2 < 4; r2++) trail([[-3 + r2 * 2, 0.15, -40], [-3 + r2 * 2, 0.15, 74], [-3 + r2 * 2.5, 0.06, 90]], 900, 3.5, 0.3, r2 * 7);
       carpets.push({ x: qx, z: qz + 2, r: 26 }, { x: 0, z: 20, r: 4, sx: 1, sz: 14 });
       break;
     }
@@ -389,15 +389,15 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     }
     case "rhill": {
       person("raka", ANTHILL[0] - 1.9, 0.02, ANTHILL[2] + 0.7, { expr: "soft", look: 1 });
-      spread(ANTHILL[0], ANTHILL[2], 1.0, 260, 0.035, 0.05, 19);
-      for (let i = 0; i < 70; i++) { const a = hh(i, 4) * Math.PI * 2, y = 0.2 + hh(i, 5) * 0.95; ants.push({ x: ANTHILL[0] - 0.18 + Math.cos(a) * 0.19, y, z: ANTHILL[2] + Math.sin(a) * 0.19, yaw: a, s: 0.03, pitch: 1.4 }); }
+      spread(ANTHILL[0], ANTHILL[2], 1.0, 260, 0.05, 0.05, 19);
+      for (let i = 0; i < 70; i++) { const a = hh(i, 4) * Math.PI * 2, y = 0.2 + hh(i, 5) * 0.95; ants.push({ x: ANTHILL[0] - 0.18 + Math.cos(a) * 0.2, y, z: ANTHILL[2] + Math.sin(a) * 0.2, yaw: a, s: 0.045, pitch: 1.4 }); }
       bubble("thumb", ANTHILL[0] + 0.5, 1.7, ANTHILL[2], 0.5, fa(41, "fine") - 8);
       break;
     }
     // ---------------- 42-46 the ending ----------------
     case "thanks": {
       carpets.push({ x: qx, z: qz + 2, r: 30 });
-      spread(BLAZE_AT[0], BLAZE_AT[2], 2.5, 500, 0.05, 0.05, 23);
+      spread(BLAZE_AT[0], BLAZE_AT[2], 2.5, 600, 0.08, 0.07, 23);
       const look = f >= fa(42, "Then") ? "shoes" : "ants";
       person("blaze", BLAZE_AT[0], 0.05, BLAZE_AT[2], { expr: f >= fa(43) ? "soft" : look === "shoes" ? "worried" : "shock", look: look === "shoes" ? 0 : -1 }, { shadow: false, swaps: [fa(42, "Then"), fa(43)] });
       for (let i = 0; i < 8; i++) ants.push({ x: BLAZE_AT[0] - 0.08 + (i % 4) * 0.05, y: 0.08, z: BLAZE_AT[2] + 0.02 + Math.floor(i / 4) * 0.04, yaw: i, s: 0.03 });
@@ -407,14 +407,14 @@ export const stage = (id: number, f: number, cam: CamInfo): Stage => {
     case "morning": case "final": {
       dyn.board = 0;
       const fin = s.key === "final";
-      const climb = fin ? clamp01((f - s.a) / Math.max(1, fa(46) - s.a)) : 0;
+      const climb = fin ? clamp01((f - s.a) / Math.max(1, fa(45, "badge") + 4 - s.a)) : 0;
       person("raka", BOARD[0] + 1.3, 0, BOARD[2] + 1.6, { expr: fin && f >= fa(46, "Twenty") ? "proud" : "smile" }, { swaps: fin ? [fa(46, "Twenty")] : [] });
       // Queen Pip climbs from his shoe up the cape to the F badge (badge at the chest, left of centre on the card)
       const kidH = 0.82 * 0.00216;
       const badge: V3 = [BOARD[0] + 1.3 - 0.0, 0 + (975 - 590) * kidH, BOARD[2] + 1.62];
-      if (fin) { const y = 0.05 + (badge[1] - 0.05) * smooth(climb); pip(badge[0] + (1 - climb) * 0.15 - 0.08, y, badge[2] + 0.02, { look: climb > 0.9 ? 1 : 0.3, happy: climb > 0.9, wave: climb > 0.95 ? 0.6 : 0 }, 0.05); }
+      if (fin) { const y = 0.05 + (badge[1] - 0.05) * smooth(climb); pip(badge[0] + (1 - climb) * 0.15 - 0.08, y, badge[2] + 0.02, { look: climb > 0.9 ? 1 : 0.3, happy: climb > 0.9, wave: climb > 0.95 ? 0.6 : 0 }, 0.075); }
       ["kid0", "kid3"].forEach((k, i) => person(k, BOARD[0] - 2 + i * 5, 0, BOARD[2] + 5.0 + i, { expr: "smile", arms: i ? "wave" : "down", wave: Math.sin(t * 5) }));
-      trail([[BOARD[0] - 2.2, 0.02, BOARD[2] + 0.4], [BOARD[0] + 2.2, 0.02, BOARD[2] + 0.4]], 30, 0.15, 0.05);
+      trail([[BOARD[0] - 2.2, 0.02, BOARD[2] + 0.4], [BOARD[0] + 2.2, 0.02, BOARD[2] + 0.4]], 30, 0.15, 0.06);
       break;
     }
   }

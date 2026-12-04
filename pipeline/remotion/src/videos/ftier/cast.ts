@@ -272,7 +272,13 @@ export const fxFirework = (p: Pen, t: number, col: string) => {
 };
 export const fxSpeed = (p: Pen) => { const g = p.g as G; for (let i = 0; i < 7; i++) { const y = 30 + i * 30; ln(g, [[20 + (i % 3) * 30, y], [380 - (i % 2) * 60, y]], 8, "#ffffff"); } };
 export const fxPuff = (p: Pen, t: number) => { const g = p.g as G; for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2, r = 40 + t * 90; ell(g, 200 + Math.cos(a) * r, 200 + Math.sin(a) * r * 0.6, 50 * (1 - t * 0.7), 40 * (1 - t * 0.7), "#f4efe6", 6); } };
-export const fxGoo = (p: Pen, t: number) => { const g = p.g as G; path(g, [[60, 120], [340, 120], [330, 150 + t * 60], [290, 170 + t * 120], [250, 160 + t * 40], [200, 175 + t * 150], [150, 160 + t * 50], [100, 172 + t * 100], [70, 150 + t * 30]]); fs(g, "#c9ccd2", 7); ell(g, 200, 130, 120, 12, "rgba(255,255,255,.5)", 0); };
+export const fxGoo = (p: Pen, t: number) => { // a melted-tray puddle seen from above: silver blob with a bright rim and bubbles
+  const g = p.g as G, n = 14, pts: number[][] = [];
+  for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, r = (70 + 50 * t) * (1 + 0.22 * Math.sin(i * 2.7) + 0.12 * Math.sin(i * 5.1)); pts.push([200 + Math.cos(a) * r, 200 + Math.sin(a) * r * 0.9]); }
+  path(g, pts); fs(g, "#b9c0cc", 8); ell(g, 185, 185, 40 + 30 * t, 18 + 10 * t, "rgba(255,255,255,.65)", 0, -0.3);
+  for (let i = 0; i < 4; i++) ell(g, 150 + i * 30, 230 - (i % 2) * 30, 8, 8, "rgba(255,255,255,.8)", 3);
+  ell(g, 250, 210, 34 * (1 - t * 0.6), 22 * (1 - t * 0.6), "#2fa8bd", 6); // what is left of the tray
+};
 export const fxCrack = (p: Pen, t: number) => { const g = p.g as G; const segs = [[200, 20], [180, 90], [215, 150], [170, 230], [205, 300], [185, 380]]; const n = Math.max(2, Math.round(segs.length * Math.min(1, t))); ln(g, segs.slice(0, n), 14, "#ffffff"); ln(g, segs.slice(0, n), 7, INK); if (t > 0.5) { ln(g, [[215, 150], [270, 180], [300, 240]], 10, INK); ln(g, [[170, 230], [110, 260]], 9, INK); } };
 export const fxStars = (p: Pen, t: number) => { const g = p.g as G; for (let i = 0; i < 3; i++) { const a = t * 6 + (i * Math.PI * 2) / 3, x = 210 + Math.cos(a) * 150, y = 105 + Math.sin(a) * 40; g.save(); g.translate(x, y); path(g, [[0, -26], [8, -8], [26, -8], [12, 4], [17, 24], [0, 13], [-17, 24], [-12, 4], [-26, -8], [-8, -8]]); fs(g, "#ffd23f", 5); g.restore(); } };
 export const fxBubble = (p: Pen, kind: "heart" | "thumb" | "dots" | "bang") => {
