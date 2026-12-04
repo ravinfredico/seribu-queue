@@ -76,5 +76,6 @@
     "arm": "control",
     "slot": "12:00"
   },
-  "decidedAt": "2026-12-04T05:33:08.734Z"
+  "decidedAt": "2026-12-04T05:33:08.734Z",
+  "productionClaimedAt": "2026-12-04T05:49:45+00:00"
 }
