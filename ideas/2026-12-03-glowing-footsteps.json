@@ -60,7 +60,7 @@
   "scoreNotes": "Hook 8.5, twist 8.5, stakes 8, visual variety 8, shareability 8. Test arm: only engine changes to mystery, everything else is the default (everyday, global, underdog, rule opening, code shapes, am_michael). Audience can spot the bright double prints one beat before Raka.",
   "sources": [],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T09:30:00+00:00",
   "test": {
@@ -68,5 +68,6 @@
     "variable": "engine",
     "arm": "test",
     "slot": "12:00"
-  }
+  },
+  "decidedAt": "2026-12-04T05:53:04.296Z"
 }
