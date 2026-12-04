@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-04-frozen-words",
+  "title": "The Word Frozen Too High",
+  "rule": "In this Arctic town, every word you say freezes in the air until spring.",
+  "engine": "mystery",
+  "world": "new world",
+  "environment": "A tiny Arctic town in endless winter: wooden houses on stilts with steaming chimneys, a main street full of hanging ice letters like chandeliers, the frozen harbour with a fishing hut, the town hall stage with a giant star lantern, a school where nobody talks in class, and a hill under green northern lights.",
+  "setting": "fantastical",
+  "rakaRole": "detective",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In this Arctic town every spoken word freezes into ice letters and hangs where it was said until spring thaws them, so nobody gossips in winter. On festival night someone smashes the giant star lantern, nobody says a thing, and Raka has to find the one frozen word that gives the culprit away.",
+  "hook": "In this Arctic town, every word freezes in the air until spring. Someone just said 'oops'.",
+  "twist": "The frozen 'oops' hangs four metres up, higher than any mouth in town, which only fits the mayor standing on the stilts he used to hang the lantern himself.",
+  "clues": [
+    "Proof: Mrs. Lund's 'good morning' blocks her own door, two lovers' 'goodbye' hangs over the harbour all winter",
+    "Words freeze at the height of the speaker's mouth (kids' words hang low, the giant fisherman's high)",
+    "The stage stilts lie in the snow behind the town hall",
+    "The mayor talks in whispers all week, tiny letters",
+    "A shiny 'oops' glints way above everyone's heads"
+  ],
+  "finalLine": "Spring always tells.",
+  "shareReason": "A fair clue mystery viewers can solve one beat early, with a true fact about breath that freezes.",
+  "style": "low-poly 3D",
+  "styleNotes": "Faceted low-poly town in icy pastels with glowing green aurora, frozen words as chunky crystal letters that catch the light, low-poly suits the cut-ice look of the rule.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, newcomer detective",
+      "look": "low-poly Raka, orange parka, fogged goggles"
+    },
+    {
+      "name": "Mayor Halvard",
+      "role": "culprit",
+      "look": "low-poly, very tall hat, white beard, tiny voice"
+    },
+    {
+      "name": "Mrs. Lund",
+      "role": "proof, words block her door",
+      "look": "low-poly, knitted shawl"
+    },
+    {
+      "name": "Big Olaf",
+      "role": "suspect, giant fisherman",
+      "look": "low-poly, huge beard, fish basket"
+    },
+    {
+      "name": "Ada",
+      "role": "suspect, lantern maker",
+      "look": "low-poly, goggles, soot on cheeks"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.1,
+  "scoreNotes": "Hook 8.5, twist 8, stakes 7, visual variety 9, shareability 8. Mystery with a fair height clue, Raka as detective.",
+  "sources": [
+    {
+      "fact": "In Yakutia, when it drops below minus 50 C you can hear your own breath freeze, a sound locals call 'the whisper of the stars'.",
+      "url": "https://arctic-russia.ru/article/yakutia-a-journey-into-the-cold/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-04T00:45:00+00:00"
+}

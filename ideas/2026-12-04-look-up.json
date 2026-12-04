@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-04-look-up",
+  "title": "Two Words From Me at Eighty",
+  "rule": "In this town, on your tenth birthday, you get one phone call from yourself at eighty.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "A small 1969 town: a living room with a wooden TV set and a rotary phone on a lace doily, a diner with a jukebox and milkshake counter, the school hall where kids compare their calls, a street of front porches and TV aerials, a flat tar rooftop with a deckchair under a huge moon, and an old people's home in the present with the same rotary phone by the bed.",
+  "setting": "historical: a small town in 1969",
+  "rakaRole": "older Raka looking back",
+  "opening": "image",
+  "narration": "first person",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In 1969 every kid in Raka's town gets one call from their future self on their tenth birthday, full of lottery numbers and warnings. Raka's call lasts three seconds, and old Raka says only two words.",
+  "hook": "On my tenth birthday, I got a phone call from myself, aged eighty. He said two words.",
+  "twist": "Old Raka, now eighty, makes the call himself and we learn 'Look up' was never life advice: it was timed to the exact second ten-year-old Raka looked up from the phone and saw Mira on the roof across the street, the girl he would be married to for sixty years.",
+  "clues": [
+    "Proof: Gloria's future self gives her a stock tip, Benny's tells him never to eat the diner's fish",
+    "The call comes at 10:56 pm on 20 July 1969, while the whole town stares at the moon landing on TV",
+    "Old Raka's voice cracks and he laughs before hanging up",
+    "A girl's window across the street is open and her room is empty",
+    "Old Raka's ring and a wedding photo on the wall of the care home"
+  ],
+  "finalLine": "Look up. I did.",
+  "shareReason": "A warm love story with a famous real night in it, sent to a partner or grandparent.",
+  "style": "3D clay",
+  "styleNotes": "Stop-motion style clay figures with thumbprint texture in a warm 1969 palette (mustard, teal, burnt orange) and a cool blue moonlight for the rooftop, clay suits the handmade nostalgia of an old man looking back.",
+  "cast": [
+    {
+      "name": "Raka (10)",
+      "role": "hero, gets the shortest call",
+      "look": "clay boy, bowl haircut, striped T-shirt"
+    },
+    {
+      "name": "Raka (80)",
+      "role": "narrator, makes the call",
+      "look": "clay old man, cardigan, wedding ring"
+    },
+    {
+      "name": "Mira",
+      "role": "girl on the roof",
+      "look": "clay girl, headband, telescope"
+    },
+    {
+      "name": "Gloria",
+      "role": "proof, gets a stock tip",
+      "look": "clay girl, cat-eye glasses"
+    },
+    {
+      "name": "Benny",
+      "role": "proof, warned about the fish",
+      "look": "clay boy, freckles, cowlick"
+    },
+    {
+      "name": "Dad",
+      "role": "watching the TV",
+      "look": "clay man, moustache, armchair"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.4,
+  "scoreNotes": "Hook 9.5, twist 8, stakes 8, visual variety 7, shareability 8.5. Historical new world, older Raka looking back (a role not used yet), image opening. Not part of the test week.",
+  "sources": [
+    {
+      "fact": "An estimated 650 million people watched Armstrong's televised image on 20 July 1969 (NASA). Use as the 'You see,' beat: 650 million people looked at a screen, one girl looked up.",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-04T00:45:00+00:00"
+}

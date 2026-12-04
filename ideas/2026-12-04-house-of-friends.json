@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-04-house-of-friends",
+  "title": "Sixty Thousand Friends",
+  "rule": "In this town, your house grows one room for every friend you have.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A bright everyday town: Raka's one-room shed with a tin roof and a buzzing wild hive in the old apple tree, the popular kid Max's forty-room mansion with balloons on every balcony, a school canteen, a birthday party with an empty guest list, a flower meadow behind the allotments, and by the end a honeycomb-shaped tower poking through the clouds.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "image",
+  "narration": "first person",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In Raka's town every friend adds a room to your house, so Max has forty rooms and Raka lives in one with his mum and a hamster. Raka needs one more room before winter, and making friends has never worked for him.",
+  "hook": "My house grew sixty thousand rooms last night. Because of bees.",
+  "twist": "The rule counts anyone who would know you anywhere, so the wild hive Raka has fed every morning for a year counts as a friend each, and his shed becomes a honeycomb tower bigger than the whole town.",
+  "clues": [
+    "Proof: Max's mansion sprouts a balcony when a new kid says hi, a lonely uncle's flat shrinks to a phone box",
+    "Plan one: giving out free cookies, one room appears and vanishes the same day",
+    "Plan two: paying a kid to be his friend, the room is made of cardboard",
+    "Every morning Raka puts out a saucer of sugar water by the apple tree and says hi to the bees",
+    "Bees follow him to school and never sting him"
+  ],
+  "finalLine": "Sixty thousand friends. One honey jar.",
+  "shareReason": "A lonely-kid win with a real science fact, sent to the friend who talks to animals.",
+  "style": "2D cartoon characters in a painted 3D world",
+  "styleNotes": "Flat outlined bean-head characters in a hand-painted ink-lined 3D town, houses grow room by room like stacking toy blocks with gold sparkle flashes, honey yellows against a cool sky, same look as the 8 Dec control so only the opening differs.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, lives in one room",
+      "look": "2D Raka, striped jumper, bee on his nose"
+    },
+    {
+      "name": "Max",
+      "role": "most popular kid, forty rooms",
+      "look": "2D, slick hair, party hat, phone always out"
+    },
+    {
+      "name": "Mum",
+      "role": "shares the one room",
+      "look": "2D, nurse uniform, tired smile"
+    },
+    {
+      "name": "Uncle Bram",
+      "role": "proof, flat shrinks to a phone box",
+      "look": "2D, big beard, tiny flat"
+    },
+    {
+      "name": "The bees",
+      "role": "the loophole",
+      "look": "round 2D bees with dot eyes, in swarms"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.5,
+  "scoreNotes": "Hook 9, twist 8, stakes 8.5, visual variety 8.5, shareability 8.5. Test arm for 8 Dec: opening 'image' (flash-forward line first, the rule as line 2 within 4 s), every other value at its default (everyday, loophole, global, underdog, code shapes, am_michael narrator plus Raka on am_puck). Auto-approved by the idea agent: autopilot autoApproveIdeas is on and test-week ideas at 7.5 or higher are approved.",
+  "sources": [
+    {
+      "fact": "A honey bee colony grows up to a maximum of about 60,000 workers (University of Delaware MAAREC).",
+      "url": "https://canr.udel.edu/maarec/honey-bee-biology/the-colony-and-its-organization/"
+    },
+    {
+      "fact": "In a 2005 study, honeybees learned to pick out one human face in photos with better than 80 percent accuracy and remembered it for at least two days. Later work says they learn face-like patterns, so phrase it as 'bees can learn your face from a photo'.",
+      "url": "https://phys.org/news/2005-12-bees-human.html"
+    }
+  ],
+  "language": "English",
+  "status": "approved",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-04T00:45:00+00:00",
+  "test": {
+    "postDate": "2026-12-08",
+    "variable": "opening",
+    "arm": "test",
+    "slot": "12:00"
+  }
+}

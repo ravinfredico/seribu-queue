@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-04-walking-shoes",
+  "title": "My Shoes Walk to My Bully",
+  "rule": "In this town, your shoes walk you to whoever needs you most.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A sunny everyday town: a school yard with a crooked basketball hoop and lost-shoe bin, a corner bakery with a queue of shuffling shoes, a row of terraced houses with doorstep shoe racks, a rainy bus shelter, the bully's quiet grey house with one pair of small shoes by the door, and a hill park with a bench and a lone kite.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In Raka's town shoes march people to whoever needs them, so nurses never sit down and grandmas always get visitors. Raka's shoes only ever drag him to one door: the house of Theo, the boy who flushes his homework every Monday.",
+  "hook": "In this town, your shoes walk you to whoever needs you most. Mine walk me to my bully.",
+  "twist": "Theo is alone at home every evening, and his own shoes have been walking him to Raka's doorstep for months, where he always turned back at the gate, so the bully needed Raka as much as Raka was dragged to him.",
+  "clues": [
+    "Proof: a nurse's shoes sprint her across three streets, a grandma's slippers drag her grandson's sneakers to her door",
+    "Theo's house has only one small pair of shoes by the door, never a grown-up pair",
+    "Muddy small footprints on Raka's garden path every morning that stop at the gate",
+    "Theo's sneakers are worn out only at the toes, like someone who stops and turns around a lot",
+    "Theo always knows what Raka had for dinner"
+  ],
+  "finalLine": "Two pairs. One doorstep.",
+  "shareReason": "Anyone who was bullied, or was the bully, and the friend you send it to with 'this is us'.",
+  "style": "2D cartoon characters in a painted 3D world",
+  "styleNotes": "Flat outlined bean-head kids standing in a hand-painted ink-lined 3D town with warm afternoon light, shoes drawn extra big and expressive with motion lines so the walking rule reads instantly, same look as the 8 Dec test arm so only the opening differs.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, dragged around by his shoes",
+      "look": "2D Raka, yellow hoodie, giant red sneakers"
+    },
+    {
+      "name": "Theo",
+      "role": "the bully, secretly lonely",
+      "look": "2D, tall, buzz cut, scuffed grey sneakers"
+    },
+    {
+      "name": "Nurse Abena",
+      "role": "proof, shoes never let her sit",
+      "look": "2D, blue scrubs, sprinting white clogs"
+    },
+    {
+      "name": "Grandma Rosa",
+      "role": "proof, her slippers summon visitors",
+      "look": "2D, round glasses, pink fluffy slippers"
+    },
+    {
+      "name": "Mum",
+      "role": "Raka's mum, works late",
+      "look": "2D, apron, ponytail"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.8,
+  "scoreNotes": "Hook 9, twist 8.5, stakes 9, visual variety 8, shareability 9. Control arm for 8 Dec (opening test): every default (everyday, twist, global, underdog, rule opening, code shapes, am_michael narrator plus Raka on am_puck). Strong simple core: the kid you fear is the kid who needs you. Not a sacrifice twist. Auto-approved by the idea agent: autopilot autoApproveIdeas is on and test-week ideas at 7.5 or higher are approved.",
+  "sources": [
+    {
+      "fact": "People can recognise themselves and their friends from only lights on their joints while walking (Cutting and Kozlowski 1977), used for the 'You see,' line: a walk is as personal as a face.",
+      "url": "https://researchconnect.buffalo.edu/en/publications/recognizing-friends-by-their-walk-gait-perception-without-familia/"
+    }
+  ],
+  "language": "English",
+  "status": "approved",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-04T00:45:00+00:00",
+  "test": {
+    "postDate": "2026-12-08",
+    "variable": "opening",
+    "arm": "control",
+    "slot": "19:00"
+  }
+}

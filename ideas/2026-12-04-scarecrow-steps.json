@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-04-scarecrow-steps",
+  "title": "The Scarecrows Come Closer",
+  "rule": "In this village, every time you waste food, the scarecrows take one step closer.",
+  "engine": "horror-lite",
+  "world": "new world",
+  "environment": "A misty farm valley village: pumpkin fields with crooked scarecrows on poles, a long wooden dinner table in a barn under hanging lanterns, Raka's cottage with a round window over the vegetable patch, a muddy lane lined with straw bales, a windmill with a creaking sail, and a moonlit crow tree full of eyes.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "am_michael",
+  "rakaVoice": "am_puck",
+  "pitch": "In this valley the scarecrows shuffle one step closer to your house every time you scrape food in the bin, and Raka hates peas. One night he counts nine scarecrows standing in his garden.",
+  "hook": "In this village, every time you waste food, the scarecrows take one step closer. I hate peas.",
+  "twist": "The scarecrows were never coming for Raka, they were coming for his leftovers to feed the starving winter crows, and once he starts carrying the scraps out himself they go back to the fields, all except one small scarecrow still wearing his lost red hat.",
+  "clues": [
+    "Proof: a farmer's son drops his crusts and a scarecrow is suddenly by his gate, the baker's burnt loaves bring one to her window",
+    "The scarecrows never look at Raka, only at the bin",
+    "Straw trails go from the bin to the crow tree every morning",
+    "The crows grow thinner as winter comes",
+    "Raka's red hat vanished from the washing line"
+  ],
+  "finalLine": "One still wears my hat.",
+  "shareReason": "Kid-safe spooky story with a real food-waste fact, sent to the picky eater in the family.",
+  "style": "burlap and straw 3D",
+  "styleNotes": "Stop-motion look with stitched burlap faces, real-looking straw fibres and button eyes in a misty orange and indigo palette, the soft craft textures keep the scarecrows creepy but harmless.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, picky eater",
+      "look": "burlap-and-felt Raka, red woolly hat, wellies"
+    },
+    {
+      "name": "The scarecrows",
+      "role": "the creeping threat",
+      "look": "sackcloth heads, stitched smiles, straw hands, patched coats"
+    },
+    {
+      "name": "Little scarecrow",
+      "role": "final chill",
+      "look": "small sack head, Raka's red hat"
+    },
+    {
+      "name": "Granny Oona",
+      "role": "cook who warns him",
+      "look": "felt, shawl, wooden spoon"
+    },
+    {
+      "name": "The crows",
+      "role": "the real reason",
+      "look": "black felt crows with shiny bead eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.2,
+  "scoreNotes": "Hook 9, twist 7.5, stakes 8, visual variety 8, shareability 8. Horror-lite with a harmless turn and one last chill, Raka as rule-breaker.",
+  "sources": [
+    {
+      "fact": "In 2022 the world wasted 1.05 billion tonnes of food, the equivalent of one billion meals every day (UNEP Food Waste Index 2024, via UN News).",
+      "url": "https://news.un.org/en/story/2024/03/1148036"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-04T00:45:00+00:00"
+}
