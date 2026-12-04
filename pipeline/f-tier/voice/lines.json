@@ -1,0 +1,315 @@
+{
+ "seed": 7,
+ "voices": {
+  "NARRATOR": "narrator_michael",
+  "RAKA": "raka_puck",
+  "BLAZE": "blaze_echo"
+ },
+ "say": {
+  "S tier": "Ess tier",
+  "F tier": "Eff tier",
+  "an F.": "an Eff.",
+  "says F.": "says Eff.",
+  "Theo": "Theeo"
+ },
+ "lines": [
+  {
+   "who": "NARRATOR",
+   "text": "In this town, every kid gets a superpower at ten. Mine is ranked dead last.",
+   "ex": 0.75,
+   "dir": "excited"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Mia flies to school every morning. Her dog flies after her.",
+   "ex": 0.6,
+   "dir": "lively"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Big Theo lifts the school bus whenever it gets a flat.",
+   "ex": 0.6,
+   "dir": "lively"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And Blaze melts lunch trays with his bare hands. For fun.",
+   "ex": 0.6,
+   "dir": "lively, deadpan tag",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "I'm Raka. On the Power Ranking board, I'm number four hundred and twelve. Out of four hundred and twelve.",
+   "ex": 0.4,
+   "dir": "deadpan"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "My power? I can talk to ants.",
+   "ex": 0.5,
+   "dir": "matter of fact",
+   "pause": 0.25
+  },
+  {
+   "who": "RAKA",
+   "text": "Morning, Queen Pip.",
+   "ex": 0.55,
+   "dir": "warm"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "She waves one leg back. That's the whole show.",
+   "ex": 0.35,
+   "dir": "deadpan",
+   "pause": 0.18
+  },
+  {
+   "who": "NARRATOR",
+   "text": "In the cafeteria, the S tier table floats near the ceiling. I eat by the bins.",
+   "ex": 0.45,
+   "dir": "flat"
+  },
+  {
+   "who": "BLAZE",
+   "text": "Hey, Ant Boy! Get your little friends to carry your tray!",
+   "ex": 0.8,
+   "dir": "taunting",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Nova is the only kid who says hi. She's A tier. She flies low, so I can hear her.",
+   "ex": 0.5,
+   "dir": "warm"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "But weird little things keep happening to me.",
+   "ex": 0.55,
+   "dir": "intrigued"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "I lose a pencil almost every day. Next morning, it's back on my desk.",
+   "ex": 0.5,
+   "dir": "curious"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Every time Blaze corners me, he trips. His shoelaces are tied together. Every time.",
+   "ex": 0.6,
+   "dir": "amused"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The crumbs I drop at lunch vanish, in one perfect line.",
+   "ex": 0.5,
+   "dir": "curious"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And the anthill behind the bike shed is shaped like a tiny thumbs up.",
+   "ex": 0.55,
+   "dir": "amused",
+   "pause": 0.25
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Wait. Who keeps tying Blaze's shoes?",
+   "ex": 0.6,
+   "dir": "puzzled",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Nobody, I guess. Nobody helps an F.",
+   "ex": 0.35,
+   "dir": "sad, deadpan",
+   "pause": 0.3
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then comes Hero Day.",
+   "ex": 0.6,
+   "dir": "building"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The whole town packs the square, under the giant hero statue on the clock tower.",
+   "ex": 0.65,
+   "dir": "excited"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Principal Strand stretches his neck over the crowd to read the top ranks.",
+   "ex": 0.55,
+   "dir": "amused"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Blaze takes a bow. Fireworks burst out of his palms.",
+   "ex": 0.7,
+   "dir": "showy"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "One spark hits the tower. Then, crack.",
+   "ex": 0.7,
+   "dir": "tense",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The statue snaps off. A stone hero the size of a house, falling at the crowd.",
+   "ex": 0.9,
+   "dir": "panicked"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Luckily, this town is full of heroes.",
+   "ex": 0.6,
+   "dir": "hopeful",
+   "pause": 0.22
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Unluckily, they all panic at the same time.",
+   "ex": 0.3,
+   "dir": "deadpan"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Theo pushes and sinks into the road. Blaze's fire just makes it hot.",
+   "ex": 0.75,
+   "dir": "panicked comic"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Nova grabs my hand to fly me out. Everyone else is running.",
+   "ex": 0.8,
+   "dir": "urgent"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then something taps my shoe. Queen Pip. Looking up at me. Waiting.",
+   "ex": 0.4,
+   "dir": "hushed",
+   "pause": 0.2
+  },
+  {
+   "who": "RAKA",
+   "text": "Please.",
+   "ex": 0.35,
+   "dir": "whisper",
+   "pause": 1.1
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The ground turns black.",
+   "ex": 0.5,
+   "dir": "hushed awe"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Out of every crack, every drain, every lawn in town. Ants. Billions of them.",
+   "ex": 0.85,
+   "dir": "big, excited"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The statue stops, right above Blaze's head.",
+   "ex": 0.7,
+   "dir": "tense relief"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And slowly, gently, it floats down onto the square, on a black carpet that walks.",
+   "ex": 0.55,
+   "dir": "wonder",
+   "pause": 0.18
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Nobody had ever asked how many ants were listening.",
+   "ex": 0.5,
+   "dir": "warm"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You see, scientists counted. About twenty quadrillion ants on Earth. Two and a half million for every person.",
+   "ex": 0.65,
+   "dir": "lively"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "All together, they outweigh every wild bird and every wild mammal on the planet. Combined.",
+   "ex": 0.6,
+   "dir": "lively",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And this town's share had been listening to me the whole time.",
+   "ex": 0.5,
+   "dir": "warm"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "My pencil never came back by itself. They carried it home.",
+   "ex": 0.45,
+   "dir": "tender"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Blaze's shoelaces never tied themselves. That was the night shift.",
+   "ex": 0.55,
+   "dir": "amused"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "My crumbs didn't vanish. That was payday.",
+   "ex": 0.55,
+   "dir": "amused"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And the anthill was never just a shape. It was them, telling me I was doing fine.",
+   "ex": 0.5,
+   "dir": "tender",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Blaze looks at the ants. Then at his shoes.",
+   "ex": 0.45,
+   "dir": "calm"
+  },
+  {
+   "who": "BLAZE",
+   "text": "Ant Boy... I mean, Raka. Thanks.",
+   "ex": 0.4,
+   "dir": "sheepish",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Next morning, the board still says F.",
+   "ex": 0.45,
+   "dir": "calm"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Queen Pip climbs up onto my badge.",
+   "ex": 0.5,
+   "dir": "warm",
+   "pause": 0.22
+  },
+  {
+   "who": "RAKA",
+   "text": "F tier. Twenty quadrillion friends.",
+   "ex": 0.6,
+   "dir": "proud"
+  }
+ ]
+}
