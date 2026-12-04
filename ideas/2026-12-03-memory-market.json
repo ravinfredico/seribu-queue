@@ -61,9 +61,10 @@
     }
   ],
   "language": "English",
-  "status": "new",
+  "status": "approved",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T18:00:00+00:00",
   "scriptFile": "pipeline/memory-market/SCRIPT.md",
-  "scriptStatus": "review"
+  "scriptStatus": "review",
+  "decidedAt": "2026-12-04T05:22:04.335Z"
 }
