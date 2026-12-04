@@ -10,7 +10,7 @@
   "rakaRole": "underdog",
   "opening": "rule",
   "narration": "first person",
-  "voice": "am_puck",
+  "voice": "am_michael",
   "rakaVoice": "am_puck",
   "pitch": "Every kid in town gets a superpower on their tenth birthday, and Raka got the worst one ever ranked: he can talk to ants. The S-tier kids call him Ant Boy, but nobody has ever asked how many ants are listening.",
   "hook": "In this town, everyone gets a superpower. Mine is F tier: I can talk to ants.",
@@ -77,5 +77,10 @@
     "slot": "12:00"
   },
   "decidedAt": "2026-12-04T05:33:08.734Z",
-  "productionClaimedAt": "2026-12-04T05:49:45+00:00"
+  "slug": "f-tier",
+  "scriptFile": "pipeline/f-tier/SCRIPT.md",
+  "scriptStatus": "review",
+  "voices": [
+    "am_echo"
+  ]
 }
