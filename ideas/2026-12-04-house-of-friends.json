@@ -66,7 +66,7 @@
     }
   ],
   "language": "English",
-  "status": "approved",
+  "status": "new",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-04T00:45:00+00:00",
   "test": {
@@ -77,5 +77,6 @@
   },
   "slug": "sixty-thousand-friends",
   "scriptFile": "pipeline/sixty-thousand-friends/SCRIPT.md",
-  "scriptStatus": "review"
+  "scriptStatus": "review",
+  "decidedAt": "2026-12-05T11:50:05.395Z"
 }
