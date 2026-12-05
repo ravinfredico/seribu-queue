@@ -130,7 +130,7 @@ const BALLOONS_FG = (f) => [];
 // ------------------------------------------------------------------ shots
 const S = (id, a, set, light, setup, cam, dof = 0, extra = {}) => ({ id, a, set, light, setup, cam, dof, ...extra });
 const townKids = (f) => [{ kind: 'x4', pos: [3.5 - f * 0.02, 0, -2.5], ry: -1.9, seed: 4, pose: { step: walk(f), expr: 'smile', blink: blink(f, 4) } }, { kind: 'x7', pos: [5.2 - f * 0.02, 0, -3.6], ry: -1.9, seed: 7, pose: { step: walk(f) + 1, expr: 'happy', blink: blink(f, 7) } },
-  { kind: 'x8', pos: [-3.8, 0, -4.2], ry: 2.6, seed: 8, pose: { expr: 'happy', arms: 'wave', wave: f / 3, blink: blink(f, 8) } }, { kind: 'x10', pos: [1.2, 0, -6.5], ry: PI, seed: 10, pose: { step: walk(f) + 2, expr: 'smile' } }];
+  { kind: 'x8', pos: [-7.2, 0, -2.2], ry: 2.6, seed: 8, pose: { expr: 'happy', arms: 'wave', wave: f / 3, blink: blink(f, 8) } }, { kind: 'x10', pos: [1.2, 0, -6.5], ry: PI, seed: 10, pose: { step: walk(f) + 2, expr: 'smile' } }];
 
 const SHOTDEFS = [
   // ================================================================ HOOK: the rule firing everywhere, Raka small in the middle
@@ -363,7 +363,7 @@ const SHOTDEFS = [
     api.chars([{ kind: 'blaze', pos: BLAZE_UNDER, ry: PI - 0.4, pose: { expr: 'shock', arms: 'cover', nod: -0.3, fire: false } }, { kind: 'theo', pos: [SQX - 1.0, -0.55, -2.0], ry: PI - 0.2, pose: { expr: 'shock', arms: 'down' } }], f);
     api.ants.begin(); api.ants.patch(BLAZE_UNDER[0], 0.07, BLAZE_UNDER[2] + 1.2, 2.2, 700, f, null, 2.0, 11); api.ants.end();
     api.fx(f >= F.above && f < F.above + 20 ? [{ kind: 'excl', pos: [BLAZE_UNDER[0] + 1, 2.2, BLAZE_UNDER[2]], size: 0.7, alpha: 1 }] : []);
-  }, G([SQX + 2.6, 0.4, 2.4], [SQX + 0.3, 1.9, -3.4], [SQX + 2.4, 0.45, 2.0], [SQX + 0.3, 2.0, -3.4], 60, 50, 4), 6),
+  }, G([SQX + 5.2, 0.9, 4.8], [SQX + 0.4, 2.2, -3.2], [SQX + 4.9, 0.85, 4.4], [SQX + 0.4, 2.3, -3.2], 60, 50, 4), 4),
   S(42, F.gently - 2, 'square', 'day', (api, lf, f) => {
     squareFall(api, f); antCarpet(api, f);
     api.chars([...crowd(f, 'stunned'), { kind: 'blaze', pos: BLAZE_UNDER, ry: PI - 0.4, pose: { expr: 'shock', arms: 'down', fire: false } }, R([SQX + 8.5, 0, 4.5], -1.2, { expr: 'happy' }, f)], f);
@@ -385,7 +385,7 @@ const SHOTDEFS = [
     const tip = sm((f - F.outweigh - 20) / 50) * 0.26 + (f >= F.combined ? Math.sin((f - F.combined) * 0.6) * 0.04 * Math.max(0, 1 - (f - F.combined) / 20) : 0);
     api.PN.beam.rotation.z = -tip; for (const p of api.PN.pans) p.hang.rotation.z = tip;
     api.setCounter('ANTS > BIRDS + MAMMALS', 'WILD ONES, COMBINED');
-  }, G([P + 3, 4.6, 14], [P + 3, 4.2, 0], [P + 3, 4.2, 12], [P + 3, 4.0, 0], 150, 50, 4), 0),
+  }, G([P + 3, 4.6, 19], [P + 3, 4.6, 0], [P + 3, 4.6, 17.5], [P + 3, 4.4, 0], 150, 50, 4), 0),
   S(46, F.share - 2, 'square', 'day', (api, lf, f) => {
     squareFall(api, f); antCarpet(api, f);
     api.chars([R([SQX + 8.5, 0, 4.5], 0.4, { expr: 'happy', arms: 'wave', wave: lf / 3 }, f)], f);
@@ -398,7 +398,7 @@ const SHOTDEFS = [
     api.CLS.pencil.position.set(pp[0], pp[1] + 0.03, pp[2]); api.CLS.pencil.rotation.set(0, 0.6, seg === 1 ? PI / 2 : 0);
     api.ants.begin(); for (let i = 0; i < 10; i++) api.ants.one(pp[0] - 0.15 + i * 0.035, pp[1], pp[2], 0.6, 0.9, seg === 1 ? -PI / 2 : 0); api.ants.line(path, 30, f, 0.006, 0.9); api.ants.end();
     api.fx([{ kind: 'zzz', pos: [K + 4, 2.8, 1], size: 0.6, alpha: 0.8 }]);
-  }, G([K + 7.2, 1.0, 3.4], [K + 5.6, 0.7, 1.6], [K + 6.9, 1.4, 3.0], [K + 5.2, 1.0, 1.3], 80, 44, 4), 8),
+  }, G([K + 6.6, 0.9, 2.7], [K + 5.5, 0.6, 1.6], [K + 6.4, 1.4, 2.4], [K + 5.1, 1.1, 1.2], 80, 44, 4), 8),
   S(48, F.laces2 - 2, 'hall', 'night', (api, lf, f) => {
     api.chars([{ kind: 'blaze', pos: [H - 1.8, 0, 0.2], ry: -2.3, pose: { expr: 'angry', step: 0.4, arms: 'palms', knot: f >= F.night, fire: false } }], f);
     api.ants.begin(); for (let i = 0; i < 24; i++) { const a = i / 24 * PI * 2 + f * 0.08; api.ants.one(H - 1.85 + Math.cos(a) * 0.22, 0.02 + (i % 3) * 0.04, 0.55 + Math.sin(a) * 0.12, a + PI / 2, 0.9); } api.ants.end();
@@ -415,22 +415,22 @@ const SHOTDEFS = [
     api.fx(f >= F.them ? [{ kind: 'thumb', pos: [38.8, 1.25, -10.2], size: 0.55 * sm((f - F.them) / 8), alpha: 1 }] : []);
   }, G([39.8, 0.7, -8.4], [38.5, 0.45, -10.5], [39.5, 0.6, -8.8], [38.5, 0.4, -10.5], 90, 40, -4), 10),
   S(51, F.fine - 4, 'town', 'day', (api, lf, f) => {
-    api.chars([R([36.4, 0, -8.6], 2.3, { expr: 'happy', bend: 0.2, lookY: 0.5, arms: 'down' }, f)], f);
-  }, G([35.3, 1.25, -7.1], [36.4, 1.25, -8.6], [35.4, 1.25, -7.25], [36.4, 1.25, -8.6], 40, 40, 4), 10),
+    api.chars([R([39.9, 0, -8.9], -2.45, { expr: 'happy', bend: 0.15, lookY: 0.4, arms: 'down' }, f)], f);
+  }, G([38.9, 1.2, -10.1], [39.9, 1.25, -8.9], [39.0, 1.2, -10.0], [39.9, 1.25, -8.9], 40, 40, 4), 10),
   // ================================================================ PAYOFF: Blaze's thanks, the board, Queen Pip on the badge
   S(52, F.look - 2, 'square', 'day', (api, lf, f) => {
     squareFall(api, f); antCarpet(api, f);
     const shoes = f >= F.shoes;
     api.chars([{ kind: 'blaze', pos: [SQX + 7.2, 0, 3.2], ry: 0.9, pose: { expr: shoes ? 'worried' : 'shock', nod: shoes ? 0.55 : 0.3, lookY: shoes ? 1 : 0.6, arms: 'down', fire: false, knot: false } }, R([SQX + 8.5, 0, 4.5], -2.3, { expr: 'neutral' }, f)], f);
-  }, G([SQX + 5.4, 1.4, 5.6], [SQX + 7.4, 1.4, 3.4], [SQX + 5.6, 1.3, 5.3], [SQX + 7.4, 1.25, 3.4], 70, 40, -4), 8),
+  }, G([SQX + 9.4, 1.4, 2.2], [SQX + 7.3, 1.3, 3.3], [SQX + 9.2, 1.3, 2.4], [SQX + 7.3, 1.2, 3.3], 70, 40, -4), 8),
   S(53, F.thanks - 2, 'square', 'day', (api, lf, f) => {
     squareFall(api, f); antCarpet(api, f);
     const bow = f >= F.thx - 4;
     api.chars([{ kind: 'blaze', pos: [SQX + 7.2, 0, 3.2], ry: 0.9, pose: { expr: bow ? 'smile' : 'worried', talk: f < F.thx + 12, arms: bow ? 'bow' : 'down', bend: bow ? 0.55 : 0, fire: false } }, R([SQX + 8.5, 0, 4.5], -2.3, { expr: bow ? 'happy' : 'neutral' }, f)], f);
   }, G([SQX + 10.4, 1.3, 5.6], [SQX + 7.6, 1.3, 3.6], [SQX + 10.1, 1.25, 5.3], [SQX + 7.6, 1.25, 3.6], 60, 40, 4), 8),
   S(54, F.morning2 - 2, 'town', 'day', (api, lf, f) => {
-    api.chars([R([-5.4, 0, -6.2], PI - 0.15, { expr: 'happy', lookY: 0.6, nod: -0.3, arms: 'hips' }, f), ...townKids(f)], f);
-  }, G(boardPt(2.8, 5.4, 0.8), boardPt(3.8, 0, 0), boardPt(3.0, 4.4, 0.4), boardPt(3.6, 0, 0), 60, 44, -4), 4),
+    api.chars([R(boardPt(0, 3.2, -0.6), PI + 0.25, { expr: 'happy', lookY: 0.6, nod: -0.3, arms: 'hips' }, f), ...townKids(f)], f);
+  }, G(boardPt(2.2, 11.0, 0.8), boardPt(3.9, 0, 0), boardPt(2.3, 9.6, 0.4), boardPt(3.6, 0, 0), 60, 44, -4), 4),
   S(55, F.climbs - 2, 'town', 'day', (api, lf, f) => {
     const rp = [-3.6, 0, -4.2], ry = -0.35; const b = badgeAt(rp, ry);
     const t = sm(lf / (F.badge - F.climbs + 6)); const pp = [b[0] + Math.sin(ry) * 0.03, lerp(0.5, b[1] - 0.02, t), b[2] + Math.cos(ry) * 0.03];
