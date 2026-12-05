@@ -42,6 +42,18 @@ the only shapes allowed: section 2 lists five engines.
     every style.
 13. **The narrator must have feeling (4 Dec 2026).** Kokoro's flat delivery was rejected. Use the expressive voice in
     section 6 "Voice".
+14. **Characters are ALWAYS 2D in a 3D world (4 Dec 2026).** Every episode: flat 2D cartoon characters (the
+    cartoon-3d-short toon.ts bean heads and stick limbs, plum ink, cast.ts billboards lit by cardshade.ts) standing in a
+    rich 3D world, like his references. The idea's "style" now sets the WORLD's look only (knitted, clay, blocky, felt,
+    comic-book, painted, ...) and the characters' outfits and palette. Never 3D-mesh characters.
+15. **inkbeat-shorts (4 Dec 2026).** The AI with CB skill at .claude/skills/inkbeat-shorts/ is used only where it does
+    not clash with cartoon-3d-short. Ravin chose cartoon-3d-short for every clash: 2D characters (not inkbeat's 3D
+    family), the camera that holds about 80% of frames with ease-out bursts (not 56 beats a minute), the mix (music 5
+    to 10 dB under the voice, -15 LUFS) and our captions (yellow motif word, no labels painted in the world). What we
+    take from inkbeat: the word-anchored plan, its look rules (crisp not milky, mean L* 50 to 54 on day frames, a clear
+    key light with definite shadows, warm against cool in every frame, coloured shadows, no grain, at least 12 props in
+    every framing, real scale), the physical plausibility checks, the determinism rules and its QA scripts
+    (flicker.py, analyze_pacing.py, a 2 fps contact sheet and a muted read). Section 7 lists where.
 
 ## 1. The rule (the premise)
 - Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.
@@ -156,7 +168,7 @@ Each idea JSON adds: "rule", "engine" ("twist", "loophole", "mystery", "escalati
 ("everyday" or "new world"), "setting", "rakaRole", "opening" ("rule" or "image"), "twist" (the ending in one sentence, hidden from the hook),
 "clues" (list), "finalLine", "shareReason". Reject ideas whose twist is guessable from the rule.
 Every idea also names its look, so Ravin sees the style before approving:
-- "style": short label, e.g. "blocky 3D", "2D cartoon characters in a painted 3D world", "3D toon", "3D clay",
+- "style": short label for the WORLD (characters are always 2D cards, section 0 item 14), e.g. "blocky 3D", "painted 3D", "3D toon", "3D clay",
   "knitted 3D", "felt 3D", "low-poly 3D", "voxel 3D". Pick the style that serves this story best and vary it between episodes.
 - **No "2D in 2D" (Ravin, 3 Dec 2026): the world is always 3D.** 2D characters (flat cartoon, chalk, paper cutout,
   doodle) are allowed only standing in a 3D world (the cartoon-3d-short look). Never a fully flat 2D world or backdrop.
@@ -165,7 +177,7 @@ Every idea also names its look, so Ravin sees the style before approving:
 If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only fill it when it is empty.
 
 ## 6. Look and production
-- **Style: the idea's "style", "styleNotes" and "cast"** decide the look. Build every character in that style. The world is always 3D (no "2D in 2D").
+- **Style: the idea's "style", "styleNotes" and "cast"** decide the world's look and the characters' outfits and palette. Characters are always flat 2D cards lit by the scene (section 0 item 14), the world is in the idea's style. The world is always 3D (no "2D in 2D").
   If the idea has no style, use the default blocky 3D town (design/style-samples/round2/blocky.html): rounded box
   characters with a drawn face decal, bright saturated houses, brick paths, trees, sky gradient, strong sun with soft
   shadows, warm grade. Raka is redrawn in the episode's style. Write "style" into job.json and into every new
@@ -240,7 +252,7 @@ The numbers are cartoon-3d-short SKILL.md "Pipeline" steps, with this skill's ad
    there) and it has its "## Jokes" list (section 4b).
 3. **Voice**: the expressive voice in section 6, one direction per line, word timings in voice/words.json, hand-fixed.
    Listen check: report the pace in words per second and confirm each line's direction is audible.
-4. **Shot plan**: start from cartoon-3d-short templates/bridge/story.ts conventions. SHOTS, XFADE, FLASH_AT after the
+4. **Shot plan**: plan first, anchored to words (inkbeat SKILL.md section 2: every shot and beat keyed to (line, "phrase", occurrence), never a typed time, light follows the acts, a readable PLAN.md), then cartoon-3d-short templates/bridge/story.ts conventions. SHOTS, XFADE, FLASH_AT after the
    hook, CAMS glides (camera grammar in section 6), KICKS, DOF, FOREGROUND props in about 1 in 3 shots, reactions 0 to
    3 frames before their word.
 5. **World**, in the idea's style but with the skill's full machinery, ported from templates/bridge/:
@@ -250,19 +262,19 @@ The numbers are cartoon-3d-short SKILL.md "Pipeline" steps, with this skill's ad
      build.ts real building parts and kit props with sight-line culling.
    - world.ts sky shader, fog in the horizon colour, a far background layer, one living layer.
    - Set dressing minimums from section 6 (8 to 15 props per set, light pools, light shafts or glow where they fit).
-6. **Characters**: built in the idea's style, lit by the scene light (cardshade.ts or the style's equivalent), never
+6. **Characters**: flat 2D cards (toon.ts, cast.ts, cardshade.ts) dressed in the idea's style, lit by the scene light (cardshade.ts or the style's equivalent), never
    emissive or unlit. Blinks, walk cycles, faces that act every line. Portraits saved for config/cast.json.
 7. **Post**: the skill's composer chain in a plain postprocessing EffectComposer inside useFrame(..., 1): ink (outlines
    on 3D geometry, adapted to the style), lens blur, bloom, neutral tone map, grade, MSAA. Pixel values scale with
    output height / 1920. All of them in every style.
 8. **Sound**: the template kit (timeline, sfx_gen, sfx, music, instruments, dsp, mix), event table from the locked
    picture, music by engine, silence beat, standard mix. Report LUFS and true peak.
-9. **Look checks**: stills at the busiest moments, every clue, every joke's visual and the reveal. Side-by-side sheets
+9. **Look checks**: stills at the busiest moments, every clue, every joke's visual and the reveal. Check the inkbeat look rules (section 0 item 15, numbers in inkbeat references/look-and-ink.md and sets-and-materials.md: mean L* 50 to 54 on day frames, 12 or more props per framing) and its physical plausibility list (inkbeat SKILL.md section 4: no camera inside geometry, props held in hands, nothing through walls, named actions shown). Side-by-side sheets
    (templates/scripts/sbs_sheet.py) against the skill's references/frames/ AND design/style-refs/ (Ravin's picks). A
    separate verifier (a sub-agent that did not build it) scores lighting, depth, textures, prop density, characters and
    composition from 0 to 10 and must give 7 or more on each. Fix and re-check until it does. Save one still per shot
    to jobs/<slug>/stills/.
-10. **Preview QA**: render a 540p preview of the whole video in the session (gl swangle, concurrency 1 is fine), mux the
+10. **Preview QA**: also run inkbeat scripts/flicker.py and scripts/analyze_pacing.py on the preview (report the pacing numbers, the camera target stays cartoon-3d-short's), a 2 fps contact sheet eye-checked for interpenetration and empty frames, and a muted read of it. Render a 540p preview of the whole video in the session (gl swangle, concurrency 1 is fine), mux the
    mix, and run templates/scripts/short_qa.py on it (black, white, frozen, pop frames, loudness). Fix what it finds.
    The 2K render stays on Ravin's RTX.
 11. **Deliver**: subtitles, job.json, caption.txt, script.md, sources.md, checklist.json, status.json "queued", push.
