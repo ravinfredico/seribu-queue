@@ -366,9 +366,9 @@ const SHOTDEFS = [
   }, G([SQX + 2.5, 1.45, -9.2], [SQX + 0.4, 1.5, -3.3], [SQX + 2.3, 1.4, -8.6], [SQX + 0.4, 1.7, -3.3], 60, 52, 4), 3, { fo: 0.3 }),
   S(42, F.gently - 2, 'square', 'day', (api, lf, f) => {
     squareFall(api, f); antCarpet(api, f);
-    api.chars([...crowd(f, 'stunned'), { kind: 'blaze', pos: BLAZE_UNDER, ry: PI - 0.4, pose: { expr: 'shock', arms: 'down', fire: false } }, R([SQX + 8.5, 0, 4.5], -1.2, { expr: 'happy' }, f)], f);
+    api.chars([...crowd(f, 'stunned', ['x4', 'x5', 'x10', 'x11']), { kind: 'blaze', pos: BLAZE_UNDER, ry: PI - 0.4, pose: { expr: 'shock', arms: 'down', fire: false } }, R([SQX + 8.5, 0, 4.5], -1.2, { expr: 'happy' }, f)], f);
     api.ants.begin(); const s = statueAt(f); api.ants.patch(s.pos[0], 0.07, s.pos[2] + 3, 3.2, 900, f, null, 2.0, 13); api.ants.end();
-  }, G([SQX + 14, 5, 12], [SQX + 3, 1.4, -1], [SQX + 13, 3.8, 10.5], [SQX + 4, 1.0, 0], 130, 50, -4), 0),
+  }, G([SQX + 17, 7.5, 15], [SQX + 1.5, 3.6, -2.5], [SQX + 16, 5.8, 13.5], [SQX + 4.5, 2.4, 0.5], 130, 52, -4), 0),
   S(43, F.asked - 2, 'square', 'day', (api, lf, f) => {
     squareFall(api, f); antCarpet(api, f);
     api.chars([R([SQX + 8.5, 0, 4.5], -0.6, { expr: 'smile', arms: 'down' }, f), ...crowd(f, 'stunned', ['x0', 'x1', 'x2', 'x3', 'x4', 'x5', 'x11'])], f);

@@ -1,16 +1,5 @@
 {
-  "state": "done",
-  "requestId": "framing-fix-20261207",
-  "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-07T12:17:40.891Z",
-  "finishedAt": "2026-12-07T12:25:29.762Z",
-  "renderSeconds": 462,
-  "output": {
-    "folder": "2026-12-06_f-tier-b",
-    "width": 1440,
-    "height": 2560,
-    "durationSec": 136.6,
-    "audio": true,
-    "bytes": 355805737
-  }
+  "state": "queued",
+  "requestId": "sharp-fix-20261207",
+  "requestedAt": "2026-12-07T12:44:04.000Z"
 }

@@ -79,6 +79,9 @@ const Inner: React.FC<{ id: number }> = ({ id }) => {
   cam.getWorldDirection(fwd); fpt.set(r.look[0], r.look[1], r.look[2]);
   fx.lens.focus = Math.max(0.05, fpt.sub(cam.position).dot(fwd) - (view ? 0 : dofAt(id).fo));
   fx.lens.cInf = view ? r.dof : dofAt(id).cInf;
+  // postprocessing copies near/far into the effect shaders only once, at construction (near 0.05). Every shot sets its
+  // own near (0.005 to 0.12), so sync them each frame or the lens blur decodes depth wrong (subjects blur, walls stay sharp).
+  for (const p of composer.passes as any[]) { const u = p.fullscreenMaterial?.uniforms; if (u?.cameraNear) { u.cameraNear.value = cam.near; u.cameraFar.value = cam.far; } }
   gradeFor(fx.grade, r.grade === "golden" ? "golden" : "day");
   return <primitive object={world.root} dispose={null} />;
 };
