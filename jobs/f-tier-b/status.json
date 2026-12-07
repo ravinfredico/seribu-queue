@@ -1,6 +1,16 @@
 {
-  "state": "rendering",
+  "state": "done",
   "requestId": "sharp-fix-2-20261207",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-07T12:52:50.468Z"
+  "startedAt": "2026-12-07T12:52:50.468Z",
+  "finishedAt": "2026-12-07T13:00:12.643Z",
+  "renderSeconds": 440,
+  "output": {
+    "folder": "2026-12-06_f-tier-b",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 136.6,
+    "audio": true,
+    "bytes": 436639266
+  }
 }
