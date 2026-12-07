@@ -1,0 +1,32 @@
+﻿00 1.00 ok    | In this town, everyone is a serial killer. Except me. | In this town, everyone is a serial killer, except me.
+01 1.00 ok    | The baker sharpens his bread knife every morning. It's taller than he is. | the baker sharpens his bread knife every morning. It's taller than he is.
+02 0.89 ok    | Mrs. Okafor digs a fresh hole in her garden every night. "For tulips." She has never planted a tulip. | Mrs. Okaw forgives a fresh hole in her garden every night for tulips. She has never planted a tulip.
+03 1.00 ok    | The mailman doesn't knock. He's just... already inside. | The mailman doesn't knock, he's just already inside.
+04 0.81 CHECK | I'm Raka. I moved here Tuesday. I've checked my lock two hundred and twelve times. | I'm Raka. I moved here Tuesday. I've checked my lock 212 times.
+05 1.00 ok    | So I made a plan. Blend in. | So I made a plan, blend in.
+06 1.00 ok    | I bought a knife. A butter knife. It was all I could hold without shaking. | I bought a knife, a butter knife. It was all I could hold without shaking.
+07 1.00 ok    | I practiced my scary stare in the mirror. The mirror looked bored. | I practiced my scary stare in the mirror. The mirror looked bored.
+08 1.00 ok    | I am... very dangerous. | I am very dangerous."
+09 0.83 CHECK | But weird little things kept happening. | The weird little things kept happening.
+10 1.00 ok    | Nobody in town locks their door. Not one. | Nobody in town locks their door, not one.
+11 1.00 ok    | Every evening, a casserole appears on my porch. | Every evening, a casserole appears on my porch.
+12 0.89 ok    | The mayor throws a party every year. Twenty-five years, and nobody's been hurt. | The mayor throws a party every year, 25 years, and nobody's been hurt.
+13 1.00 ok    | And the kids cross the street when they see me. Even the scary ones. | And the kids cross the street when they see me, even the scary ones.
+14 1.00 ok    | Wait. Why is everyone scared of me? | Wait, why is everyone scared of me?
+15 0.86 ok    | Then came the town picnic. One long table. Four hundred knives. | Then came the town picnic, one long table, 400 knives.
+16 0.86 ok    | I reached for the salt. Four hundred knives slowly went down. | I reached for the salt. 400 knives slowly went down.
+17 1.00 ok    | Luckily, nobody screamed. | Luckily, nobody screamed.
+18 1.00 ok    | Unluckily, that's because they all fainted. | Unluckily, that's because they all fainted.
+19 1.00 ok    | Please. Just tell us your... method. | Please just tell us your method.
+20 0.90 ok    | My method? I didn't have one. That was the problem. | My method? I didn't have one. That was a problem.
+21 0.94 ok    | You see, rattlesnakes carry deadly venom. But when two males fight, they don't bite. They wrestle. | You see, rattlesnakes carry deadly venom, but when two males bite, they don't bite. They wrestle.
+22 1.00 ok    | When everyone is dangerous, nobody starts anything. They all know each other's moves. | When everyone is dangerous, nobody starts anything. They all know each other's moves.
+23 0.86 ok    | Except mine. Nobody could figure out mine. | Except mine, nobody can figure out mine.
+24 0.86 ok    | The unlocked doors? Nobody dared break in. | The unlocked doors? Nobody dare break in.
+25 1.00 ok    | The casseroles? Peace offerings. | The Casseroles' peace offerings.
+26 0.84 CHECK | Twenty-five safe years? Everyone was too busy watching everyone. | 25 safe years, everyone was too busy watching everyone.
+27 0.88 ok    | The kids? They'd seen me practicing my stare. | The kids? They'd see me practicing my stare.
+28 1.00 ok    | Now I'm the most feared man in town. With a butter knife. | Now I'm the most feared man in town with a butter knife.
+29 1.00 ok    | Last night, a new family moved in. Lovely people. They smiled and waved. | Last night, a new family moved in. Lovely people. They smiled and waved.
+30 1.00 ok    | The whole town locked their doors. | The whole town locked their doors.
+31 1.00 ok    | I'll bring a casserole. | I'll bring a casserole.

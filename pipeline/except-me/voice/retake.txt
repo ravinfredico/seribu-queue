@@ -1,0 +1,86 @@
+﻿python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher 
+rate limits and faster downloads.
+At line:1 char:553
++ ... $env:PATH"; & $py pipeline/except-me/voice/retake.py 31 16 19 28 *> p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of 
+these features.
+loaded PerthNet (Implicit) at step 250,000
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 1/1000 [00:00<08:10,  2.04it/s]
+Sampling:   0%|          | 4/1000 [00:00<02:06,  7.88it/s]
+Sampling:   1%|          | 7/1000 [00:00<01:20, 12.26it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:57, 17.16it/s]
+Sampling:   1%|▏         | 14/1000 [00:01<00:51, 19.11it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<00:42, 23.01it/s]
+Sampling:   2%|▏         | 22/1000 [00:01<00:37, 26.23it/s]
+Sampling:   2%|▎         | 25/1000 [00:01<00:38, 25.52it/s]
+Sampling:   3%|▎         | 28/1000 [00:01<00:37, 26.13it/s]
+Sampling:   3%|▎         | 32/1000 [00:01<00:33, 29.24it/s]
+Sampling:   4%|▎         | 36/1000 [00:01<00:30, 31.50it/s]
+Sampling:   4%|▍         | 40/1000 [00:01<00:28, 33.47it/s]
+Sampling:   4%|▍         | 44/1000 [00:01<00:29, 32.33it/s]
+Sampling:   5%|▍         | 48/1000 [00:02<00:29, 32.72it/s]
+Sampling:   5%|▌         | 52/1000 [00:02<00:34, 27.69it/s]
+Sampling:   6%|▌         | 55/1000 [00:02<00:35, 26.97it/s]
+Sampling:   6%|▌         | 58/1000 [00:02<00:35, 26.53it/s]
+Sampling:   6%|▌         | 62/1000 [00:02<00:33, 28.12it/s]
+Sampling:   6%|▋         | 65/1000 [00:02<00:32, 28.51it/s]
+Sampling:   7%|▋         | 69/1000 [00:02<00:30, 30.48it/s]
+Sampling:   7%|▋         | 73/1000 [00:02<00:29, 30.96it/s]
+Sampling:   8%|▊         | 77/1000 [00:03<00:32, 28.77it/s]
+Sampling:   8%|▊         | 80/1000 [00:03<00:31, 28.95it/s]
+Sampling:   8%|▊         | 84/1000 [00:03<00:30, 30.20it/s]
+Sampling:   9%|▊         | 87/1000 [00:03<00:35, 25.40it/s]
+retake 16 3.39
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 4/1000 [00:00<00:28, 34.78it/s]
+Sampling:   1%|          | 8/1000 [00:00<00:27, 36.34it/s]
+Sampling:   1%|          | 12/1000 [00:00<00:31, 31.09it/s]
+Sampling:   2%|▏         | 16/1000 [00:00<00:34, 28.16it/s]
+Sampling:   2%|▏         | 19/1000 [00:00<00:35, 27.83it/s]
+Sampling:   2%|▏         | 22/1000 [00:00<00:37, 25.96it/s]
+Sampling:   2%|▎         | 25/1000 [00:00<00:36, 26.45it/s]
+Sampling:   3%|▎         | 29/1000 [00:01<00:35, 27.05it/s]
+Sampling:   3%|▎         | 33/1000 [00:01<00:34, 28.35it/s]
+Sampling:   4%|▎         | 36/1000 [00:01<00:35, 27.33it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:36, 26.63it/s]
+Sampling:   4%|▍         | 42/1000 [00:01<00:34, 27.43it/s]
+Sampling:   4%|▍         | 45/1000 [00:01<00:37, 25.78it/s]
+Sampling:   5%|▍         | 48/1000 [00:01<00:38, 24.97it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:39, 23.76it/s]
+Sampling:   5%|▌         | 54/1000 [00:02<00:39, 23.93it/s]
+Sampling:   6%|▌         | 57/1000 [00:02<00:37, 24.87it/s]
+Sampling:   6%|▌         | 59/1000 [00:02<00:34, 26.99it/s]
+retake 19 2.11
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 3/1000 [00:00<00:33, 30.00it/s]
+Sampling:   1%|          | 6/1000 [00:00<00:35, 28.20it/s]
+Sampling:   1%|          | 11/1000 [00:00<00:29, 33.76it/s]
+Sampling:   2%|▏         | 16/1000 [00:00<00:26, 36.83it/s]
+Sampling:   2%|▏         | 20/1000 [00:00<00:25, 37.85it/s]
+Sampling:   2%|▏         | 24/1000 [00:00<00:29, 32.74it/s]
+Sampling:   3%|▎         | 28/1000 [00:00<00:32, 30.31it/s]
+Sampling:   3%|▎         | 32/1000 [00:00<00:29, 32.64it/s]
+Sampling:   4%|▎         | 37/1000 [00:01<00:28, 34.36it/s]
+Sampling:   4%|▍         | 41/1000 [00:01<00:28, 33.36it/s]
+Sampling:   4%|▍         | 45/1000 [00:01<00:28, 33.30it/s]
+Sampling:   5%|▍         | 49/1000 [00:01<00:27, 34.61it/s]
+Sampling:   5%|▌         | 54/1000 [00:01<00:26, 36.16it/s]
+Sampling:   6%|▌         | 58/1000 [00:01<00:26, 35.48it/s]
+Sampling:   6%|▌         | 62/1000 [00:01<00:27, 33.79it/s]
+Sampling:   7%|▋         | 66/1000 [00:02<00:31, 29.44it/s]
+Sampling:   7%|▋         | 71/1000 [00:02<00:27, 33.51it/s]
+Sampling:   8%|▊         | 76/1000 [00:02<00:25, 36.01it/s]
+Sampling:   8%|▊         | 81/1000 [00:02<00:24, 37.38it/s]
+Sampling:   8%|▊         | 85/1000 [00:02<00:24, 37.67it/s]
+Sampling:   9%|▉         | 88/1000 [00:02<00:26, 34.42it/s]
+retake 28 3.36
+speech 88.9s after squeeze, tempo x1.098
+dur 85.00s words 305 wps 3.59 unmatched 16 gaps>0.25 total (minus silence beat 1.12) 0.00s

@@ -6,6 +6,8 @@ import { FourAmBellShort, FOURAM_FRAMES } from "./videos/fouram/FourAmBell";
 import { HeaviestCoatShort, HEAVIESTCOAT_FRAMES } from "./videos/heaviestcoat/HeaviestCoat";
 import { LooseThreadShort, LOOSETHREAD_FRAMES } from "./videos/loosethread/LooseThread";
 import { FTierBShort, FTIERB_FRAMES } from "./videos/ftierb/FTierB";
+import { ExceptMeCast, SHEET_W, SHEET_H } from "./videos/exceptme/CastSheet";
+import { ExceptMeShort, EXCEPTME_FRAMES } from "./videos/exceptme/ExceptMe";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -16,5 +18,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LooseThreadShort" component={LooseThreadShort} durationInFrames={LOOSETHREAD_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FourAmBellShort" component={FourAmBellShort} durationInFrames={FOURAM_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FTierBShort" component={FTierBShort} durationInFrames={FTIERB_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="ExceptMeShort" component={ExceptMeShort} durationInFrames={EXCEPTME_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="ExceptMeCast"component={ExceptMeCast} durationInFrames={1} fps={30} width={SHEET_W} height={SHEET_H} />
   </>
 );

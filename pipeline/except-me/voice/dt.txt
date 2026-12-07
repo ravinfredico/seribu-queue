@@ -1,0 +1,61 @@
+﻿python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher 
+rate limits and faster downloads.
+At line:1 char:401
++ ... S='ignore'; & 'C:\Users\ravin\seribu-tts\venv\Scripts\python.exe' def ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of 
+these features.
+loaded PerthNet (Implicit) at step 250,000
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 1/1000 [00:00<09:00,  1.85it/s]
+Sampling:   0%|          | 3/1000 [00:00<03:03,  5.42it/s]
+Sampling:   1%|          | 6/1000 [00:00<01:34, 10.56it/s]
+Sampling:   1%|          | 9/1000 [00:00<01:09, 14.19it/s]
+Sampling:   1%|          | 12/1000 [00:01<01:00, 16.28it/s]
+Sampling:   2%|▏         | 15/1000 [00:01<00:53, 18.35it/s]
+Sampling:   2%|▏         | 18/1000 [00:01<00:49, 19.93it/s]
+Sampling:   2%|▏         | 21/1000 [00:01<00:48, 20.21it/s]
+Sampling:   2%|▏         | 24/1000 [00:01<00:46, 21.13it/s]
+Sampling:   3%|▎         | 27/1000 [00:01<00:45, 21.33it/s]
+Sampling:   3%|▎         | 30/1000 [00:01<00:44, 21.72it/s]
+Sampling:   3%|▎         | 33/1000 [00:01<00:43, 22.19it/s]
+Sampling:   4%|▎         | 36/1000 [00:02<00:42, 22.49it/s]
+Sampling:   4%|▍         | 39/1000 [00:02<00:42, 22.58it/s]
+Sampling:   4%|▍         | 42/1000 [00:02<00:42, 22.44it/s]
+Sampling:   4%|▍         | 45/1000 [00:02<00:42, 22.29it/s]
+Sampling:   5%|▍         | 48/1000 [00:02<00:42, 22.43it/s]
+Sampling:   5%|▌         | 51/1000 [00:02<00:41, 22.91it/s]
+Sampling:   5%|▌         | 54/1000 [00:02<00:41, 22.87it/s]
+Sampling:   6%|▌         | 57/1000 [00:03<00:45, 20.52it/s]
+Sampling:   6%|▌         | 60/1000 [00:03<00:50, 18.49it/s]
+Sampling:   6%|▌         | 62/1000 [00:03<00:53, 17.51it/s]
+Sampling:   6%|▋         | 64/1000 [00:03<00:56, 16.59it/s]
+Sampling:   7%|▋         | 66/1000 [00:03<00:58, 15.89it/s]
+Sampling:   7%|▋         | 68/1000 [00:03<01:00, 15.44it/s]
+Sampling:   7%|▋         | 68/1000 [00:03<00:53, 17.53it/s]
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 1/1000 [00:00<02:28,  6.73it/s]
+Sampling:   0%|          | 4/1000 [00:00<00:57, 17.33it/s]
+Sampling:   1%|          | 8/1000 [00:00<00:38, 25.95it/s]
+Sampling:   1%|          | 12/1000 [00:00<00:32, 30.64it/s]
+Sampling:   2%|▏         | 17/1000 [00:00<00:28, 34.31it/s]
+Sampling:   2%|▏         | 21/1000 [00:00<00:27, 35.18it/s]
+Sampling:   3%|▎         | 26/1000 [00:00<00:26, 36.67it/s]
+Sampling:   3%|▎         | 31/1000 [00:00<00:24, 39.49it/s]
+Sampling:   4%|▎         | 36/1000 [00:01<00:23, 41.12it/s]
+Sampling:   4%|▍         | 41/1000 [00:01<00:22, 42.31it/s]
+Sampling:   5%|▍         | 46/1000 [00:01<00:22, 43.15it/s]
+Sampling:   5%|▌         | 51/1000 [00:01<00:22, 42.88it/s]
+Sampling:   6%|▌         | 56/1000 [00:01<00:21, 43.08it/s]
+Sampling:   6%|▌         | 61/1000 [00:01<00:21, 43.07it/s]
+Sampling:   7%|▋         | 66/1000 [00:01<00:21, 44.30it/s]
+Sampling:   7%|▋         | 71/1000 [00:01<00:20, 44.92it/s]
+Sampling:   8%|▊         | 76/1000 [00:01<00:20, 45.45it/s]
+Sampling:   8%|▊         | 81/1000 [00:02<00:19, 46.36it/s]
+Sampling:   8%|▊         | 82/1000 [00:02<00:23, 39.75it/s]
+median f0 129.0

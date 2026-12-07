@@ -1,0 +1,33 @@
+{
+  "slug": "except-me",
+  "number": 7,
+  "priority": 1,
+  "title": "In This Town: Except Me",
+  "compositionId": "ExceptMeShort",
+  "outputFolder": "2026-12-08_except-me",
+  "postDate": "2026-12-08",
+  "postTime": "19:00",
+  "projectDir": "pipeline/except-me",
+  "mix": "pipeline/except-me/audio/mix.wav",
+  "events": "pipeline/except-me/events.json",
+  "words": "pipeline/except-me/voice/words.json",
+  "frames": 2550,
+  "fps": 30,
+  "durationSec": 85.0,
+  "cast": ["raka", "baker", "okafor", "mailman", "mayor", "mum", "dad", "kid"],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "ideaId": "2026-12-07-except-me",
+  "style": "painted 3D toon (mromidev cartoon-3d-short look)",
+  "createdAt": "2026-12-07T18:00:00+07:00",
+  "createdBy": "Claude Code session (with Ravin)",
+  "series": "In this town",
+  "note": "Ravin asked to send it to the studio right away (7 Dec 2026). The 19:00 slot on 8 Dec is a placeholder: move it in the app. See checklist.json for the steps that were shortened."
+}
