@@ -604,7 +604,7 @@ const api = {
     PN.beam.rotation.z = 0; for (const p of PN.pans) p.hang.rotation.z = 0;
     cast.ants.begin(); cast.ants.end();
   },
-  setCounter(text, sub) { const C = PN.counter; const key = text + '|' + sub; if (C.last === key) return; C.last = key; const g = C.cv.getContext('2d'); g.fillStyle = '#1d2a5c'; g.fillRect(0, 0, 1600, 520); g.lineWidth = 20; g.strokeStyle = '#ffd23a'; g.strokeRect(10, 10, 1580, 500); g.fillStyle = '#ffffff'; g.font = `900 ${text.length > 14 ? 118 : 150}px ${FONT}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 800, 210); g.fillStyle = '#ffd23a'; g.font = `900 90px ${FONT}`; g.fillText(sub, 800, 400); C.tex.needsUpdate = true; },
+  setCounter(text, sub) { const C = PN.counter; const key = text + '|' + sub; if (C.last === key) return; C.last = key; const g = C.cv.getContext('2d'); g.fillStyle = '#1d2a5c'; g.fillRect(0, 0, 1600, 520); g.lineWidth = 20; g.strokeStyle = '#ffd23a'; g.strokeRect(10, 10, 1580, 500); g.fillStyle = '#ffffff'; { let fs = 150; g.font = `900 ${fs}px ${FONT}`; while (fs > 60 && g.measureText(text).width > 1460) { fs -= 4; g.font = `900 ${fs}px ${FONT}`; } } g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, 800, 210); g.fillStyle = '#ffd23a'; g.font = `900 90px ${FONT}`; g.fillText(sub, 800, 400); C.tex.needsUpdate = true; },
   // statue pose: drop 0..1 (snapped off and falling), tilt (rad), y override
   statue(pos, rx, rz) { SQ.statue.position.set(...pos); SQ.statue.rotation.set(rx || 0, 0, rz || 0); },
   // ant carpet spread: r = metres from each source, sources [[x,z,weight]]

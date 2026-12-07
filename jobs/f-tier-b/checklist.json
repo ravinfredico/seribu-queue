@@ -52,7 +52,7 @@
       "n": "9",
       "name": "Look checks",
       "status": "skipped by Ravin",
-      "evidence": "Stills reviewed for every shot during the build and the framing fixed. Ravin asked to skip the rest and go straight to rendering (5 Dec 2026), so there was no verifier score and only 3 stills were saved in jobs/f-tier-b/stills."
+      "evidence": "Stills reviewed for every shot during the build and the framing fixed. Ravin asked to skip the rest and go straight to rendering (5 Dec 2026), so there was no verifier score and only 3 stills were saved in jobs/f-tier-b/stills. Re-render fix (7 Dec 2026, Claude Code session): Ravin watched the first render and approved four fixes: hook shots 3-4 (camera was inside a house and behind a hedge), hidden subjects in shots 16, 18, 19, 20, 41, 43, 47 (camera behind heads, inside the brick fence, extras on the lens), focus on faces (new per-shot fo offset in story.js/FTierB.tsx) and the fact board crop in shots 44-45 (board fits the frame, counter text auto-sized). Stills for every changed shot checked and saved to jobs/f-tier-b/stills/."
     },
     {
       "n": "10",

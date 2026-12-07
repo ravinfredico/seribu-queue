@@ -1,16 +1,5 @@
 {
-  "state": "done",
-  "requestId": "initial",
-  "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-05T11:55:20.542Z",
-  "finishedAt": "2026-12-05T12:07:47.847Z",
-  "renderSeconds": 729,
-  "output": {
-    "folder": "2026-12-06_f-tier-b",
-    "width": 1440,
-    "height": 2560,
-    "durationSec": 136.6,
-    "audio": true,
-    "bytes": 348104885
-  }
+  "state": "queued",
+  "requestId": "framing-fix-20261207",
+  "requestedAt": "2026-12-07T12:13:58.000Z"
 }

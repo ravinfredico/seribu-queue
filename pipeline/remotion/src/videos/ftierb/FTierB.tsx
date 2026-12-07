@@ -77,7 +77,7 @@ const Inner: React.FC<{ id: number }> = ({ id }) => {
   const view = props().view;
   const r = view ? poseView(world.api, view, f, cam) : poseShot(world.api, id, f, cam);
   cam.getWorldDirection(fwd); fpt.set(r.look[0], r.look[1], r.look[2]);
-  fx.lens.focus = Math.max(0.05, fpt.sub(cam.position).dot(fwd));
+  fx.lens.focus = Math.max(0.05, fpt.sub(cam.position).dot(fwd) - (view ? 0 : dofAt(id).fo));
   fx.lens.cInf = view ? r.dof : dofAt(id).cInf;
   gradeFor(fx.grade, r.grade === "golden" ? "golden" : "day");
   return <primitive object={world.root} dispose={null} />;
