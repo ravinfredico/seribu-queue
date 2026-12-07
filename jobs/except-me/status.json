@@ -1,6 +1,16 @@
 {
-  "state": "rendering",
+  "state": "done",
   "requestId": "initial",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-07T11:44:53.471Z"
+  "startedAt": "2026-12-07T11:44:53.471Z",
+  "finishedAt": "2026-12-07T11:51:35.028Z",
+  "renderSeconds": 388,
+  "output": {
+    "folder": "2026-12-08_except-me",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 85,
+    "audio": true,
+    "bytes": 123614454
+  }
 }
