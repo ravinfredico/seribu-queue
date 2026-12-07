@@ -10,7 +10,7 @@
     { "n": "7", "name": "Post", "status": "pass", "evidence": "ExceptMe.tsx: InkPass, LensBlur, Bloom, NEUTRAL tone map, Grade in a plain EffectComposer inside useFrame(..., 1), MSAA 4" },
     { "n": "8", "name": "Sound", "status": "pass", "evidence": "pipeline/except-me/audio/exceptme_audio.py, mix.wav -15.00 LUFS, -1.05 dBTP, 85.000 s, silence beat before line 30" },
     { "n": "9", "name": "Look checks", "status": "fail", "evidence": "Stills of every shot reviewed by the builder (jobs/except-me/stills, three framing passes). No separate verifier agent and no sbs sheets: skipped to queue now at Ravin's request." },
-    { "n": "10", "name": "Preview QA", "status": "fail", "evidence": "No 540p preview render or short_qa.py run in the session: skipped to queue now at Ravin's request. Run short_qa.py on final.mp4 after the app renders it." },
+    { "n": "10", "name": "Preview QA", "status": "pass", "evidence": "short_qa.py on the first 2K final.mp4 (render 1, 7 Dec 19:51): 1440x2560 30 fps 2550 frames 85.000 s, AAC 48 kHz 2ch, -15.0 LUFS, LRA 3.2, peak -0.9 dBFS, silence beat 80.86-81.33 s, no black/white/frozen frames. Pops at 918-919, 1230, 2290 = planned kicks; 2053-2056 = bow-to-run snap in shot 25 (fixed: eased over 6 f); 1111 = first frame after a cut (re-check). Contact sheets in pipeline/remotion/out/exceptme/qa. Also fixed from the sheets: Raka missing in shot 10 (creep-in moved up to 20% toward far look points, now capped at ~0.9 m), kids leaving frame in shot 13, cake covering the party crowd (12, 26), the stare replay (27). Run short_qa.py again on render 2." },
     { "n": "11", "name": "Deliver", "status": "pass", "evidence": "job.json, caption.txt, script.md, sources.md, stills/, status.json queued" }
   ]
 }

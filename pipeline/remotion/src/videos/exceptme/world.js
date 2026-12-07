@@ -265,7 +265,7 @@ function setKnives(kfn, show = true) { knives.visible = knifeHandles.visible = s
   knives.instanceMatrix.needsUpdate = true; knifeHandles.instanceMatrix.needsUpdate = true; }
 setKnives(() => 0);
 // the mayor's 25-candle cake (night party)
-const cake = new THREE.Group(); cake.position.set(0, 0.9, 0); square.add(cake);
+const cake = new THREE.Group(); cake.position.set(-2.0, 0.9, 0); square.add(cake); // left of centre so the crowd behind it stays in view
 cyl(0.9, 0.9, 0.5, '#f6b8c8', cake, 0, 0.25, 0, 32); cyl(0.65, 0.65, 0.45, '#fbf6ee', cake, 0, 0.72, 0, 32); cyl(0.4, 0.4, 0.4, '#f6b8c8', cake, 0, 1.14, 0, 32);
 for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2; sph(0.06, '#e85a8a', cake, Math.cos(a) * 0.9, 0.5, Math.sin(a) * 0.9); }
 const flames = []; for (let i = 0; i < 25; i++) { const r = i < 14 ? 0.78 : i < 22 ? 0.55 : 0.2, n = i < 14 ? 14 : i < 22 ? 8 : 3, j = i < 14 ? i : i < 22 ? i - 14 : i - 22, y = i < 14 ? 0.5 : i < 22 ? 0.95 : 1.34;

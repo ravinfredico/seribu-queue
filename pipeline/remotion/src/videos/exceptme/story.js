@@ -153,9 +153,9 @@ const PLAN = [
     api.doors((i) => (i === 0 ? 0 : sm((lf - 6 - (i >> 1) * 3) / 6)));
     const list = [];
     for (let d = 2; d < 14; d += 2) { const [, , z] = doorPos(d); list.push(P(NEIGH[(d >> 1) % NEIGH.length], [ST - 3.9, 0, z + 1.2], 1.8, { expr: 'happy', arms: 'wave', wave: Math.sin(f * 0.4 + d), look: 0.7 }, { hop: Math.max(0, Math.sin(f * 0.25 + d)) * 0.08 })); }
-    list.push(P('raka', [ST - 2.2, 0, 2.4], 1.85, { expr: f >= F.notOne ? 'shock' : 'worried', look: f >= F.notOne ? -1 : Math.sin(f * 0.1), arms: 'hold', prop: 'butterknife' }, { react: F.notOne - 1 }));
+    list.push(P('raka', [ST - 2.0, 0, 1.6], 1.85, { expr: f >= F.notOne ? 'shock' : 'worried', look: f >= F.notOne ? -1 : Math.sin(f * 0.1), arms: 'hold', prop: 'butterknife' }, { react: F.notOne - 1 }));
     api.chars(live(list, f));
-  }, C([ST - 1.6, 1.75, 6.6], [ST - 4.2, 1.3, -24], 44), C([ST - 1.7, 1.7, 5.6], [ST - 4.2, 1.3, -26], 42), 0),
+  }, C([ST - 1.5, 1.3, 7.8], [ST - 3.4, 0.8, -24], 44), C([ST - 1.6, 1.3, 7.0], [ST - 3.4, 0.8, -26], 42), 0),
   // 11 every evening, a casserole appears on my porch
   S('street', 'dusk', (api, lf, f) => {
     api.disc([-300, 60, -420]); api.lampAt([ST - 8.6, 2.4, 5]);
@@ -170,7 +170,7 @@ const PLAN = [
     const list = [P('mayor', [SQ + 1.0, 0, -1.0], 2.3, { expr: cheer ? 'proud' : talk(f, 'talk', 'happy', 6), arms: 'wave', wave: Math.sin(f * 0.45) }, { react: F.years })];
     ['n0', 'n1', 'n3', 'walk1', 'n4', 'okafor', 'n5'].forEach((w, i) => list.push(P(w, [SQ - 1.6 + (i % 4) * 1.1, 0, -2.4 - Math.floor(i / 4) * 1.3], 1.8, { expr: cheer ? (i % 2 ? 'laugh' : 'happy') : 'smile', arms: cheer ? 'up' : 'down' }, { hop: cheer ? Math.max(0, Math.sin(f * 0.5 + i)) * 0.18 : 0 })));
     api.chars(live(list, f));
-    const fx = [{ kind: 'glow', pos: [SQ, 2.3, 0.05], size: 2.6, o: 0.55 }];
+    const fx = [{ kind: 'glow', pos: [SQ - 2.0, 2.3, 0.05], size: 2.6, o: 0.55 }];
     if (cheer) for (let k = 0; k < 4; k++) fx.push({ kind: 'confetti', pos: [SQ - 3 + k * 2, 4.2 - ((f - F.years + k * 9) % 60) * 0.05, 0.4], size: 2.4, rot: k });
     api.fx(fx);
   }, C([SQ + 1.4, 2.1, 6.4], [SQ + 0.8, 1.5, -1.8], 46), C([SQ + 1.3, 1.95, 5.0], [SQ + 0.9, 1.5, -1.8], 42), 8),
@@ -178,7 +178,7 @@ const PLAN = [
   S('street', 'day', (api, lf, f) => {
     api.disc([-260, 200, -400]);
     const rz = ST - 14.6 - lf * 0.015;
-    const run = (age, x0) => (age < 0 ? x0 : lerp(x0 + 1.4, ST + 3.0, sm(age / 40)));
+    const run = (age, x0) => (age < 0 ? x0 + 1.4 : lerp(x0 + 1.4, ST + 1.4, sm(age / 70)));
     const k1 = f - (F.seeMe - 30), k2 = f - (F.seeMe - 22), kt = f - F.scary - 6;
     void rz;
     api.chars(live([
@@ -187,7 +187,7 @@ const PLAN = [
       P('kidTough', [run(kt, ST - 3.9), 0, -18.8], 1.85, { expr: kt >= -6 ? 'scared' : 'stern', step: kt >= 0 ? walkStep(f, 3, 2) : undefined, look: kt >= 0 ? 1 : 0 }, { react: F.scary - 1, hop: kt >= -6 && kt < 0 ? Math.abs(Math.sin(f * 2)) * 0.04 : 0 }),
     ], f));
     api.fx(kt >= -6 && kt < 20 ? [{ kind: 'sweat', pos: [ST - 3.6, 1.6, -18.6], size: 0.45 }] : []);
-  }, C([ST - 1.6, 1.35, -10.6], [ST - 1.0, 0.9, -18], 50), C([ST - 1.2, 1.3, -11.2], [ST - 0.2, 0.9, -18.4], 50), 0),
+  }, C([ST - 1.4, 1.35, -11.2], [ST - 1.0, 0.9, -18], 50), C([ST - 1.0, 1.3, -11.8], [ST - 0.4, 0.9, -18.2], 48), 0),
   // 14 Wait. Why is everyone scared of me?
   S('street', 'day', (api, lf, f) => {
     api.disc([-260, 200, -400]);
@@ -281,8 +281,9 @@ const PLAN = [
   // 25 (memory) the casseroles? Peace offerings. (a neighbour leaves one, bows, flees)
   S('street', 'memory', (api, lf, f) => {
     api.lampAt([ST - 8.6, 2.4, 5]); const put = f >= F.peace - 6; api.porch(put, 1);
-    const bow = put ? sm((f - F.peace + 6) / 6) : 0, flee = f >= F.peace + 14;
-    api.chars(live([P('n1', [flee ? lerp(ST - 7.4, ST - 4, sm((f - F.peace - 14) / 14)) : ST - 7.4, 0, 3.0], 1.8, { expr: put ? 'worried' : 'smile', arms: put ? 'down' : 'hold', prop: put ? undefined : 'casserole', step: flee ? walkStep(f, 0, 2) : undefined, look: flee ? 1 : -1 }, { sq: 1 - bow * 0.2 * (flee ? 0 : 1), roll: -bow * 0.35 * (flee ? 0 : 1) })], f));
+    const flee = f >= F.peace + 14, up = flee ? sm((f - F.peace - 14) / 6) : 0; // straightens up over 6 f before running
+    const bow = (put ? sm((f - F.peace + 6) / 6) : 0) * (1 - up);
+    api.chars(live([P('n1', [flee ? lerp(ST - 7.4, ST - 4, sm((f - F.peace - 18) / 16)) : ST - 7.4, 0, 3.0], 1.8, { expr: put ? 'worried' : 'smile', arms: put ? 'down' : 'hold', prop: put ? undefined : 'casserole', step: flee ? walkStep(f, 0, 2) : undefined, look: flee ? 1 : -1 }, { sq: 1 - bow * 0.2, roll: -bow * 0.35 })], f));
     api.fx(put ? [{ kind: 'heart', pos: [ST - 8.0, 1.1, 3.0], size: 0.4 * pop(f - F.peace) }] : []);
   }, C([ST - 4.6, 1.35, 6.4], [ST - 7.8, 0.9, 3.0], 40), C([ST - 5.4, 1.2, 5.6], [ST - 7.8, 0.9, 3.0], 38), 9, { memory: 1 }),
   // 26 (memory) twenty-five safe years? Everyone was too busy watching everyone. (party, all side-eyes)
@@ -290,18 +291,18 @@ const PLAN = [
     api.lampAt([SQ, 3.5, 1]); api.cake(true, f);
     const list = ['mayor', 'n0', 'n1', 'n3', 'walk1', 'n4', 'okafor', 'n5'].map((w, i) => P(w, [SQ - 5.2 + i * 1.4 + (i > 3 ? 1.4 : 0), 0, -1.6 - (i % 2) * 0.5], w === 'mayor' ? 2.3 : 1.8, { expr: f >= F.busy ? 'stare' : 'happy', arms: 'up', look: Math.floor((f + i * 7) / 14) % 2 ? 1 : -1 }, { hop: Math.max(0, Math.sin(f * 0.5 + i)) * 0.12, noBlink: f >= F.busy }));
     api.chars(live(list, f));
-    api.fx([{ kind: 'glow', pos: [SQ, 2.3, 0.05], size: 2.6, o: 0.55 }, { kind: 'confetti', pos: [SQ, 3.8 - (lf % 60) * 0.04, 0.4], size: 3 }]);
+    api.fx([{ kind: 'glow', pos: [SQ - 2.0, 2.3, 0.05], size: 2.6, o: 0.55 }, { kind: 'confetti', pos: [SQ, 3.8 - (lf % 60) * 0.04, 0.4], size: 3 }]);
   }, C([SQ + 1.8, 2.0, 6.4], [SQ + 0.4, 1.4, -1.8], 48), C([SQ + 1.6, 1.9, 5.2], [SQ + 0.4, 1.4, -1.8], 46), 8, { memory: 1 }),
   // 27 (memory) the kids? They'd seen me practicing my stare. (Raka glares on his porch, kids freeze and bolt)
   S('street', 'memory', (api, lf, f) => {
     const seen = f >= F.stare;
     api.chars(live([
       P('raka', [ST - 8.2, 0.4, 4.0], 1.85, { expr: talk(f, 'stern', 'pained', 7), arms: 'hold', prop: 'butterknife', look: 1 }, { roll: Math.sin(f * 0.25) * 0.05 }),
-      P('kid1', [seen ? lerp(ST - 2.9, ST + 3, sm((f - F.stare - 6) / 16)) : ST - 2.9, 0, 6.0], 1.85, { expr: seen ? 'scared' : 'happy', step: walkStep(f, 1, seen ? 2 : 4), look: -1 }, { react: F.stare }),
-      P('kidTough', [seen ? lerp(ST - 3.7, ST + 3.4, sm((f - F.stare - 10) / 16)) : ST - 3.7, 0, 5.4], 1.85, { expr: seen ? 'scared' : 'stern', step: walkStep(f, 2, seen ? 2 : 4), look: -1 }, { react: F.stare + 3 }),
+      P('kid1', [seen ? lerp(ST - 5.7, ST - 2.0, sm((f - F.stare - 6) / 22)) : ST - 5.7 + lf * 0.004, 0, 6.3], 1.85, { expr: seen ? 'scared' : 'happy', step: walkStep(f, 1, seen ? 2 : 4), look: -1 }, { react: F.stare }),
+      P('kidTough', [seen ? lerp(ST - 6.4, ST - 2.4, sm((f - F.stare - 12) / 22)) : ST - 6.4 + lf * 0.004, 0, 6.9], 1.85, { expr: seen ? 'scared' : 'stern', step: walkStep(f, 2, seen ? 2 : 4), look: -1 }, { react: F.stare + 3 }),
     ], f));
-    api.fx(seen ? [{ kind: 'exclaim', pos: [ST - 3.2, 2.3, 5.8], size: 0.45 * pop(f - F.stare) }] : []);
-  }, C([ST - 0.9, 1.35, 8.6], [ST - 8.0, 1.5, 3.9], 40), C([ST - 1.4, 1.35, 8.0], [ST - 8.1, 1.5, 3.9], 38), 0, { memory: 1 }),
+    api.fx(seen ? [{ kind: 'exclaim', pos: [ST - 5.6, 1.75, 6.4], size: 0.45 * pop(f - F.stare) }] : []);
+  }, C([ST - 4.4, 1.3, 9.4], [ST - 7.6, 1.15, 4.4], 42), C([ST - 4.7, 1.25, 8.8], [ST - 7.7, 1.15, 4.4], 40), 0, { memory: 1 }),
   // 28 now I'm the most feared man in town. With a butter knife. (the strut; everyone scrambles aside)
   S('street', 'dusk', (api, lf, f) => {
     api.disc([-300, 60, -420]);
@@ -359,7 +360,9 @@ export const lightAt = (id) => shotById(id).light;
 const rawCam = (s, f) => {
   const len = s.b - s.a, p = clamp((f - s.a) / len), e = 1 - Math.pow(1 - p, 2.2);
   let pos = L3(s.from.pos, s.to.pos, e); const look = L3(s.from.look, s.to.look, e);
-  pos = L3(pos, look, Math.min(0.2, (f - s.a) * 0.0018));
+  // creep-in: about 0.2 %/f toward the look point, capped at ~0.9 m so far-aimed shots don't drive through the subject
+  const dist = Math.hypot(look[0] - pos[0], look[1] - pos[1], look[2] - pos[2]);
+  pos = L3(pos, look, Math.min(0.2, (f - s.a) * 0.0018) * Math.min(1, 4.5 / Math.max(dist, 0.01)));
   return { pos, look, fov: lerp(s.from.fov, s.to.fov, e), roll: lerp(s.from.roll, s.to.roll, e) };
 };
 export function camAt(id, f) {
