@@ -2,9 +2,9 @@
   "state": "failed",
   "requestId": "sharp-fix-20261207",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-07T12:48:05.746Z",
-  "finishedAt": "2026-12-07T12:48:14.504Z",
-  "error": "Error: Module not found: Error: Can't resolve './cast' in 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\videos\\exceptme'",
+  "startedAt": "2026-12-07T12:48:05.715Z",
+  "finishedAt": "2026-12-07T12:48:26.291Z",
+  "error": "Error: Module build failed (from ../../../../../Local/Programs/shorts-studio/resources/runtime/node_modules/@remotion/bundler/dist/esbuild-loader/index.js):",
   "logTail": [
     "20:48:07 Job f-tier-b: FTierBShort, scale 1.3333333333333333, crf 16, gl angle, concurrency 2 (retry 1)",
     "20:48:07 Browser ready: {\"path\":\"C:\\\\Users\\\\ravin\\\\AppData\\\\Roaming\\\\Shorts Studio\\\\remotion-home\\\\node_modules\\\\.remotion\\\\chrome-headless-shell\\\\158.0.8127.2-remotion-v3\\\\win64\\\\chrome-headless-shell-win64\\\\chrome-headless-shell.exe\",\"type\":\"local-puppeteer-browser\"}",
@@ -15,6 +15,20 @@
     "20:48:12 Job f-tier-b: FTierBShort, scale 1.3333333333333333, crf 16, gl angle, concurrency 2 (retry 1)",
     "20:48:12 Browser ready: {\"path\":\"C:\\\\Users\\\\ravin\\\\AppData\\\\Roaming\\\\Shorts Studio\\\\remotion-home\\\\node_modules\\\\.remotion\\\\chrome-headless-shell\\\\158.0.8127.2-remotion-v3\\\\win64\\\\chrome-headless-shell-win64\\\\chrome-headless-shell.exe\",\"type\":\"local-puppeteer-browser\"}",
     "20:48:12 Bundling the Remotion project",
-    "20:48:14 ERROR Error: Module not found: Error: Can't resolve './cast' in 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\videos\\exceptme' | resolve './cast' in 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\videos\\exceptme' |   using description file: C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\package.json (relative path: ./src/videos/exceptme) |     Field 'browser' doesn't contain a valid alias configuration |     using description file: C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\package.json (relative path: ./src/videos/exceptme/cast) |       no extension"
+    "20:48:14 ERROR Error: Module not found: Error: Can't resolve './cast' in 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\videos\\exceptme' | resolve './cast' in 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\videos\\exceptme' |   using description file: C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\package.json (relative path: ./src/videos/exceptme) |     Field 'browser' doesn't contain a valid alias configuration |     using description file: C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\package.json (relative path: ./src/videos/exceptme/cast) |       no extension",
+    "20:48:15 Job f-tier-b: FTierBShort, scale 1.3333333333333333, crf 16, gl angle, concurrency 2 (retry 1)",
+    "20:48:15 Browser ready: {\"path\":\"C:\\\\Users\\\\ravin\\\\AppData\\\\Roaming\\\\Shorts Studio\\\\remotion-home\\\\node_modules\\\\.remotion\\\\chrome-headless-shell\\\\158.0.8127.2-remotion-v3\\\\win64\\\\chrome-headless-shell-win64\\\\chrome-headless-shell.exe\",\"type\":\"local-puppeteer-browser\"}",
+    "20:48:15 Bundling the Remotion project",
+    "20:48:17 Bundle ready",
+    "20:48:17 warn  Status not pushed: GitHub PUT /repos/ravinfredico/seribu-queue/contents/jobs/f-tier-b/status.json: 409 is at 12f6f8541243a868729e4645414fd0ee68f82379 but expected 9daa44941066724d4dd5b6c8f8e5751b11e36a51",
+    "20:48:17 Job f-tier-b: FTierBShort, scale 1.3333333333333333, crf 16, gl angle, concurrency 2 (retry 1)",
+    "20:48:17 Browser ready: {\"path\":\"C:\\\\Users\\\\ravin\\\\AppData\\\\Roaming\\\\Shorts Studio\\\\remotion-home\\\\node_modules\\\\.remotion\\\\chrome-headless-shell\\\\158.0.8127.2-remotion-v3\\\\win64\\\\chrome-headless-shell-win64\\\\chrome-headless-shell.exe\",\"type\":\"local-puppeteer-browser\"}",
+    "20:48:17 Composition FTierBShort: 1080x1920 @30, 4098 frames",
+    "20:48:17 Rendering with concurrency 2",
+    "20:48:19 Bundling the Remotion project",
+    "20:48:21 Bundle ready",
+    "20:48:22 Composition FTierBShort: 1080x1920 @30, 4098 frames",
+    "20:48:22 Rendering with concurrency 2",
+    "20:48:26 ERROR Error: Module build failed (from ../../../../../Local/Programs/shorts-studio/resources/runtime/node_modules/@remotion/bundler/dist/esbuild-loader/index.js): | Error: ENOENT: no such file or directory, open 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\lib\\WordCaptions.tsx' | undefined |     at runWebpack (C:\\Users\\ravin\\AppData\\Local\\Programs\\shorts-studio\\resources\\runtime\\node_modules\\@remotion\\bundler\\dist\\bundle.js:239:23) |     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) |     at async internalBundle (C:\\Users\\ravin\\AppData\\Local\\Programs\\shorts-studio\\resources\\runtime\\node_modules\\@remotion\\bundler\\dist\\bundle.js:243:13)"
   ]
 }
