@@ -1,6 +1,16 @@
 {
-  "state": "rendering",
+  "state": "done",
   "requestId": "fix-qa-1",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-07T11:59:14.784Z"
+  "startedAt": "2026-12-07T11:59:14.784Z",
+  "finishedAt": "2026-12-07T12:05:21.970Z",
+  "renderSeconds": 365,
+  "output": {
+    "folder": "2026-12-08_except-me",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 85,
+    "audio": true,
+    "bytes": 122508214
+  }
 }
