@@ -1,5 +1,6 @@
 {
-  "state": "queued",
+  "state": "rendering",
   "requestId": "framing-fix-20261207",
-  "requestedAt": "2026-12-07T12:13:58.000Z"
+  "machine": "LAPTOP-9Q0TVFC8",
+  "startedAt": "2026-12-07T12:17:40.891Z"
 }
