@@ -1,16 +1,71 @@
 {
-  "note": "Ravin asked to send it to the studio right away (7 Dec 2026, in chat), so this job was queued with the shortened steps marked below instead of stopping at the first fail.",
-  "steps": [
-    { "n": "1", "name": "Facts", "status": "pass", "evidence": "Rattlesnake combat dance (no biting): Britannica combat dance + Arizona-Sonora Desert Museum, in SCRIPT.md and sources.md" },
-    { "n": "2", "name": "Script", "status": "pass", "evidence": "pipeline/except-me/SCRIPT.md, approved by Ravin in chat 7 Dec 2026, Jokes list (15), horror-lite beats" },
-    { "n": "3", "name": "Voice", "status": "pass", "evidence": "Chatterbox, new natural kid reference pipeline/tools/voices/raka_kid.wav (Ravin: raka_puck sounded like a bot), mayor on adult_natural.wav; tighten_voice.py 84.97 s, 3.59 wps; Whisper listen check on every line (check_lines.py), garbled takes 5/7/12 re-taken" },
-    { "n": "4", "name": "Shot plan", "status": "pass", "evidence": "src/videos/exceptme/story.js: one shot per line keyed to words.json, FLASHES, KICKS, DOF per shot, glides, tracking shots, reactions on word anchors, constant motion (Ravin: lots of movement and expressions)" },
-    { "n": "5", "name": "World", "status": "pass", "evidence": "src/videos/exceptme/world.js: street, bakery, home, square, desert with painted canvas textures, lights day/dusk/night/memory, animated doors, knives, cake, wheel, mirror" },
-    { "n": "6", "name": "Characters", "status": "pass", "evidence": "2D toon cards (cast.ts on the skill's toon.ts), cast sheet out/exceptme/cast_0.jpg, breathing, blinks, walk cycles, squash-and-stretch reactions, faints" },
-    { "n": "7", "name": "Post", "status": "pass", "evidence": "ExceptMe.tsx: InkPass, LensBlur, Bloom, NEUTRAL tone map, Grade in a plain EffectComposer inside useFrame(..., 1), MSAA 4" },
-    { "n": "8", "name": "Sound", "status": "pass", "evidence": "pipeline/except-me/audio/exceptme_audio.py, mix.wav -15.00 LUFS, -1.05 dBTP, 85.000 s, silence beat before line 30" },
-    { "n": "9", "name": "Look checks", "status": "fail", "evidence": "Stills of every shot reviewed by the builder (jobs/except-me/stills, three framing passes). No separate verifier agent and no sbs sheets: skipped to queue now at Ravin's request." },
-    { "n": "10", "name": "Preview QA", "status": "pass", "evidence": "short_qa.py on the first 2K final.mp4 (render 1, 7 Dec 19:51): 1440x2560 30 fps 2550 frames 85.000 s, AAC 48 kHz 2ch, -15.0 LUFS, LRA 3.2, peak -0.9 dBFS, silence beat 80.86-81.33 s, no black/white/frozen frames. Pops at 918-919, 1230, 2290 = planned kicks; 2053-2056 = bow-to-run snap in shot 25 (fixed: eased over 6 f); 1111 = first frame after a cut (re-check). Contact sheets in pipeline/remotion/out/exceptme/qa. Also fixed from the sheets: Raka missing in shot 10 (creep-in moved up to 20% toward far look points, now capped at ~0.9 m), kids leaving frame in shot 13, cake covering the party crowd (12, 26), the stare replay (27). Run short_qa.py again on render 2." },
-    { "n": "11", "name": "Deliver", "status": "pass", "evidence": "job.json, caption.txt, script.md, sources.md, stills/, status.json queued" }
-  ]
+ "note": "Ravin asked to send it to the studio right away (7 Dec 2026, in chat), so this job was queued with the shortened steps marked below instead of stopping at the first fail.",
+ "steps": [
+  {
+   "n": "1",
+   "name": "Facts",
+   "status": "pass",
+   "evidence": "Rattlesnake combat dance (no biting): Britannica combat dance + Arizona-Sonora Desert Museum, in SCRIPT.md and sources.md"
+  },
+  {
+   "n": "2",
+   "name": "Script",
+   "status": "pass",
+   "evidence": "pipeline/except-me/SCRIPT.md, approved by Ravin in chat 7 Dec 2026, Jokes list (15), horror-lite beats"
+  },
+  {
+   "n": "3",
+   "name": "Voice",
+   "status": "pass",
+   "evidence": "Chatterbox, Ravin picked option D (7 Dec 2026, after kid/adult samples): pipeline/tools/voices/opt_bright.wav (built-in natural voice pitched +3 st, +0.1 emotion), mayor adult_natural.wav; tighten_voice.py 84.95 s, 3.59 wps, 2 unmatched; Whisper check_lines.py on every line, line 16 re-taken"
+  },
+  {
+   "n": "4",
+   "name": "Shot plan",
+   "status": "pass",
+   "evidence": "src/videos/exceptme/story.js: one shot per line keyed to words.json, FLASHES, KICKS, DOF per shot, glides, tracking shots, reactions on word anchors, constant motion (Ravin: lots of movement and expressions)"
+  },
+  {
+   "n": "5",
+   "name": "World",
+   "status": "pass",
+   "evidence": "src/videos/exceptme/world.js: street, bakery, home, square, desert with painted canvas textures, lights day/dusk/night/memory, animated doors, knives, cake, wheel, mirror"
+  },
+  {
+   "n": "6",
+   "name": "Characters",
+   "status": "pass",
+   "evidence": "2D toon cards (cast.ts on the skill's toon.ts), cast sheet out/exceptme/cast_0.jpg, breathing, blinks, walk cycles, squash-and-stretch reactions, faints"
+  },
+  {
+   "n": "7",
+   "name": "Post",
+   "status": "pass",
+   "evidence": "ExceptMe.tsx: InkPass, LensBlur, Bloom, NEUTRAL tone map, Grade in a plain EffectComposer inside useFrame(..., 1), MSAA 4"
+  },
+  {
+   "n": "8",
+   "name": "Sound",
+   "status": "pass",
+   "evidence": "pipeline/except-me/audio/exceptme_audio.py, mix.wav -15.00 LUFS, -1.05 dBTP, 85.000 s, silence beat before line 30"
+  },
+  {
+   "n": "9",
+   "name": "Look checks",
+   "status": "fail",
+   "evidence": "Stills of every shot reviewed by the builder (jobs/except-me/stills, three framing passes). No separate verifier agent and no sbs sheets: skipped to queue now at Ravin's request."
+  },
+  {
+   "n": "10",
+   "name": "Preview QA",
+   "status": "pass",
+   "evidence": "short_qa.py on the first 2K final.mp4 (render 1, 7 Dec 19:51): 1440x2560 30 fps 2550 frames 85.000 s, AAC 48 kHz 2ch, -15.0 LUFS, LRA 3.2, peak -0.9 dBFS, silence beat 80.86-81.33 s, no black/white/frozen frames. Pops at 918-919, 1230, 2290 = planned kicks; 2053-2056 = bow-to-run snap in shot 25 (fixed: eased over 6 f); 1111 = first frame after a cut (re-check). Contact sheets in pipeline/remotion/out/exceptme/qa. Also fixed from the sheets: Raka missing in shot 10 (creep-in moved up to 20% toward far look points, now capped at ~0.9 m), kids leaving frame in shot 13, cake covering the party crowd (12, 26), the stare replay (27). Run short_qa.py again on render 2."
+  },
+  {
+   "n": "11",
+   "name": "Deliver",
+   "status": "pass",
+   "evidence": "job.json, caption.txt, script.md, sources.md, stills/, status.json queued"
+  }
+ ]
 }

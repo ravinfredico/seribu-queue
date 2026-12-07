@@ -1,39 +1,222 @@
 {
-  "voices": { "NARRATOR": "raka_kid", "RAKA": "raka_kid", "MAYOR": "adult_natural" },
-  "say": { "Okafor": "Oh-kah-for" },
-  "seed": 7,
-  "lines": [
-    { "who": "NARRATOR", "text": "In this town, everyone is a serial killer. Except me.", "ex": 0.75, "pause": 0.2, "dir": "excited hook, slight nervous edge" },
-    { "who": "NARRATOR", "text": "The baker sharpens his bread knife every morning. It's taller than he is.", "ex": 0.55, "dir": "brisk storytelling" },
-    { "who": "NARRATOR", "text": "Mrs. Okafor digs a fresh hole in her garden every night. \"For tulips.\" She has never planted a tulip.", "ex": 0.45, "dir": "deadpan tag" },
-    { "who": "NARRATOR", "text": "The mailman doesn't knock. He's just... already inside.", "ex": 0.6, "pause": 0.2, "dir": "creeped out" },
-    { "who": "NARRATOR", "text": "I'm Raka. I moved here Tuesday. I've checked my lock two hundred and twelve times.", "ex": 0.55, "dir": "nervous" },
-    { "who": "NARRATOR", "text": "So I made a plan. Blend in.", "ex": 0.6, "dir": "determined" },
-    { "who": "NARRATOR", "text": "I bought a knife. A butter knife. It was all I could hold without shaking.", "ex": 0.5, "dir": "sheepish" },
-    { "who": "NARRATOR", "text": "I practiced my scary stare in the mirror. The mirror looked bored.", "ex": 0.4, "pause": 0.2, "dir": "deadpan" },
-    { "who": "RAKA", "text": "I am... very dangerous.", "ex": 0.35, "cfg": 0.5, "pause": 0.25, "dir": "whisper, trying too hard" },
-    { "who": "NARRATOR", "text": "But weird little things kept happening.", "ex": 0.5, "dir": "curious, lower" },
-    { "who": "NARRATOR", "text": "Nobody in town locks their door. Not one.", "ex": 0.5, "dir": "suspicious" },
-    { "who": "NARRATOR", "text": "Every evening, a casserole appears on my porch.", "ex": 0.5, "dir": "puzzled" },
-    { "who": "NARRATOR", "text": "The mayor throws a party every year. Twenty-five years, and nobody's been hurt.", "ex": 0.55, "dir": "puzzled" },
-    { "who": "NARRATOR", "text": "And the kids cross the street when they see me. Even the scary ones.", "ex": 0.55, "pause": 0.2, "dir": "baffled" },
-    { "who": "NARRATOR", "text": "Wait. Why is everyone scared of me?", "ex": 0.7, "pause": 0.25, "dir": "mystery beat, realisation" },
-    { "who": "NARRATOR", "text": "Then came the town picnic. One long table. Four hundred knives.", "ex": 0.65, "dir": "tension rising" },
-    { "who": "NARRATOR", "text": "I reached for the salt. Four hundred knives slowly went down.", "ex": 0.6, "pause": 0.25, "dir": "hushed, tense" },
-    { "who": "NARRATOR", "text": "Luckily, nobody screamed.", "ex": 0.35, "pause": 0.2, "dir": "deadpan" },
-    { "who": "NARRATOR", "text": "Unluckily, that's because they all fainted.", "ex": 0.35, "pause": 0.15, "dir": "deadpan" },
-    { "who": "MAYOR", "text": "Please. Just tell us your... method.", "ex": 0.9, "cfg": 0.4, "pause": 0.2, "dir": "trembling, begging" },
-    { "who": "NARRATOR", "text": "My method? I didn't have one. That was the problem.", "ex": 0.55, "dir": "half laugh" },
-    { "who": "NARRATOR", "text": "You see, rattlesnakes carry deadly venom. But when two males fight, they don't bite. They wrestle.", "ex": 0.5, "dir": "explaining, warm" },
-    { "who": "NARRATOR", "text": "When everyone is dangerous, nobody starts anything. They all know each other's moves.", "ex": 0.5, "dir": "explaining" },
-    { "who": "NARRATOR", "text": "Except mine. Nobody could figure out mine.", "ex": 0.6, "pause": 0.2, "dir": "realisation, a little proud" },
-    { "who": "NARRATOR", "text": "The unlocked doors? Nobody dared break in.", "ex": 0.55, "dir": "reveal replay, brisk" },
-    { "who": "NARRATOR", "text": "The casseroles? Peace offerings.", "ex": 0.55, "dir": "reveal replay" },
-    { "who": "NARRATOR", "text": "Twenty-five safe years? Everyone was too busy watching everyone.", "ex": 0.55, "dir": "reveal replay" },
-    { "who": "NARRATOR", "text": "The kids? They'd seen me practicing my stare.", "ex": 0.5, "pause": 0.2, "dir": "embarrassed" },
-    { "who": "NARRATOR", "text": "Now I'm the most feared man in town. With a butter knife.", "ex": 0.6, "pause": 0.3, "dir": "proud, then deadpan" },
-    { "who": "NARRATOR", "text": "Last night, a new family moved in. Lovely people. They smiled and waved.", "ex": 0.45, "pause": 1.0, "dir": "hushed, creeping, silence beat after" },
-    { "who": "NARRATOR", "text": "The whole town locked their doors.", "ex": 0.4, "pause": 0.3, "dir": "hushed chill" },
-    { "who": "RAKA", "text": "I'll bring a casserole.", "ex": 0.55, "dir": "nervous brave smile" }
-  ]
+ "voices": {
+  "NARRATOR": "opt_bright",
+  "RAKA": "opt_bright",
+  "MAYOR": "adult_natural"
+ },
+ "say": {
+  "Okafor": "Oh-kah-for"
+ },
+ "seed": 7,
+ "lines": [
+  {
+   "who": "NARRATOR",
+   "text": "In this town, everyone is a serial killer. Except me.",
+   "ex": 0.85,
+   "pause": 0.2,
+   "dir": "excited hook, slight nervous edge"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The baker sharpens his bread knife every morning. It's taller than he is.",
+   "ex": 0.65,
+   "dir": "brisk storytelling"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Mrs. Okafor digs a fresh hole in her garden every night. \"For tulips.\" She has never planted a tulip.",
+   "ex": 0.55,
+   "dir": "deadpan tag"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The mailman doesn't knock. He's just... already inside.",
+   "ex": 0.7,
+   "pause": 0.2,
+   "dir": "creeped out"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "I'm Raka. I moved here Tuesday. I've checked my lock two hundred and twelve times.",
+   "ex": 0.65,
+   "dir": "nervous"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So I made a plan. Blend in.",
+   "ex": 0.7,
+   "dir": "determined"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "I bought a knife. A butter knife. It was all I could hold without shaking.",
+   "ex": 0.6,
+   "dir": "sheepish"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "I practiced my scary stare in the mirror. The mirror looked bored.",
+   "ex": 0.5,
+   "pause": 0.2,
+   "dir": "deadpan"
+  },
+  {
+   "who": "RAKA",
+   "text": "I am... very dangerous.",
+   "ex": 0.45,
+   "cfg": 0.5,
+   "pause": 0.25,
+   "dir": "whisper, trying too hard"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "But weird little things kept happening.",
+   "ex": 0.6,
+   "dir": "curious, lower"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Nobody in town locks their door. Not one.",
+   "ex": 0.6,
+   "dir": "suspicious"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Every evening, a casserole appears on my porch.",
+   "ex": 0.6,
+   "dir": "puzzled"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The mayor throws a party every year. Twenty-five years, and nobody's been hurt.",
+   "ex": 0.65,
+   "dir": "puzzled"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And the kids cross the street when they see me. Even the scary ones.",
+   "ex": 0.65,
+   "pause": 0.2,
+   "dir": "baffled"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Wait. Why is everyone scared of me?",
+   "ex": 0.8,
+   "pause": 0.25,
+   "dir": "mystery beat, realisation"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then came the town picnic. One long table. Four hundred knives.",
+   "ex": 0.75,
+   "dir": "tension rising"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "I reached for the salt. Four hundred knives slowly went down.",
+   "ex": 0.7,
+   "pause": 0.25,
+   "dir": "hushed, tense"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Luckily, nobody screamed.",
+   "ex": 0.45,
+   "pause": 0.2,
+   "dir": "deadpan"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Unluckily, that's because they all fainted.",
+   "ex": 0.45,
+   "pause": 0.15,
+   "dir": "deadpan"
+  },
+  {
+   "who": "MAYOR",
+   "text": "Please. Just tell us your... method.",
+   "ex": 0.9,
+   "cfg": 0.4,
+   "pause": 0.2,
+   "dir": "trembling, begging"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "My method? I didn't have one. That was the problem.",
+   "ex": 0.65,
+   "dir": "half laugh"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You see, rattlesnakes carry deadly venom. But when two males fight, they don't bite. They wrestle.",
+   "ex": 0.6,
+   "dir": "explaining, warm"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "When everyone is dangerous, nobody starts anything. They all know each other's moves.",
+   "ex": 0.6,
+   "dir": "explaining"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Except mine. Nobody could figure out mine.",
+   "ex": 0.7,
+   "pause": 0.2,
+   "dir": "realisation, a little proud"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The unlocked doors? Nobody dared break in.",
+   "ex": 0.65,
+   "dir": "reveal replay, brisk"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The casseroles? Peace offerings.",
+   "ex": 0.65,
+   "dir": "reveal replay"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Twenty-five safe years? Everyone was too busy watching everyone.",
+   "ex": 0.65,
+   "dir": "reveal replay"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The kids? They'd seen me practicing my stare.",
+   "ex": 0.6,
+   "pause": 0.2,
+   "dir": "embarrassed"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Now I'm the most feared man in town. With a butter knife.",
+   "ex": 0.7,
+   "pause": 0.3,
+   "dir": "proud, then deadpan"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Last night, a new family moved in. Lovely people. They smiled and waved.",
+   "ex": 0.55,
+   "pause": 1.0,
+   "dir": "hushed, creeping, silence beat after"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The whole town locked their doors.",
+   "ex": 0.5,
+   "pause": 0.3,
+   "dir": "hushed chill"
+  },
+  {
+   "who": "RAKA",
+   "text": "I'll bring a casserole.",
+   "ex": 0.65,
+   "dir": "nervous brave smile"
+  }
+ ]
 }

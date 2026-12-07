@@ -218,9 +218,9 @@ const PLAN = [
   S('square', 'day', (api, lf, f) => {
     api.knives(() => 1);
     const fall = (i) => sm((f - (F.fainted - 22 + i * 3)) / 8);
-    api.chars(live(TABLE.map((w, i) => tablePerson(w, i, { expr: fall(i) > 0.2 ? 'faint' : 'scared', look: 1 }, { roll: -fall(i) * 1.45, noBlink: true })).concat([P('raka', [SQ + 9.0, 0, -0.85], 1.85, { expr: f >= F.fainted ? 'shock' : 'worried', arms: 'hold', prop: 'salt', look: -1 }, { react: F.fainted })]), f));
+    api.chars(live(TABLE.map((w, i) => tablePerson(w, i, { expr: fall(i) > 0.2 ? 'faint' : 'scared', look: 1 }, { roll: fall(i) * 1.45, noBlink: true })).concat([P('raka', [SQ + 9.0, 0, -0.85], 1.85, { expr: f >= F.fainted ? 'shock' : 'worried', arms: 'hold', prop: 'salt', look: -1 }, { react: F.fainted })]), f));
     api.fx(TABLE.map((w, i) => (fall(i) > 0.9 ? { kind: 'stars', pos: [tableX(i) - 0.7, 0.6, -0.8], size: 0.55, rot: f * 0.08 + i } : null)).filter(Boolean));
-  }, C([SQ - 12.0, 2.3, 2.6], [SQ + 3, 0.9, -1.0], 46), C([SQ - 11.2, 2.1, 2.0], [SQ + 4, 0.9, -1.0], 44), 0),
+  }, C([SQ - 12.0, 2.2, -4.6], [SQ + 3, 0.8, -0.9], 46), C([SQ - 11.2, 2.0, -4.0], [SQ + 4, 0.8, -0.9], 44), 0), // far side of the table: the faints land in view
   // 19 MAYOR: "Please. Just tell us your... method." (kneeling, begging, sweating)
   S('square', 'day', (api, lf, f) => {
     api.knives(() => 1);

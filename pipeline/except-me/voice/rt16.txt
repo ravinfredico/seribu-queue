@@ -1,0 +1,37 @@
+﻿python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher 
+rate limits and faster downloads.
+At line:1 char:490
++ ... $env:PATH"; & $py pipeline/except-me/voice/retake.py 55 16 *> pipelin ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+`sdpa` attention does not support `output_attentions=True`. Please set your attention to `eager` if you want any of 
+these features.
+loaded PerthNet (Implicit) at step 250,000
+
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]
+Sampling:   0%|          | 1/1000 [00:00<04:34,  3.63it/s]
+Sampling:   0%|          | 5/1000 [00:00<01:04, 15.41it/s]
+Sampling:   1%|          | 9/1000 [00:00<00:43, 22.92it/s]
+Sampling:   1%|▏         | 13/1000 [00:00<00:36, 27.20it/s]
+Sampling:   2%|▏         | 17/1000 [00:00<00:32, 30.48it/s]
+Sampling:   2%|▏         | 21/1000 [00:00<00:29, 33.18it/s]
+Sampling:   2%|▎         | 25/1000 [00:00<00:28, 34.76it/s]
+Sampling:   3%|▎         | 29/1000 [00:01<00:26, 36.18it/s]
+Sampling:   3%|▎         | 34/1000 [00:01<00:25, 37.65it/s]
+Sampling:   4%|▍         | 39/1000 [00:01<00:24, 38.94it/s]
+Sampling:   4%|▍         | 44/1000 [00:01<00:23, 40.94it/s]
+Sampling:   5%|▍         | 49/1000 [00:01<00:22, 41.83it/s]
+Sampling:   5%|▌         | 54/1000 [00:01<00:22, 41.93it/s]
+Sampling:   6%|▌         | 59/1000 [00:01<00:22, 42.54it/s]
+Sampling:   6%|▋         | 64/1000 [00:01<00:21, 43.79it/s]
+Sampling:   7%|▋         | 69/1000 [00:01<00:20, 44.79it/s]
+Sampling:   7%|▋         | 74/1000 [00:02<00:20, 45.39it/s]
+Sampling:   8%|▊         | 79/1000 [00:02<00:19, 46.53it/s]
+Sampling:   8%|▊         | 84/1000 [00:02<00:19, 46.17it/s]
+Sampling:   9%|▉         | 89/1000 [00:02<00:19, 46.45it/s]
+Sampling:   9%|▉         | 89/1000 [00:02<00:24, 37.79it/s]
+retake 16 3.46
+speech 91.0s after squeeze, tempo x1.124
+dur 84.95s words 305 wps 3.59 unmatched 7 gaps>0.25 total (minus silence beat 1.07) 0.00s
