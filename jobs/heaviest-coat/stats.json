@@ -4,7 +4,7 @@
     "likes": 11,
     "comments": 0,
     "source": "youtube-api",
-    "fetchedAt": "2026-12-07T12:45:03.946Z"
+    "fetchedAt": "2026-12-07T12:47:42.293Z"
   },
   "history": [
     {
@@ -106,7 +106,7 @@
       "comments": 0
     },
     {
-      "at": "2026-12-07T12:45:03.946Z",
+      "at": "2026-12-07T12:47:42.293Z",
       "platform": "youtube",
       "views": 550,
       "likes": 11,
