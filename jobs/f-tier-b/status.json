@@ -1,5 +1,6 @@
 {
-  "state": "queued",
+  "state": "rendering",
   "requestId": "sharp-fix-20261207",
-  "requestedAt": "2026-12-07T12:44:04.000Z"
+  "machine": "LAPTOP-9Q0TVFC8",
+  "startedAt": "2026-12-07T12:48:05.746Z"
 }
