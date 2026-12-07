@@ -3,7 +3,7 @@
 Series: "In this town". Engine: twist (emotional). World: everyday. Setting: global.
 Rule: your shoes walk you to whoever needs you most. Opening: rule (line 0 is the rule, line 1 adds the stakes).
 Raka's role: underdog. Narration: first person (Raka telling it).
-Voices (Kokoro, speed 1.1): NARRATOR am_michael (the first-person narration, per the test-week default), RAKA am_puck (his in-scene lines). No third voice: Theo's one quoted line (line 19) is spoken by the narrator as Raka retelling it, so the control arm keeps the default two voices.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-04-walking-shoes.json. Test week: 8 Dec 2026, variable "opening", arm "control", slot 19:00. Test arm: "Sixty Thousand Friends".
 Method: mromidev cartoon-3d-short (paradox hook, proof, me, anomaly, clue montage, mystery beat "Wait.", "Luckily / Unluckily", "You see," with a real fact, silence beat, clue replay, callback ending), length and look from the in-this-town skill and the idea.
 Style: 2D cartoon characters in a painted 3D world. Flat outlined bean-head kids standing in a hand-painted ink-lined 3D town with warm afternoon light, shoes drawn extra big and expressive with motion lines so the walking rule reads instantly.

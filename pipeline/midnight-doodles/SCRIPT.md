@@ -3,7 +3,7 @@
 Series: "In this town". Engine: escalation. World: everyday (global).
 Rule: In this town, every doodle comes alive at midnight. Opening: rule. Raka's role: underdog.
 Method: mromidev cartoon-3d-short (hook, setting, escalation, mystery beat, "Luckily / Unluckily", "You see," with a real fact, callback ending), length and look from the in-this-town skill.
-Voices (Kokoro, speed 1.1): narrator am_michael (third person, present tense, one steady tone), Raka am_puck, other speaking parts can share a third voice.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-03-midnight-doodles.json. Script v1, 3 Dec 2026, waiting for Ravin's review.
 Style: 2D crayon doodles in a 3D toon town. Raka and the townsfolk are rounded 3D toon people, every doodle is a wobbly flat 2D crayon drawing with thick outlines that stands, casts shadows and stomps through the solid 3D town, and erased places turn to blank white paper, so each escalation is a new clash of 2D chaos against a 3D world.
 Length: about 260 words, about 70 s at 3.7 words a second.

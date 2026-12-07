@@ -3,7 +3,7 @@
 Series: "In this town". Engine: horror-lite (spooky but kid-safe, no violence shown). World: everyday. Setting: global.
 Rule: In this town, everyone is a serial killer. Except me. Opening: rule.
 Raka's role: newcomer. Narration: first person (Raka telling it).
-Voices (Chatterbox, pipeline/tools/expressive_voice.py): NARRATOR and RAKA both raka_puck (first person, same voice), MAYOR indian_uncle (the comedy comes from his panic, never the accent).
+Voices (Chatterbox, pipeline/tools/expressive_voice.py): NARRATOR and RAKA both raka (voice D, picked by Ravin 7 Dec 2026, first person so the same voice), MAYOR adult_natural.
 Idea: ideas/2026-12-07-except-me.json (Ravin's idea, 7 Dec 2026). Script approved by Ravin in chat on 7 Dec 2026.
 Method: mromidev cartoon-3d-short (paradox hook, proof, mystery beat, "Luckily / Unluckily", "You see," with a real fact, callback ending) plus the in-this-town skill.
 Style: painted 3D toon world, flat 2D bean-head stick-limb cards (the mromidev look). Dusk golden light for the creepy-cosy beats, bright day for the picnic.

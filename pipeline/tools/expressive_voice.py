@@ -1,10 +1,13 @@
 # Expressive voice for In This Town (Ravin, 4 Dec 2026): Chatterbox TTS (github.com/resemble-ai/chatterbox, MIT, free,
-# runs on CPU at about 3x real time) with an emotion "exaggeration" per line, cloning short reference clips in
-# pipeline/tools/voices/ (made with Kokoro, Apache 2.0): narrator_michael.wav, raka_puck.wav, indian_uncle.wav.
+# uses the GPU when there is one, else CPU at about 3x real time) with an emotion "exaggeration" per line, cloning short
+# reference clips in pipeline/tools/voices/. Since 7 Dec 2026 (Ravin: no robotic voices, Kokoro banned):
+#   raka.wav = voice D, the default narrator and Raka (add +0.1 to each line's "ex"); adult_natural.wav = adult side part.
 # Setup (cloud session): python3 -m venv /tmp/tts/venv && . /tmp/tts/venv/bin/activate &&
 #   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install chatterbox-tts soundfile
+# Setup (Ravin's laptop, RTX): C:\Users\ravin\seribu-tts\venv (torch 2.6.0+cu124, chatterbox-tts, faster-whisper).
+#   Use a folder outside AppData: the Microsoft Store Python redirects venvs made under AppData\Local.
 # Usage: python pipeline/tools/expressive_voice.py pipeline/<slug>/voice/lines.json pipeline/<slug>/voice
-# lines.json: {"voices": {"NARRATOR": "narrator_michael", "RAKA": "raka_puck", "UNCLE": "indian_uncle"},
+# lines.json: {"voices": {"NARRATOR": "raka", "RAKA": "raka", "MAYOR": "adult_natural"},
 #              "say": {"Lina": "Leena"},
 #              "lines": [{"who": "NARRATOR", "text": "...", "ex": 0.7, "pause": 0.15, "dir": "excited"}, ...]}
 # ex: 0.3 calm/deadpan, 0.5 normal, 0.7 lively, 0.9 big (shout, panic, joy). cfg (optional, default 0.45): lower is
@@ -17,7 +20,7 @@ import numpy as np, soundfile as sf, torch, torchaudio.functional as AF
 from chatterbox.tts import ChatterboxTTS
 HERE = os.path.dirname(os.path.abspath(__file__)); spec = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 os.makedirs(f"{OUT}/lines", exist_ok=True); torch.manual_seed(int(spec.get("seed", 7)))
-m = ChatterboxTTS.from_pretrained(device="cpu"); SR = 24000
+m = ChatterboxTTS.from_pretrained(device="cuda" if torch.cuda.is_available() else "cpu"); SR = 24000
 def ref(v): return v if os.path.exists(v) else f"{HERE}/voices/{v}.wav"
 def env(a, win=0.012): n = int(win * SR); return np.sqrt(np.convolve(a ** 2, np.ones(n) / n, "same"))
 def syl(w):
@@ -28,7 +31,7 @@ for li, L in enumerate(spec["lines"]):
     txt = L["text"]; say = txt
     for a_, b_ in spec.get("say", {}).items(): say = say.replace(a_, b_)
     w = m.generate(say, audio_prompt_path=ref(spec["voices"][L["who"]]), exaggeration=L.get("ex", 0.5),
-                   cfg_weight=L.get("cfg", 0.45), temperature=L.get("temp", 0.8)).squeeze().numpy()
+                   cfg_weight=L.get("cfg", 0.45), temperature=L.get("temp", 0.8)).squeeze().cpu().numpy()
     if m.sr != SR: w = AF.resample(torch.tensor(w), m.sr, SR).numpy()
     idx = np.where(np.abs(w) > 0.01)[0]; a = w[max(0, idx[0] - 200): idx[-1] + 300]
     sf.write(f"{OUT}/lines/{li:02d}.wav", a, SR); e = env(a); toks = txt.split()

@@ -1,7 +1,7 @@
 {
  "voices": {
-  "NARRATOR": "opt_bright",
-  "RAKA": "opt_bright",
+  "NARRATOR": "raka",
+  "RAKA": "raka",
   "MAYOR": "adult_natural"
  },
  "say": {

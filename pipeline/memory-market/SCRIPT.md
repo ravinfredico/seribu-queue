@@ -3,7 +3,7 @@
 Series: "In this town". Engine: twist. World: new world (country: Mexico).
 Rule: In this Mexico City, you pay with memories instead of money. Opening: rule. Raka's role: underdog.
 Method: mromidev cartoon-3d-short (hook, setting, escalation, mystery beat, "Luckily / Unluckily", "You see," with a real fact, callback ending), length and look from the in-this-town skill.
-Voices (Kokoro, speed 1.1): narrator am_michael (third person, present tense, one steady tone), Raka am_puck, other speaking parts can share a third voice.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-03-memory-market.json. Script v1, 3 Dec 2026, waiting for Ravin's review.
 Style: 2D cartoon characters in a painted 3D world. The mromidev look: flat 2D bean-head characters with thin ink outlines, lit by the scene with ground shadows, in a painted 3D city of canal boats, tiles and rooftops with ink outlines on geometry, saturated sunset sky, depth-of-field backgrounds, warm key light and blue-purple shadows, glowing memory jars as the magic light source. Real details drawn respectfully, no stereotypes.
 Length: about 327 words, about 88 s at 3.7 words a second.

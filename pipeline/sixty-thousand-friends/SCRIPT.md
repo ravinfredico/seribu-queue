@@ -3,7 +3,7 @@
 Series: "In this town". Engine: loophole (comedy / satisfying). World: everyday. Setting: global.
 Rule: every friend you have adds a room to your house. Opening: image first (flash-forward line 0, the rule as line 1 within 4 s).
 Raka's role: underdog. Narration: first person (Raka telling it).
-Voices (Kokoro, speed 1.1): NARRATOR am_michael (the first-person narration, per the test-week default), RAKA am_puck (his in-scene lines). No third voice.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-04-house-of-friends.json. Test week: 8 Dec 2026, variable "opening", arm "test", slot 12:00. Control: "My Shoes Walk to My Bully".
 Method: mromidev cartoon-3d-short (paradox hook, proof, want, failed plans, snap, "Luckily / Unluckily", "You see," with a real fact, callback ending), length and look from the in-this-town skill and the idea.
 Style: 2D cartoon characters in a painted 3D world. Flat outlined bean-head characters in a hand-painted ink-lined 3D town, houses grow room by room like stacking toy blocks with gold sparkle flashes, honey yellows against a cool sky.
