@@ -2,11 +2,10 @@
   "state": "failed",
   "requestId": "sharp-fix-20261207",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-07T12:48:05.824Z",
-  "finishedAt": "2026-12-07T12:50:44.014Z",
+  "startedAt": "2026-12-07T12:48:05.797Z",
+  "finishedAt": "2026-12-07T12:50:44.267Z",
   "error": "Worker exited (4294967295)",
   "logTail": [
-    "20:48:26 ERROR Error: Module build failed (from ../../../../../Local/Programs/shorts-studio/resources/runtime/node_modules/@remotion/bundler/dist/esbuild-loader/index.js): | Error: ENOENT: no such file or directory, open 'C:\\Users\\ravin\\AppData\\Roaming\\Shorts Studio\\work\\f-tier-b\\project\\src\\lib\\WordCaptions.tsx' | undefined |     at runWebpack (C:\\Users\\ravin\\AppData\\Local\\Programs\\shorts-studio\\resources\\runtime\\node_modules\\@remotion\\bundler\\dist\\bundle.js:239:23) |     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) |     at async internalBundle (C:\\Users\\ravin\\AppData\\Local\\Programs\\shorts-studio\\resources\\runtime\\node_modules\\@remotion\\bundler\\dist\\bundle.js:243:13)",
     "20:48:29 Bundle ready",
     "20:48:30 Composition FTierBShort: 1080x1920 @30, 4098 frames",
     "20:48:30 Rendering with concurrency 2",
@@ -35,6 +34,7 @@
     "20:50:39 Composition FTierBShort: 1080x1920 @30, 4098 frames",
     "20:50:39 Rendering with concurrency 1",
     "20:50:43 ERROR Worker exited (4294967295)",
+    "20:50:44 ERROR Worker exited (4294967295)",
     "20:50:44 ERROR Worker exited (4294967295)"
   ]
 }
