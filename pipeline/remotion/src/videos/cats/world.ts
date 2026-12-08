@@ -173,7 +173,7 @@ export class World {
       g.root.rotation.set(0, p.yaw + dy * (p.pose.cheat ?? 0.6), 0); g.pose(p.pose, t); used.add(p.id);
     }
     for (const [k, g] of this.figs) if (!used.has(k)) g.root.visible = false;
-    this.crowd.set(st.cats);
+    this.crowd.set(st.cats.filter((k) => Math.hypot(k.x - cam.position.x, k.z - cam.position.z) > 1.5)); // no cat right in front of the lens
     const E = st.ears; this.ears.root.visible = !!E;
     if (E) { this.ears.root.position.set(E.x, E.y, E.z); this.ears.root.rotation.set(0, E.yaw, 0); this.ears.root.scale.setScalar(E.s ?? 1.1); this.ears.pose({ mode: E.mode, t, blink: (f % 97) < 4 ? 1 : 0, glow: E.glow, jump: E.jump }); }
     // foreground framing prop

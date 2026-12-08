@@ -108,7 +108,7 @@ export const CatsChooseShort: React.FC = () => {
     <AbsoluteFill style={{ background: "#e8cfa0" }}>
       {layersAt(f).map((l, i) => <ShotView key={i ? "over" : "base"} id={l.id} alpha={l.alpha} />)}
       {flash > 0 && <AbsoluteFill style={{ background: flashCol, opacity: flash }} />}
-      <WordCaptions words={(words as { words: { w: string; s: number; e: number }[] }).words} y={0.76} fontSize={120} highlight={["fish", "cats", "cat"]} />
+      <WordCaptions words={(words as { words: { w: string; s: number; e: number }[] }).words} y={0.8} fontSize={112} highlight={["fish", "cats", "cat"]} />
     </AbsoluteFill>
   );
 };

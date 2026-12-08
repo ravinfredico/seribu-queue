@@ -1,0 +1,335 @@
+{
+ "TOTAL": 2818,
+ "FPS": 30,
+ "shots": [
+  {
+   "id": 1,
+   "key": "hook",
+   "set": "hall",
+   "light": "indoor",
+   "a": 0,
+   "b": 86,
+   "xfade": 0
+  },
+  {
+   "id": 2,
+   "key": "stream",
+   "set": "out",
+   "light": "day",
+   "a": 86,
+   "b": 227,
+   "xfade": 0
+  },
+  {
+   "id": 3,
+   "key": "baker",
+   "set": "hall",
+   "light": "indoor",
+   "a": 227,
+   "b": 349,
+   "xfade": 10
+  },
+  {
+   "id": 4,
+   "key": "family",
+   "set": "out",
+   "light": "day",
+   "a": 349,
+   "b": 495,
+   "xfade": 8
+  },
+  {
+   "id": 5,
+   "key": "trav",
+   "set": "out",
+   "light": "day",
+   "a": 495,
+   "b": 605,
+   "xfade": 0
+  },
+  {
+   "id": 6,
+   "key": "market",
+   "set": "out",
+   "light": "day",
+   "a": 605,
+   "b": 710,
+   "xfade": 0
+  },
+  {
+   "id": 7,
+   "key": "evening",
+   "set": "out",
+   "light": "golden",
+   "a": 710,
+   "b": 859,
+   "xfade": 10
+  },
+  {
+   "id": 8,
+   "key": "aside",
+   "set": "out",
+   "light": "day",
+   "a": 859,
+   "b": 992,
+   "xfade": 0
+  },
+  {
+   "id": 9,
+   "key": "sennu",
+   "set": "out",
+   "light": "day",
+   "a": 992,
+   "b": 1104,
+   "xfade": 0
+  },
+  {
+   "id": 10,
+   "key": "bath",
+   "set": "out",
+   "light": "day",
+   "a": 1104,
+   "b": 1215,
+   "xfade": 0
+  },
+  {
+   "id": 11,
+   "key": "harbour",
+   "set": "out",
+   "light": "day",
+   "a": 1215,
+   "b": 1276,
+   "xfade": 0
+  },
+  {
+   "id": 12,
+   "key": "pharaoh",
+   "set": "out",
+   "light": "day",
+   "a": 1276,
+   "b": 1308,
+   "xfade": 0
+  },
+  {
+   "id": 13,
+   "key": "gates",
+   "set": "out",
+   "light": "day",
+   "a": 1308,
+   "b": 1394,
+   "xfade": 10
+  },
+  {
+   "id": 14,
+   "key": "front",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1394,
+   "b": 1449,
+   "xfade": 0
+  },
+  {
+   "id": 15,
+   "key": "past",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1449,
+   "b": 1496,
+   "xfade": 0
+  },
+  {
+   "id": 16,
+   "key": "wait",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1496,
+   "b": 1545,
+   "xfade": 0
+  },
+  {
+   "id": 17,
+   "key": "back",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1545,
+   "b": 1691,
+   "xfade": 0
+  },
+  {
+   "id": 18,
+   "key": "pillar",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1691,
+   "b": 1784,
+   "xfade": 0
+  },
+  {
+   "id": 19,
+   "key": "eyes",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1784,
+   "b": 1855,
+   "xfade": 0
+  },
+  {
+   "id": 20,
+   "key": "sit",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1855,
+   "b": 1949,
+   "xfade": 0
+  },
+  {
+   "id": 21,
+   "key": "impossible",
+   "set": "hall",
+   "light": "indoor",
+   "a": 1949,
+   "b": 2018,
+   "xfade": 0
+  },
+  {
+   "id": 22,
+   "key": "steps",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2018,
+   "b": 2126,
+   "xfade": 0
+  },
+  {
+   "id": 23,
+   "key": "bow",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2126,
+   "b": 2178,
+   "xfade": 0
+  },
+  {
+   "id": 24,
+   "key": "queen",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2178,
+   "b": 2273,
+   "xfade": 0
+  },
+  {
+   "id": 25,
+   "key": "watched",
+   "set": "out",
+   "light": "golden",
+   "a": 2273,
+   "b": 2375,
+   "xfade": 10
+  },
+  {
+   "id": 26,
+   "key": "hungry",
+   "set": "out",
+   "light": "night",
+   "a": 2375,
+   "b": 2486,
+   "xfade": 8
+  },
+  {
+   "id": 27,
+   "key": "rub",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2486,
+   "b": 2563,
+   "xfade": 10
+  },
+  {
+   "id": 28,
+   "key": "tomorrow",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2563,
+   "b": 2601,
+   "xfade": 0
+  },
+  {
+   "id": 29,
+   "key": "lick",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2601,
+   "b": 2709,
+   "xfade": 0
+  },
+  {
+   "id": 30,
+   "key": "crown",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2709,
+   "b": 2750,
+   "xfade": 0
+  },
+  {
+   "id": 31,
+   "key": "final",
+   "set": "hall",
+   "light": "indoor",
+   "a": 2750,
+   "b": 2818,
+   "xfade": 0
+  }
+ ],
+ "F": {
+  "flash": 84,
+  "goldFlash": 2107,
+  "silence0": 1996,
+  "silence1": 2018,
+  "walks": 142,
+  "sits": 178,
+  "baker": 257,
+  "amazing": 320,
+  "eyebrows": 471,
+  "real": 498,
+  "wrote": 580,
+  "fish5": 621,
+  "lucky": 691,
+  "gives": 739,
+  "ears7": 837,
+  "aside": 918,
+  "grumpy": 975,
+  "plan": 1126,
+  "bathes": 1144,
+  "three": 1188,
+  "harbour": 1255,
+  "pharaoh12": 1290,
+  "choosing": 1308,
+  "pour": 1355,
+  "dripping": 1433,
+  "past": 1473,
+  "wait": 1496,
+  "empty": 1672,
+  "luckily": 1691,
+  "unluckily": 1784,
+  "can": 1832,
+  "turn": 1884,
+  "sitDown": 1911,
+  "impossible": 1949,
+  "steps": 2074,
+  "throne": 2107,
+  "bows": 2151,
+  "queen": 2227,
+  "watched": 2309,
+  "hungry": 2469,
+  "jumps": 2496,
+  "rubs": 2524,
+  "tomorrow": 2563,
+  "licking": 2648,
+  "crown": 2730,
+  "final": 2750,
+  "friend": 2780,
+  "finalEnd": 2800
+ }
+}

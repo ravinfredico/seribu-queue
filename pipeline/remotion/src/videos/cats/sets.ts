@@ -68,7 +68,7 @@ const paved = () => ctex("pavedC", 1024, 1024, (g, r) => {
   g.fillStyle = "#a9814f"; g.fillRect(0, 0, 1024, 1024);
   const n = 8, c = 1024 / n;
   for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
-    const off = (y % 2) * c / 2, cc = new THREE.Color(SAND2).offsetHSL(0, 0, U(r, -0.05, 0.05));
+    const off = (y % 2) * c / 2, cc = new THREE.Color("#c4925a").offsetHSL(0, 0, U(r, -0.05, 0.05));
     g.fillStyle = "#" + cc.getHexString(); g.beginPath(); g.roundRect(x * c + off + 4, y * c + 4, c - 8, c - 8, 14); g.fill();
     g.fillStyle = "rgba(255,240,210,.14)"; g.fillRect(x * c + off + 12, y * c + 10, c - 30, 5);
   }
@@ -267,9 +267,11 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   b.add(quadUp(-700, 700, -700, 31, 350, 183, -0.02), lam("sandG", () => ({ map: rep(sandGround(), 1, 1) })));
   // riverbank: a darker damp clay strip, then the Nile
   b.add(quadUp(-700, 700, 27, 31.5, 300, 2, 0.005), col("#a8784a"));
-  const water = new THREE.Mesh(quadUp(-700, 700, 31, 330, 70, 15, -0.25), lam("nileW", () => ({ map: rep(waterTex(), 1, 1) })));
+  const water = new THREE.Mesh(quadUp(-700, 700, 31, 150, 70, 6, -0.25), lam("nileW", () => ({ map: rep(waterTex(), 1, 1) })));
   water.receiveShadow = true; out.add(water);
-  b.add(quadUp(-700, 700, 330, 700, 300, 150, -0.02), lam("sandG", () => ({ map: rep(sandGround(), 1, 1) }))); // far bank
+  b.add(quadUp(-700, 700, 150, 700, 300, 150, -0.02), lam("sandG", () => ({ map: rep(sandGround(), 1, 1) }))); // far bank
+  b.add(quadUp(-700, 700, 148, 152, 300, 2, 0.0), col("#a8784a"));
+  for (let i = 0; i < 26; i++) houseE(b, -200 + i * 16 + r() * 5, 162 + r() * 10, Math.PI, 7, 6, 4 + r() * 2, i); // far-bank village
   // paved market square + the street to the temple
   b.add(quadUp(-14, 14, 10, 27, 7, 4, 0.01), lam("pavedC", () => ({ map: rep(paved(), 1, 1) })));
   b.add(quadUp(-3.5, 3.5, STAIR0, 10, 2, 18, 0.012), lam("pavedC", () => ({ map: rep(paved(), 1, 1) })));
@@ -279,6 +281,14 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   for (let i = 0; i < 6; i++) ub(b, lam("stepStone", () => ({ map: rep(mudBrick("#d9c08e", "stepBrick"), 1, 0.5) })), sx0 - 3, sx0 + 3, -0.3, 0.02 - i * 0.12, sz0 + i * 0.55, sz0 + i * 0.55 + 0.6);
   cyl(b, col("#8a5a32"), sx0 + 3.4, -0.3, sz0 + 1.4, 0.12, 0.14, 1.6, 8);
   basket(b, sx0 - 2.4, sz0 - 0.6, 1.0, 0); jar(b, sx0 + 2.6, sz0 - 0.8, 0.6, TERRA);
+  // dock clutter at the steps and the market edge: moored boats, nets, crates, oars, baskets, jars, a reed bundle
+  boat(b, sx0 + 1.2, sz0 + 4.2, 1.45, 3.2, false); boat(b, MARKET[0] - 6, 33.5, 1.6, 3.6, true);
+  const crate = (x: number, z: number, s: number, ry: number) => b.add(UB, lam("crateC", () => ({ map: rep(reedMat(), 1, 1) })), M4(x, s / 2, z, ry, [s, s, s]));
+  for (const [x, z, s, ry] of [[sx0 - 3.6, sz0 - 1.2, 0.6, 0.3], [sx0 - 4.2, sz0 - 0.6, 0.5, -0.2], [sx0 - 3.9, sz0 - 0.9, 0.45, 0.6], [MARKET[0] - 3.8, 27.5, 0.7, 0.1], [MARKET[0] + 5.6, 28.0, 0.6, -0.4], [MARKET[0] - 12, 28.4, 0.6, 0.5]] as const) crate(x, z, s, ry);
+  for (const [x, z] of [[sx0 + 2.0, sz0 - 1.4], [MARKET[0] - 2.4, 28.6], [MARKET[0] + 12.6, 27.8]] as const) b.add(new THREE.SphereGeometry(0.6, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), lam("netC", () => ({ map: ctex("netT", 128, 128, (g) => { g.fillStyle = "#b8a070"; g.fillRect(0, 0, 128, 128); g.strokeStyle = "#6a5030"; g.lineWidth = 3; for (let i = 0; i < 128; i += 12) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 128); g.moveTo(0, i); g.lineTo(128, i); g.stroke(); } }) })), M4(x, 0, z, 0, [1, 0.35, 1])); // piled nets
+  for (const [x, z, ry] of [[sx0 - 1.6, sz0 - 1.6, 0.4], [MARKET[0] + 3, 28.8, -0.3]] as const) b.add(new THREE.CylinderGeometry(0.03, 0.03, 2.2, 6).rotateZ(Math.PI / 2 - 0.05), col("#8a5a32"), M4(x, 0.08, z, ry)); // oars
+  for (let i = 0; i < 6; i++) jar(b, sx0 - 2.8 + (i % 3) * 0.45, sz0 - 2.0 - Math.floor(i / 3) * 0.45, 0.45 + 0.1 * (i % 2), [TERRA, SAND2, TURQ][i % 3]);
+  for (let i = 0; i < 5; i++) basket(b, MARKET[0] - 1.5 + i * 0.75, 27.4 + (i % 2) * 0.4, 0.8, i % 2 ? 3 : 1);
   // Raka's reed hut: woven walls, palm-leaf roof, a mat and a lamp
   const [hx0, , hz0] = HUT;
   b.add(new THREE.CylinderGeometry(1.7, 1.8, 2.0, 16, 1, true), lam("hutWall", () => ({ map: rep(reedMat(), 3, 1), side: THREE.DoubleSide })), M4(hx0, 1.0, hz0));
@@ -300,7 +310,7 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   for (let i = 0; i < 40; i++) { const x = -120 + i * 6 + r() * 3; if (Math.abs(x - sx0) < 5 || Math.abs(x) < 15) continue; b.add(new THREE.ConeGeometry(0.4, 1.6 + r(), 5), col(i % 2 ? PALM : "#7a9a3e"), M4(x, 0.6, 30.5 + r() * 1.2)); } // reed tufts at the water
   // boats on the Nile (and the far bank)
   boat(b, -14, 40, 0.1, 4.0, true); boat(b, 22, 46, -0.2, 3.4, false); boat(b, 4, 62, 0.3, 5.0, true); boat(b, -40, 78, -0.1, 5.5, true); boat(b, 50, 90, 0.2, 4.5, true); boat(b, -8, 36.5, 1.5, 2.6, false);
-  for (let i = 0; i < 70; i++) palm(b, -340 + i * 10 + r() * 6, 336 + r() * 30, 7 + r() * 5, 900 + i, false);
+  for (let i = 0; i < 70; i++) palm(b, -340 + i * 10 + r() * 6, 154 + r() * 24, 7 + r() * 5, 900 + i, false);
   // street houses (fronts face the street, x = 0), the family courtyard, palms
   let k = 0;
   for (const s of [-1, 1]) {
@@ -380,10 +390,10 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   const [hx, , hz] = HALL;
   b.add(quadUp(hx - 12, hx + 12, hz - 20, hz + 16, 6, 9, 0), lam("hallFloor", () => ({ map: rep(paved(), 1, 1) })));
   const hw = lam("hallWall", () => ({ map: frieze("hallFrieze", "#eedbb0") }));
-  b.add(quad(V(hx - 12, 0, hz - 20), V(hx + 12, 0, hz - 20), V(hx + 12, 11, hz - 20), V(hx - 12, 11, hz - 20), 1.2, 1), hw);
-  b.add(quad(V(hx + 12, 0, hz - 20), V(hx + 12, 0, hz + 16), V(hx + 12, 11, hz + 16), V(hx + 12, 11, hz - 20), 1.6, 1), hw);
-  b.add(quad(V(hx - 12, 0, hz + 16), V(hx - 12, 0, hz - 20), V(hx - 12, 11, hz - 20), V(hx - 12, 11, hz + 16), 1.6, 1), hw);
-  b.add(quad(V(hx + 12, 0, hz + 16), V(hx - 12, 0, hz + 16), V(hx - 12, 11, hz + 16), V(hx + 12, 11, hz + 16), 1.2, 1), hw);
+  b.add(quad(V(hx - 12, 0, hz - 20), V(hx + 12, 0, hz - 20), V(hx + 12, 11, hz - 20), V(hx - 12, 11, hz - 20), 3.4, 1), hw);
+  b.add(quad(V(hx + 12, 0, hz - 20), V(hx + 12, 0, hz + 16), V(hx + 12, 11, hz + 16), V(hx + 12, 11, hz - 20), 5.0, 1), hw);
+  b.add(quad(V(hx - 12, 0, hz + 16), V(hx - 12, 0, hz - 20), V(hx - 12, 11, hz - 20), V(hx - 12, 11, hz + 16), 5.0, 1), hw);
+  b.add(quad(V(hx + 12, 0, hz + 16), V(hx - 12, 0, hz + 16), V(hx - 12, 11, hz + 16), V(hx + 12, 11, hz + 16), 3.4, 1), hw);
   // ceiling: lapis with gold stars, a clerestory slot down the middle for the light shafts
   const ceilM = lam("hallCeil", () => ({ map: ctex("hallCeilT", 512, 512, (g, rr) => { g.fillStyle = "#24407e"; g.fillRect(0, 0, 512, 512); for (let i = 0; i < 40; i++) { const x = rr() * 512, y = rr() * 512; g.fillStyle = GOLD; g.beginPath(); for (let q = 0; q < 10; q++) { const a = (q / 10) * Math.PI * 2, rd = q % 2 ? 4 : 10; g.lineTo(x + Math.cos(a) * rd, y + Math.sin(a) * rd); } g.fill(); } }) }));
   for (const [a0, a1] of [[-12, -1.6], [1.6, 12]]) { const m = new THREE.Mesh(quad(V(hx + a0, 11, hz - 20), V(hx + a1, 11, hz - 20), V(hx + a1, 11, hz + 16), V(hx + a0, 11, hz + 16), 2, 6), ceilM); m.castShadow = false; m.receiveShadow = false; hall.add(m); }
@@ -403,6 +413,20 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   b.add(new THREE.CircleGeometry(1.2, 28), col("#e8603a"), M4(tx, ty + 4.4, tz - 1.0)); for (const s of [-1, 1]) b.add(new THREE.PlaneGeometry(3.4, 0.9), col(LAPIS), M4(tx + s * 2.4, ty + 4.5, tz - 1.02));
   for (const s of [-1, 1]) { cyl(b, gold, tx + s * 1.8, ty, tz - 0.5, 0.05, 0.05, 3.0, 6); for (let q = 0; q < 5; q++) b.add(new THREE.SphereGeometry(0.35, 10, 8), col(q % 2 ? CREAM : "#f2e6cc"), ME(tx + s * 1.8 + (q - 2) * 0.22, ty + 3.2, tz - 0.5, [0, 0, (q - 2) * 0.3], [0.5, 1.2, 0.2])); }
   for (let i = 0; i < 6; i++) for (const s of [-1, 1]) torch(b, hall, hx + s * 11.2, 0, hz + 10 - i * 5.4);
+  // set dressing (verifier round 1): braziers down the aisle, offering tables, jar rows, reed mats, wall statues,
+  // banners on every column, fans, a bright doorway to the court at the back, a painted dais front
+  for (let i = 0; i < 4; i++) for (const s of [-1, 1]) { const x = hx + s * 3.3, z = hz + 9 - i * 5.0; cyl(b, col(GOLD), x, 0, z, 0.08, 0.14, 0.9, 10); b.add(new THREE.CylinderGeometry(0.42, 0.24, 0.28, 14), col("#8a5a32"), M4(x, 1.0, z)); const fl = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.7, 10), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.0, 1.5, 0.45) })); fl.position.set(x, 1.45, z); fl.layers.set(NOINK); hall.add(fl); }
+  const offering = (x: number, z: number, ry: number) => { ub(b, lam("offerTop", () => ({ map: clayTex("#c8a060") })), x - 0.7, x + 0.7, 0.75, 0.85, z - 0.35, z + 0.35); for (const [dx, dz] of [[-0.6, -0.28], [0.6, -0.28], [-0.6, 0.28], [0.6, 0.28]]) cyl(b, col("#8a5a32"), x + dx, 0, z + dz, 0.04, 0.04, 0.75, 6); for (let k = 0; k < 5; k++) b.add(new THREE.SphereGeometry(0.09, 10, 8), col(["#c83a3a", "#e8b13a", "#7aa83e", "#d9963f", "#8a4aa0"][k]), M4(x - 0.45 + k * 0.22, 0.94, z + 0.05 * Math.sin(k))); b.add(new THREE.SphereGeometry(1, 12, 8), col("#d9963f"), M4(x + 0.3, 0.92, z - 0.15, ry, [0.18, 0.08, 0.1])); jar(b, x - 0.45, z - 0.15, 0.3, TURQ, 0.85); };
+  for (const [x, z] of [[hx - 9.6, -1], [hx + 9.6, -1], [hx - 9.6, 6], [hx + 9.6, 6], [hx - 6.0, DAIS_Z0 + 0.5], [hx + 6.0, DAIS_Z0 + 0.5]] as const) offering(x, z, 0.3);
+  for (let i = 0; i < 10; i++) for (const s of [-1, 1]) jar(b, hx + s * 11.5, hz - 16 + i * 1.3, 0.55 + 0.15 * (i % 2), [TERRA, TURQ, GOLD, LAPIS][(i + (s > 0 ? 1 : 0)) % 4]);
+  for (let i = 0; i < 4; i++) for (const s of [-1, 1]) catStatue(b, hx + s * 10.6, hz - 14 + i * 7.5, 1.0, s > 0 ? -Math.PI / 2 : Math.PI / 2);
+  for (let i = 0; i < 5; i++) for (const s of [-1, 1]) b.add(new THREE.PlaneGeometry(0.9, 3.2), lam("banner" + (i % 3), () => ({ map: awningTex([TERRA, TURQ, LAPIS][i % 3], GOLD), side: THREE.DoubleSide })), M4(hx + s * 5.2, 6.4, hz + 8 - i * 4.2 + 0.66, 0)); // banners on the columns
+  b.add(quadUp(hx - 2.0, hx + 2.0, hz - 8, hz + 15.5, 1, 6, 0.01), lam("aisleRug", () => ({ map: ctex("rugT", 256, 1024, (g) => { g.fillStyle = "#b8402e"; g.fillRect(0, 0, 256, 1024); g.fillStyle = GOLD; g.fillRect(14, 0, 18, 1024); g.fillRect(224, 0, 18, 1024); for (let i = 0; i < 16; i++) { g.fillStyle = i % 2 ? LAPIS : TURQ; g.beginPath(); g.moveTo(128, 30 + i * 64); g.lineTo(168, 62 + i * 64); g.lineTo(128, 94 + i * 64); g.lineTo(88, 62 + i * 64); g.fill(); } }) })));
+  const door = new THREE.Mesh(new THREE.PlaneGeometry(4.0, 6.5), new THREE.MeshBasicMaterial({ map: ctex("doorView", 256, 416, (g) => { const gr = g.createLinearGradient(0, 0, 0, 416); gr.addColorStop(0, "#9cc4ea"); gr.addColorStop(0.55, "#f6e3b8"); gr.addColorStop(1, "#e2b87a"); g.fillStyle = gr; g.fillRect(0, 0, 256, 416); for (let i = 0; i < 5; i++) { g.fillStyle = "#4f8a36"; g.beginPath(); g.ellipse(30 + i * 50, 200, 22, 14, 0, 0, 7); g.fill(); g.fillStyle = "#9a6a3e"; g.fillRect(28 + i * 50, 205, 5, 60); } }), color: new THREE.Color(1.3, 1.25, 1.15) }));
+  door.position.set(hx, 3.25, hz + 15.98); door.rotation.y = Math.PI; door.layers.set(NOINK); hall.add(door);
+  b.add(quad(V(hx + 4, DAIS_H * 0 + 0.0, DAIS_Z1 + 0.002), V(hx + 6, 0, DAIS_Z1 + 0.002), V(hx + 6, DAIS_H, DAIS_Z1 + 0.002), V(hx + 4, DAIS_H, DAIS_Z1 + 0.002)), lam("daisFront", () => ({ map: frieze("daisFrieze", "#e6c890") })));
+  b.add(quad(V(hx - 6, 0, DAIS_Z1 + 0.002), V(hx - 4, 0, DAIS_Z1 + 0.002), V(hx - 4, DAIS_H, DAIS_Z1 + 0.002), V(hx - 6, DAIS_H, DAIS_Z1 + 0.002)), lam("daisFront", () => ({ map: frieze("daisFrieze", "#e6c890") })));
+  for (const s of [-1, 1]) torch(b, hall, tx + s * 3.6, DAIS_H, tz + 1.4);
   for (const s of [-1, 1]) for (let q = 0; q < 3; q++) jar(b, hx + s * (10.4 - q * 0.7), hz + 13.5, 0.6, [TURQ, GOLD, TERRA][q]);
   b.build(hall);
   // sunlight shafts through the clerestory (additive, soft)

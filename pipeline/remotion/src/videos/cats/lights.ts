@@ -34,7 +34,7 @@ export const LIGHTS: Record<LightName, LightPreset> = {
   },
   // F Tier: classroom / cafeteria / hallway daylight through big windows (warmer, softer shade, no sky in frame)
   indoor: {
-    az: 60, el: 55,
+    az: 105, el: 34,
     lit: [1.5, 1.42, 1.25], shade: [0.42, 0.4, 0.5], lift: [0.06, 0.06, 0.1], lambert: 0.3, sideK: 0.88, term: 0.25,
     charTint: [1.0, 0.95, 0.9], charShade: 0.88, charGrad: 0.07, bodyGrad: 0.2, sideTint: [0.92, 0.9, 0.96],
     blob: [0.62, 0.58, 0.58], actorShadow: false,

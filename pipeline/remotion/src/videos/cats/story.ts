@@ -122,7 +122,7 @@ const R = AT.rBack;
 const rc = (d: number, h: number, lh: number, a = 0.55): [V3, V3] => [[R[0] + Math.sin(a) * d, h, R[2] - Math.cos(a) * d], [R[0], lh, R[2]]];
 const CAMS: Record<string, Key[]> = {
   hook: [
-    { f: 0, s: hold(S.hook, ...rc(9.0, 3.2, 0.5, 0.2), 0.0018, { fov: 46, roll: 0.05 }) },
+    { f: 0, s: hold(S.hook, ...rc(6.0, 2.2, 0.55, 0.3), 0.0022, { fov: 44, roll: 0.05 }) },
     { f: fa(0, "pharaoh"), dur: 22, s: hold(S.hook, ...rc(3.4, 1.0, 0.75), 0.003, { fov: 40 }, [fa(0, "pharaoh"), 0.006]) },
   ],
   stream: [
@@ -130,8 +130,8 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(1, "sits"), dur: 30, s: hold(S.stream, [-3.5, 2.4, STAIR0 + 3.5], [0, STAIR_H * 0.6, STAIR0 - 3], 0.002, { fov: 44 }) },
   ],
   baker: [
-    { f: S.baker.a, s: hold(S.baker, [tx + 2.6, ty + 1.2, tz + 5.4], [tx, ty + 1.2, tz], 0.0022, { fov: 40 }) },
-    { f: fa(2, "He", 1), dur: 18, s: hold(S.baker, [tx + 1.2, ty + 1.3, tz + 2.6], [tx, ty + 1.25, tz], 0.003, { fov: 38, roll: -0.06 }, [fa(2, "amazing"), 0.007]) },
+    { f: S.baker.a, s: hold(S.baker, [tx + 2.4, ty + 1.9, tz + 5.4], [tx, ty + 1.45, tz], 0.0022, { fov: 40 }) },
+    { f: fa(2, "He", 1), dur: 18, s: hold(S.baker, [tx + 1.0, ty + 1.95, tz + 3.0], [tx, ty + 1.65, tz], 0.003, { fov: 38, roll: -0.06 }, [fa(2, "amazing"), 0.007]) },
   ],
   family: [
     { f: S.family.a, s: hold(S.family, [fx + 1.2, 1.2, fz + 6.6], [fx, 0.9, fz], 0.0022, { fov: 44 }) },
@@ -151,7 +151,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   aside: [
     { f: S.aside.a, s: hold(S.aside, [mx - 2.2, 0.55, mz - 4.0], [mx + 0.6, 0.25, mz + 1.5], 0.0025, { fov: 42, roll: 0.04 }) },
-    { f: fa(8, "Raka"), dur: 22, s: hold(S.aside, [RSTALL[0] - 1.4, 0.95, RSTALL[2] - 2.4], [RSTALL[0], 0.85, RSTALL[2]], 0.003, { fov: 40 }) },
+    { f: fa(8, "Raka"), dur: 22, s: hold(S.aside, [RSTALL[0] - 1.6, 1.5, RSTALL[2] - 2.8], [RSTALL[0], 0.6, RSTALL[2]], 0.003, { fov: 40 }) },
   ],
   sennu: [
     { f: S.sennu.a, s: hold(S.sennu, [cx - 4.5, 1.8, cz + 7.0], [cx - 0.6, 1.2, cz + 0.6], 0.002, { fov: 44 }) },
@@ -174,25 +174,25 @@ const CAMS: Record<string, Key[]> = {
     { f: S.back.a, s: hold(S.back, ...rc(7.5, 2.6, 0.7, 0.35), 0.0015, { fov: 44 }) },
     { f: fa(17, "Today"), dur: 26, s: hold(S.back, ...rc(2.8, 1.0, 0.7), 0.003, { fov: 38 }, [fa(17, "empty"), 0.006]) },
   ],
-  pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx + 1.5, 1.6, qz - 7.5], [qx + 0.8, 1.0, qz + 0.8], 0.002, { fov: 44 }) }],
+  pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx + 4.0, 1.6, qz - 7.5], [qx + 1.2, 0.9, qz + 0.9], 0.002, { fov: 44 }) }],
   eyes: [{ f: S.eyes.a, s: hold(S.eyes, ...rc(5.0, 0.35, 0.6, 0.3), 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
   sit: [{ f: S.sit.a, s: hold(S.sit, ...rc(5.5, 2.6, 0.4, 0.6), 0.002, { fov: 48 }) }],
-  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.0, 1.55, AT.sFront[2] + 3.0], [AT.sFront[0], 1.4, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
+  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.0, 1.65, AT.sFront[2] + 3.0], [AT.sFront[0], 1.2, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
   steps: [
     { f: S.steps.a, s: hold(S.steps, [hx - 4.0, 3.4, DAIS_Z0 + 5.0], [hx, 1.3, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
     { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.8, ty + 1.0, tz + 3.4], [tx, ty + 1.15, tz], 0.003, { fov: 38 }) },
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 3.5, ty + 3.2, tz + 2.0], [hx, 0.3, hz + 2], 0.0018, { fov: 52 }) }],
   queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.15, ty + 1.15, tz + 1.5], [tx, ty + 1.2, tz], 0.003, { fov: 36 }, [fa(24, "queen"), 0.007]) }],
-  watched: [{ f: S.watched.a, s: hold(S.watched, [AT.roof[0] + 0.9, AT.roof[1] + 0.55, AT.roof[2] - 1.1], [RSTALL[0] + 2.0, 0.5, RSTALL[2] + 1.2], 0.002, { fov: 30 }) }],
+  watched: [{ f: S.watched.a, s: hold(S.watched, [AT.roof[0] + 0.3, AT.roof[1] + 1.3, AT.roof[2] - 1.9], [RSTALL[0] + 2.5, 0.4, RSTALL[2] + 1.2], 0.002, { fov: 34 }) }],
   hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] + 0.3, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
   rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
   tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, ...rc(2.4, 1.0, 0.85, 0.45), 0.003, { fov: 38 }) }],
   lick: [{ f: S.lick.a, s: hold(S.lick, [AT.kFront[0] - 1.6, 1.2, AT.kFront[2] + 2.4], [AT.kFront[0], 0.6, AT.kFront[2]], 0.0025, { fov: 44, roll: -0.05 }) }],
-  crown: [{ f: S.crown.a, s: hold(S.crown, ...rc(2.6, 1.2, 1.0, 0.5), 0.003, { fov: 38 }, [fa(30, "crown"), 0.007]) }],
+  crown: [{ f: S.crown.a, s: hold(S.crown, ...rc(2.6, 1.4, 0.85, 0.5), 0.003, { fov: 38 }, [fa(30, "crown"), 0.007]) }],
   final: [
-    { f: S.final.a, s: hold(S.final, ...rc(3.6, 1.1, 0.75, 0.6), 0.0025, { fov: 40 }) },
-    { f: fa(31, "The", 1), dur: 24, s: hold(S.final, ...rc(2.4, 0.8, 0.6, 0.7), 0.0035, { fov: 38 }, [fa(31, "friend"), 0.006]) },
+    { f: S.final.a, s: hold(S.final, ...rc(3.0, 1.6, 0.7, 0.6), 0.0025, { fov: 40 }) },
+    { f: fa(31, "The", 1), dur: 24, s: hold(S.final, ...rc(2.2, 1.3, 0.75, 0.7), 0.0035, { fov: 38 }, [fa(31, "friend"), 0.006]) },
   ],
 };
 const KICKS: [number, number][] = [[fa(21, "Impossible") + 2, 1.2], [fa(13, "pour") + 2, 0.6], [fa(10, "Three") + 2, 0.5], [fa(22, "throne") + 2, 0.9], [fa(19, "can") + 2, 0.7]];
@@ -215,7 +215,7 @@ export const FOREGROUND: Record<string, { kind: "jar" | "basket" | "column" | "p
   market: { kind: "basket", at: [mx - 4.4, 0, mz - 5.6], s: 1.6 }, evening: { kind: "jar", at: [sx - 3.6, 0, sz - 2.4], s: 0.8 }, sennu: { kind: "jar", at: [cx - 3.4, 0, cz + 5.6], s: 1.0 },
   trav: { kind: "jar", at: [fx + 1.2, 0, fz + 2.9], s: 0.8 }, eyes: { kind: "catEar", at: [R[0] + Math.sin(0.3) * 4.2 - 0.4, 0, R[2] - Math.cos(0.3) * 4.2], s: 1.4 },
    watched: { kind: "jar", at: [AT.roof[0] + 1.0, AT.roof[1], AT.roof[2] - 0.9], s: 0.7 }, hungry: { kind: "basket", at: [AT.hut[0] - 1.7, 0, AT.hut[2] + 1.5], s: 1.0 },
-  bath: { kind: "jar", at: [AT.tub[0] - 2.2, 0, AT.tub[2] + 2.3], s: 0.9 }, final: { kind: "catEar", at: [R[0] + Math.sin(0.6) * 2.6 - 0.5, 0, R[2] - Math.cos(0.6) * 2.6], s: 1.0 },
+  bath: { kind: "jar", at: [AT.tub[0] - 2.2, 0, AT.tub[2] + 2.3], s: 0.9 }, final: { kind: "jar", at: [R[0] + Math.sin(0.6) * 2.4 - 0.9, 0, R[2] - Math.cos(0.6) * 2.4], s: 0.7 },
 };
 export { hx, hz, mx, mz, fx, fz, cx, cz, px, pz, sx, sz, tx, ty, tz, qx, qz, STAIR0, STAIR1, STAIR_H, DAIS_H };
 

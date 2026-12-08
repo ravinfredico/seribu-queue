@@ -85,7 +85,7 @@ const faceTex = (who: string, e: Expr, blink: number, brows: boolean, beard: boo
 
 const UNIT_SPH = new THREE.SphereGeometry(1, 28, 20);
 const FACE_GEO = new THREE.SphereGeometry(1.012, 24, 18, Math.PI / 2 - 0.95, 1.9, Math.PI / 2 - 0.85, 1.7);
-const robeGeo = (h: number, r0: number, r1: number) => new THREE.LatheGeometry([new THREE.Vector2(0, h + 0.02), new THREE.Vector2(r0, h), new THREE.Vector2(r0 * 1.15, h * 0.7), new THREE.Vector2(r1 * 0.82, h * 0.25), new THREE.Vector2(r1, 0.04), new THREE.Vector2(r1 * 0.96, 0), new THREE.Vector2(0, 0)], 28);
+const robeGeo = (h: number, r0: number, r1: number) => new THREE.LatheGeometry([new THREE.Vector2(0, 0), new THREE.Vector2(r1 * 0.97, 0), new THREE.Vector2(r1, 0.05), new THREE.Vector2(r1 * 0.84, h * 0.25), new THREE.Vector2(r0 * 1.15, h * 0.7), new THREE.Vector2(r0, h), new THREE.Vector2(0, h + 0.02)], 32); // points bottom to top: outward normals, a solid closed bell
 const geoCache = new Map<string, THREE.BufferGeometry>();
 const G = (k: string, f: () => THREE.BufferGeometry) => { let g = geoCache.get(k); if (!g) { g = f(); geoCache.set(k, g); } return g; };
 const leopard = () => lam("toyLeopard", () => ({ map: ctex("toyLeopardT", 256, 256, (g, r) => { g.fillStyle = "#e7b45a"; g.fillRect(0, 0, 256, 256); for (let i = 0; i < 40; i++) { const x = r() * 256, y = r() * 256; g.fillStyle = "#6a3a1a"; g.beginPath(); g.ellipse(x, y, 11, 8, r() * 3, 0, 7); g.fill(); g.fillStyle = "#c98a3a"; g.beginPath(); g.arc(x + 1, y, 4, 0, 7); g.fill(); } }) }));
@@ -104,7 +104,7 @@ export class Figure {
     const R = this.root, bd = this.body, hd = this.head; R.add(bd); bd.add(hd);
     const add = (p: THREE.Object3D, g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0, s: [number, number, number] = [1, 1, 1], rx = 0, rz = 0) => { const me = new THREE.Mesh(g, m); me.position.set(x, y, z); me.scale.set(...s); me.rotation.set(rx, 0, rz); me.castShadow = true; me.receiveShadow = true; p.add(me); return me; };
     // shoes peek out under the robe
-    for (const s of [-1, 1]) add(bd, UNIT_SPH, plain(L.shoes ?? "#3a2418"), s * B.robeR * 0.38, 0.05, B.robeR * 0.42, [0.11, 0.07, 0.16]);
+    for (const s of [-1, 1]) add(bd, UNIT_SPH, plain(L.shoes ?? "#3a2418"), s * B.robeR * 0.36, 0.04, B.robeR * 0.86, [0.1, 0.06, 0.14]); // toe caps peeking out at the front of the hem
     // robe: flared lathe, a hem band in the trim colour, belt
     add(bd, G(`robe${L.build}`, () => robeGeo(B.robeH, B.sh, B.robeR)), mat(L.robe), 0, 0, 0);
     add(bd, G(`hem${L.build}`, () => new THREE.TorusGeometry(B.robeR * 0.99, 0.035, 6, 28).rotateX(Math.PI / 2)), mat(L.trim), 0, 0.05, 0);
@@ -149,7 +149,7 @@ export class Figure {
     mk("fish", (g) => fishG(g, 0, 0, 0, 0.42, Math.PI / 2));
     mk("scroll", (g) => { const s = new THREE.Mesh(G("scr", () => new THREE.CylinderGeometry(0.05, 0.05, 0.3, 10).rotateZ(Math.PI / 2)), mat("#f3e2b8")); g.add(s); });
     mk("razor", (g) => { const s = new THREE.Mesh(G("raz", () => new THREE.BoxGeometry(0.03, 0.18, 0.06)), mat("#d8a050")); s.position.y = 0.08; g.add(s); });
-    this.crown = new THREE.Group(); { const c = new THREE.Mesh(G("khep", () => new THREE.LatheGeometry([new THREE.Vector2(0, 0.62), new THREE.Vector2(0.35, 0.6), new THREE.Vector2(0.62, 0.35), new THREE.Vector2(0.8, 0.05), new THREE.Vector2(0.78, 0), new THREE.Vector2(0, 0)], 24)), lam("toyKhep", () => ({ map: ctex("toyKhepT", 256, 128, (g) => { g.fillStyle = NAVY; g.fillRect(0, 0, 256, 128); for (let i = 0; i < 60; i++) { g.fillStyle = TOYGOLD; g.beginPath(); g.arc((i * 37) % 256, 10 + ((i * 53) % 108), 4, 0, 7); g.fill(); } }) }))); c.scale.setScalar(hr * 1.05); c.castShadow = true; this.crown.add(c); const band = new THREE.Mesh(G("khepB", () => new THREE.TorusGeometry(0.8, 0.07, 6, 24).rotateX(Math.PI / 2)), mat(TOYGOLD)); band.scale.setScalar(hr * 1.05); band.position.y = 0.03; this.crown.add(band); const ur = new THREE.Mesh(UNIT_SPH, mat(TOYGOLD)); ur.scale.set(0.05, 0.08, 0.04); ur.position.set(0, hr * 0.3, hr * 0.78); this.crown.add(ur); }
+    this.crown = new THREE.Group(); { const c = new THREE.Mesh(G("khep", () => new THREE.LatheGeometry([new THREE.Vector2(0, 0), new THREE.Vector2(0.78, 0), new THREE.Vector2(0.8, 0.05), new THREE.Vector2(0.62, 0.35), new THREE.Vector2(0.35, 0.6), new THREE.Vector2(0, 0.62)], 24)), lam("toyKhep", () => ({ map: ctex("toyKhepT", 256, 128, (g) => { g.fillStyle = NAVY; g.fillRect(0, 0, 256, 128); for (let i = 0; i < 60; i++) { g.fillStyle = TOYGOLD; g.beginPath(); g.arc((i * 37) % 256, 10 + ((i * 53) % 108), 4, 0, 7); g.fill(); } }) }))); c.scale.setScalar(hr * 1.05); c.castShadow = true; this.crown.add(c); const band = new THREE.Mesh(G("khepB", () => new THREE.TorusGeometry(0.8, 0.07, 6, 24).rotateX(Math.PI / 2)), mat(TOYGOLD)); band.scale.setScalar(hr * 1.05); band.position.y = 0.03; this.crown.add(band); const ur = new THREE.Mesh(UNIT_SPH, mat(TOYGOLD)); ur.scale.set(0.05, 0.08, 0.04); ur.position.set(0, hr * 0.3, hr * 0.78); this.crown.add(ur); }
     this.crown.visible = false; hd.add(this.crown);
     this.drips = new THREE.Group();
     if (who === "kamose") {
@@ -169,10 +169,10 @@ export class Figure {
     this.body.scale.set(1 + sq * 0.12, 1 - sq * 0.15, 1 + sq * 0.12);
     this.head.rotation.set((p.nod ?? 0) * 0.3, (p.look ?? 0) * 0.45, ((p.tilt ?? 0) * Math.PI) / 360);
     const arms = p.arms ?? "down", w = p.wave ?? 0;
-    const A: Record<string, [number, number]> = { down: [0.18, 0.18], wave: [0.2, 2.5 + 0.35 * Math.sin(w * Math.PI * 2)], up: [2.6, 2.6], out: [1.2, 1.2], hold: [0.6, 0.25], palms: [0.9, 0.9] };
+    const A: Record<string, [number, number]> = { down: [0.12, 0.12], wave: [0.15, 2.4 + 0.35 * Math.sin(w * Math.PI * 2)], up: [2.5, 2.5], out: [0.75, 0.75], hold: [0.45, 0.2], palms: [0.55, 0.55] };
     const [al, ar] = A[arms];
     const swing = walking ? Math.sin((step! / 4) * Math.PI * 2) * 0.35 : 0;
-    this.armL.rotation.set(walking ? swing : (arms === "hold" ? -0.5 : 0), 0, -al); this.armR.rotation.set(walking ? -swing : 0, 0, ar);
+    const fwdA = arms === "palms" || arms === "out" ? -0.7 : arms === "hold" ? -0.5 : 0; this.armL.rotation.set(walking ? swing : fwdA, 0, -al); this.armR.rotation.set(walking ? -swing : fwdA, 0, ar);
     for (const k in this.held) this.held[k].visible = k === p.held;
     if (p.held && p.held !== "none") this.armL.rotation.set(-0.55, 0, -0.35);
     const e = p.expr ?? "neutral";
@@ -189,14 +189,14 @@ export class Figure {
  *  in two materials (coat, tinted per instance, and ink details), unit height ~0.5 m */
 const catParts = (oneEar = false, skinny = false) => {
   const coat: THREE.BufferGeometry[] = [], ink: THREE.BufferGeometry[] = [], pink: THREE.BufferGeometry[] = [];
-  const S = (r: number, x: number, y: number, z: number, sx = 1, sy = 1, sz = 1, arr = coat) => { const g = new THREE.SphereGeometry(r, 16, 12); g.scale(sx, sy, sz); g.translate(x, y, z); arr.push(g); };
+  const S = (r: number, x: number, y: number, z: number, sx = 1, sy = 1, sz = 1, arr = coat) => { const g = new THREE.SphereGeometry(r, 28, 20); g.scale(sx, sy, sz); g.translate(x, y, z); arr.push(g); };
   const k = skinny ? 0.8 : 1;
   S(0.17, 0, 0.16, -0.02, 1.0 * k, 1.05, 1.0 * k);             // body
   S(0.16, 0, 0.38, 0.03, 1.08, 0.96, 1.0);                      // head
-  for (const s of [-1, 1]) { if (oneEar && s < 0) continue; const c = new THREE.ConeGeometry(0.06, 0.12, 6); c.rotateZ(-s * 0.35); c.translate(s * 0.095, 0.52, 0.02); coat.push(c); const p = new THREE.ConeGeometry(0.032, 0.07, 6); p.rotateZ(-s * 0.35); p.translate(s * 0.093, 0.51, 0.045); pink.push(p); }
+  for (const s of [-1, 1]) { if (oneEar && s < 0) continue; const c = new THREE.ConeGeometry(0.06, 0.12, 14); c.rotateZ(-s * 0.35); c.translate(s * 0.095, 0.52, 0.02); coat.push(c); const p = new THREE.ConeGeometry(0.032, 0.07, 6); p.rotateZ(-s * 0.35); p.translate(s * 0.093, 0.51, 0.045); pink.push(p); }
   if (oneEar) { const c = new THREE.SphereGeometry(0.035, 8, 6); c.translate(-0.09, 0.5, 0.02); coat.push(c); } // the ragged stub
   for (const s of [-1, 1]) S(0.045, s * 0.07, 0.03, 0.11, 1, 0.8, 1.3);  // front paws
-  const tail = new THREE.TorusGeometry(0.12, 0.03, 8, 16, Math.PI * 1.2); tail.rotateX(Math.PI / 2); tail.rotateY(Math.PI * 0.3); tail.translate(0.02, 0.04, -0.02); coat.push(tail);
+  const tail = new THREE.TorusGeometry(0.12, 0.03, 10, 24, Math.PI * 1.2); tail.rotateX(Math.PI / 2); tail.rotateY(Math.PI * 0.3); tail.translate(0.02, 0.04, -0.02); coat.push(tail);
   for (const s of [-1, 1]) S(0.022, s * 0.06, 0.4, 0.17, 1, 1.25, 0.6, ink);  // eyes (dots)
   S(0.016, 0, 0.36, 0.185, 1.2, 0.8, 0.7, pink);                              // nose
   return { coat, ink, pink };
