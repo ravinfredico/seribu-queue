@@ -92,6 +92,8 @@ const leopard = () => lam("toyLeopard", () => ({ map: ctex("toyLeopardT", 256, 2
 const nemesM = () => lam("toyNemes", () => ({ map: ctex("toyNemesT", 256, 256, (g) => { for (let i = 0; i < 16; i++) { g.fillStyle = i % 2 ? TOYGOLD : NAVY; g.fillRect(0, i * 16, 256, 16); } }) }));
 const collarM = (gold: boolean) => lam("toyCollar" + gold, () => ({ map: ctex("toyCollarT" + gold, 256, 64, (g) => { const c = gold ? [TOYGOLD, "#ffd76a", TOYGOLD, "#c98a20"] : [TOYGOLD, TURQ, NAVY, TOYGOLD]; for (let i = 0; i < 4; i++) { g.fillStyle = c[i]; g.fillRect(0, i * 16, 256, 16); } g.fillStyle = "rgba(40,20,10,.4)"; for (let i = 0; i < 32; i++) g.fillRect(i * 8, 0, 2, 64); }) }));
 const fishMat = () => mat("#9fb6c8");
+/** woven linen with soft vertical pleats and a hem stripe, tinted per robe colour */
+const linen = (c: string) => { const m = toyMat("toyLinen" + c, { map: ctex("linenT" + c, 512, 256, (g, r) => { g.fillStyle = c; g.fillRect(0, 0, 512, 256); for (let i = 0; i < 32; i++) { const x = i * 16; const gr = g.createLinearGradient(x, 0, x + 16, 0); gr.addColorStop(0, "rgba(90,60,30,.10)"); gr.addColorStop(0.5, "rgba(255,250,235,.10)"); gr.addColorStop(1, "rgba(90,60,30,.10)"); g.fillStyle = gr; g.fillRect(x, 0, 16, 256); } for (let y = 0; y < 256; y += 4) { g.fillStyle = "rgba(120,90,50,.05)"; g.fillRect(0, y, 512, 1); } for (let i = 0; i < 400; i++) { g.fillStyle = "rgba(255,255,255,.06)"; g.fillRect(r() * 512, r() * 256, 2, 1); } }) }); m.emissive.set(c).multiplyScalar(0.16); return m; };
 
 /** one designer-toy figure; pose() is a pure function of the pose fields (no state between frames) */
 export class Figure {
@@ -106,7 +108,7 @@ export class Figure {
     // shoes peek out under the robe
     for (const s of [-1, 1]) add(bd, UNIT_SPH, plain(L.shoes ?? "#3a2418"), s * B.robeR * 0.36, 0.04, B.robeR * 0.86, [0.1, 0.06, 0.14]); // toe caps peeking out at the front of the hem
     // robe: flared lathe, a hem band in the trim colour, belt
-    add(bd, G(`robe${L.build}`, () => robeGeo(B.robeH, B.sh, B.robeR)), mat(L.robe), 0, 0, 0);
+    add(bd, G(`robe${L.build}`, () => robeGeo(B.robeH, B.sh, B.robeR)), linen(L.robe), 0, 0, 0);
     add(bd, G(`hem${L.build}`, () => new THREE.TorusGeometry(B.robeR * 0.99, 0.035, 6, 28).rotateX(Math.PI / 2)), mat(L.trim), 0, 0.05, 0);
     add(bd, G(`hem2${L.build}`, () => new THREE.CylinderGeometry(B.robeR * 0.995, B.robeR * 1.0, 0.09, 28, 1, true)), mat(L.trim), 0, 0.06, 0);
     if (L.belt) add(bd, G(`belt${L.build}`, () => new THREE.TorusGeometry(B.robeR * 0.62, 0.035, 6, 24).rotateX(Math.PI / 2)), mat(L.belt), 0, B.robeH * 0.5, 0);
@@ -133,10 +135,10 @@ export class Figure {
     this.faceMat = this.faceMat.clone(); this.faceMat.transparent = true; this.faceMat.depthWrite = false; this.faceMat.polygonOffset = true; this.faceMat.polygonOffsetFactor = -2;
     this.face = add(hd, FACE_GEO, this.faceMat, 0, 0, 0, [hr, hr * 0.94, hr * 0.96]); this.face.castShadow = false; this.face.renderOrder = 2;
     const hc = L.hairCol ?? "#1e1418";
-    if (L.hair === "bowl") add(hd, G("bowl", () => new THREE.SphereGeometry(1.04, 28, 14, 0, Math.PI * 2, 0, Math.PI * 0.42)), mat(hc), 0, hr * 0.02, -hr * 0.02, [hr, hr * 0.98, hr], -0.22);
+    if (L.hair === "bowl") add(hd, G("bowl", () => new THREE.SphereGeometry(1.015, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.4)), mat(hc), 0, hr * 0.01, -hr * 0.01, [hr, hr * 0.95, hr * 0.97], -0.2);
     if (L.hair === "bob") { add(hd, G("bob", () => new THREE.SphereGeometry(1.06, 28, 16, Math.PI * 0.72, Math.PI * 1.56, 0, Math.PI * 0.62)), mat(hc), 0, 0, 0, [hr, hr, hr]); add(hd, G("fringe", () => new THREE.SphereGeometry(1.05, 24, 10, 0, Math.PI * 2, 0, Math.PI * 0.3)), mat(hc), 0, hr * 0.05, 0, [hr, hr, hr], -0.15); }
     if (L.hair === "sidelock") { add(hd, G("lock", () => new THREE.CapsuleGeometry(0.055, 0.32, 4, 8)), mat(hc), hr * 0.86, -hr * 0.35, -hr * 0.12, [1, 1, 1], 0, 0.25); add(hd, UNIT_SPH, mat(hc), hr * 0.8, hr * 0.15, -hr * 0.1, [0.09, 0.09, 0.09]); }
-    if (L.hat === "nemes") { add(hd, G("nemes", () => new THREE.SphereGeometry(1.08, 28, 14, Math.PI * 0.6, Math.PI * 1.8, 0, Math.PI * 0.55)), nemesM(), 0, hr * 0.04, 0, [hr, hr, hr]); for (const s of [-1, 1]) add(hd, UNIT_SPH, nemesM(), s * hr * 0.92, -hr * 0.75, hr * 0.15, [hr * 0.22, hr * 0.55, hr * 0.12]); add(hd, UNIT_SPH, mat(TOYGOLD), 0, hr * 0.78, hr * 0.62, [0.05, 0.08, 0.05]); }
+    if (L.hat === "nemes") { add(hd, G("nemes", () => new THREE.SphereGeometry(1.08, 28, 14, Math.PI * 0.6, Math.PI * 1.8, 0, Math.PI * 0.55)), nemesM(), 0, hr * 0.04, 0, [hr, hr, hr]); for (const s of [-1, 1]) add(hd, UNIT_SPH, nemesM(), s * hr * 1.02, -hr * 0.78, -hr * 0.12, [hr * 0.2, hr * 0.55, hr * 0.12]); add(hd, UNIT_SPH, mat(TOYGOLD), 0, hr * 0.78, hr * 0.62, [0.05, 0.08, 0.05]); }
     if (L.hat === "straw") { add(hd, G("brim", () => new THREE.CylinderGeometry(1.7, 1.75, 0.08, 28)), mat("#d9b26a"), 0, hr * 0.62, 0, [hr, 1, hr], -0.12); add(hd, G("crownS", () => new THREE.CylinderGeometry(0.55, 0.7, 0.6, 20)), mat("#d9b26a"), 0, hr * 0.88, -hr * 0.05, [hr, hr, hr]); }
     if (L.hat === "band") add(hd, G("band", () => new THREE.TorusGeometry(1.0, 0.06, 6, 28).rotateX(Math.PI / 2)), mat(TURQ), 0, hr * 0.42, 0, [hr, hr, hr], -0.18);
     // held props (shown per pose), the crown, fish-oil drips

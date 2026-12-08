@@ -121,7 +121,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
       fig("trav", AT.trav[0], 0, AT.trav[2], -0.9, { expr: f >= L(4, "wrote") ? "grin" : "smug", held: "scroll", arms: "hold", look: -0.5 });
       fig("dad", AT.dad[0], 0, AT.dad[2], 0.6, { expr: "sad" }); fig("mum", AT.mum[0], 0, AT.mum[2], 0.4, { expr: "miserable" }); fig("kid", AT.kid[0], 0, AT.kid[2], 0.8, { expr: "shock" });
       const k = clamp01((f - L(4, "wrote")) / 24);
-      if (f >= L(4)) card(`scroll|${Math.round(k * 9)}`, (p) => fxScrollPage(p, k), AT.trav[0] + 0.62, 1.05, AT.trav[2] + 0.35, 0.56, 0.35, { cw: 1024, ch: 640 });
+      if (k > 0.05) card(`scroll|${Math.round(k * 9)}`, (p) => fxScrollPage(p, k), AT.trav[0] + 0.62, 1.05, AT.trav[2] + 0.35, 0.56, 0.35, { cw: 1024, ch: 640 });
       break;
     }
     // ---------------- 5 Raka sells fish by the Nile ----------------
@@ -213,7 +213,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
       dyn.throneGlow = glow * (s.key === "queen" ? 1.2 : 1);
       fig("raka", R[0], 0, R[2], yawTo(R[0], R[2], tx, tz), { expr: "awe", held: "basketEmpty", arms: "hold" });
       fig("sennu", AT.sFront[0], 0, AT.sFront[2], yawTo(AT.sFront[0], AT.sFront[2], tx, tz), { expr: "shock", arms: "down" });
-      fig("kamose", AT.kFront[0], 0, AT.kFront[2], Math.PI, { expr: "shock" });
+      if (s.key !== "bow") fig("kamose", AT.kFront[0], 0, AT.kFront[2], Math.PI, { expr: "shock" });
       if (s.key === "queen") { card("crownglow", (p) => fxGlow(p, "255,210,110"), tx, ty + 1.55, tz + 0.05, 1.3, 1.3, { soft: true, glow: 1.4, cw: 256, ch: 256 }); card(`stars|${Math.floor(t * 6) % 6}`, (p) => fxStars(p, Math.floor(t * 6) / 6), tx, ty + 1.8, tz + 0.2, 0.7, 0.7); }
       break;
     }

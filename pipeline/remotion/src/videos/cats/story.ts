@@ -138,7 +138,7 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(3, "eyebrows"), dur: 18, s: hold(S.family, [fx + 0.1, 1.45, fz + 4.4], [fx, 1.15, fz + 0.5], 0.0035, { fov: 40 }, [fa(3, "eyebrows"), 0.007]) },
   ],
   trav: [
-    { f: S.trav.a, s: hold(S.trav, [fx + 1.6, 1.4, fz + 4.0], [AT.trav[0] - 0.3, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
+    { f: S.trav.a, s: hold(S.trav, [fx + 1.6, 1.4, fz + 4.0], [AT.trav[0] - 0.2, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
     { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] - 1.2, 1.25, AT.trav[2] + 2.4], [AT.trav[0] - 0.3, 1.05, AT.trav[2] + 0.2], 0.003, { fov: 38 }) },
   ],
   market: [
@@ -158,7 +158,7 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(9, "Kamose"), dur: 22, s: hold(S.sennu, [cx + 1.6, 1.0, cz + 3.6], [AT.kamose[0], 0.8, AT.kamose[2]], 0.003, { fov: 40 }) },
   ],
   bath: [
-    { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 1.2, 1.8, AT.tub[2] + 4.2], [AT.tub[0] - 0.6, 0.9, AT.tub[2] + 0.1], 0.0025, { fov: 42 }) },
+    { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 0.6, 1.8, AT.tub[2] + 4.4], [AT.tub[0] - 0.7, 0.9, AT.tub[2] + 0.1], 0.0025, { fov: 42 }) },
     { f: fa(10, "Three"), dur: 14, s: hold(S.bath, [AT.tub[0] - 1.0, 1.7, AT.tub[2] + 3.4], [AT.tub[0], 1.0, AT.tub[2]], 0.004, { fov: 38, roll: 0.07 }, [fa(10, "day"), 0.007]) },
   ],
   harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.5, 1.75, AT.tub[2] + 2.5], [AT.tub[0], 0.95, AT.tub[2]], 0.003, { fov: 38, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
@@ -183,7 +183,7 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.8, ty + 1.0, tz + 3.4], [tx, ty + 1.15, tz], 0.003, { fov: 38 }) },
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 2.4, ty + 4.2, tz + 2.6], [hx, 0.3, hz + 3], 0.0018, { fov: 52 }) }],
-  queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.5, ty + 1.75, tz + 2.6], [tx, ty + 1.35, tz], 0.003, { fov: 38 }, [fa(24, "queen"), 0.007]) }],
+  queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.5, ty + 1.6, tz + 2.8], [tx, ty + 1.3, tz], 0.003, { fov: 38 }, [fa(24, "queen"), 0.007]) }],
   watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 2.2, 1.6, RSTALL[2] + 5.6], [AT.roof[0] - 2.6, 1.35, AT.roof[2] + 2.4], 0.002, { fov: 48 }) }],
   hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] + 0.3, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
   rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
@@ -213,7 +213,7 @@ export const dofAt = (id: number) => ({ cInf: DOFK[SHOTS[id - 1].key] ?? 0 });
 /** foreground framing props (about 1 in 3 shots): kind + position, culled from nothing (meant to sit before the lens) */
 export const FOREGROUND: Record<string, { kind: "jar" | "basket" | "column" | "palm" | "catEar"; at: V3; s: number }> = {
   market: { kind: "basket", at: [mx - 2.6, 0, mz - 2.4], s: 1.2 }, aside: { kind: "basket", at: [mx - 1.6, 0, mz - 3.0], s: 1.2 }, evening: { kind: "jar", at: [sx - 3.6, 0, sz - 2.4], s: 0.8 }, sennu: { kind: "jar", at: [cx - 3.4, 0, cz + 5.6], s: 1.0 },
-  eyes: { kind: "catEar", at: [R[0] + Math.sin(0.3) * 4.2 - 0.4, 0, R[2] - Math.cos(0.3) * 4.2], s: 1.4 },
+  back: { kind: "basket", at: [R[0] + Math.sin(0.55) * 2.0 + 0.5, 0, R[2] - Math.cos(0.55) * 2.0 + 0.2], s: 1.0 }, pillar: { kind: "jar", at: [hx + 7.6, 0, qz - 4.6], s: 0.8 }, eyes: { kind: "catEar", at: [R[0] + Math.sin(0.3) * 4.2 - 0.4, 0, R[2] - Math.cos(0.3) * 4.2], s: 1.4 },
    watched: { kind: "jar", at: [AT.roof[0] + 1.0, AT.roof[1], AT.roof[2] - 0.9], s: 0.7 }, hungry: { kind: "basket", at: [AT.hut[0] - 1.7, 0, AT.hut[2] + 1.5], s: 1.0 },
   bath: { kind: "jar", at: [AT.tub[0] - 2.2, 0, AT.tub[2] + 2.3], s: 0.9 }, final: { kind: "jar", at: [R[0] + Math.sin(0.6) * 2.4 - 0.9, 0, R[2] - Math.cos(0.6) * 2.4], s: 0.7 },
 };
