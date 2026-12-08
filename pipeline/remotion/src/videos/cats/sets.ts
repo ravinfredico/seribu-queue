@@ -291,6 +291,7 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   const awn: [string, string][] = [[TURQ, CREAM], [TERRA, CREAM], [LAPIS, GOLD], [GOLD, CREAM], [TURQ, GOLD], [TERRA, GOLD]];
   ([[-9, 14, 0.2], [-5, 13, 0], [5, 13, 0], [9.5, 14, -0.2], [-10.5, 20, 1.2], [10.5, 19.5, -1.3], [-7, 24.5, Math.PI - 0.1], [8.5, 24.8, Math.PI + 0.1]] as const)
     .forEach(([x, z, y], i) => stall(b, mx + x, z, y, ...awn[i % 6], 2 + (i % 3)));
+  houseE(b, 9, 17, 0, 4, 3, 3, 4); // the little storehouse Ears watches from (line 25)
   b.add(new THREE.PlaneGeometry(1.8, 1.2).rotateX(-Math.PI / 2), lam("matC", () => ({ map: reedMat() })), M4(RSTALL[0], 0.03, RSTALL[2] - 0.6));
   for (let i = 0; i < 2; i++) { const x = mx - 13 + i * 26; cyl(b, col("#8a5a32"), x, 0, mz + 4, 0.06, 0.06, 2.2, 6); cyl(b, col("#8a5a32"), x, 0, mz + 6, 0.06, 0.06, 2.2, 6); b.add(new THREE.CylinderGeometry(0.03, 0.03, 2.0, 5).rotateX(Math.PI / 2), col("#8a5a32"), M4(x, 2.1, mz + 5)); for (let k = 0; k < 5; k++) fishMesh(b, x, 1.75, mz + 4.2 + k * 0.4, 0.4, Math.PI / 2, 0); } // fish drying racks
   for (let i = 0; i < 14; i++) { const a = r() * Math.PI * 2, d = 6 + r() * 6; const x = mx + Math.cos(a) * d, z = mz + Math.sin(a) * d * 0.5; if (Math.hypot(x - RSTALL[0], z - RSTALL[2]) < 2.4 || Math.abs(x) < 1.6) continue; if (i % 2) basket(b, x, z, 0.9 + r() * 0.3, i % 4 ? 2 : 0); else jar(b, x, z, 0.6 + r() * 0.4, [TERRA, TURQ, SAND2, LAPIS][i % 4]); }
@@ -347,7 +348,7 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   // ---- temple: staircase, pylon gate, flag masts, obelisks, cat statues ----
   const stairM = lam("stairC", () => ({ map: rep(mudBrick("#e6c890", "stairBrick"), 2, 0.5) }));
   const nSt = 14;
-  for (let i = 0; i < nSt; i++) { const z0 = STAIR0 - (i / nSt) * (STAIR0 - STAIR1) * -1; ub(b, stairM, -9, 9, 0, ((i + 1) / nSt) * STAIR_H, STAIR0 - ((i + 1) / nSt) * (STAIR0 - STAIR1), z0 + 0.0001); }
+  for (let i = 0; i < nSt; i++) ub(b, stairM, -9, 9, 0, ((i + 1) / nSt) * STAIR_H, STAIR1, STAIR0 - (i / nSt) * (STAIR0 - STAIR1));
   ub(b, stairM, -26, 26, 0, STAIR_H, -100, STAIR1); // temple terrace
   for (const s of [-1, 1]) { ub(b, col(SAND2), s * 9 - 0.5, s * 9 + 0.5, 0, STAIR_H + 0.6, STAIR1, STAIR0); catStatue(b, s * 7.4, STAIR0 + 2.2, 1.4, Math.PI + s * 0.15); }
   const [pyx, , pyz] = PYLON;
@@ -417,3 +418,10 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   void tri; void kit;
   return { out, hall, water, throneGlow, tub, crown, shafts };
 };
+
+// ---------------- foreground framing objects (story.ts FOREGROUND, about 1 in 3 shots), base at y = 0 ----------------
+const objOf = (f: (b: Batch) => void) => { const g = new THREE.Group(), b = new Batch(); f(b); b.build(g, false); g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.matrixAutoUpdate = true; }); return g; };
+export const jarObj = () => objOf((b) => jar(b, 0, 0, 1.0, TERRA));
+export const basketObj = () => objOf((b) => basket(b, 0, 0, 1.0, 3));
+export const columnObj = () => objOf((b) => column(b, 0, 0, 8.5, 0.62, "colHall", "#f0d9a6"));
+export const palmObj = () => objOf((b) => palm(b, 0, 0, 7, 99, false));

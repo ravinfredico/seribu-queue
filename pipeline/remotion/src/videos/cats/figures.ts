@@ -17,14 +17,17 @@ import { ctex } from "./paint";
 import { clayTex, GOLD, TURQ, LAPIS, CREAM } from "./sets";
 
 const NAVY = "#203a6f", RED = "#bb3226", TOYGOLD = "#f5ba1f", TOYCREAM = "#fff6e2", INK = "#2a1a14";
-const mat = (c: string) => lam("toy" + c, () => ({ map: clayTex(c) }));
-const plain = (c: string) => lam("toyP" + c, () => ({ color: c }));
+// soft vinyl: smooth Lambert (no two-tone terminator), lifted shadows so faces never split in half under a low sun
+const toyMats = new Map<string, THREE.MeshLambertMaterial>();
+const toyMat = (k: string, p: THREE.MeshLambertMaterialParameters) => { let m = toyMats.get(k); if (!m) { m = new THREE.MeshLambertMaterial(p); const c = new THREE.Color(p.color ?? "#ffffff"); m.emissive = (p.map ? new THREE.Color("#ffffff") : c).multiplyScalar(0.0); toyMats.set(k, m); } return m; };
+const mat = (c: string) => { const m = toyMat("toy" + c, { map: clayTex(c) }); m.emissive.set(c).multiplyScalar(0.16); return m; };
+const plain = (c: string) => { const m = toyMat("toyP" + c, { color: c }); m.emissive.set(c).multiplyScalar(0.16); return m; };
 
 export type Expr = "neutral" | "happy" | "grin" | "smug" | "grumpy" | "shock" | "sad" | "worried" | "squint" | "proud" | "soft" | "miserable" | "shout" | "awe";
 export type Held = "basket" | "basketEmpty" | "jar" | "loaf" | "fish" | "scroll" | "razor" | "none";
 export type Pose = {
   expr?: Expr; arms?: "down" | "wave" | "up" | "out" | "hold" | "palms"; wave?: number; step?: number; look?: number; nod?: number;
-  tilt?: number; lean?: number; held?: Held; crown?: number; oil?: number; blink?: number; squash?: number; hop?: number;
+  tilt?: number; lean?: number; cheat?: number; held?: Held; crown?: number; oil?: number; blink?: number; squash?: number; hop?: number;
 };
 type Look = { build: "kid" | "adult" | "stout" | "tall"; skin: string; robe: string; trim: string; hair?: "bowl" | "bob" | "bald" | "sidelock"; hairCol?: string;
   hat?: "nemes" | "straw" | "none" | "band"; collar?: "broad" | "gold" | "beads" | "none"; sash?: "leopard" | "none"; belt?: string; brows?: boolean; shoes?: string; beard?: boolean };

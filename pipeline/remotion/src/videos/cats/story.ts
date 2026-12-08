@@ -113,15 +113,17 @@ const [hx, , hz] = HALL, [mx, , mz] = MARKET, [fx, , fz] = FAMILY, [cx, , cz] = 
 export const AT = {
   raka: RSTALL, rakaSteps: [sx - 0.6, 0, sz - 0.5] as V3, earsSteps: [sx + 0.5, 0, sz - 0.2] as V3,
   sennu: [cx - 1.6, 0, cz + 1.2] as V3, kamose: [cx + 0.2, 0, cz + 1.0] as V3, tub: [px + 3.4, 0, pz + 2.6] as V3,
-  kFront: [hx, 0, DAIS_Z0 + 2.6] as V3, sFront: [hx - 3.2, 0, DAIS_Z0 + 1.6] as V3, rBack: [qx + 0.4, 0, qz + 1.3] as V3,
+  kFront: [hx, 0, DAIS_Z0 + 2.6] as V3, sFront: [hx - 3.2, 0, DAIS_Z0 + 1.6] as V3, rBack: [qx + 1.5, 0, qz + 1.1] as V3,
   dad: [fx - 1.2, 0, fz + 0.4] as V3, mum: [fx + 0.1, 0, fz + 0.8] as V3, kid: [fx + 1.2, 0, fz + 0.5] as V3, trav: [fx + 4.6, 0, fz + 0.3] as V3,
-  roof: [9.0, 5.2, 18.5] as V3, hut: [HUT[0] + 0.3, 0, HUT[2] + 2.4] as V3, throne: [tx, ty + 0.9, tz + 0.1] as V3,
+  roof: [9.0, 3.66, 18.4] as V3, hut: [HUT[0] + 0.3, 0, HUT[2] + 2.4] as V3, throne: [tx, ty + 0.9, tz + 0.1] as V3,
 };
 const R = AT.rBack;
+/** camera at distance d from Raka, height h, angle a (rad from -z toward +x), looking at height lh */
+const rc = (d: number, h: number, lh: number, a = 0.55): [V3, V3] => [[R[0] + Math.sin(a) * d, h, R[2] - Math.cos(a) * d], [R[0], lh, R[2]]];
 const CAMS: Record<string, Key[]> = {
   hook: [
-    { f: 0, s: hold(S.hook, [hx - 3.5, 2.6, DAIS_Z0 - 1.0], [hx + 3.0, 0.6, qz], 0.0018, { fov: 46, roll: 0.05 }) },
-    { f: fa(0, "pharaoh"), dur: 22, s: hold(S.hook, [R[0] - 1.4, 0.9, R[2] - 3.4], [R[0] + 0.2, 0.75, R[2]], 0.003, { fov: 40 }, [fa(0, "pharaoh"), 0.006]) },
+    { f: 0, s: hold(S.hook, ...rc(9.0, 3.2, 0.5, 0.2), 0.0018, { fov: 46, roll: 0.05 }) },
+    { f: fa(0, "pharaoh"), dur: 22, s: hold(S.hook, ...rc(3.4, 1.0, 0.75), 0.003, { fov: 40 }, [fa(0, "pharaoh"), 0.006]) },
   ],
   stream: [
     { f: S.stream.a, s: (f) => { const u = glide((f - S.stream.a) / (S.stream.b - S.stream.a)); return { pos: [-2.8 + u * 1.2, 1.2 + u * 1.6, -20 - u * 18], look: [0.4, 1.0 + u * 2.5, -44 - u * 16], fov: 46 }; } },
@@ -136,8 +138,8 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(3, "eyebrows"), dur: 18, s: hold(S.family, [fx + 0.1, 1.15, fz + 3.4], [fx, 1.0, fz + 0.5], 0.0035, { fov: 38 }, [fa(3, "eyebrows"), 0.007]) },
   ],
   trav: [
-    { f: S.trav.a, s: hold(S.trav, [fx + 6.8, 1.3, fz + 3.2], [AT.trav[0] - 0.2, 1.0, AT.trav[2]], 0.0025, { fov: 40, roll: 0.04 }) },
-    { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] + 0.6, 1.1, AT.trav[2] + 1.6], [AT.trav[0] - 0.05, 0.8, AT.trav[2] + 0.1], 0.003, { fov: 36 }) },
+    { f: S.trav.a, s: hold(S.trav, [fx + 1.6, 1.4, fz + 4.0], [AT.trav[0] - 0.3, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
+    { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] - 1.2, 1.25, AT.trav[2] + 2.4], [AT.trav[0] - 0.3, 1.05, AT.trav[2] + 0.2], 0.003, { fov: 38 }) },
   ],
   market: [
     { f: S.market.a, s: hold(S.market, [mx - 6, 2.4, mz - 8], [RSTALL[0], 0.8, RSTALL[2]], 0.0018, { fov: 46 }) },
@@ -145,7 +147,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   evening: [
     { f: S.evening.a, s: hold(S.evening, [sx - 4.0, 1.4, sz - 4.2], [sx, 0.6, sz], 0.002, { fov: 44 }) },
-    { f: fa(7), dur: 22, s: hold(S.evening, [AT.rakaSteps[0] - 1.6, 0.75, AT.rakaSteps[2] - 1.4], [AT.rakaSteps[0] + 0.5, 0.55, AT.rakaSteps[2] + 0.2], 0.003, { fov: 38 }) },
+    { f: fa(7), dur: 22, s: hold(S.evening, [AT.rakaSteps[0] - 2.2, 0.95, AT.rakaSteps[2] - 2.4], [AT.rakaSteps[0] + 0.5, 0.6, AT.rakaSteps[2] + 0.2], 0.003, { fov: 40 }) },
   ],
   aside: [
     { f: S.aside.a, s: hold(S.aside, [mx - 2.2, 0.55, mz - 4.0], [mx + 0.6, 0.25, mz + 1.5], 0.0025, { fov: 42, roll: 0.04 }) },
@@ -159,38 +161,38 @@ const CAMS: Record<string, Key[]> = {
     { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 2.8, 1.5, AT.tub[2] + 3.0], [AT.tub[0], 0.9, AT.tub[2]], 0.0025, { fov: 42 }) },
     { f: fa(10, "Three"), dur: 14, s: hold(S.bath, [AT.tub[0] - 1.2, 1.1, AT.tub[2] + 1.6], [AT.tub[0], 1.0, AT.tub[2]], 0.004, { fov: 38, roll: 0.07 }, [fa(10, "day"), 0.007]) },
   ],
-  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.3, 1.05, AT.tub[2] + 1.55], [AT.tub[0], 0.95, AT.tub[2]], 0.003, { fov: 36, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
-  pharaoh: [{ f: S.pharaoh.a, s: hold(S.pharaoh, [AT.tub[0] - 2.3, 1.6, AT.tub[2] + 1.8], [AT.tub[0] - 1.25, 1.55, AT.tub[2] + 0.3], 0.003, { fov: 38, roll: 0.06 }, [fa(12, "pharaoh"), 0.006]) }],
+  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.6, 1.2, AT.tub[2] + 2.6], [AT.tub[0], 0.9, AT.tub[2]], 0.003, { fov: 38, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
+  pharaoh: [{ f: S.pharaoh.a, s: hold(S.pharaoh, [AT.tub[0] - 2.0, 1.5, AT.tub[2] + 2.9], [AT.tub[0] - 1.25, 1.35, AT.tub[2] + 0.3], 0.003, { fov: 40, roll: 0.06 }, [fa(12, "pharaoh"), 0.006]) }],
   gates: [
     { f: S.gates.a, s: hold(S.gates, [PYLON[0] + 8, 2.0, STAIR0 + 14], [PYLON[0], STAIR_H + 4, PYLON[2] + 4], 0.0016, { fov: 50, roll: -0.04 }) },
     { f: fa(13, "pour"), dur: 30, s: hold(S.gates, [PYLON[0] + 3, STAIR_H + 0.5, PYLON[2] + 14], [PYLON[0], STAIR_H + 1.2, PYLON[2] + 2], 0.002, { fov: 46 }) },
   ],
   front: [{ f: S.front.a, s: hold(S.front, [AT.kFront[0] + 0.9, 1.0, AT.kFront[2] + 3.2], [AT.kFront[0], 0.75, AT.kFront[2]], 0.0028, { fov: 40 }, [fa(14, "dripping"), 0.006]) }],
-  past: [{ f: S.past.a, s: hold(S.past, [AT.kFront[0] - 2.0, 0.35, AT.kFront[2] + 2.2], [AT.kFront[0] + 0.4, 0.55, AT.kFront[2] - 0.2], 0.0025, { fov: 44, roll: 0.05 }) }],
+  past: [{ f: S.past.a, s: hold(S.past, [AT.kFront[0] - 2.6, 1.3, AT.kFront[2] + 3.6], [AT.kFront[0] + 0.2, 0.6, AT.kFront[2] - 0.2], 0.0025, { fov: 44, roll: 0.05 }) }],
   wait: [{ f: S.wait.a, s: hold(S.wait, [AT.sFront[0] + 1.8, 1.6, AT.sFront[2] + 2.6], [AT.sFront[0], 1.45, AT.sFront[2]], 0.003, { fov: 38, roll: -0.07 }, [fa(16, "who"), 0.006]) }],
   back: [
-    { f: S.back.a, s: hold(S.back, [hx - 2.0, 3.2, DAIS_Z0 + 3.5], [R[0], 0.7, R[2]], 0.0015, { fov: 44 }) },
-    { f: fa(17, "Today"), dur: 26, s: hold(S.back, [R[0] - 1.2, 0.85, R[2] - 2.2], [R[0], 0.65, R[2]], 0.003, { fov: 38 }, [fa(17, "empty"), 0.006]) },
+    { f: S.back.a, s: hold(S.back, ...rc(7.5, 2.6, 0.7, 0.35), 0.0015, { fov: 44 }) },
+    { f: fa(17, "Today"), dur: 26, s: hold(S.back, ...rc(2.8, 1.0, 0.7), 0.003, { fov: 38 }, [fa(17, "empty"), 0.006]) },
   ],
-  pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx - 4.0, 1.6, qz - 6], [qx + 0.2, 1.0, qz + 0.8], 0.002, { fov: 44 }) }],
-  eyes: [{ f: S.eyes.a, s: hold(S.eyes, [R[0] - 0.4, 0.28, R[2] - 4.6], [R[0], 0.5, R[2]], 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
-  sit: [{ f: S.sit.a, s: hold(S.sit, [R[0] - 3.5, 2.2, R[2] - 4.5], [R[0], 0.4, R[2] - 0.6], 0.002, { fov: 46 }) }],
-  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.2, 1.5, AT.sFront[2] + 1.9], [AT.sFront[0], 1.6, AT.sFront[2]], 0.004, { fov: 36, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
+  pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx + 1.5, 1.6, qz - 7.5], [qx + 0.8, 1.0, qz + 0.8], 0.002, { fov: 44 }) }],
+  eyes: [{ f: S.eyes.a, s: hold(S.eyes, ...rc(5.0, 0.35, 0.6, 0.3), 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
+  sit: [{ f: S.sit.a, s: hold(S.sit, ...rc(5.5, 2.6, 0.4, 0.6), 0.002, { fov: 48 }) }],
+  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.0, 1.55, AT.sFront[2] + 3.0], [AT.sFront[0], 1.4, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
   steps: [
-    { f: S.steps.a, s: hold(S.steps, [hx + 2.4, 0.35, DAIS_Z0 + 3.2], [hx, 0.9, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
+    { f: S.steps.a, s: hold(S.steps, [hx - 4.0, 3.4, DAIS_Z0 + 5.0], [hx, 1.3, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
     { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.8, ty + 1.0, tz + 3.4], [tx, ty + 1.15, tz], 0.003, { fov: 38 }) },
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 3.5, ty + 3.2, tz + 2.0], [hx, 0.3, hz + 2], 0.0018, { fov: 52 }) }],
   queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.15, ty + 1.15, tz + 1.5], [tx, ty + 1.2, tz], 0.003, { fov: 36 }, [fa(24, "queen"), 0.007]) }],
-  watched: [{ f: S.watched.a, s: hold(S.watched, [AT.roof[0] + 1.6, AT.roof[1] + 0.7, AT.roof[2] - 1.6], [RSTALL[0] + 1, 0.6, RSTALL[2] + 1], 0.002, { fov: 42 }) }],
-  hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 2.4, 1.1, AT.hut[2] + 2.2], [AT.hut[0], 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
-  rub: [{ f: S.rub.a, s: hold(S.rub, [R[0] - 1.0, 0.45, R[2] - 1.5], [R[0], 0.35, R[2]], 0.003, { fov: 40 }) }],
-  tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, [R[0] - 0.5, 0.95, R[2] - 1.6], [R[0], 0.92, R[2]], 0.003, { fov: 36 }) }],
+  watched: [{ f: S.watched.a, s: hold(S.watched, [AT.roof[0] + 0.9, AT.roof[1] + 0.55, AT.roof[2] - 1.1], [RSTALL[0] + 2.0, 0.5, RSTALL[2] + 1.2], 0.002, { fov: 30 }) }],
+  hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] + 0.3, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
+  rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
+  tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, ...rc(2.4, 1.0, 0.85, 0.45), 0.003, { fov: 38 }) }],
   lick: [{ f: S.lick.a, s: hold(S.lick, [AT.kFront[0] - 1.6, 1.2, AT.kFront[2] + 2.4], [AT.kFront[0], 0.6, AT.kFront[2]], 0.0025, { fov: 44, roll: -0.05 }) }],
-  crown: [{ f: S.crown.a, s: hold(S.crown, [R[0] - 0.8, 1.05, R[2] - 1.8], [R[0], 1.1, R[2]], 0.003, { fov: 38 }, [fa(30, "crown"), 0.007]) }],
+  crown: [{ f: S.crown.a, s: hold(S.crown, ...rc(2.6, 1.2, 1.0, 0.5), 0.003, { fov: 38 }, [fa(30, "crown"), 0.007]) }],
   final: [
-    { f: S.final.a, s: hold(S.final, [R[0] - 1.2, 0.9, R[2] - 2.6], [R[0], 0.75, R[2]], 0.0025, { fov: 40 }) },
-    { f: fa(31, "The", 1), dur: 24, s: hold(S.final, [R[0] - 0.6, 0.65, R[2] - 1.5], [R[0] + 0.15, 0.5, R[2]], 0.0035, { fov: 38 }, [fa(31, "friend"), 0.006]) },
+    { f: S.final.a, s: hold(S.final, ...rc(3.6, 1.1, 0.75, 0.6), 0.0025, { fov: 40 }) },
+    { f: fa(31, "The", 1), dur: 24, s: hold(S.final, ...rc(2.4, 0.8, 0.6, 0.7), 0.0035, { fov: 38 }, [fa(31, "friend"), 0.006]) },
   ],
 };
 const KICKS: [number, number][] = [[fa(21, "Impossible") + 2, 1.2], [fa(13, "pour") + 2, 0.6], [fa(10, "Three") + 2, 0.5], [fa(22, "throne") + 2, 0.9], [fa(19, "can") + 2, 0.7]];
@@ -210,10 +212,10 @@ const DOFK: Record<string, number> = {
 export const dofAt = (id: number) => ({ cInf: DOFK[SHOTS[id - 1].key] ?? 0 });
 /** foreground framing props (about 1 in 3 shots): kind + position, culled from nothing (meant to sit before the lens) */
 export const FOREGROUND: Record<string, { kind: "jar" | "basket" | "column" | "palm" | "catEar"; at: V3; s: number }> = {
-  market: { kind: "basket", at: [mx - 4.4, 0, mz - 5.6], s: 1.6 }, evening: { kind: "jar", at: [sx - 3.0, 0, sz - 3.2], s: 0.9 }, sennu: { kind: "jar", at: [cx - 3.4, 0, cz + 5.6], s: 1.0 },
-  trav: { kind: "palm", at: [fx + 6.3, 0, fz + 2.2], s: 1 }, back: { kind: "column", at: [hx - 1.3, 0, DAIS_Z0 + 2.2], s: 1 }, eyes: { kind: "catEar", at: [R[0] - 0.35, 0, R[2] - 4.0], s: 1.6 },
-  pillar: { kind: "column", at: [hx - 3.2, 0, qz - 4.4], s: 1 }, watched: { kind: "jar", at: [AT.roof[0] + 1.0, AT.roof[1], AT.roof[2] - 0.9], s: 0.7 }, hungry: { kind: "basket", at: [AT.hut[0] - 1.7, 0, AT.hut[2] + 1.5], s: 1.0 },
-  bath: { kind: "jar", at: [AT.tub[0] - 2.2, 0, AT.tub[2] + 2.3], s: 0.9 }, final: { kind: "catEar", at: [R[0] - 0.9, 0, R[2] - 1.9], s: 1.2 },
+  market: { kind: "basket", at: [mx - 4.4, 0, mz - 5.6], s: 1.6 }, evening: { kind: "jar", at: [sx - 3.6, 0, sz - 2.4], s: 0.8 }, sennu: { kind: "jar", at: [cx - 3.4, 0, cz + 5.6], s: 1.0 },
+  trav: { kind: "jar", at: [fx + 1.2, 0, fz + 2.9], s: 0.8 }, eyes: { kind: "catEar", at: [R[0] + Math.sin(0.3) * 4.2 - 0.4, 0, R[2] - Math.cos(0.3) * 4.2], s: 1.4 },
+   watched: { kind: "jar", at: [AT.roof[0] + 1.0, AT.roof[1], AT.roof[2] - 0.9], s: 0.7 }, hungry: { kind: "basket", at: [AT.hut[0] - 1.7, 0, AT.hut[2] + 1.5], s: 1.0 },
+  bath: { kind: "jar", at: [AT.tub[0] - 2.2, 0, AT.tub[2] + 2.3], s: 0.9 }, final: { kind: "catEar", at: [R[0] + Math.sin(0.6) * 2.6 - 0.5, 0, R[2] - Math.cos(0.6) * 2.6], s: 1.0 },
 };
 export { hx, hz, mx, mz, fx, fz, cx, cz, px, pz, sx, sz, tx, ty, tz, qx, qz, STAIR0, STAIR1, STAIR_H, DAIS_H };
 
@@ -232,3 +234,4 @@ export const EVENTS = {
     final: fa(31), friend: fa(31, "friend"), finalEnd: fe(31),
   },
 };
+export const D0 = 0;
