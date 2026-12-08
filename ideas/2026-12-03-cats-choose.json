@@ -23,8 +23,8 @@
   ],
   "finalLine": "Not the fish. The friend.",
   "shareReason": "A funny history world with a kind-hearted twist, cat lovers share it everywhere.",
-  "style": "3D clay",
-  "styleNotes": "Matte clay figures and buildings in warm sand, turquoise, lapis blue and gold, like museum clay figurines brought to life, with soft sunset light on the Nile, so ten thousand clay cats can fill the temple steps.",
+  "style": "3D clay world, designer-toy 3D characters (Ravin's own style)",
+  "styleNotes": "Matte clay figures and buildings in warm sand, turquoise, lapis blue and gold, like museum clay figurines brought to life, with soft sunset light on the Nile, so ten thousand clay cats can fill the temple steps. Characters (Ravin, 8 Dec 2026, exception for this video only): 3D designer-toy figures in Ravin's own vinyl-toy style from his character sheets (his designs): oversized round matte head, small rounded ears, tiny body under a wide flared robe that reaches the ground, little dark shoes, minimal face (short slit or dot eyes, tiny mouth, brows that tilt), round rosy cheeks, bold simple hats, bead necklaces, palette accents cream #FFF6E2, gold #F5BA1F, red #BB3226, navy #203a6f. Cats get the same chunky toy look.",
   "cast": [
     {
       "name": "Raka",
@@ -72,5 +72,11 @@
   "scriptDecidedAt": "2026-12-04T05:57:12.482Z",
   "productionClaimedAt": "2026-12-08T08:45:00+00:00",
   "wipBranch": "wip/cats-choose",
-  "wipNote": "Run stopped early (interrupted). Done: voice/lines.json word for word with emotions, Chatterbox voice.wav + words.json (117.1 s, 2.8 words/s, slower than the 3 to 3.7 target, needs a faster re-take: lower cfg or trim pauses), new voice clip sennu_george (Kokoro bm_george), cast.ts (Egypt outfits, Ears and crowd cats, effects), machinery copied from f-tier (ink, lens blur, grade, cardshade, toon, paint, build). Left: sets.ts (clay Egypt: Nile market, street, family courtyard, priest courtyard, temple stairs and pylon, throne hall), stage.ts, story.ts, world.ts, Cats.tsx, Root.tsx, stills + verifier, sound, subtitles, preview QA, job files."
+  "wipNote": "Build in progress (8 Dec): voice re-made with voice D (narrator, Raka, Kamose) and adult_natural (Sennu), 93.9 s, 3.49 w/s, retakes of lines 4 7 8 13 15 25 29 running. Clay Egypt sets written. Left: 3D toy characters (Ravin's exception), staging, shots, composition, stills + verifier, sound, subtitles, preview QA, job files.",
+  "characterException": {
+    "by": "Ravin",
+    "at": "2026-12-08",
+    "rule": "in-this-town 0.14 (characters always flat 2D cards)",
+    "note": "This video only: 3D designer-toy figures in Ravin's own style instead of 2D cards."
+  }
 }
