@@ -195,7 +195,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
       fig("raka", R[0], 0, R[2], s.key === "eyes" || s.key === "sit" ? yawTo(R[0], R[2], hx, 0) : Math.PI * 0.9, { expr: s.key === "back" ? (f >= L(17, "empty") ? "sad" : "neutral") : s.key === "pillar" ? "soft" : atFeet ? "awe" : "shock", held: "basketEmpty", arms: s.key === "back" && f >= L(17, "hands") ? "palms" : "hold", look: s.key === "pillar" ? -0.4 : 0 });
       fig("kamose", AT.kFront[0], 0, AT.kFront[2], 0, { expr: "miserable" });
       fig("sennu", AT.sFront[0], 0, AT.sFront[2], s.key === "impossible" ? yawTo(AT.sFront[0], AT.sFront[2], R[0], R[2]) : 0.5, { expr: s.key === "impossible" ? "shout" : s.key === "sit" ? "shock" : "proud", arms: s.key === "impossible" ? "palms" : "down", lean: s.key === "impossible" ? -0.1 : 0 });
-      if (s.key === "impossible") bubble("bang", AT.sFront[0] + 0.4, 2.6, AT.sFront[2], 0.5, L(21));
+      if (s.key === "impossible") bubble("bang", AT.sFront[0] + 0.45, 2.15, AT.sFront[2], 0.42, L(21));
       if (s.key === "eyes") for (let k = 0; k < 8; k++) { if (f < turn + k * 2) continue; card(`spark${k % 3}`, (p) => fxSpark(p, k), R[0] + (hh(k, 1) - 0.5) * 6, 0.45, R[2] - 2.5 - hh(k, 2) * 4, 0.12, 0.12, { cw: 256, ch: 256, glow: 1.6 }); } // eye glints as they turn
       break;
     }
@@ -228,7 +228,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     case "hungry": {
       const give = L(26, "last"), u = clamp01((f - give) / 16);
       fig("raka", AT.hut[0], 0, AT.hut[2], 0.9, { expr: f >= L(26, "hungry") ? "sad" : "soft", held: u < 1 ? "fish" : "none", arms: "hold", look: 0.3 });
-      ears = { x: AT.hut[0] + 0.6, y: 0, z: AT.hut[2] + 0.5, yaw: -1.6, mode: u >= 1 ? "eat" : "sit", glow: 0.15 };
+      ears = { x: AT.hut[0] + 0.45, y: 0, z: AT.hut[2] + 0.6, yaw: -0.7, mode: "sit", glow: 0.1, s: 1.2 }; // upright, three-quarter to the lens
       if (f >= L(26, "hungry")) card(`growl|${f % 4 < 2 ? 0 : 1}`, (p) => fxGrowl(p), AT.hut[0] + 0.05, 0.72, AT.hut[2] + 0.4, 0.4, 0.3, { cw: 400, ch: 300 });
       card("lampglow", (p) => fxGlow(p, "255,190,90"), AT.hut[0] - 1.4, 0.8, AT.hut[2] - 0.2, 1.4, 1.4, { soft: true, glow: 1.0, cw: 256, ch: 256 });
       break;
@@ -237,9 +237,9 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     case "rub": case "tomorrow": case "crown": case "final": {
       hallCats("atRaka"); people("cheer");
       const j = s.key === "rub" ? clamp01((f - L(27, "jumps")) / 16) : 1;
-      const ex = R[0] - 0.65, ez = R[2] - 0.15; // on Raka's far side from the lens, never over his body
+      const ex = R[0] + 0.55, ez = R[2] - 0.3; // on Raka's far side from the lens, never over his body
       ears = j < 1 ? { x: tx + (ex - tx) * j, y: (ty + 1.12) * (1 - j) + Math.sin(Math.PI * j) * 1.2, z: tz + (ez - tz) * j, yaw: yawTo(tx, tz, ex, ez), mode: "jump", glow: 1, jump: j, s: 1.25 }
-        : { x: ex + 0.08 * Math.sin(t * 3), y: 0, z: ez, yaw: yawTo(ex, ez, R[0], R[2]) + 0.6 * Math.sin(t * 3), mode: s.key === "rub" ? "rub" : "sit", glow: 1, s: 1.25 };
+        : { x: ex + 0.08 * Math.sin(t * 3), y: 0, z: ez, yaw: 2.3 + 0.25 * Math.sin(t * 3), mode: s.key === "rub" ? "rub" : "sit", glow: 0.6, s: 1.25 }; // faces the lens side
       const cr = s.key === "crown" ? clamp01((f - L(30, "crown")) / 14) : s.key === "final" ? 1 : 0;
       fig("raka", R[0], 0, R[2], yawTo(R[0], R[2], hx - 1, -4), { expr: s.key === "tomorrow" ? "happy" : s.key === "crown" ? (cr >= 1 ? "grin" : "awe") : s.key === "final" ? "soft" : "happy", arms: s.key === "final" ? "down" : "palms", crown: cr, look: s.key === "rub" ? 0.5 : 0, held: "none" });
       if (s.key === "rub" && f > L(27, "rubs")) bubble("heart", ex + 0.1, 0.9, ez, 0.3, L(27, "rubs"));

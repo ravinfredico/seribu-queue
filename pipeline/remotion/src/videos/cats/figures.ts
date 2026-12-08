@@ -245,7 +245,7 @@ export class EarsFig {
     const shut = P.ink.map((g) => g.clone().scale(1, 0.25, 1)); this.eyesShut = new THREE.Mesh(merge(shut), plain(INK));
     for (const m of [coat, pink, this.eyesOpen, this.eyesShut]) { m.castShadow = true; m.receiveShadow = true; this.body.add(m); }
     this.markMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(1.0, 0.75, 0.25), transparent: true, opacity: 0.6 });
-    this.mark = new THREE.Mesh(new THREE.CircleGeometry(0.03, 12), this.markMat); this.mark.position.set(0, 0.47, 0.178); this.mark.rotation.x = -0.3; this.body.add(this.mark);
+    this.mark = new THREE.Mesh(new THREE.CircleGeometry(0.022, 12), this.markMat); this.mark.position.set(0, 0.47, 0.178); this.mark.rotation.x = -0.3; this.body.add(this.mark);
     // scruffy fur tufts
     for (let i = 0; i < 5; i++) { const t = new THREE.Mesh(new THREE.ConeGeometry(0.018, 0.06, 4), mat("#8f8c90")); t.position.set(-0.08 + i * 0.04, 0.33 - (i % 2) * 0.03, -0.15); t.rotation.x = -0.9; this.body.add(t); }
     this.root.add(this.body);
@@ -260,7 +260,7 @@ export class EarsFig {
     if (o.mode === "rub") { b.rotation.z = 0.25 * Math.sin(t * 5); b.rotation.x = 0.15; }
     if (o.mode === "jump") { const j = o.jump ?? 0; b.position.y = Math.sin(Math.PI * j) * 0.5; b.rotation.x = -0.4 * Math.sin(Math.PI * j); }
     const sh = (o.blink ?? 0) > 0.6; this.eyesOpen.visible = !sh; this.eyesShut.visible = sh;
-    const g = o.glow ?? 0; this.markMat.opacity = 0.5 + 0.5 * g; this.markMat.color.setRGB(0.95 + 0.6 * g, 0.68 + 0.35 * g, 0.18 + 0.05 * g); // gold, never a blown white disc
+    const g = o.glow ?? 0; this.markMat.opacity = 0.55 + 0.35 * g; this.markMat.color.setRGB(0.9 + 0.2 * g, 0.64 + 0.1 * g, 0.16); // gold, never a blown white disc
   }
 }
 void GOLD; void CREAM; void LAPIS;

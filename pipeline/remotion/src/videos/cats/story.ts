@@ -184,7 +184,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 2.4, ty + 4.2, tz + 2.6], [hx, 0.3, hz + 3], 0.0018, { fov: 52 }) }],
   queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.6, ty + 1.9, tz + 5.2], [tx, ty + 1.55, tz], 0.003, { fov: 42 }, [fa(24, "queen"), 0.007]) }],
-  watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 2.2, 1.6, RSTALL[2] + 5.6], [AT.roof[0] - 3.4, 1.15, AT.roof[2] + 3.2], 0.002, { fov: 48 }) }],
+  watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 1.0, 1.4, RSTALL[2] + 4.3], [AT.roof[0] - 3.4, 1.15, AT.roof[2] + 3.2], 0.002, { fov: 48 }) }],
   hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 2.0, 1.3, AT.hut[2] + 3.6], [AT.hut[0] + 0.1, 0.7, AT.hut[2]], 0.0025, { fov: 42 }, [fa(26, "hungry"), 0.006]) }],
   rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
   tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, ...rc(2.4, 1.0, 0.85, 0.45), 0.003, { fov: 38 }) }],
