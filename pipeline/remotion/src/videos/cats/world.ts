@@ -144,7 +144,7 @@ export class World {
     K.sky.c.forEach((h, i) => untone(h, su["c" + i].value));
     const e = K.sky.e.map((deg) => THREE.MathUtils.degToRad(deg)); su.e.value.set(e[1], e[2], e[3], e[4]);
     this.sky.position.copy(cam.position);
-    untone(L.fog, this.fog.color); this.fog.near = L.fogNear; this.fog.far = L.fogFar;
+    untone(s.set === "hall" ? "#e9cfa2" : L.fog, this.fog.color); this.fog.near = s.set === "hall" ? 7 : L.fogNear; this.fog.far = s.set === "hall" ? 75 : L.fogFar; // warm dusty air in the hall: depth falloff
     scene.fog = this.fog; scene.background = null;
     const showSun = s.light === "golden" && s.set === "out";
     this.sunDisc.visible = this.sunHalo.visible = showSun;
@@ -161,19 +161,20 @@ export class World {
     // ---- staging ----
     const st = stage(id, f, { pos: cam.position });
     S.tub.visible = st.dyn.tubOn;
-    (S.throneGlow.material as THREE.MeshBasicMaterial).color.setScalar(st.dyn.throneGlow * 1.2);
+    (S.throneGlow.material as THREE.MeshBasicMaterial).color.setScalar(st.dyn.throneGlow * 0.45);
     // figures (frustum culled)
     this.frustum.setFromProjectionMatrix(this.m4.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
     const used = new Set<string>();
     for (const p of st.figs) {
       if (!this.frustum.intersectsSphere(this.sph.set(this.v.set(p.x, p.y + 0.8, p.z), 1.4))) continue;
+      if (Math.hypot(p.x - cam.position.x, p.z - cam.position.z) < 1.1) continue; // nobody right in front of the lens
       const g = this.fig(p.id, p.who); g.root.visible = true; g.root.position.set(p.x, p.y, p.z);
       // cartoon cheat: every figure turns halfway toward the lens so faces read (cartoon-3d-short staging)
       const yc = Math.atan2(cam.position.x - p.x, cam.position.z - p.z); let dy = yc - p.yaw; dy = Math.atan2(Math.sin(dy), Math.cos(dy));
       g.root.rotation.set(0, p.yaw + dy * (p.pose.cheat ?? 0.6), 0); g.pose(p.pose, t); used.add(p.id);
     }
     for (const [k, g] of this.figs) if (!used.has(k)) g.root.visible = false;
-    this.crowd.set(st.cats.filter((k) => Math.hypot(k.x - cam.position.x, k.z - cam.position.z) > 1.5)); // no cat right in front of the lens
+    this.crowd.set(st.cats.filter((k) => Math.hypot(k.x - cam.position.x, k.z - cam.position.z) > 1.8)); // no cat right in front of the lens
     const E = st.ears; this.ears.root.visible = !!E;
     if (E) { this.ears.root.position.set(E.x, E.y, E.z); this.ears.root.rotation.set(0, E.yaw, 0); this.ears.root.scale.setScalar(E.s ?? 1.1); this.ears.pose({ mode: E.mode, t, blink: (f % 97) < 4 ? 1 : 0, glow: E.glow, jump: E.jump }); }
     // foreground framing prop

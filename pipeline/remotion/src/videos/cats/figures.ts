@@ -154,7 +154,7 @@ export class Figure {
     this.drips = new THREE.Group();
     if (who === "kamose") {
       for (let i = 0; i < 9; i++) { const a = (i / 9) * Math.PI * 2, d = new THREE.Mesh(G("drip", () => new THREE.SphereGeometry(1, 10, 8).scale(1, 1.6, 1)), lam("toyOil", () => ({ color: "#efdc80", emissive: "#5a4a10" }))); d.scale.setScalar(0.025); d.position.set(Math.sin(a) * B.robeR * 0.7, B.robeH * (0.2 + 0.1 * (i % 3)), Math.cos(a) * B.robeR * 0.7); this.drips.add(d); }
-      const sh = new THREE.Mesh(UNIT_SPH, new THREE.MeshBasicMaterial({ color: new THREE.Color(1.4, 1.35, 1.0), transparent: true, opacity: 0.55, depthWrite: false })); sh.scale.set(hr * 0.3, hr * 0.13, 0.02); sh.position.set(-hr * 0.35, hr * 0.62, hr * 0.62); sh.rotation.z = 0.5; hd.add(sh); this.sheen = sh;
+      const sh = new THREE.Mesh(UNIT_SPH, new THREE.MeshBasicMaterial({ color: new THREE.Color(1.4, 1.35, 1.0), transparent: true, opacity: 0.3, depthWrite: false })); sh.scale.set(hr * 0.24, hr * 0.1, 0.02); sh.position.set(-hr * 0.35, hr * 0.62, hr * 0.62); sh.rotation.z = 0.5; hd.add(sh); this.sheen = sh;
     }
     bd.add(this.drips);
   }
