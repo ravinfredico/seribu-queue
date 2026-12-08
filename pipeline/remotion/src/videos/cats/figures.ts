@@ -240,7 +240,7 @@ export class EarsFig {
   root = new THREE.Group(); body = new THREE.Group(); mark: THREE.Mesh; markMat: THREE.MeshBasicMaterial; eyesOpen: THREE.Mesh; eyesShut: THREE.Mesh;
   constructor() {
     const P = catParts(true, true);
-    const coat = new THREE.Mesh(merge(P.coat), mat("#8f8c90")), pink = new THREE.Mesh(merge(P.pink), plain("#e8909a"));
+    const coatM = toyMat("earsCoat", { map: ctex("earsFur", 256, 256, (g, r) => { g.fillStyle = "#8f8c90"; g.fillRect(0, 0, 256, 256); for (let i = 0; i < 70; i++) { g.fillStyle = r() > 0.5 ? "rgba(60,58,64,.35)" : "rgba(200,196,200,.25)"; g.beginPath(); g.ellipse(r() * 256, r() * 256, 6 + r() * 14, 3 + r() * 6, r() * 3, 0, 7); g.fill(); } for (let i = 0; i < 6; i++) { g.fillStyle = "rgba(50,48,54,.45)"; g.fillRect(0, 30 + i * 40, 256, 8); } }) }); coatM.emissive.set("#8f8c90").multiplyScalar(0.16); const coat = new THREE.Mesh(merge(P.coat), coatM), pink = new THREE.Mesh(merge(P.pink), plain("#e8909a"));
     this.eyesOpen = new THREE.Mesh(merge(P.ink), plain(INK));
     const shut = P.ink.map((g) => g.clone().scale(1, 0.25, 1)); this.eyesShut = new THREE.Mesh(merge(shut), plain(INK));
     for (const m of [coat, pink, this.eyesOpen, this.eyesShut]) { m.castShadow = true; m.receiveShadow = true; this.body.add(m); }

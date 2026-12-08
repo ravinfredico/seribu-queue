@@ -112,7 +112,7 @@ const [hx, , hz] = HALL, [mx, , mz] = MARKET, [fx, , fz] = FAMILY, [cx, , cz] = 
 /** where people stand (feet) */
 export const AT = {
   raka: RSTALL, rakaSteps: [sx - 0.6, 0, sz - 0.5] as V3, earsSteps: [sx + 0.5, 0, sz - 0.2] as V3,
-  sennu: [cx - 1.6, 0, cz + 1.2] as V3, kamose: [cx + 0.2, 0, cz + 1.0] as V3, tub: [px + 3.4, 0, pz + 2.6] as V3,
+  sennu: [cx - 3.0, 0, cz + 4.0] as V3, kamose: [cx - 1.6, 0, cz + 4.4] as V3, tub: [px + 3.4, 0, pz + 2.6] as V3,
   kFront: [hx, 0, DAIS_Z0 + 2.6] as V3, sFront: [hx - 3.2, 0, DAIS_Z0 + 1.6] as V3, rBack: [qx + 1.5, 0, qz + 1.1] as V3,
   dad: [fx - 1.2, 0, fz + 0.4] as V3, mum: [fx + 0.1, 0, fz + 0.8] as V3, kid: [fx + 1.2, 0, fz + 0.5] as V3, trav: [fx + 4.6, 0, fz + 0.3] as V3,
   roof: [9.0, 3.66, 18.4] as V3, hut: [HUT[0] + 0.3, 0, HUT[2] + 2.4] as V3, throne: [tx, ty + 0.9, tz + 0.1] as V3,
@@ -150,12 +150,12 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(7), dur: 22, s: hold(S.evening, [AT.rakaSteps[0] - 2.2, 0.95, AT.rakaSteps[2] - 2.4], [AT.rakaSteps[0] + 0.5, 0.6, AT.rakaSteps[2] + 0.2], 0.003, { fov: 40 }) },
   ],
   aside: [
-    { f: S.aside.a, s: hold(S.aside, [mx - 2.4, 1.0, mz - 4.2], [mx + 1.2, 0.35, mz + 2.2], 0.0025, { fov: 42, roll: 0.04 }) },
+    { f: S.aside.a, s: hold(S.aside, [mx - 1.4, 0.9, mz - 1.8], [mx + 1.8, 0.4, mz + 2.8], 0.0025, { fov: 42, roll: 0.04 }) },
     { f: fa(8, "Raka"), dur: 22, s: hold(S.aside, [RSTALL[0] - 1.6, 1.5, RSTALL[2] - 2.8], [RSTALL[0], 0.6, RSTALL[2]], 0.003, { fov: 40 }) },
   ],
   sennu: [
-    { f: S.sennu.a, s: hold(S.sennu, [cx - 4.5, 1.8, cz + 7.0], [cx - 0.6, 1.2, cz + 0.6], 0.002, { fov: 44 }) },
-    { f: fa(9, "Kamose"), dur: 22, s: hold(S.sennu, [cx + 1.6, 1.0, cz + 3.6], [AT.kamose[0], 0.8, AT.kamose[2]], 0.003, { fov: 40 }) },
+    { f: S.sennu.a, s: hold(S.sennu, [cx + 0.6, 1.7, cz + 8.6], [cx - 2.2, 1.0, cz + 3.6], 0.002, { fov: 44 }) },
+    { f: fa(9, "Kamose"), dur: 22, s: hold(S.sennu, [cx + 0.2, 1.1, cz + 7.0], [AT.kamose[0], 0.8, AT.kamose[2]], 0.003, { fov: 40 }) },
   ],
   bath: [
     { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 0.6, 1.8, AT.tub[2] + 4.4], [AT.tub[0] - 0.7, 0.9, AT.tub[2] + 0.1], 0.0025, { fov: 42 }) },
@@ -179,13 +179,13 @@ const CAMS: Record<string, Key[]> = {
   sit: [{ f: S.sit.a, s: hold(S.sit, ...rc(5.5, 2.6, 0.4, 0.6), 0.002, { fov: 48 }) }],
   impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.7, 1.75, AT.sFront[2] + 2.4], [AT.sFront[0], 1.2, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
   steps: [
-    { f: S.steps.a, s: hold(S.steps, [hx - 4.0, 3.4, DAIS_Z0 + 5.0], [hx, 1.3, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
+    { f: S.steps.a, s: hold(S.steps, [hx - 2.6, 2.6, DAIS_Z0 + 3.0], [hx, 1.3, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
     { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.8, ty + 1.0, tz + 3.4], [tx, ty + 1.15, tz], 0.003, { fov: 38 }) },
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 2.4, ty + 4.2, tz + 2.6], [hx, 0.3, hz + 3], 0.0018, { fov: 52 }) }],
   queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.5, ty + 1.6, tz + 2.8], [tx, ty + 1.3, tz], 0.003, { fov: 38 }, [fa(24, "queen"), 0.007]) }],
   watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 2.2, 1.6, RSTALL[2] + 5.6], [AT.roof[0] - 3.4, 1.15, AT.roof[2] + 3.2], 0.002, { fov: 48 }) }],
-  hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] + 0.3, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
+  hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] - 0.1, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
   rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
   tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, ...rc(2.4, 1.0, 0.85, 0.45), 0.003, { fov: 38 }) }],
   lick: [{ f: S.lick.a, s: hold(S.lick, [AT.kFront[0] - 1.4, 1.9, AT.kFront[2] + 2.8], [AT.kFront[0], 0.75, AT.kFront[2]], 0.0025, { fov: 44, roll: -0.05 }) }],

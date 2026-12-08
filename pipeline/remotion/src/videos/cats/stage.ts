@@ -158,7 +158,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     case "bath": case "harbour": case "pharaoh": {
       dyn.tubOn = true;
       const pour = s.key === "bath" && f >= L(10, "bathes"), k = s.key === "bath" ? clamp01((f - L(10, "bathes")) / 20) : 1;
-      fig("kamose", AT.tub[0], 0.12, AT.tub[2], 0.3, { expr: s.key === "harbour" ? "miserable" : s.key === "pharaoh" ? "sad" : "worried", oil: k, arms: s.key === "harbour" ? "out" : "down", tilt: s.key === "harbour" ? 6 : 0 });
+      fig("kamose", AT.tub[0], 0.12, AT.tub[2], 0.3, { expr: s.key === "harbour" ? "miserable" : s.key === "pharaoh" ? "sad" : "worried", oil: k, arms: "down", tilt: s.key === "harbour" ? 6 : 0 });
       fig("sennu", AT.tub[0] - 1.25, 0, AT.tub[2] + 0.3, 1.0, { expr: s.key === "pharaoh" ? "proud" : "smug", held: "jar", arms: pour ? "hold" : "down", lean: pour ? 0.15 : 0, nod: s.key === "pharaoh" ? 0.3 : 0 });
       if (pour) for (let d = 0; d < 6; d++) { const y = 1.6 - ((t * 2.2 + d / 6) % 1) * 0.9; card("drop", (p) => fxDrop(p), AT.tub[0] - 0.35, y, AT.tub[2] + 0.25, 0.06, 0.06, { cw: 128, ch: 128 }); }
       if (s.key === "bath" && f >= L(10, "Three")) for (let k2 = 0; k2 < 3; k2++) { const on = f >= L(10, "Three") + k2 * 6; if (on) card(`three${k2}`, (p) => fxBurst(p, 0.2, "#f5ba1f", 10), AT.tub[0] - 0.9 + k2 * 0.9, 2.2, AT.tub[2], 0.3); }
@@ -194,7 +194,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
       const atFeet = mode === "toRaka" && f > go + 60;
       fig("raka", R[0], 0, R[2], s.key === "eyes" || s.key === "sit" ? yawTo(R[0], R[2], hx, 0) : Math.PI * 0.9, { expr: s.key === "back" ? (f >= L(17, "empty") ? "sad" : "neutral") : s.key === "pillar" ? "soft" : atFeet ? "awe" : "shock", held: "basketEmpty", arms: s.key === "back" && f >= L(17, "hands") ? "palms" : "hold", look: s.key === "pillar" ? -0.4 : 0 });
       fig("kamose", AT.kFront[0], 0, AT.kFront[2], 0, { expr: "miserable" });
-      fig("sennu", AT.sFront[0], 0, AT.sFront[2], s.key === "impossible" ? yawTo(AT.sFront[0], AT.sFront[2], R[0], R[2]) : 0.5, { expr: s.key === "impossible" ? "shout" : s.key === "sit" ? "shock" : "proud", arms: s.key === "impossible" ? "up" : "down", lean: s.key === "impossible" ? -0.1 : 0 });
+      fig("sennu", AT.sFront[0], 0, AT.sFront[2], s.key === "impossible" ? yawTo(AT.sFront[0], AT.sFront[2], R[0], R[2]) : 0.5, { expr: s.key === "impossible" ? "shout" : s.key === "sit" ? "shock" : "proud", arms: s.key === "impossible" ? "palms" : "down", lean: s.key === "impossible" ? -0.1 : 0 });
       if (s.key === "impossible") bubble("bang", AT.sFront[0] + 0.4, 2.6, AT.sFront[2], 0.5, L(21));
       if (s.key === "eyes") for (let k = 0; k < 8; k++) { if (f < turn + k * 2) continue; card(`spark${k % 3}`, (p) => fxSpark(p, k), R[0] + (hh(k, 1) - 0.5) * 6, 0.45, R[2] - 2.5 - hh(k, 2) * 4, 0.12, 0.12, { cw: 256, ch: 256, glow: 1.6 }); } // eye glints as they turn
       break;
@@ -206,8 +206,8 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
       let ex: number, ey: number, ez: number, mode: EarsCmd["mode"] = "walk";
       if (u < 0.35) { const k = u / 0.35; ex = hx; ez = DAIS_Z0 + 2.2 - k * 2.2; ey = 0; }
       else if (u < 0.85) { const k = (u - 0.35) / 0.5; ex = hx; ez = DAIS_Z0 - k * (DAIS_Z0 - DAIS_Z1); ey = k * DAIS_H; }
-      else { const k = (u - 0.85) / 0.15; ex = hx; ez = DAIS_Z1 - k * (DAIS_Z1 - (tz + 0.1)); ey = DAIS_H + Math.sin(Math.PI * k) * 0.6 + k * 1.0; mode = k < 1 ? "jump" : "sit"; }
-      if (u >= 1) { ex = tx; ey = ty + 1.0; ez = tz + 0.1; mode = "sit"; }
+      else { const k = (u - 0.85) / 0.15; ex = hx; ez = DAIS_Z1 - k * (DAIS_Z1 - (tz + 0.1)); ey = DAIS_H + Math.sin(Math.PI * k) * 0.6 + k * 1.12; mode = k < 1 ? "jump" : "sit"; }
+      if (u >= 1) { ex = tx; ey = ty + 1.12; ez = tz + 0.1; mode = "sit"; }
       const glow = s.key === "steps" ? clamp01((f - L(22, "throne")) / 10) : 1;
       ears = { x: ex, y: ey, z: ez, yaw: u >= 1 ? 0 : Math.PI, mode, glow, jump: mode === "jump" ? (u - 0.85) / 0.15 : 0, s: 1.25 };
       dyn.throneGlow = glow * (s.key === "queen" ? 1.2 : 1);
@@ -238,7 +238,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
       hallCats("atRaka"); people("cheer");
       const j = s.key === "rub" ? clamp01((f - L(27, "jumps")) / 16) : 1;
       const ex = R[0] - 0.65, ez = R[2] - 0.15; // on Raka's far side from the lens, never over his body
-      ears = j < 1 ? { x: tx + (ex - tx) * j, y: (ty + 1.0) * (1 - j) + Math.sin(Math.PI * j) * 1.2, z: tz + (ez - tz) * j, yaw: yawTo(tx, tz, ex, ez), mode: "jump", glow: 1, jump: j, s: 1.25 }
+      ears = j < 1 ? { x: tx + (ex - tx) * j, y: (ty + 1.12) * (1 - j) + Math.sin(Math.PI * j) * 1.2, z: tz + (ez - tz) * j, yaw: yawTo(tx, tz, ex, ez), mode: "jump", glow: 1, jump: j, s: 1.25 }
         : { x: ex + 0.08 * Math.sin(t * 3), y: 0, z: ez, yaw: yawTo(ex, ez, R[0], R[2]) + 0.6 * Math.sin(t * 3), mode: s.key === "rub" ? "rub" : "sit", glow: 1, s: 1.25 };
       const cr = s.key === "crown" ? clamp01((f - L(30, "crown")) / 14) : s.key === "final" ? 1 : 0;
       fig("raka", R[0], 0, R[2], yawTo(R[0], R[2], hx - 1, -4), { expr: s.key === "tomorrow" ? "happy" : s.key === "crown" ? (cr >= 1 ? "grin" : "awe") : s.key === "final" ? "soft" : "happy", arms: s.key === "final" ? "down" : "palms", crown: cr, look: s.key === "rub" ? 0.5 : 0, held: "none" });
@@ -250,7 +250,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     case "lick": {
       people("cheer");
       fig("kamose", AT.kFront[0], 0, AT.kFront[2], 0, { expr: f > lickF + 20 ? "grumpy" : "shock", arms: "out", oil: 1, tilt: 4 * Math.sin(t * 6) });
-      for (let i = 0; i < 260; i++) { const a = hh(i, 1) * Math.PI * 2, rr = 0.42 + Math.sqrt(hh(i, 2)) * 2.2, x = AT.kFront[0] + Math.cos(a) * rr, z = AT.kFront[2] + Math.sin(a) * rr; const near = rr < 0.75; cats.push({ x, y: near && i % 3 === 0 ? 0.35 + 0.2 * hh(i, 3) : 0, z, yaw: yawTo(x, z, AT.kFront[0], AT.kFront[2]), coat: i % 10, s: 0.9, pitch: near ? 0.35 + 0.15 * Math.sin(t * 9 + i) : 0, bob: near ? 0.02 * Math.sin(t * 12 + i) : 0 }); }
+      for (let i = 0; i < 260; i++) { const a = hh(i, 1) * Math.PI * 2, rr = 0.42 + Math.sqrt(hh(i, 2)) * 2.2, x = AT.kFront[0] + Math.cos(a) * rr, z = AT.kFront[2] + Math.sin(a) * rr; if (rr < 0.55) continue; const near = rr < 0.8; cats.push({ x, y: 0, z, yaw: yawTo(x, z, AT.kFront[0], AT.kFront[2]), coat: i % 10, s: 0.9, pitch: near ? 0.35 + 0.15 * Math.sin(t * 9 + i) : 0, bob: near ? 0.02 * Math.sin(t * 12 + i) : 0 }); }
       fig("sennu", AT.sFront[0], 0, AT.sFront[2], 0.5, { expr: "worried", arms: "palms" });
       break;
     }
