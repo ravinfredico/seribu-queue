@@ -99,10 +99,6 @@ export class Fx {
 }
 
 // ---------------- outfits ----------------
-type Extra = "cape" | "bigcape" | "badge" | "spiky" | "goggles" | "scarf" | "pony" | "mask" | "flame" | "clip" | "glasses" | "muscle" | "tie" | "bun" | "emblem";
-export type Look = Outfit & { seed: number; x?: Extra[]; capeCol?: string; mask?: string };
-
-// ---------------- outfits ----------------
 type Extra = "kilt" | "collar" | "gold" | "leopard" | "wig" | "sidelock" | "nemes" | "khepresh" | "drip" | "nobrows" | "petasos" | "chiton" | "belt" | "headband";
 export type Held = "basket" | "basketEmpty" | "jar" | "loaf" | "fish" | "scroll" | "razor" | "none";
 export type Look = Outfit & { seed: number; x?: Extra[]; kid?: boolean };
