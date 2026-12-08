@@ -3,7 +3,7 @@
 Series: "In this town". Engine: mystery. World: new world (fantastical).
 Rule: In this clockwork town, if anyone is late, the whole town freezes. Opening: rule. Raka's role: detective.
 Method: mromidev cartoon-3d-short (hook, setting, escalation, mystery beat, "Luckily / Unluckily", "You see," with a real fact, callback ending), length and look from the in-this-town skill.
-Voices (Kokoro, speed 1.1): narrator am_michael (third person, present tense, one steady tone), Raka am_puck, other speaking parts can share a third voice.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-03-late-town.json. Script v1, 3 Dec 2026, waiting for Ravin's review.
 Style: tin toy 3D. Shiny wind-up tin toy people with keys in their backs and a brass and copper town of visible gears, warm golden light, frozen moments shown with hanging soup, birds and steam, so the stop and restart are big visual beats.
 Length: about 304 words, about 82 s at 3.7 words a second.

@@ -3,7 +3,7 @@
 Series: "In this town". Engine: loophole. World: everyday (global).
 Rule: In this town, your voice is as loud as your bank account. Opening: rule. Raka's role: underdog.
 Method: mromidev cartoon-3d-short (hook, setting, escalation, mystery beat, "Luckily / Unluckily", "You see," with a real fact, callback ending), length and look from the in-this-town skill.
-Voices (Kokoro, speed 1.1): narrator am_michael (third person, present tense, one steady tone), Raka am_puck, other speaking parts can share a third voice.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-03-quiet-voice.json. Script v1, 3 Dec 2026, waiting for Ravin's review.
 Style: blocky 3D. Rounded-box people with face decals in a bright saturated town, voices shown as visible sound rings (huge gold rings for the rich, a tiny wobbling ring for Raka), so the money-volume rule reads instantly.
 Length: about 329 words, about 89 s at 3.7 words a second.

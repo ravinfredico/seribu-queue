@@ -3,7 +3,7 @@
 Series: "In this town". Engine: twist. World: new world (historical: ancient Egypt).
 Rule: In this ancient Egypt, the cats choose the next pharaoh. Opening: rule. Raka's role: underdog.
 Method: mromidev cartoon-3d-short (hook, setting, escalation, mystery beat, "Luckily / Unluckily", "You see," with a real fact, callback ending), length and look from the in-this-town skill.
-Voices (Kokoro, speed 1.1): narrator am_michael (third person, present tense, one steady tone), Raka am_puck, other speaking parts can share a third voice.
+Voices (Chatterbox, in-this-town skill section 6, 7 Dec 2026 default): NARRATOR and RAKA raka (voice D, each line's ex + 0.1), an adult side part adult_natural. No Kokoro.
 Idea: ideas/2026-12-03-cats-choose.json. Script v1, 3 Dec 2026, waiting for Ravin's review.
 Style: 3D clay. Matte clay figures and buildings in warm sand, turquoise, lapis blue and gold, like museum clay figurines brought to life, with soft sunset light on the Nile, so ten thousand clay cats can fill the temple steps.
 Length: about 333 words, about 90 s at 3.7 words a second.

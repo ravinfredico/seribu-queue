@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-08-biggest-horns",
+  "title": "Whoever Has the Biggest Horns Is Chief",
+  "rule": "In this Viking village, whoever has the biggest horns is chief.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "A carved-wood Viking village on a fjord: turf-roofed longhouses with dragon-head gables, a harbour of longships, a smithy where helmets get ever bigger horns welded on, a meeting hall whose doors keep being widened, a goat pasture on the roof, and a cliff where the village's giant old blowing horn hangs covered in moss.",
+  "setting": "historical: Viking Age Scandinavia",
+  "rakaRole": "rule-breaker",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "In this Viking village the chief is whoever wears the biggest horns, so the grown-ups are in a horn war that is knocking down every doorway. Raka, eleven, with no horns at all, decides the village needs a new chief.",
+  "hook": "In this Viking village, whoever has the biggest horns is chief. Our chief can't fit through doors.",
+  "twist": "The rule never says horns on your head, so Raka drags the giant moss-covered blowing horn down from the cliff, blows it, and is chief by sunset, and his first law bans horns on helmets.",
+  "clues": [
+    "The rule stone says 'biggest horns', nothing about heads",
+    "Every morning the village is woken by a tiny horn too weak to hear",
+    "The old giant horn on the cliff is taller than a longhouse",
+    "The smith's horns keep breaking the hall's door frames",
+    "Grandma's old tapestry shows the first chief with no hat at all"
+  ],
+  "finalLine": "Chief Raka. No hats.",
+  "shareReason": "A funny history fact (Vikings never wore horns) and a pun every kid gets.",
+  "style": "carved wood 3D",
+  "styleNotes": "Hand-carved, painted wooden toy village with visible chisel marks, rope, pine and slate blue fjord water under a cold bright sun with long shadows, a toybox take on the Viking Age that keeps the huge horns funny instead of fierce. Researched details (turf roofs, longships, smithy), no horned-helmet history claimed as real.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "rule-breaker, the only kid with no horns",
+      "look": "2D Raka in a wool tunic and fur boots, wooden sword, no helmet"
+    },
+    {
+      "name": "Chief Ulfa",
+      "role": "current chief, horns wider than a longship",
+      "look": "2D, braided red beard, helmet propped up by two helpers"
+    },
+    {
+      "name": "Smith Bodil",
+      "role": "keeps welding bigger horns, deadpan",
+      "look": "2D, soot apron, arms like hams, tongs"
+    },
+    {
+      "name": "Grandma Sigrun",
+      "role": "keeper of the old tapestry",
+      "look": "2D, white braids, knitting needles, one raised eyebrow"
+    },
+    {
+      "name": "Harald",
+      "role": "rival who wears an entire elk",
+      "look": "2D, a whole cartoon elk balanced on his head"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.1,
+  "scoreNotes": "Hook 8.5, twist 8, stakes 7, visual variety 9, shareability 8. Loophole with a pun payoff, Raka as rule-breaker. Joke density is high: doors widened every scene, Harald wearing an elk, the horn war's traffic jam, the real fact as punchline ('real Vikings never wore horns, an opera costume designer gave them those'), the tiny morning horn, the ban.",
+  "sources": [
+    {
+      "fact": "No Viking-era horned helmet has ever been found, the horned look comes from 1800s art and costume designer Carl Emil Doepler's helmets for Wagner's Ring cycle (History.com).",
+      "url": "https://www.history.com/articles/did-vikings-really-wear-horned-helmets"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-08T00:46:00Z"
+}

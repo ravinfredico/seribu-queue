@@ -9,8 +9,8 @@
   "rakaRole": "underdog",
   "opening": "rule",
   "narration": "narrator",
-  "voice": "am_michael",
-  "rakaVoice": "am_puck",
+  "voice": "raka",
+  "rakaVoice": "raka",
   "pitch": "In this Mexico City everything is paid for with memories, cheap things cost a boring Tuesday, precious things cost your best day ever. Raka finds the perfect guitar for his grandma's eightieth birthday, and the price is the one memory he loves most.",
   "hook": "In this Mexico City, you pay with memories. The guitar costs my best one.",
   "twist": "Raka pays with his memory of the day Abuela taught him his first song, she plays it on the new guitar and he doesn't recognise it, so she laughs and teaches it to him again on the same roof, and this time he keeps it.",
@@ -61,10 +61,10 @@
     }
   ],
   "language": "English",
-  "status": "approved",
+  "status": "new",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T18:00:00+00:00",
   "scriptFile": "pipeline/memory-market/SCRIPT.md",
   "scriptStatus": "review",
-  "decidedAt": "2026-12-04T05:22:04.335Z"
+  "decidedAt": "2026-12-05T11:49:59.559Z"
 }

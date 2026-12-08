@@ -1,0 +1,15 @@
+﻿python.exe : Flash attention 2 is not installed
+At line:1 char:401
++ ... S='ignore'; & 'C:\Users\ravin\seribu-tts\parler\Scripts\python.exe' d ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flash attention 2 is not installed:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Xet Storage is enabled for this repo, but the 'hf_xet' 
+package is not installed. Falling back to regular HTTP download. For better performance, install the package with: 
+`pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+
+Downloading shards:  50%|█████     | 1/2 [09:55<09:55, 595.98s/it]Xet Storage is enabled for this repo, but the 
+'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package 
+with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`

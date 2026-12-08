@@ -40,8 +40,9 @@ the only shapes allowed: section 2 lists five engines.
     blurred backgrounds, dense detailed props and flat characters lit by the scene. Our knitted and blocky episodes
     looked flat next to them. Section 7 makes the skill's lights, paint, ink, lens blur, bloom and grade mandatory in
     every style.
-13. **The narrator must have feeling (4 Dec 2026).** Kokoro's flat delivery was rejected. Use the expressive voice in
-    section 6 "Voice".
+13. **The narrator must have feeling (4 Dec 2026). No robotic voices, ever (7 Dec 2026).** Kokoro's flat delivery was
+    rejected, and so were Chatterbox clones of Kokoro clips ("super bot"). Ravin picked voice D (pipeline/tools/voices/
+    raka.wav) as THE voice. Use section 6 "Voice". Never use Kokoro, not even to make reference clips.
 14. **Characters are ALWAYS 2D in a 3D world (4 Dec 2026).** Every episode: flat 2D cartoon characters (the
     cartoon-3d-short toon.ts bean heads and stick limbs, plum ink, cast.ts billboards lit by cardshade.ts) standing in a
     rich 3D world, like his references. The idea's "style" now sets the WORLD's look only (knitted, clay, blocky, felt,
@@ -148,8 +149,9 @@ Ravin wants more: the episode should be funny all the way through, even the twis
   taken too literally, a side character's one-line reaction, a researched real fact used as a punchline, a background
   sight gag (a prop doing something silly in the corner), a callback to an earlier gag, the "Luckily / Unluckily" pair.
 - **Character comedy**: give 1 or 2 side characters a clear comic trait (the overconfident mayor, the uncle who
-  narrates his own life). An Indian-accented character (Indian English voice, see "Voice") is a welcome option when
-  the story has a natural role for one, for example a shopkeeper, a teacher, an uncle or a cricket coach. The joke comes
+  narrates his own life). An Indian-accented character is a welcome option when the story has a natural role for one,
+  for example a shopkeeper, a teacher, an uncle or a cricket coach, but there is no natural accented voice clip yet
+  (the old Kokoro one was removed, 7 Dec 2026): ask Ravin before adding one, and it must not sound robotic. The joke comes
   from the character and the situation (his confidence, his schemes, his deadpan lines), never from mocking the accent,
   religion, food or culture. Same rule for every accent and nationality.
 - **Punch-up pass**: after the draft, go line by line and ask "where is the laugh here?". Sharpen the weakest third.
@@ -216,13 +218,19 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
   its header). Write `pipeline/<slug>/voice/lines.json` from the approved script, one entry per line with the speaker and
   an emotion level "ex" (0.3 deadpan, 0.5 normal, 0.7 lively, 0.9 big) that matches what happens in the line: excited
   for the hook, deadpan for "Unluckily", hushed before the reveal, panic when things break. Punchlines get a short
-  pause before them (0.2 to 0.3 s on the previous line). Voices clone the clips in pipeline/tools/voices/:
-  narrator_michael (default narrator), raka_puck (Raka, the same every episode), indian_uncle (Indian English, for a
-  side character when the story has one, section 4b). A new character voice: make a 6 to 9 s Kokoro clip of the
-  wanted Kokoro voice into pipeline/tools/voices/<name>.wav and reference it. At most four voices. When Raka narrates
-  in first person, narrator and Raka are the same voice. Pace stays brisk (about 3 to 3.7 words a second overall).
-  If Chatterbox cannot be installed or downloaded in the session, stop and report it (never fall back to Kokoro
-  silently).
+  pause before them (0.2 to 0.3 s on the previous line). Voices clone the clips in pipeline/tools/voices/ (Ravin,
+  7 Dec 2026, "I don't want any robotic voice"):
+  - **raka.wav = voice D, the default for EVERYTHING**: the narrator (first or third person) and Raka. It is
+    Chatterbox's built-in voice (a real human recording) pitched up 3 semitones; read it with each line's "ex" + 0.1.
+    Ravin chose it from four samples on 7 Dec 2026 ("In This Town: Except Me" is the reference episode).
+  - adult_natural.wav: Chatterbox's built-in voice, for an adult side character who speaks (the mayor in Except Me).
+  - A new character voice: never Kokoro. Make it from the built-in Chatterbox voice the way
+    pipeline/except-me/voice/voice_options.py does (generate a natural 6 to 9 s take, pitch-shift it with librosa,
+    save pipeline/tools/voices/<name>.wav), send Ravin a sample, and use it only after he says yes. At most four voices.
+  Listen check: tighten_voice.py for the pace, then pipeline/except-me/voice/check_lines.py (Whisper) on every line, and
+  re-take any line whose words come out wrong (pipeline/except-me/voice/retake.py). Pace stays brisk (about 3 to 3.7
+  words a second overall). If Chatterbox cannot be installed or downloaded in the session, stop and report it (never
+  fall back to Kokoro or any other robotic voice).
 - **Assets**: code-built shapes are the default. For richer worlds, use CC0 assets (see
   pipeline/remotion/ASSETS.md): Poly Haven models, textures and HDRIs, or other packs that state CC0. Keep a
   LICENSE.txt with source URLs next to every asset folder. Never use assets without a clear CC0 licence.

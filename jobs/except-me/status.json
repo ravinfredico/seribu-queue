@@ -1,0 +1,16 @@
+{
+  "state": "done",
+  "requestId": "voice-d",
+  "machine": "LAPTOP-9Q0TVFC8",
+  "startedAt": "2026-12-07T12:25:31.775Z",
+  "finishedAt": "2026-12-07T12:30:42.679Z",
+  "renderSeconds": 308,
+  "output": {
+    "folder": "2026-12-08_except-me",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 84.97,
+    "audio": true,
+    "bytes": 120928895
+  }
+}

@@ -2,8 +2,10 @@
   "postDate": "2026-12-04",
   "postTime": "19:00",
   "platforms": {
-    "youtube": false,
-    "instagram": false,
-    "tiktok": false
-  }
+    "tiktok": false,
+    "youtube": true,
+    "instagram": false
+  },
+  "approved": true,
+  "approvedAt": "2026-12-07T12:12:21.559Z"
 }

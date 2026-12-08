@@ -9,8 +9,8 @@
   "rakaRole": "underdog",
   "opening": "rule",
   "narration": "narrator",
-  "voice": "am_michael",
-  "rakaVoice": "am_puck",
+  "voice": "raka",
+  "rakaVoice": "raka",
   "pitch": "In Raka's town the richer you are, the louder your voice, and his family has eleven coins, so nobody has ever heard him speak. Tomorrow the richest man in town wants to pave the only park, and at the meeting whoever is heard wins.",
   "hook": "In this town, your voice is as loud as your bank account. I have eleven coins.",
   "twist": "Raka climbs to the balcony under the town hall dome and whispers into the curved wall, which carries his whisper to every ear in the room, and the park is saved by the quietest voice in town.",
@@ -66,7 +66,7 @@
     }
   ],
   "language": "English",
-  "status": "approved",
+  "status": "new",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-03T18:00:00+00:00",
   "scriptFile": "pipeline/quiet-voice/SCRIPT.md",
@@ -77,5 +77,5 @@
     "arm": "control",
     "slot": "12:00"
   },
-  "decidedAt": "2026-12-04T05:22:19.263Z"
+  "decidedAt": "2026-12-05T11:52:34.904Z"
 }

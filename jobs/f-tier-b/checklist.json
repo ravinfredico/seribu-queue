@@ -1,0 +1,70 @@
+{
+  "steps": [
+    {
+      "n": "1",
+      "name": "Facts",
+      "status": "pass",
+      "evidence": "pipeline/f-tier/SCRIPT.md sources: Schultheiss et al. 2022 PNAS (20 quadrillion ants, about 2.5 million per person), Mongabay summary. Copied to jobs/f-tier-b/sources.md."
+    },
+    {
+      "n": "2",
+      "name": "Script",
+      "status": "pass",
+      "evidence": "Approved locked SCRIPT.md used word for word (pipeline/f-tier/SCRIPT.md). Twist engine beats. jobs/f-tier-b/script.md has the ## Jokes list (19 rows)."
+    },
+    {
+      "n": "3",
+      "name": "Voice",
+      "status": "pass",
+      "evidence": "Chatterbox per line with directions, pipeline/f-tier-b/voice/lines.json. Tightened with pipeline/tools/tighten_voice.py: 136.6 s, 3.64 words/s, gaps over 0.25 s total 0 apart from the 1.02 s silence beat after 'Please.'. Word timings from faster-whisper in voice/words.json."
+    },
+    {
+      "n": "4",
+      "name": "Shot plan",
+      "status": "pass",
+      "evidence": "pipeline/remotion/src/videos/ftierb/story.js: 56 shots, G glides, KICKS, FLASHES after the hook, xfades, foreground props, EVENTS export. Framing fixes after still review (shots 41, 45, 47, 51, 52, 54, 56)."
+    },
+    {
+      "n": "5",
+      "name": "World",
+      "status": "pass",
+      "evidence": "world.js and shade.js: LIGHTS day/indoor/night/panel, two-tone and halftone shading, painted textures, sets town, cafeteria (dressed), locker hall, classroom, square with statue and clock tower, ant hill, ant carpet shader. Review sheet design/review/f-tier-b/sets_sheet.jpg."
+    },
+    {
+      "n": "6",
+      "name": "Characters",
+      "status": "pass",
+      "evidence": "people.js: Raka, Blaze, Nova, Mia, Theo, Principal Strand, Queen Pip, crowd kids, lit by scene light, blinks, expressions per line. Comic-book 3D toon per the idea's style. Ravin chose to keep this 3D version next to the agent's 2D-card version (5 Dec 2026), so the new 2D-cards rule does not apply to this build. Sheet design/review/f-tier-b/cast_sheet.jpg."
+    },
+    {
+      "n": "7",
+      "name": "Post",
+      "status": "pass",
+      "evidence": "FTierB.tsx: plain postprocessing EffectComposer in useFrame(...,1) with InkPass, LensBlur, Bloom, neutral tone map, Grade, MSAA."
+    },
+    {
+      "n": "8",
+      "name": "Sound",
+      "status": "pass",
+      "evidence": "pipeline/f-tier-b/audio/ftierb_audio.py with the template kit (dsp.py, instruments.py), events.json from scripts/ftb_events.mjs. Standard mix: music +3 dB, SFX -6 dB, -15.00 LUFS, -0.91 dBTP, silence beat 84.65 to 85.60 s."
+    },
+    {
+      "n": "9",
+      "name": "Look checks",
+      "status": "skipped by Ravin",
+      "evidence": "Stills reviewed for every shot during the build and the framing fixed. Ravin asked to skip the rest and go straight to rendering (5 Dec 2026), so there was no verifier score and only 3 stills were saved in jobs/f-tier-b/stills. Re-render fix (7 Dec 2026, Claude Code session): Ravin watched the first render and approved four fixes: hook shots 3-4 (camera was inside a house and behind a hedge), hidden subjects in shots 16, 18, 19, 20, 41, 43, 47 (camera behind heads, inside the brick fence, extras on the lens), focus on faces (new per-shot fo offset in story.js/FTierB.tsx) and the fact board crop in shots 44-45 (board fits the frame, counter text auto-sized). Stills for every changed shot checked and saved to jobs/f-tier-b/stills/."
+    },
+    {
+      "n": "10",
+      "name": "Preview QA",
+      "status": "skipped by Ravin",
+      "evidence": "Ravin: 'just skip any preview, just go straight to rendering' (5 Dec 2026). The RTX render is the first full render."
+    },
+    {
+      "n": "11",
+      "name": "Deliver",
+      "status": "pass",
+      "evidence": "subtitles.en.srt (47 cues), job.json, caption.txt, script.md, sources.md, checklist.json, status.json queued."
+    }
+  ]
+}

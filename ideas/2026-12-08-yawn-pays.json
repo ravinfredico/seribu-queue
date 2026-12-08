@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-08-yawn-pays",
+  "title": "Whoever Yawns First Pays",
+  "rule": "In this town, whoever yawns first at the table pays for everyone's dinner.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A cosy everyday town at dinner time: Raka's tiny kitchen with a dog bed under the table, a noodle bar with a wall of 41 receipts in Raka's name, a wedding hall with 300 guests staring at one tired groom, a night-shift hospital canteen, and Le Grand Spoon, the fanciest restaurant in town, with chandeliers, a silver dessert trolley and a waiter who has never blinked.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "Raka is the sleepiest kid in town, so he has paid for 41 dinners with his paper-round money. When rich kid Victor books the fanciest restaurant in town for the whole class just to watch Raka pay, Raka needs someone, anyone, to yawn before him.",
+  "hook": "In this town, whoever yawns first pays for everyone's dinner. I've paid for forty-one.",
+  "twist": "Raka's loophole is his dog Biscuit, who catches his yawn under the table and yawns first, so the dog pays (in chewed tennis balls), and then Victor yawns a second after Raka, and since yawns spread mostly between people who are close, the rich kid has secretly counted Raka as a friend all along.",
+  "clues": [
+    "Victor always grabs the seat next to Raka, then says it was the only one left",
+    "Every dinner invitation lists Raka's name first",
+    "In the background of every proof shot, Victor yawns one second after Raka",
+    "Biscuit yawns every time Raka does, from the first scene",
+    "Victor keeps every one of Raka's 41 receipts in his wallet"
+  ],
+  "finalLine": "Dinner's on Biscuit.",
+  "shareReason": "Everyone has a friend who always ends up paying, and everyone has a frenemy who is secretly a friend.",
+  "style": "painted 3D",
+  "styleNotes": "Same world look as the 10 Dec control arm (the mromidev painted, ink-lined 3D town) so only the assets differ: warm candle and chandelier light pools against blue night windows, and in this arm CC0 Poly Haven furniture, tableware and textures restyled with the paint and ink pass to make Le Grand Spoon feel richly real.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, the sleepiest kid in town",
+      "look": "2D Raka, oversized blue hoodie, droopy eyes, paper-round bag"
+    },
+    {
+      "name": "Victor",
+      "role": "the rich kid, secretly Raka's friend",
+      "look": "2D, slicked hair, tiny bow tie, gold wallet stuffed with receipts"
+    },
+    {
+      "name": "Biscuit",
+      "role": "Raka's dog, the loophole",
+      "look": "2D scruffy brown mutt, one floppy ear, enormous yawn"
+    },
+    {
+      "name": "Monsieur Duval",
+      "role": "the waiter who has never yawned, deadpan",
+      "look": "2D, very tall, pencil moustache, white towel on his arm"
+    },
+    {
+      "name": "The groom",
+      "role": "proof, yawned at his own wedding and paid for 300",
+      "look": "2D, crooked tux, huge bill trailing to the floor"
+    },
+    {
+      "name": "Nurse Ines",
+      "role": "proof, night shift, pays for the whole canteen every week",
+      "look": "2D, purple scrubs, three coffee cups"
+    }
+  ],
+  "assets": "CC0 models and textures (pipeline/remotion/ASSETS.md)",
+  "score": 8.4,
+  "scoreNotes": "Hook 8.5, twist 8, stakes 9, visual variety 8, shareability 8.5. Test arm for 10 Dec (variable assets): uses CC0 models and textures and every other default (everyday, loophole, global, underdog, rule opening, narrator plus Raka speaking). The default voice in experiment.json names Kokoro voices, which are banned since 7 Dec, so voice D is used as the current default. About 9 joke spots: the 41 receipts wall, the 300-guest groom, failed yawn-proofing plans (ice cubes, a lecture on spoons, standing on one leg), Duval never blinking, the dog paying in tennis balls, the yawn science line.",
+  "sources": [
+    {
+      "fact": "Yawn contagion is strongest between kin, then friends, then acquaintances, then strangers (Norscia and Palagi 2011, PLOS ONE).",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0028472"
+    },
+    {
+      "fact": "21 of 29 dogs yawned after watching a human yawn, none after a fake mouth movement (Joly-Mascheroni, Senju and Shepherd 2008, Biology Letters). Later studies replicated it only weakly, so the script says 'in one study'.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-08T00:46:00Z",
+  "test": {
+    "postDate": "2026-12-10",
+    "variable": "assets",
+    "arm": "test",
+    "slot": "12:00"
+  }
+}
