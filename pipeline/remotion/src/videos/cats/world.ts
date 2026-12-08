@@ -199,7 +199,7 @@ export class World {
       g.root.rotation.set(0, p.yaw + dy * (p.pose.cheat ?? 0.6), 0); g.pose(p.pose, t); used.add(p.id);
     }
     for (const [k, g] of this.figs) if (!used.has(k)) g.root.visible = false;
-    this.crowd.set(st.cats.filter((k) => Math.hypot(k.x - cam.position.x, k.z - cam.position.z) > 1.8)); // no cat right in front of the lens
+    this.crowd.set(st.cats.map((k) => { const d = Math.hypot(k.x - cam.position.x, k.z - cam.position.z), u = Math.min(1, Math.max(0, (d - 1.2) / 1.0)), w = u * u * (3 - 2 * u); return { ...k, s: (k.s ?? 1) * w }; }).filter((k) => (k.s ?? 1) > 0.02)); // cats near the lens shrink away smoothly (no pops) // no cat right in front of the lens
     const E = st.ears; this.ears.root.visible = !!E;
     if (E) { this.ears.root.position.set(E.x, E.y, E.z); this.ears.root.rotation.set(0, E.yaw, 0); this.ears.root.scale.setScalar(E.s ?? 1.1); this.ears.pose({ mode: E.mode, t, blink: (f % 97) < 4 ? 1 : 0, glow: E.glow, jump: E.jump }); }
     // per-shot dressing pass (verifier: 12+ distinct items in close and medium framings): a band of distinct props
