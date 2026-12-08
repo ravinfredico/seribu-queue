@@ -27,7 +27,7 @@ const haloTex = () => ctex("sunHalo", 256, 256, (g) => {
 /** per-shot sun override (az from the camera's forward axis, el) where the preset leaves the subject in shade */
 const SUN_SHOT: Record<string, { az?: number; el?: number }> = {
   evening: { az: 135, el: 11 }, watched: { az: 120, el: 12 }, stream: { az: 120, el: 40 }, gates: { az: 110, el: 35 }, market: { az: 70, el: 42 },
-  hungry: { az: 70, el: 35 }, family: { az: 80, el: 45 }, trav: { az: 90, el: 45 },
+  hungry: { az: 70, el: 35 }, family: { az: 80, el: 45 }, trav: { az: 90, el: 45 }, queen: { az: 125, el: 30 }, steps: { az: 120, el: 32 }, baker: { az: 120, el: 30 },
 };
 /** every lens position of the exterior shots looking at its subject (houses, palms and stalls there are left out) */
 const sightLines = (): Ray[] => {

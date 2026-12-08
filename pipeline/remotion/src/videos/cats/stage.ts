@@ -228,7 +228,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     case "hungry": {
       const give = L(26, "last"), u = clamp01((f - give) / 16);
       fig("raka", AT.hut[0], 0, AT.hut[2], 0.9, { expr: f >= L(26, "hungry") ? "sad" : "soft", held: u < 1 ? "fish" : "none", arms: "hold", look: 0.3 });
-      ears = { x: AT.hut[0] + 0.85, y: 0, z: AT.hut[2] + 0.35, yaw: -1.6, mode: u >= 1 ? "eat" : "sit", glow: 0.15 };
+      ears = { x: AT.hut[0] + 0.6, y: 0, z: AT.hut[2] + 0.5, yaw: -1.6, mode: u >= 1 ? "eat" : "sit", glow: 0.15 };
       if (f >= L(26, "hungry")) card(`growl|${f % 4 < 2 ? 0 : 1}`, (p) => fxGrowl(p), AT.hut[0] + 0.05, 0.72, AT.hut[2] + 0.4, 0.4, 0.3, { cw: 400, ch: 300 });
       card("lampglow", (p) => fxGlow(p, "255,190,90"), AT.hut[0] - 1.4, 0.8, AT.hut[2] - 0.2, 1.4, 1.4, { soft: true, glow: 1.0, cw: 256, ch: 256 });
       break;

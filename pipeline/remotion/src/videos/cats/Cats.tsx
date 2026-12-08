@@ -88,7 +88,7 @@ const PortraitScene: React.FC<{ who: string }> = ({ who }) => {
   const { camera, scene } = useThree();
   const g = useMemo(() => { const root = new THREE.Group(); if (who === "ears") { const e = new EarsFig(); e.pose({ mode: "sit", t: 0, glow: 0.6 }); e.root.scale.setScalar(2.4); e.root.rotation.y = -0.3; root.add(e.root); const key = new THREE.DirectionalLight("#fff3e0", 2.4); key.position.set(3, 5, 6); root.add(key, new THREE.HemisphereLight("#fff6e2", "#8a6a50", 1.2)); return { root, h: 1.3 }; } const fg = new Figure(who); fg.pose({ expr: "happy", arms: "down", held: who === "raka" ? "basket" : who === "sennu" ? "jar" : who === "baker" ? "loaf" : who === "trav" ? "scroll" : "none" }, 0); fg.root.rotation.y = -0.35; root.add(fg.root);
     const key = new THREE.DirectionalLight("#fff3e0", 2.4); key.position.set(3, 5, 6); const hemi = new THREE.HemisphereLight("#fff6e2", "#8a6a50", 1.2); root.add(key, hemi); return { root, h: fg.height }; }, [who]);
-  useMemo(() => { scene.background = new THREE.Color("#fff6e2"); const c = camera as THREE.PerspectiveCamera; c.position.set(0, g.h * 0.55, g.h * 2.4); c.lookAt(0, g.h * 0.5, 0); c.updateProjectionMatrix(); }, [camera, scene, g]);
+  useMemo(() => { scene.background = new THREE.Color("#fff6e2"); const c = camera as THREE.PerspectiveCamera; c.position.set(0, g.h * 0.6, g.h * 3.6); c.lookAt(0, g.h * 0.48, 0); c.updateProjectionMatrix(); }, [camera, scene, g]);
   return <primitive object={g.root} />;
 };
 

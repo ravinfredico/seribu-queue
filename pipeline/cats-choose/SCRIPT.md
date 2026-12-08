@@ -55,3 +55,20 @@ Rule 0, proof 1-4 (baker pharaoh joke, eyebrow fact), me 5-7, clue 8 (cats step 
 In this ancient Egypt, the cats choose the next pharaoh. Raka sells fish. 🐈 In This Town. Send this to a cat person.
 
 #InThisTown #SeribuStories #animation #ancientegypt #cats #shorts
+
+## Jokes
+Added at build (8 Dec 2026) for the in-this-town section 7 checklist. The script lines above are unchanged. Times from voice/words.json (93.9 s).
+1. Line 2, "He also smelled amazing" (line starts 7.6 s): deadpan tag, the baker pharaoh with smell lines and sniffing cats. Kind: deadpan tag + visual gag.
+2. Line 3-4, the eyebrow fact (starts 11.7 s): a family shaving off their eyebrows, eyebrows floating down. Kind: real-fact joke (Herodotus, Histories 2.66).
+3. Line 4, "That part is real" (starts 16.6 s): aside to the viewer, the traveller writing it down. Kind: fourth-wall aside.
+4. Line 5, "Twelve fish a day, if he's lucky" (starts 20.2 s): underdog understatement. Kind: deadpan.
+5. Line 8, "Raka thinks she's just grumpy" (starts 28.7 s): the clue played as a joke, question bubble. Kind: dramatic irony.
+6. Line 10, "Three times a day" (starts 36.9 s): escalating tag with three counting bursts. Kind: escalation tag.
+7. Line 11-12, "I smell like a harbour" / "You smell like a pharaoh" (starts 40.6 s): flies and smell lines, the father's pride. Kind: character exchange.
+8. Line 14, "Kamose stands at the front, dripping" (starts 46.5 s): oil drips. Kind: visual gag.
+9. Line 15, "The cats walk straight past him" (starts 48.4 s): cats ignore the oily boy. Kind: reversal.
+10. Line 18-19, Luckily / Unluckily (starts 56.4 s): hidden from people, not from ten thousand cats. Kind: Luckily/Unluckily reversal.
+11. Line 21, "Impossible! He has no fish!" (starts 65.0 s): the priest still thinks it is about fish. Kind: character blind spot.
+12. Line 29-30, "Kamose gets ten thousand cats licking the fish oil off his arms. Raka gets a crown." (starts 86.8 s): payoff of the oil plan. Kind: callback payoff.
+13. Line 31, "Not the fish. The friend." (starts 91.7 s): callback to the motif. Kind: callback.
+13 jokes in 93.9 s: one about every 7 s.

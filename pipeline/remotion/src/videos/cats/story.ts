@@ -142,7 +142,7 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] - 1.2, 1.25, AT.trav[2] + 2.4], [AT.trav[0] - 0.3, 1.05, AT.trav[2] + 0.2], 0.003, { fov: 38 }) },
   ],
   market: [
-    { f: S.market.a, s: hold(S.market, [mx - 6, 2.4, mz - 8], [RSTALL[0], 0.8, RSTALL[2]], 0.0018, { fov: 46 }) },
+    { f: S.market.a, s: hold(S.market, [mx - 3.4, 1.7, mz - 4.2], [RSTALL[0], 0.75, RSTALL[2]], 0.0018, { fov: 46 }) },
     { f: fa(5, "Twelve"), dur: 26, s: hold(S.market, [RSTALL[0] - 1.6, 0.9, RSTALL[2] - 3.0], [RSTALL[0], 0.75, RSTALL[2]], 0.0028, { fov: 40 }, [fa(5, "lucky"), 0.006]) },
   ],
   evening: [
@@ -177,7 +177,7 @@ const CAMS: Record<string, Key[]> = {
   pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx + 8.6, 1.7, qz - 6.5], [qx + 0.9, 1.0, qz + 0.9], 0.002, { fov: 44 }) }],
   eyes: [{ f: S.eyes.a, s: hold(S.eyes, ...rc(5.0, 0.35, 0.6, 0.3), 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
   sit: [{ f: S.sit.a, s: hold(S.sit, ...rc(5.5, 2.6, 0.4, 0.6), 0.002, { fov: 48 }) }],
-  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.0, 1.65, AT.sFront[2] + 3.0], [AT.sFront[0], 1.2, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
+  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.7, 1.75, AT.sFront[2] + 2.4], [AT.sFront[0], 1.2, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
   steps: [
     { f: S.steps.a, s: hold(S.steps, [hx - 4.0, 3.4, DAIS_Z0 + 5.0], [hx, 1.3, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
     { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.8, ty + 1.0, tz + 3.4], [tx, ty + 1.15, tz], 0.003, { fov: 38 }) },
@@ -212,8 +212,8 @@ const DOFK: Record<string, number> = {
 export const dofAt = (id: number) => ({ cInf: DOFK[SHOTS[id - 1].key] ?? 0 });
 /** foreground framing props (about 1 in 3 shots): kind + position, culled from nothing (meant to sit before the lens) */
 export const FOREGROUND: Record<string, { kind: "jar" | "basket" | "column" | "palm" | "catEar"; at: V3; s: number }> = {
-  market: { kind: "basket", at: [mx - 4.4, 0, mz - 5.6], s: 1.6 }, aside: { kind: "basket", at: [mx - 1.6, 0, mz - 3.0], s: 1.2 }, evening: { kind: "jar", at: [sx - 3.6, 0, sz - 2.4], s: 0.8 }, sennu: { kind: "jar", at: [cx - 3.4, 0, cz + 5.6], s: 1.0 },
-  trav: { kind: "jar", at: [fx + 1.2, 0, fz + 2.9], s: 0.8 }, eyes: { kind: "catEar", at: [R[0] + Math.sin(0.3) * 4.2 - 0.4, 0, R[2] - Math.cos(0.3) * 4.2], s: 1.4 },
+  market: { kind: "basket", at: [mx - 2.6, 0, mz - 2.4], s: 1.2 }, aside: { kind: "basket", at: [mx - 1.6, 0, mz - 3.0], s: 1.2 }, evening: { kind: "jar", at: [sx - 3.6, 0, sz - 2.4], s: 0.8 }, sennu: { kind: "jar", at: [cx - 3.4, 0, cz + 5.6], s: 1.0 },
+  eyes: { kind: "catEar", at: [R[0] + Math.sin(0.3) * 4.2 - 0.4, 0, R[2] - Math.cos(0.3) * 4.2], s: 1.4 },
    watched: { kind: "jar", at: [AT.roof[0] + 1.0, AT.roof[1], AT.roof[2] - 0.9], s: 0.7 }, hungry: { kind: "basket", at: [AT.hut[0] - 1.7, 0, AT.hut[2] + 1.5], s: 1.0 },
   bath: { kind: "jar", at: [AT.tub[0] - 2.2, 0, AT.tub[2] + 2.3], s: 0.9 }, final: { kind: "jar", at: [R[0] + Math.sin(0.6) * 2.4 - 0.9, 0, R[2] - Math.cos(0.6) * 2.4], s: 0.7 },
 };

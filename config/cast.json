@@ -422,6 +422,126 @@
         "fur": "#e8973e"
       },
       "style": "2D cards in 3D world"
+    },
+    {
+      "id": "raka-toy",
+      "name": "Raka (toy figure)",
+      "role": "Fish boy by the Nile, the underdog the cats choose (The Cats Choose)",
+      "image": "raka-toy.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#fff6e2",
+        "hair": "#1e1418",
+        "skin": "#c08a5e"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "sennu",
+      "name": "Sennu",
+      "role": "High priest with a fish-oil plan for his son (The Cats Choose)",
+      "image": "sennu.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#fff6e2",
+        "sash": "#e7b45a",
+        "skin": "#a8724c"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "kamose",
+      "name": "Kamose",
+      "role": "The priest's son, bathed in fish oil three times a day (The Cats Choose)",
+      "image": "kamose.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#f6e9c8",
+        "collar": "#f5ba1f",
+        "skin": "#d39a6a"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "baker-pharaoh",
+      "name": "The Baker Pharaoh",
+      "role": "Last chosen pharaoh. Ruled well, smelled amazing (The Cats Choose)",
+      "image": "baker-pharaoh.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "nemes": "#f5ba1f",
+        "skin": "#c08a5e"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "ears",
+      "name": "Ears",
+      "role": "Scruffy one-eared cat, secretly queen of the temple cats (The Cats Choose)",
+      "image": "ears.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "fur": "#8f8c90",
+        "mark": "#e8b13a"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "brow-dad",
+      "name": "Eyebrow Dad",
+      "role": "Shaved his eyebrows for the family cat (The Cats Choose)",
+      "image": "brow-dad.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#efe0bf",
+        "skin": "#b9805a"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "brow-mum",
+      "name": "Eyebrow Mum",
+      "role": "Shaved her eyebrows too (The Cats Choose)",
+      "image": "brow-mum.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#fff6e2",
+        "hair": "#16121a"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "brow-kid",
+      "name": "Eyebrow Kid",
+      "role": "No eyebrows, big feelings (The Cats Choose)",
+      "image": "brow-kid.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#f2e3c2",
+        "skin": "#c58e62"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+    },
+    {
+      "id": "traveller",
+      "name": "The Greek Traveller",
+      "role": "Writes everything down (a generic traveller, not a likeness) (The Cats Choose)",
+      "image": "traveller.png",
+      "episode": "cats-choose",
+      "source": "pipeline/remotion/src/videos/cats/figures.ts",
+      "colors": {
+        "robe": "#4f7fc0",
+        "hat": "#d9b26a"
+      },
+      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
     }
   ],
   "sets": [

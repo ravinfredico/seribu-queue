@@ -122,7 +122,7 @@ export class Figure {
     for (const [arm, s] of [[this.armL, -1], [this.armR, 1]] as const) {
       arm.position.set(s * B.sh * 1.15, ny - 0.1, 0); bd.add(arm);
       add(arm, G(`sleeve${L.build}`, () => new THREE.CylinderGeometry(0.075, 0.12, B.robeH * 0.42, 12).translate(0, -B.robeH * 0.21, 0)), mat(L.robe));
-      add(arm, G(`cuff${L.build}`, () => new THREE.TorusGeometry(0.115, 0.022, 6, 14).rotateX(Math.PI / 2)), mat(L.trim), 0, -B.robeH * 0.42, 0);
+      add(arm, G(`cuff${L.build}`, () => new THREE.CylinderGeometry(0.124, 0.124, 0.05, 16, 1, true)), mat(L.trim), 0, -B.robeH * 0.42 + 0.025, 0); // a band hugging the sleeve end
       add(arm, UNIT_SPH, mat(L.skin), 0, -B.robeH * 0.42 - 0.05, 0, [0.075, 0.075, 0.075]);
     }
     // head: big round matte head, small ears, face decal, hair or hat
@@ -258,7 +258,7 @@ export class EarsFig {
     if (o.mode === "rub") { b.rotation.z = 0.25 * Math.sin(t * 5); b.rotation.x = 0.15; }
     if (o.mode === "jump") { const j = o.jump ?? 0; b.position.y = Math.sin(Math.PI * j) * 0.5; b.rotation.x = -0.4 * Math.sin(Math.PI * j); }
     const sh = (o.blink ?? 0) > 0.6; this.eyesOpen.visible = !sh; this.eyesShut.visible = sh;
-    const g = o.glow ?? 0; this.markMat.opacity = 0.35 + 0.65 * g; this.markMat.color.setRGB(1 + 2.5 * g, 0.75 + 1.6 * g, 0.25 + 0.4 * g);
+    const g = o.glow ?? 0; this.markMat.opacity = 0.5 + 0.5 * g; this.markMat.color.setRGB(0.95 + 0.6 * g, 0.68 + 0.35 * g, 0.18 + 0.05 * g); // gold, never a blown white disc
   }
 }
 void GOLD; void CREAM; void LAPIS;

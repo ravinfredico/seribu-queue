@@ -287,8 +287,25 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   for (const [x, z, s, ry] of [[sx0 - 3.6, sz0 - 1.2, 0.6, 0.3], [sx0 - 4.2, sz0 - 0.6, 0.5, -0.2], [sx0 - 3.9, sz0 - 0.9, 0.45, 0.6], [MARKET[0] - 3.8, 27.5, 0.7, 0.1], [MARKET[0] + 5.6, 28.0, 0.6, -0.4], [MARKET[0] - 12, 28.4, 0.6, 0.5]] as const) crate(x, z, s, ry);
   for (const [x, z] of [[sx0 + 2.0, sz0 - 1.4], [MARKET[0] - 2.4, 28.6], [MARKET[0] + 12.6, 27.8]] as const) b.add(new THREE.SphereGeometry(0.6, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), lam("netC", () => ({ map: ctex("netT", 128, 128, (g) => { g.fillStyle = "#b8a070"; g.fillRect(0, 0, 128, 128); g.strokeStyle = "#6a5030"; g.lineWidth = 3; for (let i = 0; i < 128; i += 12) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, 128); g.moveTo(0, i); g.lineTo(128, i); g.stroke(); } }) })), M4(x, 0, z, 0, [1, 0.35, 1])); // piled nets
   for (const [x, z, ry] of [[sx0 - 1.6, sz0 - 1.6, 0.4], [MARKET[0] + 3, 28.8, -0.3]] as const) b.add(new THREE.CylinderGeometry(0.03, 0.03, 2.2, 6).rotateZ(Math.PI / 2 - 0.05), col("#8a5a32"), M4(x, 0.08, z, ry)); // oars
-  for (let i = 0; i < 6; i++) jar(b, sx0 - 2.8 + (i % 3) * 0.45, sz0 - 2.0 - Math.floor(i / 3) * 0.45, 0.45 + 0.1 * (i % 2), [TERRA, SAND2, TURQ][i % 3]);
+  for (let i = 0; i < 6; i++) jar(b, sx0 + 2.4 + (i % 3) * 0.45, sz0 - 1.4 - Math.floor(i / 3) * 0.45, 0.45 + 0.1 * (i % 2), [TERRA, SAND2, TURQ][i % 3]);
   for (let i = 0; i < 5; i++) basket(b, MARKET[0] - 1.5 + i * 0.75, 27.4 + (i % 2) * 0.4, 0.8, i % 2 ? 3 : 1);
+  // market floor clutter (verifier round 3): baskets, jars, a fish-cleaning table, rope coils, a pile of melons, sacks
+  for (const [x, z, k] of [[-4.6, 19.4, 0], [-5.4, 20.6, 1], [-3.8, 20.8, 2], [5.2, 20.0, 3], [6.2, 21.2, 4], [4.6, 21.6, 5], [-6.2, 22.4, 6], [-1.4, 19.0, 7], [1.6, 19.4, 8], [6.8, 23.0, 9], [-2.6, 25.6, 10], [-4.2, 24.6, 11]] as const) { if (k % 3 === 0) basket(b, MARKET[0] + x, z, 0.9, 2); else if (k % 3 === 1) jar(b, MARKET[0] + x, z, 0.55, [TERRA, TURQ, SAND2][k % 3]); else b.add(new THREE.SphereGeometry(0.28, 12, 8), lam("sackC", () => ({ map: clayTex("#cdb48a") })), M4(MARKET[0] + x, 0.22, z, k, [1, 0.8, 1])); }
+  // along the market shot's sightline (camera at about (-3.4, 15.8) looking at Raka's spot): both sides, clear of Ears' path
+  { const cx0 = -3.4, cz0 = 15.8, dx = RSTALL[0] - cx0, dz = RSTALL[2] - cz0, L = Math.hypot(dx, dz), nx = -dz / L, nz = dx / L; let k = 0;
+    const segD = (x: number, z: number) => { const ax = -3, az = 21, bx = 2.5, bz = 23.6, t = Math.max(0, Math.min(1, ((x - ax) * (bx - ax) + (z - az) * (bz - az)) / ((bx - ax) ** 2 + (bz - az) ** 2))); return Math.hypot(x - ax - t * (bx - ax), z - az - t * (bz - az)); };
+    for (const t of [0.3, 0.42, 0.55, 0.68, 0.8, 0.92]) for (const side of [-1, 1]) for (const off of [1.1, 1.9]) {
+      const x = cx0 + dx * t + nx * side * off, z = cz0 + dz * t + nz * side * off; k++;
+      if (segD(x, z) < 0.9 || Math.hypot(x - RSTALL[0], z - RSTALL[2]) < 1.2) continue;
+      if (k % 4 === 0) basket(b, x, z, 0.85, k % 3); else if (k % 4 === 1) jar(b, x, z, 0.5 + 0.1 * (k % 2), [TERRA, TURQ, SAND2, LAPIS][k % 4]); else if (k % 4 === 2) b.add(new THREE.SphereGeometry(0.26, 12, 8), lam("sackC", () => ({ map: clayTex("#cdb48a") })), M4(x, 0.2, z, k, [1, 0.8, 1])); else { b.add(UB, lam("crateC", () => ({ map: rep(reedMat(), 1, 1) })), M4(x, 0.25, z, k * 0.7, [0.5, 0.5, 0.5])); b.add(new THREE.SphereGeometry(0.12, 8, 6), col("#7aa83e"), M4(x, 0.58, z)); }
+    }
+    stall(b, RSTALL[0] - 4.4, 26.6, Math.PI, TURQ, GOLD, 3); stall(b, RSTALL[0] + 3.4, 26.9, Math.PI, TERRA, CREAM, 2);
+  }
+  ub(b, lam("reedTable", () => ({ map: rep(reedMat(), 2, 1) })), MARKET[0] - 4.4, MARKET[0] - 2.8, 0.75, 0.85, 21.4, 22.2); for (let k = 0; k < 3; k++) fishMesh(b, MARKET[0] - 4.0 + k * 0.4, 0.9, 21.8, 0.36, 0.2); jar(b, MARKET[0] - 3.6, 22.6, 0.5, TERRA);
+  for (let k = 0; k < 7; k++) b.add(new THREE.SphereGeometry(0.16, 10, 8), col(k % 2 ? "#5f9a3e" : "#7aa83e"), M4(MARKET[0] + 5.6 + (k % 3) * 0.28, 0.14 + Math.floor(k / 3) * 0.2, 21.5 + (k % 2) * 0.2, 0, [1.1, 0.9, 1])); // melons
+  for (const [x, z] of [[MARKET[0] - 1.6, 23.2], [MARKET[0] + 6.4, 25.6]] as const) b.add(new THREE.TorusGeometry(0.22, 0.06, 6, 16).rotateX(Math.PI / 2), col("#b8a070"), M4(x, 0.06, z)); // rope coils
+  for (let i = 0; i < 3; i++) { basket(b, HUT[0] + 1.6 + i * 0.5, HUT[2] + 1.0, 0.8, i); jar(b, HUT[0] - 1.9 + i * 0.4, HUT[2] + 2.0, 0.45, [TERRA, TURQ, SAND2][i]); }
+  palm(b, HUT[0] + 3.2, HUT[2] - 0.6, 6.5, 501, false); b.add(new THREE.CylinderGeometry(0.03, 0.03, 1.8, 6).rotateZ(Math.PI / 2 - 0.4), col("#8a5a32"), M4(HUT[0] - 1.4, 0.6, HUT[2] + 1.6, 0.3));
   // Raka's reed hut: woven walls, palm-leaf roof, a mat and a lamp
   const [hx0, , hz0] = HUT;
   b.add(new THREE.CylinderGeometry(1.7, 1.8, 2.0, 16, 1, true), lam("hutWall", () => ({ map: rep(reedMat(), 3, 1), side: THREE.DoubleSide })), M4(hx0, 1.0, hz0));
@@ -338,6 +355,8 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   jar(b, fx + 4.6, fz - 4.6, 0.8, TERRA); jar(b, fx + 5.2, fz - 4.0, 0.6, TURQ); basket(b, fx + 4.8, fz + 4.6, 1.1, 0);
   for (const [dx, dz] of [[-1.0, 0.5], [1.0, 0.5]]) cyl(b, col("#8a5a32"), fx + 3 + dx, 0, fz + 3 + dz, 0.05, 0.05, 1.8, 6); ub(b, col("#8a5a32"), fx + 1.9, fx + 4.1, 1.7, 1.8, fz + 3.4, fz + 3.6); b.add(new THREE.PlaneGeometry(1.8, 1.3), lam("loomC", () => ({ map: awningTex(TERRA, CREAM), side: THREE.DoubleSide })), M4(fx + 3, 1.05, fz + 3.5)); // loom
   palm(b, fx + 3.8, fz - 3.6, 6.5, 77, false);
+  ub(b, col("#8a5a32"), fx - 5.8, fx + 5.8, 1.7, 1.78, fz - 6.0, fz - 5.65); for (let i = 0; i < 14; i++) jar(b, fx - 5.4 + i * 0.8, fz - 5.82, 0.32 + 0.06 * (i % 2), [TERRA, TURQ, CREAM, LAPIS][i % 4], 1.78);
+  for (let i = 0; i < 4; i++) { cyl(b, col(TERRA), fx - 4 + i * 2.6, 0, fz - 5.2, 0.26, 0.2, 0.42, 12); b.add(new THREE.SphereGeometry(0.34, 10, 8), col(i % 2 ? PALM : "#7aa83e"), M4(fx - 4 + i * 2.6, 0.7, fz - 5.2, 0, [1, 1.2, 1])); }
   // ---- the high priest's courtyard (COURT): colonnade, pool, perfume jars, cat statue ----
   const [cx0, , cz0] = COURT;
   b.add(quadUp(cx0 - 8, cx0 + 8, cz0 - 8, cz0 + 8, 4, 4, 0.016), lam("pavedC", () => ({ map: rep(paved(), 1, 1) })));
@@ -443,7 +462,11 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   // throne background: two painted columns, braziers, banners behind the throne, petals and a runner on the dais stairs
   for (const s of [-1, 1]) { column(b, tx + s * 2.2, tz - 1.8, 6.0, 0.4, "colHall", "#f0d9a6"); b.add(new THREE.PlaneGeometry(1.0, 3.6), lam("banner" + (s > 0 ? 1 : 2), () => ({ map: awningTex(s > 0 ? TURQ : LAPIS, GOLD), side: THREE.DoubleSide })), M4(tx + s * 1.3, ty + 3.2, tz - 1.15)); cyl(b, col(GOLD), tx + s * 1.6, ty, tz + 0.9, 0.06, 0.12, 0.8, 10); b.add(new THREE.CylinderGeometry(0.3, 0.18, 0.22, 12), col("#8a5a32"), M4(tx + s * 1.6, ty + 0.9, tz + 0.9)); const fl = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.5, 10), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.0, 1.5, 0.45) })); fl.position.set(tx + s * 1.6, ty + 1.25, tz + 0.9); fl.layers.set(NOINK); hall.add(fl); }
   for (let i = 0; i < nD; i++) b.add(new THREE.PlaneGeometry(1.6, (DAIS_Z0 - DAIS_Z1) / nD + 0.02).rotateX(-Math.PI / 2), lam("aisleRug", () => ({ map: clayTex("#b8402e") })), M4(hx, ((i + 1) / nD) * DAIS_H + 0.005, DAIS_Z0 - ((i + 0.5) / nD) * (DAIS_Z0 - DAIS_Z1)));
-  const r2 = rng(77); for (let i = 0; i < 60; i++) b.add(new THREE.CircleGeometry(0.05, 6).rotateX(-Math.PI / 2), col(["#e8603a", "#f2e6cc", "#e8b13a"][i % 3]), M4(hx + (r2() - 0.5) * 3.4, Math.floor(r2() * nD + 1) / nD * DAIS_H + 0.01, DAIS_Z0 - r2() * (DAIS_Z0 - DAIS_Z1))); // petals
+  // throne close framing: painted back panel, lotus jars, an incense burner, a fish on a plate (her offering), fans, offerings at the feet
+  b.add(new THREE.PlaneGeometry(1.4, 1.7), lam("throneBackP", () => ({ map: frieze("throneBackF", "#2f56a6") })), M4(tx, ty + 2.05, tz - 0.655));
+  for (const s of [-1, 1]) { jar(b, tx + s * 1.25, tz + 0.3, 0.5, s > 0 ? TURQ : LAPIS, ty); for (let k = 0; k < 3; k++) { cyl(b, col(PALM2), tx + s * 1.25 + (k - 1) * 0.06, ty + 0.45, tz + 0.3, 0.012, 0.012, 0.45 + k * 0.08, 5); b.add(new THREE.SphereGeometry(0.07, 10, 8), col(k % 2 ? "#f2e6cc" : "#e8a0b0"), M4(tx + s * 1.25 + (k - 1) * 0.06, ty + 0.92 + k * 0.08, tz + 0.3, 0, [1, 0.7, 1])); } }
+  cyl(b, col(GOLD), tx + 0.75, ty, tz + 1.1, 0.12, 0.08, 0.35, 12); b.add(new THREE.CylinderGeometry(0.2, 0.2, 0.03, 18), col(CREAM), M4(tx - 0.7, ty + 0.02, tz + 1.15)); b.add(new THREE.SphereGeometry(1, 10, 6), col("#9fb6c8"), M4(tx - 0.7, ty + 0.07, tz + 1.15, 0.4, [0.16, 0.05, 0.05]));
+  for (let k = 0; k < 6; k++) b.add(new THREE.SphereGeometry(0.08, 10, 8), col(["#c83a3a", "#e8b13a", "#7aa83e", "#d9963f", "#8a4aa0", "#f2e6cc"][k]), M4(tx - 0.5 + k * 0.2, ty + 0.08, tz + 1.6));
   for (const s of [-1, 1]) for (let q = 0; q < 3; q++) jar(b, hx + s * (10.4 - q * 0.7), hz + 13.5, 0.6, [TURQ, GOLD, TERRA][q]);
   b.build(hall);
   // sunlight shafts through the clerestory (additive, soft)
