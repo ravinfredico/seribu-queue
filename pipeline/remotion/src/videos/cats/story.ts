@@ -161,7 +161,7 @@ const CAMS: Record<string, Key[]> = {
     { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 0.6, 1.8, AT.tub[2] + 4.4], [AT.tub[0] - 0.7, 0.9, AT.tub[2] + 0.1], 0.0025, { fov: 42 }) },
     { f: fa(10, "Three"), dur: 14, s: hold(S.bath, [AT.tub[0] - 1.0, 1.7, AT.tub[2] + 3.4], [AT.tub[0], 1.0, AT.tub[2]], 0.004, { fov: 38, roll: 0.07 }, [fa(10, "day"), 0.007]) },
   ],
-  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.8, 2.3, AT.tub[2] + 3.8], [AT.tub[0], 1.0, AT.tub[2]], 0.003, { fov: 42, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
+  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] - 0.9, 2.3, AT.tub[2] + 3.8], [AT.tub[0], 1.0, AT.tub[2]], 0.003, { fov: 42, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
   pharaoh: [{ f: S.pharaoh.a, s: hold(S.pharaoh, [AT.tub[0] - 2.0, 1.5, AT.tub[2] + 2.9], [AT.tub[0] - 1.25, 1.35, AT.tub[2] + 0.3], 0.003, { fov: 40, roll: 0.06 }, [fa(12, "pharaoh"), 0.006]) }],
   gates: [
     { f: S.gates.a, s: hold(S.gates, [PYLON[0] + 8, 2.0, STAIR0 + 14], [PYLON[0], STAIR_H + 4, PYLON[2] + 4], 0.0016, { fov: 50, roll: -0.04 }) },
