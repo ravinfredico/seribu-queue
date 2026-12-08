@@ -66,5 +66,7 @@
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-08T00:46:00Z",
   "decidedAt": "2026-12-08T06:47:16.758Z",
-  "productionClaimedAt": "2026-12-08T08:50:00+00:00"
+  "slug": "onion-tears",
+  "scriptFile": "pipeline/onion-tears/SCRIPT.md",
+  "scriptStatus": "review"
 }
