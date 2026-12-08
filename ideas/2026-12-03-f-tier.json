@@ -85,7 +85,6 @@
   ],
   "scriptLocked": true,
   "scriptDecidedAt": "2026-12-04T05:55:44.024Z",
-  "productionClaimedAt": "2026-12-08T08:31:00+00:00",
-  "wipBranch": "wip/f-tier",
-  "wipNote": "Build in progress: Chatterbox voice generating, world/sets/cast/shot plan coded in src/videos/ftier. Left: words.json, stills + verifier, sound, preview QA, job files."
+  "wipNote": "Ravin, 8 Dec 2026: no need to continue the 2D-card f-tier build. The idea is covered by job f-tier-b. wip/f-tier is kept for reference.",
+  "jobSlug": "f-tier-b"
 }
