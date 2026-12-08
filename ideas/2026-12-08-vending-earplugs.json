@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-08-vending-earplugs",
+  "title": "Every Machine Gave Out Earplugs",
+  "rule": "In this Tokyo, vending machines give you what you need, not what you paid for.",
+  "engine": "mystery",
+  "world": "new world",
+  "environment": "A neat, colourful Tokyo neighbourhood: glowing vending machines on every corner and even on a mountain path, a railway crossing with striped barriers, a small shrine with a red torii and a fox statue, a convenience store with a noodle wall, a construction site with a jackhammer, a rooftop where a band rehearses, and the community hall where tonight's karaoke contest has a giant poster.",
+  "setting": "country: Japan",
+  "rakaRole": "detective",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "In this Tokyo the vending machines always know what you need: an umbrella before the rain, a plaster before you fall. This morning every single machine in the city gave everyone earplugs, and Raka has until sunset to find out why.",
+  "hook": "In this Tokyo, vending machines give you what you need. Today, every machine gave out earplugs.",
+  "twist": "Everyone got earplugs except one person, Raka's grandpa Kenji, whose machine gave him a microphone: he is entering tonight's karaoke contest, and the city knows exactly how he sings.",
+  "clues": [
+    "Grandpa's machine 'broke' this morning and he walked off humming",
+    "The rooftop band got earplugs too, so they are not the noise",
+    "The construction crew's machine gave them earplugs and a day off",
+    "A poster for tonight's karaoke contest has one name freshly added",
+    "Grandpa's cat got earplugs as well"
+  ],
+  "finalLine": "My machine gave me two.",
+  "shareReason": "Everyone has a family member who sings too loud at every party.",
+  "style": "vinyl toy 3D",
+  "styleNotes": "Glossy vinyl-toy city with soft bevels and candy neon, every vending machine lit like a little shop window at dusk, a shiny collectable look that makes the machines the stars. Drawn from real Tokyo street details (crossings, small shrines, convenience stores, machines everywhere), no stereotypes.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "detective, notebook and magnifier",
+      "look": "2D Raka in a tan detective coat two sizes too big, school backpack"
+    },
+    {
+      "name": "Grandpa Kenji",
+      "role": "the culprit, karaoke comeback",
+      "look": "2D, sparkly gold jacket under a cardigan, microphone hidden in his sleeve"
+    },
+    {
+      "name": "Yumi",
+      "role": "Raka's friend and sidekick, very literal",
+      "look": "2D, yellow raincoat, earplugs in, shouts every line"
+    },
+    {
+      "name": "The rooftop band",
+      "role": "suspect one",
+      "look": "2D trio, spiky hair, a drum kit on a tiny roof"
+    },
+    {
+      "name": "Foreman Sato",
+      "role": "suspect two, jackhammer",
+      "look": "2D, orange helmet, very polite, very loud machine"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.1,
+  "scoreNotes": "Hook 8.5, twist 8, stakes 7, visual variety 9, shareability 8. Mystery with 3 suspects where the rule solves it and viewers can guess one beat early. Raka as detective. Jokes: machines on a mountain path, Yumi shouting through earplugs, the polite jackhammer, the city-wide quiet, the fact line about how many machines there are, the final sting.",
+  "sources": [
+    {
+      "fact": "Japan had about 2,254,400 beverage vending machines at the end of 2021 (Japan Vending System Manufacturers Association, via IHCSA). Used as: 'two million machines, one answer'.",
+      "url": "https://ihcsacafe-en.ihcsa.or.jp/news/vending/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-08T00:46:00Z"
+}
