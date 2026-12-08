@@ -119,7 +119,7 @@ export class Figure {
     const ny = B.robeH;
     if (L.collar === "broad" || L.collar === "gold") add(bd, G(`col${L.build}`, () => new THREE.CylinderGeometry(B.sh * 1.05, B.sh * 1.75, 0.13, 28, 1, true)), collarM(L.collar === "gold"), 0, ny - 0.07, 0);
     if (L.collar === "beads") for (let i = 0; i < 14; i++) { const a = (i / 14) * Math.PI * 2; add(bd, UNIT_SPH, plain(i % 4 === 0 ? RED : TOYGOLD), Math.sin(a) * B.sh * 1.2, ny - 0.05 - 0.04 * Math.cos(a) ** 2, Math.cos(a) * B.sh * 1.2, [0.035, 0.035, 0.035]); }
-    if (L.sash === "leopard") add(bd, G(`sash${L.build}`, () => new THREE.CylinderGeometry(B.robeR * 0.62, B.robeR * 0.8, 0.16, 24, 1, true)), leopard(), 0, B.robeH * 0.55, 0, [1, 1, 1], 0.42, 0.1);
+    if (L.sash === "leopard") add(bd, G(`sash${L.build}`, () => new THREE.CylinderGeometry(B.robeR * 0.7, B.robeR * 0.74, 0.18, 28)), leopard(), 0, B.robeH * 0.46, 0); // a closed leopard band around the robe
     // arms: short sleeves with round hands, pivot at the shoulder
     for (const [arm, s] of [[this.armL, -1], [this.armR, 1]] as const) {
       arm.position.set(s * B.sh * 1.15, ny - 0.1, 0); bd.add(arm);
@@ -137,7 +137,7 @@ export class Figure {
     const hc = L.hairCol ?? "#1e1418";
     if (L.hair === "bowl") add(hd, G("bowl", () => new THREE.SphereGeometry(1.015, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.4)), mat(hc), 0, hr * 0.01, -hr * 0.01, [hr, hr * 0.95, hr * 0.97], -0.2);
     if (L.hair === "bob") { add(hd, G("bob", () => new THREE.SphereGeometry(1.06, 28, 16, Math.PI * 0.72, Math.PI * 1.56, 0, Math.PI * 0.62)), mat(hc), 0, 0, 0, [hr, hr, hr]); add(hd, G("fringe", () => new THREE.SphereGeometry(1.05, 24, 10, 0, Math.PI * 2, 0, Math.PI * 0.3)), mat(hc), 0, hr * 0.05, 0, [hr, hr, hr], -0.15); }
-    if (L.hair === "sidelock") { add(hd, G("lock", () => new THREE.CapsuleGeometry(0.055, 0.32, 4, 8)), mat(hc), hr * 0.86, -hr * 0.35, -hr * 0.12, [1, 1, 1], 0, 0.25); add(hd, UNIT_SPH, mat(hc), hr * 0.8, hr * 0.15, -hr * 0.1, [0.09, 0.09, 0.09]); }
+    if (L.hair === "sidelock") { add(hd, G("lock", () => new THREE.CapsuleGeometry(0.055, 0.32, 6, 10)), mat(hc), hr * 0.8, -hr * 0.4, -hr * 0.2, [1, 1, 1], 0, 0.08); add(hd, UNIT_SPH, mat(hc), hr * 0.8, hr * 0.15, -hr * 0.1, [0.09, 0.09, 0.09]); }
     if (L.hat === "nemes") { add(hd, G("nemes", () => new THREE.SphereGeometry(1.08, 28, 14, Math.PI * 0.6, Math.PI * 1.8, 0, Math.PI * 0.55)), nemesM(), 0, hr * 0.04, 0, [hr, hr, hr]); for (const s of [-1, 1]) add(hd, UNIT_SPH, nemesM(), s * hr * 1.02, -hr * 0.78, -hr * 0.12, [hr * 0.2, hr * 0.55, hr * 0.12]); add(hd, UNIT_SPH, mat(TOYGOLD), 0, hr * 0.78, hr * 0.62, [0.05, 0.08, 0.05]); }
     if (L.hat === "straw") { add(hd, G("brim", () => new THREE.CylinderGeometry(1.7, 1.75, 0.08, 28)), mat("#d9b26a"), 0, hr * 0.62, 0, [hr, 1, hr], -0.12); add(hd, G("crownS", () => new THREE.CylinderGeometry(0.55, 0.7, 0.6, 20)), mat("#d9b26a"), 0, hr * 0.88, -hr * 0.05, [hr, hr, hr]); }
     if (L.hat === "band") add(hd, G("band", () => new THREE.TorusGeometry(1.0, 0.06, 6, 28).rotateX(Math.PI / 2)), mat(TURQ), 0, hr * 0.42, 0, [hr, hr, hr], -0.18);
@@ -174,7 +174,7 @@ export class Figure {
     const A: Record<string, [number, number]> = { down: [0.12, 0.12], wave: [0.15, 2.4 + 0.35 * Math.sin(w * Math.PI * 2)], up: [2.05, 2.05], out: [0.75, 0.75], hold: [0.45, 0.2], palms: [0.55, 0.55] };
     const [al, ar] = A[arms];
     const swing = walking ? Math.sin((step! / 4) * Math.PI * 2) * 0.35 : 0;
-    const fwdA = arms === "palms" || arms === "out" ? -0.7 : arms === "hold" ? -0.5 : 0; this.armL.rotation.set(walking ? swing : fwdA, 0, -al); this.armR.rotation.set(walking ? -swing : fwdA, 0, ar);
+    const fwdA = arms === "palms" || arms === "out" ? -0.7 : arms === "hold" ? -0.5 : 0; this.armL.rotation.set(walking ? swing : fwdA, 0, -al); this.armR.rotation.set(walking ? -swing : arms === "hold" ? 0 : fwdA, 0, ar);
     for (const k in this.held) this.held[k].visible = k === p.held;
     if (p.held && p.held !== "none") this.armL.rotation.set(-0.55, 0, -0.35);
     const e = p.expr ?? "neutral";

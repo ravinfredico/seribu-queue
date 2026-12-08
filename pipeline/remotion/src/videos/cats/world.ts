@@ -26,7 +26,7 @@ const haloTex = () => ctex("sunHalo", 256, 256, (g) => {
 });
 /** per-shot sun override (az from the camera's forward axis, el) where the preset leaves the subject in shade */
 /** close and medium shots that get the dressing pass */
-const DRESSED = new Set(["family", "trav", "evening", "sennu", "bath", "harbour", "pharaoh", "front", "wait", "impossible", "queen", "baker", "hungry", "lick"]);
+const DRESSED = new Set(["family", "trav", "evening", "sennu", "bath", "harbour", "pharaoh", "front", "wait", "impossible", "queen", "baker", "hungry", "lick", "steps"]);
 const SUN_SHOT: Record<string, { az?: number; el?: number }> = {
   evening: { az: 135, el: 11 }, watched: { az: 120, el: 12 }, stream: { az: 120, el: 40 }, gates: { az: 110, el: 35 }, market: { az: 70, el: 42 },
   hungry: { az: 70, el: 35 }, family: { az: 80, el: 45 }, trav: { az: 90, el: 45 }, queen: { az: 125, el: 30 }, steps: { az: 120, el: 32 }, baker: { az: 120, el: 30 },
@@ -122,15 +122,15 @@ export class World {
     const rt = new THREE.Vector3(-fw.z, 0, fw.x), tanH = Math.tan(THREE.MathUtils.degToRad(c.fov / 2)) * (9 / 16);
     grp.updateMatrixWorld(true); const meshes: THREE.Object3D[] = []; grp.traverse((m) => { if ((m as THREE.Mesh).isMesh && m.layers.isEnabled(0)) meshes.push(m); });
     const down = new THREE.Vector3(0, -1, 0);
-    for (let i = 0; i < 26 && p.length < 16; i++) {
-      const row = i % 3, d = d0 + 1.0 + row * 0.9 + (i % 5) * 0.12, lat = ((i * 0.618) % 1 - 0.5) * 2 * tanH * d * 0.95;
-      if (Math.abs(lat) < 0.55) continue; // keep the subject clear
+    for (let i = 0; i < 40 && p.length < 16; i++) {
+      const row = i % 3, d = d0 + 0.6 + row * 0.8 + (i % 5) * 0.12, lat = ((i * 0.618) % 1 - 0.5) * 2 * tanH * d * 0.95;
+      if (Math.abs(lat) < 0.4) continue; // keep the subject clear
       const tgt = o.clone().addScaledVector(fw, d).addScaledVector(rt, lat);
       const dir = tgt.clone().sub(o); dir.y = 0; const L = dir.length(); dir.normalize();
       this.ray.set(new THREE.Vector3(o.x, 0.45, o.z), dir); this.ray.far = L + 0.5;
       const hit = this.ray.intersectObjects(meshes, false)[0]; if (hit && hit.distance < L + 0.45) continue; // inside or behind a wall
       this.ray.set(new THREE.Vector3(tgt.x, 8, tgt.z), down); this.ray.far = 12;
-      const fl = this.ray.intersectObjects(meshes, false)[0]; const y = fl ? fl.point.y : 0; if (y > 1.2 && s.set === "out") continue;
+      const fl = this.ray.intersectObjects(meshes, false)[0]; const y = fl ? fl.point.y : 0; if (y > (s.set === "out" ? 1.2 : 2.6)) continue;
       if (Math.hypot(tgt.x - c.look[0], tgt.z - c.look[2]) < 0.9) continue;
       p.push({ k: p.length, x: tgt.x, y, z: tgt.z, ry: i * 1.3 });
     }
@@ -162,8 +162,8 @@ export class World {
     TONE.uHtPx.value = 9 * pxScale;
     CHAR.uCharTint.value.set(...L.charTint); CHAR.uCharShade.value = L.charShade; CHAR.uGrad.value = L.charGrad; CHAR.uBodyGrad.value = L.bodyGrad; CHAR.uSideTint.value.set(...L.sideTint);
     // torch glow in the hall and at the night hut (warm pool on the figures)
-    this.torchLight.intensity = s.set === "hall" ? 1.6 : s.light === "night" ? 1.0 : 0;
-    this.torchLight.position.set(s.set === "hall" ? c.look[0] + 2.5 : 22.6, s.set === "hall" ? 3.2 : 1.2, s.set === "hall" ? c.look[2] + 1.5 : 26.2);
+    this.torchLight.intensity = s.set === "hall" ? 1.6 : s.light === "night" ? 2.0 : 0;
+    this.torchLight.position.set(s.set === "hall" ? c.look[0] + 2.5 : 23.2, s.set === "hall" ? 3.2 : 1.4, s.set === "hall" ? c.look[2] + 1.5 : 28.0);
     // ---- sky, fog, sun disc, clouds ----
     const su = this.skyMat.uniforms;
     K.sky.c.forEach((h, i) => untone(h, su["c" + i].value));

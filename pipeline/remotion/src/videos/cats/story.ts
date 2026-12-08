@@ -135,7 +135,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   family: [
     { f: S.family.a, s: hold(S.family, [fx + 1.2, 1.2, fz + 6.6], [fx, 0.9, fz], 0.0022, { fov: 44 }) },
-    { f: fa(3, "eyebrows"), dur: 18, s: hold(S.family, [fx + 0.1, 1.45, fz + 4.4], [fx, 1.15, fz + 0.5], 0.0035, { fov: 40 }, [fa(3, "eyebrows"), 0.007]) },
+    { f: fa(3, "eyebrows"), dur: 18, s: hold(S.family, [fx + 0.1, 1.5, fz + 5.2], [fx, 1.1, fz + 0.5], 0.0035, { fov: 44 }, [fa(3, "eyebrows"), 0.007]) },
   ],
   trav: [
     { f: S.trav.a, s: hold(S.trav, [fx + 1.6, 1.4, fz + 4.0], [AT.trav[0] - 0.2, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
@@ -175,7 +175,7 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(17, "Today"), dur: 26, s: hold(S.back, ...rc(2.8, 1.0, 0.7), 0.003, { fov: 38 }, [fa(17, "empty"), 0.006]) },
   ],
   pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx + 8.6, 1.7, qz - 6.5], [qx + 0.9, 1.0, qz + 0.9], 0.002, { fov: 44 }) }],
-  eyes: [{ f: S.eyes.a, s: hold(S.eyes, ...rc(5.0, 0.35, 0.6, 0.3), 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
+  eyes: [{ f: S.eyes.a, s: hold(S.eyes, ...rc(5.0, 0.55, 0.95, 0.3), 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
   sit: [{ f: S.sit.a, s: hold(S.sit, ...rc(5.5, 2.6, 0.4, 0.6), 0.002, { fov: 48 }) }],
   impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.7, 1.75, AT.sFront[2] + 2.4], [AT.sFront[0], 1.2, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
   steps: [
@@ -206,7 +206,7 @@ export const camAt = (id: number, f: number): Cam => {
 };
 // lens blur per shot (cInf px at 1080x1920; 0 = wides sharp)
 const DOFK: Record<string, number> = {
-  hook: 6, stream: 0, baker: 10, family: 8, trav: 11, market: 4, evening: 9, aside: 10, sennu: 7, bath: 9, harbour: 14, pharaoh: 13, gates: 0, front: 11,
+  hook: 6, stream: 0, baker: 10, family: 8, trav: 11, market: 4, evening: 5, aside: 10, sennu: 7, bath: 9, harbour: 14, pharaoh: 13, gates: 0, front: 11,
   past: 10, wait: 13, back: 6, pillar: 5, eyes: 10, sit: 5, impossible: 14, steps: 8, bow: 0, queen: 15, watched: 3, hungry: 10, rub: 13, tomorrow: 14, lick: 9, crown: 13, final: 12,
 };
 export const dofAt = (id: number) => ({ cInf: DOFK[SHOTS[id - 1].key] ?? 0 });
