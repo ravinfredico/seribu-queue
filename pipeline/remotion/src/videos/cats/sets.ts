@@ -47,7 +47,7 @@ const cyl = (b: Batch, m: THREE.Material, x: number, y: number, z: number, r0: n
 const U = (r: () => number, a: number, c: number) => a + (c - a) * r();
 
 // ---------------- clay palette ----------------
-export const SAND = "#e2b87a", SAND2 = "#d6a465", MUD = "#c48a55", MUD2 = "#b47a48", TURQ = "#2fb3a6", LAPIS = "#2f56a6", GOLD = "#e8b13a",
+export const SAND = "#d6aa6c", SAND2 = "#d6a465", MUD = "#c48a55", MUD2 = "#b47a48", TURQ = "#2fb3a6", LAPIS = "#2f56a6", GOLD = "#e8b13a",
   TERRA = "#c8603a", CREAM = "#f0dfba", REED = "#b9a35a", PALM = "#5f9a3e", PALM2 = "#4f8a36", INKC = "#3a2418";
 
 // ---------------- painted clay textures (flat colour fields, thumb smudges, tool lines, never flat) ----------------
@@ -127,7 +127,7 @@ const reedMat = () => ctex("reedMatC", 512, 512, (g, r) => {
 });
 const awningTex = (a: string, c: string) => ctex("awnC" + a + c, 512, 256, (g) => { for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? a : c; g.fillRect(i * 64, 0, 64, 256); } g.fillStyle = "rgba(0,0,0,.10)"; g.fillRect(0, 196, 512, 60); g.fillStyle = "rgba(60,30,15,.5)"; for (let i = 0; i <= 8; i++) g.fillRect(i * 64 - 1, 0, 2, 256); for (let i = 0; i < 16; i++) { g.fillStyle = GOLD; g.beginPath(); g.moveTo(i * 32, 236); g.lineTo(i * 32 + 16, 256); g.lineTo(i * 32 + 32, 236); g.fill(); } });
 const waterTex = () => ctex("nileC", 1024, 1024, (g, r) => {
-  g.fillStyle = "#3a8fa8"; g.fillRect(0, 0, 1024, 1024);
+  g.fillStyle = "#2f7c94"; g.fillRect(0, 0, 1024, 1024);
   for (let i = 0; i < 50; i++) { g.fillStyle = r() > 0.5 ? "rgba(120,210,215,.18)" : "rgba(20,70,110,.16)"; g.beginPath(); g.ellipse(U(r, 0, 1024), U(r, 0, 1024), U(r, 60, 200), U(r, 20, 50), 0, 0, 7); g.fill(); }
   g.lineCap = "round"; for (let i = 0; i < 120; i++) { const x = U(r, 0, 1024), y = U(r, 0, 1024), l = U(r, 30, 90); g.strokeStyle = ["rgba(180,240,235,.55)", "rgba(255,255,255,.5)", "rgba(110,200,210,.5)"][i % 3]; g.lineWidth = U(r, 3, 6); g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + l / 2, y - 7, x + l, y); g.stroke(); }
 });
@@ -395,6 +395,7 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
     for (const fx2 of [xa + 1.4, xb - 1.4]) { cyl(b, col("#8a5a32"), fx2, y0, pyz + 4.6, 0.16, 0.2, 21, 8); b.add(new THREE.PlaneGeometry(1.6, 0.9), lam("pennant" + s, () => ({ map: clayTex(s > 0 ? TERRA : TURQ), side: THREE.DoubleSide })), M4(fx2 + 0.85, y0 + 20, pyz + 4.6)); }
   }
   ub(b, col("#d9bc84"), pyx - 3, pyx + 3, STAIR_H + 8, STAIR_H + 10.5, pyz - 3, pyz + 3.7); // lintel over the gate
+  for (const s of [-1, 1]) { const pm = new THREE.Mesh(new THREE.PlaneGeometry(7.6, 8), new THREE.MeshBasicMaterial({ map: frieze("passageF", "#ecd7a8"), color: new THREE.Color(0.72, 0.66, 0.6) })); pm.position.set(pyx + s * 2.94, STAIR_H + 4, pyz - 0.2); pm.rotation.y = -s * Math.PI / 2; out.add(pm); } // the passage walls in soft bounce light
   ub(b, col(GOLD), pyx - 3.2, pyx + 3.2, STAIR_H + 9.1, STAIR_H + 9.7, pyz + 3.6, pyz + 3.9);
   b.add(new THREE.CircleGeometry(0.9, 24), col("#e8603a"), M4(pyx, STAIR_H + 9.2, pyz + 3.95)); // winged sun disc
   for (const s of [-1, 1]) b.add(new THREE.PlaneGeometry(2.4, 0.6), col(LAPIS), M4(pyx + s * 1.9, STAIR_H + 9.3, pyz + 3.96));
@@ -469,7 +470,7 @@ export const buildSets = (root: THREE.Object3D, kit: Kit, rays: Ray[]): Sets => 
   for (let i = 0; i < 6; i++) b.add(UB, lam("linenB" + (i % 3), () => ({ map: clayTex([CREAM, "#efe0bf", "#d8ecea"][i % 3]) })), M4(hx + 4.4 + (i % 3) * 0.5, 0.16 + Math.floor(i / 3) * 0.3, hz + 15.2, 0.1 * i, [0.45, 0.28, 0.4])); // linen bundles
   { const cage = new THREE.Group(); for (let k = 0; k < 10; k++) { const a = (k / 10) * Math.PI * 2; const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.6, 4), col(GOLD)); bar.position.set(Math.cos(a) * 0.22, 0, Math.sin(a) * 0.22); cage.add(bar); } const top = new THREE.Mesh(new THREE.SphereGeometry(0.23, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2), col(GOLD)); top.position.y = 0.3; cage.add(top); const bird = new THREE.Mesh(new THREE.SphereGeometry(0.08, 10, 8), col("#5fb0d8")); bird.scale.set(1.3, 1, 1); bird.position.y = -0.05; cage.add(bird); const beak = new THREE.Mesh(new THREE.ConeGeometry(0.02, 0.06, 6).rotateZ(-Math.PI / 2), col(GOLD)); beak.position.set(0.12, -0.03, 0); cage.add(beak); cage.position.set(hx + 9.0, 3.2, hz + 13.2); cage.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.castShadow = true; }); hall.add(cage); const chain = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 7.5, 4), col("#6a4a2a")); chain.position.set(hx + 9.0, 7.3, hz + 13.2); hall.add(chain); }
   ub(b, lam("troughC", () => ({ map: rep(mudBrick("#d9c08e", "troughB"), 0.5, 0.3) })), hx + 2.2, hx + 3.8, 0, 0.4, hz + 13.2, hz + 13.8); b.add(quadUp(hx + 2.3, hx + 3.7, hz + 13.3, hz + 13.7, 1, 1, 0.36), lam("nileW", () => ({ map: rep(waterTex(), 0.2, 0.2) })));
-  for (const s of [-1, 1]) { const x = hx + s * 2.3, z = DAIS_Z0 + 0.5; cyl(b, col(GOLD), x, 0, z, 0.08, 0.14, 0.9, 10); b.add(new THREE.CylinderGeometry(0.38, 0.22, 0.26, 14), col("#8a5a32"), M4(x, 1.0, z)); const fl = new THREE.Mesh(new THREE.ConeGeometry(0.25, 0.6, 10), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.0, 1.5, 0.45) })); fl.position.set(x, 1.42, z); fl.layers.set(NOINK); hall.add(fl); }
+  for (const s of [-1, 1]) { const x = hx + s * 3.3, z = DAIS_Z0 + 0.5; cyl(b, col(GOLD), x, 0, z, 0.08, 0.14, 0.9, 10); b.add(new THREE.CylinderGeometry(0.38, 0.22, 0.26, 14), col("#8a5a32"), M4(x, 1.0, z)); const fl = new THREE.Mesh(new THREE.ConeGeometry(0.25, 0.6, 10), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.0, 1.5, 0.45) })); fl.position.set(x, 1.42, z); fl.layers.set(NOINK); hall.add(fl); }
   cyl(b, col("#6a4a2a"), hx - 8.6, 0, DAIS_Z0 + 1.6, 0.04, 0.04, 2.0, 6); cyl(b, col("#6a4a2a"), hx - 7.4, 0, DAIS_Z0 + 1.6, 0.04, 0.04, 2.0, 6); b.add(new THREE.CylinderGeometry(0.5, 0.5, 0.06, 24).rotateX(Math.PI / 2), col(GOLD), M4(hx - 8.0, 1.4, DAIS_Z0 + 1.6)); // gong
   for (const s of [-1, 1]) { cyl(b, col(GOLD), hx + s * 7.8, 0, -3.2, 0.03, 0.03, 2.4, 6); b.add(new THREE.SphereGeometry(0.5, 12, 8), col(CREAM), ME(hx + s * 7.8, 2.6, -3.2, [0, 0, 0], [0.9, 0.7, 0.15])); }
   // throne seat: painted front and cat-head finials, a garland on the cushion edge
@@ -506,3 +507,19 @@ export const jarObj = () => objOf((b) => jar(b, 0, 0, 1.0, TERRA));
 export const basketObj = () => objOf((b) => basket(b, 0, 0, 1.0, 3));
 export const columnObj = () => objOf((b) => column(b, 0, 0, 8.5, 0.62, "colHall", "#f0d9a6"));
 export const palmObj = () => objOf((b) => palm(b, 0, 0, 7, 99, false));
+/** small dressing props for the per-shot dressing pass (world.ts), base at y = 0, each a distinct object */
+export const DRESS_KINDS = 10;
+export const dressObj = (k: number) => objOf((b) => {
+  switch (k % DRESS_KINDS) {
+    case 0: jar(b, 0, 0, 0.6, TERRA); break;
+    case 1: basket(b, 0, 0, 0.9, 3); break;
+    case 2: cyl(b, col(TERRA), 0, 0, 0, 0.24, 0.18, 0.4, 12); palm(b, 0, 0, 1.6, 7, false); break; // potted palm
+    case 3: cyl(b, col(GOLD), 0, 0, 0, 0.04, 0.08, 1.2, 8); b.add(new THREE.SphereGeometry(0.11, 10, 8), col(TERRA), M4(0, 1.26, 0, 0, [1.4, 0.6, 1])); break; // oil lamp stand
+    case 4: ub(b, col("#8a5a32"), -0.25, 0.25, 0.38, 0.44, -0.2, 0.2); for (const [x, z] of [[-0.2, -0.15], [0.2, -0.15], [-0.2, 0.15], [0.2, 0.15]]) cyl(b, col("#7a4a28"), x, 0, z, 0.025, 0.025, 0.38, 6); break; // stool
+    case 5: for (let i = 0; i < 4; i++) b.add(new THREE.CylinderGeometry(0.06, 0.06, 0.42, 10).rotateZ(Math.PI / 2), col(i % 2 ? "#f3e2b8" : "#e6cf98"), M4(0, 0.06 + (i > 1 ? 0.11 : 0), (i % 2) * 0.13 - 0.06)); break; // scroll bundle
+    case 6: b.add(new THREE.SphereGeometry(0.3, 12, 8), lam("sackC", () => ({ map: clayTex("#cdb48a") })), M4(0, 0.24, 0, 0, [1, 0.8, 1])); b.add(new THREE.SphereGeometry(0.22, 12, 8), lam("sackC", () => ({ map: clayTex("#cdb48a") })), M4(0.35, 0.18, 0.1, 0, [1, 0.8, 1])); break; // grain sacks
+    case 7: jar(b, 0, 0, 0.45, TURQ); jar(b, 0.3, 0.12, 0.35, LAPIS); jar(b, -0.25, 0.15, 0.3, GOLD); break; // jar cluster
+    case 8: ub(b, lam("offerTop", () => ({ map: clayTex("#c8a060") })), -0.35, 0.35, 0.5, 0.56, -0.25, 0.25); cyl(b, col("#8a5a32"), 0, 0, 0, 0.05, 0.08, 0.5, 8); for (let i = 0; i < 4; i++) b.add(new THREE.SphereGeometry(0.07, 8, 6), col(["#c83a3a", "#e8b13a", "#7aa83e", "#d9963f"][i]), M4(-0.2 + i * 0.13, 0.62, 0)); break; // fruit table
+    default: catStatue(b, 0, 0, 0.45, 0); break;
+  }
+});

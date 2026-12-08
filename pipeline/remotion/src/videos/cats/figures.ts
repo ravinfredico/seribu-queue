@@ -171,7 +171,7 @@ export class Figure {
     this.body.scale.set(1 + sq * 0.12, 1 - sq * 0.15, 1 + sq * 0.12);
     this.head.rotation.set((p.nod ?? 0) * 0.3, (p.look ?? 0) * 0.45, ((p.tilt ?? 0) * Math.PI) / 360);
     const arms = p.arms ?? "down", w = p.wave ?? 0;
-    const A: Record<string, [number, number]> = { down: [0.12, 0.12], wave: [0.15, 2.4 + 0.35 * Math.sin(w * Math.PI * 2)], up: [2.5, 2.5], out: [0.75, 0.75], hold: [0.45, 0.2], palms: [0.55, 0.55] };
+    const A: Record<string, [number, number]> = { down: [0.12, 0.12], wave: [0.15, 2.4 + 0.35 * Math.sin(w * Math.PI * 2)], up: [2.05, 2.05], out: [0.75, 0.75], hold: [0.45, 0.2], palms: [0.55, 0.55] };
     const [al, ar] = A[arms];
     const swing = walking ? Math.sin((step! / 4) * Math.PI * 2) * 0.35 : 0;
     const fwdA = arms === "palms" || arms === "out" ? -0.7 : arms === "hold" ? -0.5 : 0; this.armL.rotation.set(walking ? swing : fwdA, 0, -al); this.armR.rotation.set(walking ? -swing : fwdA, 0, ar);

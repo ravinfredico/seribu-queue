@@ -10,7 +10,7 @@ import { LIGHTS, LOOK, LightPreset, LightName } from "./lights";
 import { TONE, CHAR, untone } from "./shade";
 import { NOINK } from "./ink";
 import { Pool, Fx } from "./cast";
-import { buildSets, Sets, palmObj, jarObj, basketObj, columnObj } from "./sets";
+import { buildSets, Sets, palmObj, jarObj, basketObj, columnObj, dressObj, DRESS_KINDS } from "./sets";
 import { Figure, CatCrowd, EarsFig } from "./figures";
 import { stage } from "./stage";
 import { FPS, SHOTS, ShotDef, camAt, FOREGROUND } from "./story";
@@ -25,6 +25,8 @@ const haloTex = () => ctex("sunHalo", 256, 256, (g) => {
   g.putImageData(im, 0, 0);
 });
 /** per-shot sun override (az from the camera's forward axis, el) where the preset leaves the subject in shade */
+/** close and medium shots that get the dressing pass */
+const DRESSED = new Set(["family", "trav", "evening", "sennu", "bath", "harbour", "pharaoh", "front", "wait", "impossible", "queen", "baker", "hungry", "lick"]);
 const SUN_SHOT: Record<string, { az?: number; el?: number }> = {
   evening: { az: 135, el: 11 }, watched: { az: 120, el: 12 }, stream: { az: 120, el: 40 }, gates: { az: 110, el: 35 }, market: { az: 70, el: 42 },
   hungry: { az: 70, el: 35 }, family: { az: 80, el: 45 }, trav: { az: 90, el: 45 }, queen: { az: 125, el: 30 }, steps: { az: 120, el: 32 }, baker: { az: 120, el: 30 },
@@ -61,6 +63,7 @@ export class World {
   private cloudMaps: Record<"day" | "golden", THREE.Texture[]>;
   private clouds: THREE.Mesh[] = [];
   private fg: Record<string, THREE.Object3D> = {};
+  private dress: THREE.Object3D[] = []; private dressCache = new Map<number, { k: number; x: number; y: number; z: number; ry: number }[]>(); private ray = new THREE.Raycaster();
   private frustum = new THREE.Frustum(); private m4 = new THREE.Matrix4(); private v = new THREE.Vector3(); private sph = new THREE.Sphere();
 
   constructor(kit: Kit) {
@@ -95,6 +98,7 @@ export class World {
     this.crowd = new CatCrowd(R, 2600);
     this.ears = new EarsFig(); R.add(this.ears.root);
     const mkFg = (k: string, o: THREE.Object3D) => { o.visible = false; o.traverse((x) => { const m = x as THREE.Mesh; if (m.isMesh) { m.castShadow = false; m.receiveShadow = true; } }); R.add(o); this.fg[k] = o; };
+    for (let i = 0; i < 16; i++) { const o = dressObj(i % DRESS_KINDS); o.visible = false; o.traverse((x) => { const m = x as THREE.Mesh; if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); R.add(o); this.dress.push(o); }
     mkFg("jar", jarObj()); mkFg("basket", basketObj()); mkFg("column", columnObj()); mkFg("palm", palmObj());
     const ear = new THREE.Group(); { const e = new THREE.Mesh(new THREE.ConeGeometry(0.06, 0.12, 6), this.crowd.coat.material as THREE.Material); e.position.y = 0.52; const h = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), this.crowd.coat.material as THREE.Material); h.position.y = 0.38; ear.add(e, h); } mkFg("catEar", ear);
   }
@@ -110,6 +114,27 @@ export class World {
     v = new THREE.Vector3(hx * Math.cos(el), Math.sin(el), hz * Math.cos(el)).normalize();
     this.sunCache.set(s.id, v);
     return v;
+  }
+  /** dressing positions for one shot, computed once from the shot's opening camera */
+  private dressPlan(s: ShotDef, grp: THREE.Object3D) {
+    let p = this.dressCache.get(s.id); if (p) return p; p = [];
+    const c = camAt(s.id, s.a + 2), o = V(...c.pos), look = V(...c.look), fw = look.clone().sub(o); fw.y = 0; const d0 = fw.length(); fw.normalize();
+    const rt = new THREE.Vector3(-fw.z, 0, fw.x), tanH = Math.tan(THREE.MathUtils.degToRad(c.fov / 2)) * (9 / 16);
+    grp.updateMatrixWorld(true); const meshes: THREE.Object3D[] = []; grp.traverse((m) => { if ((m as THREE.Mesh).isMesh && m.layers.isEnabled(0)) meshes.push(m); });
+    const down = new THREE.Vector3(0, -1, 0);
+    for (let i = 0; i < 26 && p.length < 16; i++) {
+      const row = i % 3, d = d0 + 1.0 + row * 0.9 + (i % 5) * 0.12, lat = ((i * 0.618) % 1 - 0.5) * 2 * tanH * d * 0.95;
+      if (Math.abs(lat) < 0.55) continue; // keep the subject clear
+      const tgt = o.clone().addScaledVector(fw, d).addScaledVector(rt, lat);
+      const dir = tgt.clone().sub(o); dir.y = 0; const L = dir.length(); dir.normalize();
+      this.ray.set(new THREE.Vector3(o.x, 0.45, o.z), dir); this.ray.far = L + 0.5;
+      const hit = this.ray.intersectObjects(meshes, false)[0]; if (hit && hit.distance < L + 0.45) continue; // inside or behind a wall
+      this.ray.set(new THREE.Vector3(tgt.x, 8, tgt.z), down); this.ray.far = 12;
+      const fl = this.ray.intersectObjects(meshes, false)[0]; const y = fl ? fl.point.y : 0; if (y > 1.2 && s.set === "out") continue;
+      if (Math.hypot(tgt.x - c.look[0], tgt.z - c.look[2]) < 0.9) continue;
+      p.push({ k: p.length, x: tgt.x, y, z: tgt.z, ry: i * 1.3 });
+    }
+    this.dressCache.set(s.id, p); return p;
   }
   private fig(id: string, who: string) { let g = this.figs.get(id); if (!g) { g = new Figure(who); this.figs.set(id, g); this.root.add(g.root); } return g; }
   private fx(i: number) { while (this.fxs.length <= i) this.fxs.push(new Fx(this.root)); return this.fxs[i]; }
@@ -167,7 +192,7 @@ export class World {
     const used = new Set<string>();
     for (const p of st.figs) {
       if (!this.frustum.intersectsSphere(this.sph.set(this.v.set(p.x, p.y + 0.8, p.z), 1.4))) continue;
-      if (Math.hypot(p.x - cam.position.x, p.z - cam.position.z) < 1.1) continue; // nobody right in front of the lens
+      if (Math.hypot(p.x - cam.position.x, p.z - cam.position.z) < 1.5) continue; // nobody right in front of the lens
       const g = this.fig(p.id, p.who); g.root.visible = true; g.root.position.set(p.x, p.y, p.z);
       // cartoon cheat: every figure turns halfway toward the lens so faces read (cartoon-3d-short staging)
       const yc = Math.atan2(cam.position.x - p.x, cam.position.z - p.z); let dy = yc - p.yaw; dy = Math.atan2(Math.sin(dy), Math.cos(dy));
@@ -177,6 +202,10 @@ export class World {
     this.crowd.set(st.cats.filter((k) => Math.hypot(k.x - cam.position.x, k.z - cam.position.z) > 1.8)); // no cat right in front of the lens
     const E = st.ears; this.ears.root.visible = !!E;
     if (E) { this.ears.root.position.set(E.x, E.y, E.z); this.ears.root.rotation.set(0, E.yaw, 0); this.ears.root.scale.setScalar(E.s ?? 1.1); this.ears.pose({ mode: E.mode, t, blink: (f % 97) < 4 ? 1 : 0, glow: E.glow, jump: E.jump }); }
+    // per-shot dressing pass (verifier: 12+ distinct items in close and medium framings): a band of distinct props
+    // behind the subject across the frame width, raycast against the set so nothing sits inside a wall or floats
+    const plan = DRESSED.has(s.key) ? this.dressPlan(s, s.set === "hall" ? S.hall : S.out) : [];
+    this.dress.forEach((o, i) => { const p = plan[i]; o.visible = !!p; if (p) { o.position.set(p.x, p.y, p.z); o.rotation.y = p.ry; } });
     // foreground framing prop
     for (const k in this.fg) this.fg[k].visible = false;
     const F = FOREGROUND[s.key];

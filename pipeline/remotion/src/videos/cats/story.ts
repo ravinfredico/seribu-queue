@@ -139,7 +139,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   trav: [
     { f: S.trav.a, s: hold(S.trav, [fx + 1.6, 1.4, fz + 4.0], [AT.trav[0] - 0.2, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
-    { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] - 1.2, 1.25, AT.trav[2] + 2.4], [AT.trav[0] - 0.3, 1.05, AT.trav[2] + 0.2], 0.003, { fov: 38 }) },
+    { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] - 1.4, 1.35, AT.trav[2] + 2.9], [AT.trav[0] - 0.1, 1.05, AT.trav[2] + 0.2], 0.003, { fov: 40 }) },
   ],
   market: [
     { f: S.market.a, s: hold(S.market, [mx - 3.4, 1.7, mz - 4.2], [RSTALL[0], 0.75, RSTALL[2]], 0.0018, { fov: 46 }) },
@@ -161,7 +161,7 @@ const CAMS: Record<string, Key[]> = {
     { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 0.6, 1.8, AT.tub[2] + 4.4], [AT.tub[0] - 0.7, 0.9, AT.tub[2] + 0.1], 0.0025, { fov: 42 }) },
     { f: fa(10, "Three"), dur: 14, s: hold(S.bath, [AT.tub[0] - 1.0, 1.7, AT.tub[2] + 3.4], [AT.tub[0], 1.0, AT.tub[2]], 0.004, { fov: 38, roll: 0.07 }, [fa(10, "day"), 0.007]) },
   ],
-  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.5, 1.75, AT.tub[2] + 2.5], [AT.tub[0], 0.95, AT.tub[2]], 0.003, { fov: 38, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
+  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.5, 2.15, AT.tub[2] + 2.4], [AT.tub[0], 0.95, AT.tub[2]], 0.003, { fov: 38, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
   pharaoh: [{ f: S.pharaoh.a, s: hold(S.pharaoh, [AT.tub[0] - 2.0, 1.5, AT.tub[2] + 2.9], [AT.tub[0] - 1.25, 1.35, AT.tub[2] + 0.3], 0.003, { fov: 40, roll: 0.06 }, [fa(12, "pharaoh"), 0.006]) }],
   gates: [
     { f: S.gates.a, s: hold(S.gates, [PYLON[0] + 8, 2.0, STAIR0 + 14], [PYLON[0], STAIR_H + 4, PYLON[2] + 4], 0.0016, { fov: 50, roll: -0.04 }) },
@@ -184,7 +184,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 2.4, ty + 4.2, tz + 2.6], [hx, 0.3, hz + 3], 0.0018, { fov: 52 }) }],
   queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.5, ty + 1.6, tz + 2.8], [tx, ty + 1.3, tz], 0.003, { fov: 38 }, [fa(24, "queen"), 0.007]) }],
-  watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 2.2, 1.6, RSTALL[2] + 5.6], [AT.roof[0] - 2.6, 1.35, AT.roof[2] + 2.4], 0.002, { fov: 48 }) }],
+  watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 2.2, 1.6, RSTALL[2] + 5.6], [AT.roof[0] - 3.4, 1.15, AT.roof[2] + 3.2], 0.002, { fov: 48 }) }],
   hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] + 0.3, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
   rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
   tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, ...rc(2.4, 1.0, 0.85, 0.45), 0.003, { fov: 38 }) }],

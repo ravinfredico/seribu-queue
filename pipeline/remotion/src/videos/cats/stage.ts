@@ -102,7 +102,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     }
     // ---------------- 2 the baker pharaoh (flashback) ----------------
     case "baker": {
-      fig("baker", tx, ty + 0.85, tz + 0.15, 0, { expr: f >= L(2, "He", 1) ? "proud" : "happy", held: "loaf", arms: "down", look: Math.sin(t * 1.2) * 0.3 });
+      fig("baker", tx, ty + 0.85, tz + 0.15, 0, { expr: f >= L(2, "He", 1) ? "proud" : "happy", held: "loaf", arms: "hold", look: Math.sin(t * 1.2) * 0.3 });
       if (f >= L(2, "smelled")) { smell(tx - 0.5, ty + 2.6, tz + 0.3, 0.8, "#f7e6b0"); smell(tx + 0.6, ty + 2.4, tz + 0.2, 0.7, "#f7e6b0"); }
       for (let i = 0; i < 160; i++) { const a = (i / 160) * Math.PI * 1.0 + Math.PI * 0.0, rr = 1.8 + (i % 8) * 0.45, x = tx + Math.cos(a) * rr * 1.4, z = tz + 2.4 + Math.sin(a) * rr; if (z < DAIS_Z1 + 0.3 && Math.abs(x - tx) < 4) continue; const onDais = z < DAIS_Z1; cats.push({ x, y: onDais ? DAIS_H : 0, z, yaw: yawTo(x, z, tx, tz), coat: i % 10, s: 0.9, pitch: f >= L(2, "amazing") ? -0.25 : 0 }); }
       break;
