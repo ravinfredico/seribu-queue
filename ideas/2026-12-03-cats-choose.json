@@ -70,7 +70,7 @@
   "decidedAt": "2026-12-04T05:52:43.455Z",
   "scriptLocked": true,
   "scriptDecidedAt": "2026-12-04T05:57:12.482Z",
-  "productionClaimedAt": "2026-12-08T08:45:00+00:00",
+  "productionClaimedAt": "2026-12-08T12:50:00+00:00",
   "wipBranch": "wip/cats-choose",
   "wipNote": "Paused 8 Dec (Ravin near his limit). On wip/cats-choose: voice done (Chatterbox voice D for narrator, Raka, Kamose, adult_natural for Sennu, 93.9 s, 3.49 w/s, Whisper-checked, retakes done), toy-figure cast in Ravin's style (figures.ts), clay Egypt sets, staging, word-anchored shot plan (31 shots, 2818 frames), composition CatsChooseShort registered in Root.tsx, events.json, audio/cats_audio.py written (not run yet). Look check round 1: verifier FAIL (lighting 6, depth 6, textures 6, props 4, characters 6, composition 5). Round 1 fixes are committed (robe normals, arms, hall and dock dressing, far bank, captions at 0.8, cameras) but not re-checked. Left: re-render stills and re-run the verifier until every score is 7+, save stills to jobs/cats-choose/stills, run cats_audio.py (report LUFS/TP), subtitles, 540p preview + short_qa.py + flicker/pacing, checklist.json, cast.json entries + portraits, job files.",
   "characterException": {
