@@ -29,12 +29,12 @@ export type Pose = {
   expr?: Expr; arms?: "down" | "wave" | "up" | "out" | "hold" | "palms"; wave?: number; step?: number; look?: number; nod?: number;
   tilt?: number; lean?: number; cheat?: number; held?: Held; crown?: number; oil?: number; blink?: number; squash?: number; hop?: number;
 };
-type Look = { build: "kid" | "adult" | "stout" | "tall"; skin: string; robe: string; trim: string; hair?: "bowl" | "bob" | "bald" | "sidelock"; hairCol?: string;
+type Look = { bandCol?: string; build: "kid" | "kidStout" | "adult" | "stout" | "tall"; skin: string; robe: string; trim: string; hair?: "bowl" | "bob" | "bald" | "sidelock"; hairCol?: string;
   hat?: "nemes" | "straw" | "none" | "band"; collar?: "broad" | "gold" | "beads" | "none"; sash?: "leopard" | "none"; belt?: string; brows?: boolean; shoes?: string; beard?: boolean };
 export const LOOKS: Record<string, Look> = {
   raka: { build: "kid", skin: "#c08a5e", robe: TOYCREAM, trim: TOYGOLD, hair: "bowl", hairCol: "#1e1418", collar: "beads", belt: TOYGOLD, brows: true, shoes: "#6a3e22" },
   sennu: { build: "tall", skin: "#a8724c", robe: TOYCREAM, trim: NAVY, hair: "bald", collar: "broad", sash: "leopard", brows: true, shoes: "#3a2418" },
-  kamose: { build: "kid", skin: "#d39a6a", robe: "#f6e9c8", trim: TOYGOLD, hair: "sidelock", hairCol: "#1e1418", collar: "gold", belt: RED, brows: true, shoes: "#3a2418" },
+  kamose: { build: "kidStout", skin: "#ecbf96", robe: RED, trim: TOYGOLD, hair: "sidelock", hairCol: "#1e1418", hat: "band", bandCol: TOYGOLD, collar: "gold", belt: TOYGOLD, brows: true, shoes: "#7a4a2a" }, // Ravin 8 Dec: clearly not Raka (lighter, chubbier, red and gold, big sidelock, gold band)
   baker: { build: "stout", skin: "#c08a5e", robe: TOYCREAM, trim: TOYGOLD, hair: "bald", hat: "nemes", collar: "broad", belt: RED, brows: true, shoes: "#3a2418" },
   dad: { build: "adult", skin: "#b9805a", robe: "#efe0bf", trim: RED, hair: "bald", collar: "none", belt: NAVY, brows: false, shoes: "#3a2418" },
   mum: { build: "adult", skin: "#c58e62", robe: TOYCREAM, trim: TURQ, hair: "bob", hairCol: "#16121a", hat: "band", collar: "beads", brows: false, shoes: "#3a2418" },
@@ -49,7 +49,7 @@ export const LOOKS: Record<string, Look> = {
   p0: { build: "tall", skin: "#a86e48", robe: TOYCREAM, trim: TOYGOLD, hair: "bald", collar: "broad", brows: true },
   p1: { build: "stout", skin: "#8d5a3c", robe: TOYCREAM, trim: TURQ, hair: "bald", collar: "beads", brows: true },
 };
-const BUILD = { kid: { head: 0.3, robeH: 0.5, robeR: 0.36, sh: 0.17 }, adult: { head: 0.34, robeH: 0.82, robeR: 0.48, sh: 0.22 }, stout: { head: 0.36, robeH: 0.72, robeR: 0.56, sh: 0.27 }, tall: { head: 0.34, robeH: 0.98, robeR: 0.5, sh: 0.21 } };
+const BUILD = { kid: { head: 0.3, robeH: 0.5, robeR: 0.36, sh: 0.17 }, kidStout: { head: 0.33, robeH: 0.5, robeR: 0.46, sh: 0.21 }, adult: { head: 0.34, robeH: 0.82, robeR: 0.48, sh: 0.22 }, stout: { head: 0.36, robeH: 0.72, robeR: 0.56, sh: 0.27 }, tall: { head: 0.34, robeH: 0.98, robeR: 0.5, sh: 0.21 } };
 
 // ---------------- painted face decals (one canvas per look + expression + blink, cached) ----------------
 const faceTex = (who: string, e: Expr, blink: number, brows: boolean, beard: boolean) => ctex(`face|${who}|${e}|${blink > 0.6 ? 1 : 0}|${brows ? 1 : 0}`, 256, 256, (g) => {
@@ -137,10 +137,10 @@ export class Figure {
     const hc = L.hairCol ?? "#1e1418";
     if (L.hair === "bowl") add(hd, G("bowl", () => new THREE.SphereGeometry(1.015, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.4)), mat(hc), 0, hr * 0.01, -hr * 0.01, [hr, hr * 0.95, hr * 0.97], -0.2);
     if (L.hair === "bob") { add(hd, G("bob", () => new THREE.SphereGeometry(1.06, 28, 16, Math.PI * 0.72, Math.PI * 1.56, 0, Math.PI * 0.62)), mat(hc), 0, 0, 0, [hr, hr, hr]); add(hd, G("fringe", () => new THREE.SphereGeometry(1.05, 24, 10, 0, Math.PI * 2, 0, Math.PI * 0.3)), mat(hc), 0, hr * 0.05, 0, [hr, hr, hr], -0.15); }
-    if (L.hair === "sidelock") { add(hd, G("lock", () => new THREE.CapsuleGeometry(0.055, 0.32, 6, 10)), mat(hc), hr * 0.8, -hr * 0.4, -hr * 0.2, [1, 1, 1], 0, 0.08); add(hd, UNIT_SPH, mat(hc), hr * 0.8, hr * 0.15, -hr * 0.1, [0.09, 0.09, 0.09]); }
+    if (L.hair === "sidelock") { add(hd, G("lock", () => new THREE.CapsuleGeometry(0.075, 0.46, 6, 10)), mat(hc), hr * 0.82, -hr * 0.45, -hr * 0.15, [1, 1, 1], 0, 0.1); add(hd, UNIT_SPH, mat(TOYGOLD), hr * 0.84, -hr * 0.05, -hr * 0.12, [0.06, 0.04, 0.06]); add(hd, UNIT_SPH, mat(hc), hr * 0.8, hr * 0.15, -hr * 0.1, [0.09, 0.09, 0.09]); }
     if (L.hat === "nemes") { add(hd, G("nemes", () => new THREE.SphereGeometry(1.08, 28, 14, Math.PI * 0.6, Math.PI * 1.8, 0, Math.PI * 0.55)), nemesM(), 0, hr * 0.04, 0, [hr, hr, hr]); for (const s of [-1, 1]) add(hd, UNIT_SPH, nemesM(), s * hr * 1.02, -hr * 0.78, -hr * 0.12, [hr * 0.2, hr * 0.55, hr * 0.12]); add(hd, UNIT_SPH, mat(TOYGOLD), 0, hr * 0.78, hr * 0.62, [0.05, 0.08, 0.05]); }
     if (L.hat === "straw") { add(hd, G("brim", () => new THREE.CylinderGeometry(1.7, 1.75, 0.08, 28)), mat("#d9b26a"), 0, hr * 0.62, 0, [hr, 1, hr], -0.12); add(hd, G("crownS", () => new THREE.CylinderGeometry(0.55, 0.7, 0.6, 20)), mat("#d9b26a"), 0, hr * 0.88, -hr * 0.05, [hr, hr, hr]); }
-    if (L.hat === "band") add(hd, G("band", () => new THREE.TorusGeometry(1.0, 0.06, 6, 28).rotateX(Math.PI / 2)), mat(TURQ), 0, hr * 0.42, 0, [hr, hr, hr], -0.18);
+    if (L.hat === "band") add(hd, G("band", () => new THREE.TorusGeometry(1.0, 0.06, 6, 28).rotateX(Math.PI / 2)), mat(L.bandCol ?? TURQ), 0, hr * 0.42, 0, [hr, hr, hr], -0.18);
     // held props (shown per pose), the crown, fish-oil drips
     const mk = (k: string, f: (g: THREE.Group) => void) => { const g = new THREE.Group(); f(g); g.visible = false; g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.castShadow = true; }); this.armL.add(g); g.position.set(0, -B.robeH * 0.42 - 0.12, 0.08); this.held[k] = g; };
     const fishG = (g: THREE.Group, x: number, y: number, z: number, s: number, ry = 0) => { const a = new THREE.Mesh(UNIT_SPH, fishMat()); a.scale.set(0.5 * s, 0.16 * s, 0.07 * s); a.position.set(x, y, z); a.rotation.y = ry; g.add(a); const t = new THREE.Mesh(G("ftail", () => new THREE.ConeGeometry(0.1, 0.16, 4).rotateZ(Math.PI / 2)), fishMat()); t.position.set(x + Math.cos(ry) * 0.56 * s, y, z - Math.sin(ry) * 0.56 * s); t.rotation.y = ry; t.scale.setScalar(s); g.add(t); };

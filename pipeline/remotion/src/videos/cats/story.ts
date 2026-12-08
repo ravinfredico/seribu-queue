@@ -131,7 +131,7 @@ const CAMS: Record<string, Key[]> = {
   ],
   baker: [
     { f: S.baker.a, s: hold(S.baker, [tx + 2.4, ty + 1.9, tz + 5.4], [tx, ty + 1.45, tz], 0.0022, { fov: 40 }) },
-    { f: fa(2, "He", 1), dur: 18, s: hold(S.baker, [tx + 1.2, ty + 2.1, tz + 3.4], [tx, ty + 1.8, tz], 0.003, { fov: 38, roll: -0.06 }, [fa(2, "amazing"), 0.007]) },
+    { f: fa(2, "He", 1), dur: 18, s: hold(S.baker, [tx + 1.4, ty + 2.2, tz + 4.6], [tx, ty + 1.75, tz], 0.003, { fov: 40, roll: -0.06 }, [fa(2, "amazing"), 0.007]) },
   ],
   family: [
     { f: S.family.a, s: hold(S.family, [fx + 1.2, 1.2, fz + 6.6], [fx, 0.9, fz], 0.0022, { fov: 44 }) },
@@ -161,7 +161,7 @@ const CAMS: Record<string, Key[]> = {
     { f: S.bath.a, s: hold(S.bath, [AT.tub[0] - 0.6, 1.8, AT.tub[2] + 4.4], [AT.tub[0] - 0.7, 0.9, AT.tub[2] + 0.1], 0.0025, { fov: 42 }) },
     { f: fa(10, "Three"), dur: 14, s: hold(S.bath, [AT.tub[0] - 1.0, 1.7, AT.tub[2] + 3.4], [AT.tub[0], 1.0, AT.tub[2]], 0.004, { fov: 38, roll: 0.07 }, [fa(10, "day"), 0.007]) },
   ],
-  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.5, 2.15, AT.tub[2] + 2.4], [AT.tub[0], 0.95, AT.tub[2]], 0.003, { fov: 38, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
+  harbour: [{ f: S.harbour.a, s: hold(S.harbour, [AT.tub[0] + 0.8, 2.3, AT.tub[2] + 3.8], [AT.tub[0], 1.0, AT.tub[2]], 0.003, { fov: 42, roll: -0.05 }, [fa(11, "harbour"), 0.006]) }],
   pharaoh: [{ f: S.pharaoh.a, s: hold(S.pharaoh, [AT.tub[0] - 2.0, 1.5, AT.tub[2] + 2.9], [AT.tub[0] - 1.25, 1.35, AT.tub[2] + 0.3], 0.003, { fov: 40, roll: 0.06 }, [fa(12, "pharaoh"), 0.006]) }],
   gates: [
     { f: S.gates.a, s: hold(S.gates, [PYLON[0] + 8, 2.0, STAIR0 + 14], [PYLON[0], STAIR_H + 4, PYLON[2] + 4], 0.0016, { fov: 50, roll: -0.04 }) },
@@ -177,15 +177,15 @@ const CAMS: Record<string, Key[]> = {
   pillar: [{ f: S.pillar.a, s: hold(S.pillar, [hx + 8.6, 1.7, qz - 6.5], [qx + 0.9, 1.0, qz + 0.9], 0.002, { fov: 44 }) }],
   eyes: [{ f: S.eyes.a, s: hold(S.eyes, ...rc(5.0, 0.55, 0.95, 0.3), 0.003, { fov: 46, roll: 0.06 }, [fa(19, "can"), 0.007]) }],
   sit: [{ f: S.sit.a, s: hold(S.sit, ...rc(5.5, 2.6, 0.4, 0.6), 0.002, { fov: 48 }) }],
-  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 1.7, 1.75, AT.sFront[2] + 2.4], [AT.sFront[0], 1.2, AT.sFront[2]], 0.004, { fov: 38, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
+  impossible: [{ f: S.impossible.a, s: hold(S.impossible, [AT.sFront[0] + 2.3, 1.9, AT.sFront[2] + 3.7], [AT.sFront[0], 1.25, AT.sFront[2]], 0.004, { fov: 42, roll: 0.08 }, [fa(21, "Impossible"), 0.008]) }],
   steps: [
     { f: S.steps.a, s: hold(S.steps, [hx - 2.6, 2.6, DAIS_Z0 + 3.0], [hx, 1.3, DAIS_Z0 - 1.5], 0.0022, { fov: 44 }) },
-    { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.8, ty + 1.0, tz + 3.4], [tx, ty + 1.15, tz], 0.003, { fov: 38 }) },
+    { f: fa(22, "onto"), dur: 30, s: hold(S.steps, [tx + 0.9, ty + 1.6, tz + 5.4], [tx, ty + 1.45, tz], 0.003, { fov: 42 }) },
   ],
   bow: [{ f: S.bow.a, s: hold(S.bow, [tx + 2.4, ty + 4.2, tz + 2.6], [hx, 0.3, hz + 3], 0.0018, { fov: 52 }) }],
-  queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.5, ty + 1.6, tz + 2.8], [tx, ty + 1.3, tz], 0.003, { fov: 38 }, [fa(24, "queen"), 0.007]) }],
+  queen: [{ f: S.queen.a, s: hold(S.queen, [tx + 0.6, ty + 1.9, tz + 5.2], [tx, ty + 1.55, tz], 0.003, { fov: 42 }, [fa(24, "queen"), 0.007]) }],
   watched: [{ f: S.watched.a, s: hold(S.watched, [RSTALL[0] - 2.2, 1.6, RSTALL[2] + 5.6], [AT.roof[0] - 3.4, 1.15, AT.roof[2] + 3.2], 0.002, { fov: 48 }) }],
-  hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 1.4, 1.0, AT.hut[2] + 2.3], [AT.hut[0] - 0.1, 0.6, AT.hut[2]], 0.0025, { fov: 40 }, [fa(26, "hungry"), 0.006]) }],
+  hungry: [{ f: S.hungry.a, s: hold(S.hungry, [AT.hut[0] - 2.0, 1.3, AT.hut[2] + 3.6], [AT.hut[0] + 0.1, 0.7, AT.hut[2]], 0.0025, { fov: 42 }, [fa(26, "hungry"), 0.006]) }],
   rub: [{ f: S.rub.a, s: hold(S.rub, ...rc(2.6, 0.7, 0.45, 0.75), 0.003, { fov: 40 }) }],
   tomorrow: [{ f: S.tomorrow.a, s: hold(S.tomorrow, ...rc(2.4, 1.0, 0.85, 0.45), 0.003, { fov: 38 }) }],
   lick: [{ f: S.lick.a, s: hold(S.lick, [AT.kFront[0] - 1.4, 1.9, AT.kFront[2] + 2.8], [AT.kFront[0], 0.75, AT.kFront[2]], 0.0025, { fov: 44, roll: -0.05 }) }],
