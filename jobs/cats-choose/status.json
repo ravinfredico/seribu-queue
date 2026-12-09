@@ -1,6 +1,16 @@
 {
-  "state": "rendering",
+  "state": "done",
   "requestId": "initial",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-09T04:34:49.321Z"
+  "startedAt": "2026-12-09T04:34:49.321Z",
+  "finishedAt": "2026-12-09T05:09:56.671Z",
+  "renderSeconds": 2098,
+  "output": {
+    "folder": "2026-12-10_cats-choose",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 93.93,
+    "audio": true,
+    "bytes": 237352946
+  }
 }
