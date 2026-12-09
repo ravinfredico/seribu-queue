@@ -236,7 +236,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     // ---------------- 27-31 ending ----------------
     case "rub": case "tomorrow": case "crown": case "final": {
       hallCats("atRaka"); people("cheer");
-      const j = s.key === "rub" ? clamp01((f - L(27, "jumps")) / 16) : 1;
+      const j = s.key === "rub" ? clamp01((f - L(27, "jumps")) / 24) : 1;
       const ex = R[0] + 0.55, ez = R[2] - 0.3; // on Raka's far side from the lens, never over his body
       ears = j < 1 ? { x: tx + (ex - tx) * j, y: (ty + 1.12) * (1 - j) + Math.sin(Math.PI * j) * 1.2, z: tz + (ez - tz) * j, yaw: yawTo(tx, tz, ex, ez), mode: "jump", glow: 1, jump: j, s: 1.25 }
         : { x: ex + 0.08 * Math.sin(t * 3), y: 0, z: ez, yaw: 2.3 + 0.25 * Math.sin(t * 3), mode: s.key === "rub" ? "rub" : "sit", glow: 0.6, s: 1.25 }; // faces the lens side

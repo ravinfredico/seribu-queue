@@ -134,11 +134,11 @@ const CAMS: Record<string, Key[]> = {
     { f: fa(2, "He", 1), dur: 18, s: hold(S.baker, [tx + 1.4, ty + 2.2, tz + 4.6], [tx, ty + 1.75, tz], 0.003, { fov: 40, roll: -0.06 }, [fa(2, "amazing"), 0.007]) },
   ],
   family: [
-    { f: S.family.a, s: hold(S.family, [fx + 1.2, 1.2, fz + 6.6], [fx, 0.9, fz], 0.0022, { fov: 44 }) },
+    { f: S.family.a, s: hold(S.family, [fx + 1.0, 1.3, fz + 5.6], [fx, 0.9, fz], 0.0022, { fov: 46 }) }, // starts inside the courtyard wall line (z +6)
     { f: fa(3, "eyebrows"), dur: 18, s: hold(S.family, [fx + 0.1, 1.5, fz + 5.2], [fx, 1.1, fz + 0.5], 0.0035, { fov: 44 }, [fa(3, "eyebrows"), 0.007]) },
   ],
   trav: [
-    { f: S.trav.a, s: hold(S.trav, [fx + 1.6, 1.4, fz + 4.0], [AT.trav[0] - 0.2, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
+    { f: S.trav.a, s: hold(S.trav, [fx + 0.6, 1.5, fz + 3.1], [AT.trav[0] - 0.2, 1.0, AT.trav[2]], 0.0025, { fov: 42, roll: 0.04 }) },
     { f: fa(4, "wrote"), dur: 20, s: hold(S.trav, [AT.trav[0] - 1.4, 1.35, AT.trav[2] + 2.9], [AT.trav[0] - 0.1, 1.05, AT.trav[2] + 0.2], 0.003, { fov: 40 }) },
   ],
   market: [
