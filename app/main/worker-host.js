@@ -27,6 +27,8 @@ class WorkerHost extends EventEmitter {
     this.timer = null;
     this.pushError = null;
     this.stopped = false;
+    this.busy = null;     // the task taken off the queue, set before any await (fixes three renders of one job, 9 Dec 2026)
+    this.ticking = null;  // the queue check in progress: overlapping checks share it instead of planning twice
   }
 
   saveLocal() { fs.writeFileSync(this.localFile, JSON.stringify(this.local, null, 2)); }
@@ -72,15 +74,20 @@ class WorkerHost extends EventEmitter {
   }
   stop() { this.stopped = true; clearTimeout(this.timer); this.cancel(); }
 
-  async tick() {
-    try { await this.queue.sync(); }
-    catch (e) {
-      // offline or GitHub down: keep working from the last pulled copy
-      this.addLog('sync', 'Sync failed: ' + e.message, 'warn');
-      if (!this.queue.read().ready) throw e;
-    }
-    this.planRenders();
-    this.next();
+  tick() {
+    // The startup loop, the window's refresh and "Check the queue now" can all ask at once. One check at a time.
+    if (this.ticking) return this.ticking;
+    this.ticking = (async () => {
+      try { await this.queue.sync(); }
+      catch (e) {
+        // offline or GitHub down: keep working from the last pulled copy
+        this.addLog('sync', 'Sync failed: ' + e.message, 'warn');
+        if (!this.queue.read().ready) throw e;
+      }
+      this.planRenders();
+      this.next();
+    })().finally(() => { this.ticking = null; });
+    return this.ticking;
   }
 
   // ---------- browser ----------
@@ -108,6 +115,7 @@ class WorkerHost extends EventEmitter {
     const loc = this.local.renders[item.slug];
     const rid = this.requestIdOf(item);
     if (this.current && this.current.slug === item.slug && this.current.kind === 'render') return false;
+    if (this.busy && this.busy.slug === item.slug && this.busy.kind === 'render') return false; // taken, still pushing its status
     if (this.pending.some((p) => p.kind === 'render' && p.slug === item.slug)) return false;
     if (loc && (loc.state === 'done' || loc.state === 'failed')) {
       // already handled here: same request, or a local run newer than the repo's request (its status push may have failed)
@@ -167,13 +175,16 @@ class WorkerHost extends EventEmitter {
 
   // ---------- running ----------
   next() {
-    if (this.child || this.stopped) return;
+    // busy is set synchronously: runRender awaits the status push before it forks the worker, and a second next()
+    // in that gap used to start the same job again (three renders of cats-choose on 9 Dec 2026)
+    if (this.child || this.busy || this.stopped) return;
     if (!this.browser.ready) return;
     const task = this.pending.shift();
     if (!task) return;
     const item = this.queue.read().jobs.find((j) => j.slug === task.slug);
     if (!item) { this.next(); return; }
-    (task.kind === 'stills' ? this.runStills(item) : this.runRender(item, task.requestId)).finally(() => this.next());
+    this.busy = task;
+    (task.kind === 'stills' ? this.runStills(item) : this.runRender(item, task.requestId)).finally(() => { this.busy = null; this.next(); });
   }
 
   outDirFor(job) { return path.join(this.getSettings().outputRoot, job.outputFolder); }
