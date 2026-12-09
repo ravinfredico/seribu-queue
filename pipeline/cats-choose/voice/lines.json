@@ -1,0 +1,240 @@
+{
+ "seed": 7,
+ "voices": {
+  "NARRATOR": "raka",
+  "RAKA": "raka",
+  "KAMOSE": "raka",
+  "SENNU": "adult_natural"
+ },
+ "say": {
+  "Kamose": "Kahmohss",
+  "Sennu": "Sennoo",
+  "Herodotus": "Herodd-otus"
+ },
+ "lines": [
+  {
+   "who": "NARRATOR",
+   "text": "In this ancient Egypt, the cats choose the next pharaoh.",
+   "ex": 0.85,
+   "dir": "excited, big hook",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Every twenty years, every cat in the kingdom walks to the temple, and sits down in front of one person.",
+   "ex": 0.7,
+   "dir": "lively, storybook",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Last time, they chose a baker. He ruled well. He also smelled amazing.",
+   "ex": 0.65,
+   "dir": "warm, deadpan tag on the last sentence",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Cats here are a big deal. When a family's cat dies, the whole family shaves off their eyebrows.",
+   "ex": 0.7,
+   "dir": "amused, leaning in",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "That part is real. A Greek traveller called Herodotus wrote it down.",
+   "ex": 0.5,
+   "dir": "deadpan aside",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Raka sells fish by the Nile. Twelve fish a day, if he's lucky.",
+   "ex": 0.6,
+   "dir": "matter of fact",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "And every evening, he gives the last one to a skinny cat with one ear.",
+   "ex": 0.55,
+   "dir": "soft, warm",
+   "pause": 0.15
+  },
+  {
+   "who": "RAKA",
+   "text": "Same time tomorrow, Ears.",
+   "ex": 0.65,
+   "dir": "warm, friendly",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Funny thing. The market cats always step aside for Ears. Raka thinks she's just grumpy.",
+   "ex": 0.6,
+   "dir": "light, a little sly",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The high priest, Sennu, wants his own son, Kamose, to be chosen.",
+   "ex": 0.65,
+   "dir": "conspiratorial",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So Sennu has a plan. He bathes Kamose in fish oil. Three times a day.",
+   "ex": 0.7,
+   "dir": "building, deadpan tag",
+   "pause": 0.2
+  },
+  {
+   "who": "KAMOSE",
+   "text": "Father, I smell like a harbour.",
+   "ex": 0.85,
+   "dir": "miserable whine",
+   "pause": 0.15
+  },
+  {
+   "who": "SENNU",
+   "text": "You smell like a pharaoh.",
+   "ex": 0.6,
+   "dir": "proud, pompous",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Choosing Day. Ten thousand cats pour through the temple gates.",
+   "ex": 0.95,
+   "dir": "big, excited",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Kamose stands at the front, dripping.",
+   "ex": 0.5,
+   "dir": "deadpan",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The cats walk straight past him.",
+   "ex": 0.55,
+   "dir": "deadpan, dry",
+   "pause": 0.25
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Wait. Then who do they want?",
+   "ex": 0.75,
+   "dir": "puzzled, curious",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Raka is at the very back. Today, he sold every fish. His hands are empty.",
+   "ex": 0.5,
+   "dir": "quiet, a little sad",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Luckily, he's standing behind a pillar, where nobody can see him.",
+   "ex": 0.55,
+   "dir": "relieved, light",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Unluckily, ten thousand cats can.",
+   "ex": 0.4,
+   "dir": "deadpan",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "One by one, they turn around, and sit down at his feet.",
+   "ex": 0.65,
+   "dir": "hushed wonder",
+   "pause": 0.15
+  },
+  {
+   "who": "SENNU",
+   "text": "Impossible! He has no fish!",
+   "ex": 0.9,
+   "dir": "outraged shout",
+   "pause": 0.9
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then a skinny cat with one ear walks up the temple steps, and onto the golden throne.",
+   "ex": 0.55,
+   "dir": "hushed, slow wonder",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Every cat in the hall bows to her.",
+   "ex": 0.65,
+   "dir": "awed",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Ears is not a stray. She's the queen of the temple cats.",
+   "ex": 0.8,
+   "dir": "reveal, rising",
+   "pause": 0.15
+  },
+  {
+   "who": "NARRATOR",
+   "text": "For three years, she watched who shares when nobody is looking.",
+   "ex": 0.6,
+   "dir": "tender",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Every evening. The last fish. Even on the days Raka went to bed hungry.",
+   "ex": 0.6,
+   "dir": "tender, emotional",
+   "pause": 0.2
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Ears jumps down and rubs against his legs.",
+   "ex": 0.55,
+   "dir": "warm",
+   "pause": 0.15
+  },
+  {
+   "who": "RAKA",
+   "text": "Same time tomorrow?",
+   "ex": 0.65,
+   "dir": "warm, smiling",
+   "pause": 0.25
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Kamose gets ten thousand cats licking the fish oil off his arms.",
+   "ex": 0.7,
+   "dir": "amused",
+   "pause": 0.12
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Raka gets a crown.",
+   "ex": 0.65,
+   "dir": "warm, proud",
+   "pause": 0.3
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Not the fish. The friend.",
+   "ex": 0.6,
+   "dir": "soft, landing",
+   "pause": 0.12
+  }
+ ]
+}

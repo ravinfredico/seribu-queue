@@ -1,0 +1,43 @@
+{
+  "slug": "cats-choose",
+  "number": 8,
+  "priority": 0,
+  "title": "In This Town: The Cats Choose",
+  "compositionId": "CatsChooseShort",
+  "outputFolder": "2026-12-10_cats-choose",
+  "postDate": "2026-12-10",
+  "postTime": "12:00",
+  "projectDir": "pipeline/cats-choose",
+  "mix": "pipeline/cats-choose/audio/mix.wav",
+  "events": "pipeline/cats-choose/events.json",
+  "words": "pipeline/cats-choose/voice/words.json",
+  "frames": 2818,
+  "fps": 30,
+  "durationSec": 93.9,
+  "cast": [
+    "raka-toy",
+    "ears",
+    "sennu",
+    "kamose",
+    "baker-pharaoh",
+    "brow-dad",
+    "brow-mum",
+    "brow-kid",
+    "traveller"
+  ],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "ideaId": "2026-12-03-cats-choose",
+  "style": "3D clay",
+  "createdAt": "2026-12-09T09:06:00+07:00",
+  "createdBy": "production agent",
+  "series": "In this town",
+  "note": "Characters are 3D designer-toy figures in Ravin's own style, his exception for this video (8 Dec 2026). Each frame holds two three.js canvases only during crossfades, and ten thousand cats are instanced; if the 2K render runs out of RAM, retry at concurrency 1."
+}
