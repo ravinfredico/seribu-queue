@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-09-rome-walls",
+  "title": "The Boy Who Couldn't Spell in Rome",
+  "rule": "In this Rome, whatever you write on a wall comes true by morning.",
+  "engine": "escalation",
+  "world": "new world",
+  "environment": "Ancient Rome in fresco-painted 3D: a busy street of plastered walls covered in scribbles, a bakery with round loaves stamped by the baker, public baths full of steam, a chariot track with a dusty grandstand, a scribe school where boys practise letters on wax tablets, and the Forum at dawn with red-tiled roofs, pigeons and a statue with a freshly painted moustache.",
+  "setting": "historical: ancient Rome",
+  "rakaRole": "accidental villain",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "In this Rome every word on a wall comes true overnight, so Romans write very carefully. Raka, the worst speller at scribe school, scribbles one tiny insult about a bully and spends the rest of the week trying to fix it with even worse spelling.",
+  "hook": "In this Rome, whatever you write on a wall comes true, and I can't spell.",
+  "twist": "Every fix Raka writes is misspelled into a bigger disaster (a bore becomes a boar, a feast becomes a beast) until he writes 'Rome goes back' and the whole city roams off on legs.",
+  "clues": [
+    "The baker wrote 'best bread in Rome' and now queues reach the river",
+    "A senator wrote 'I am tall' and hits his head on every arch",
+    "Raka's wax tablet is all red corrections",
+    "Marcus the bully becomes a boar after Raka writes 'Marcus is a bore'",
+    "Signs everywhere say 'Check your spelling'"
+  ],
+  "finalLine": "Rome wasn't built in a day. It walked away in one.",
+  "shareReason": "Spelling-fail jokes are universal, and the walking-Rome ending is a picture people screenshot.",
+  "style": "fresco-painted 3D",
+  "styleNotes": "Ancient Rome built in painted 3D with fresco plaster textures, terracotta, ochre and Pompeian red walls, strong Mediterranean sun and long shadows, the 2D characters in tunics and sandals in the same earthy palette so the wall writing pops in black charcoal.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, worst speller at scribe school",
+      "look": "2D Raka, short green tunic, charcoal-black fingers, wax tablet under his arm"
+    },
+    {
+      "name": "Marcus",
+      "role": "the bully, later a boar",
+      "look": "2D, big chin, red cloak, then a 2D boar wearing the same cloak"
+    },
+    {
+      "name": "Magister Varro",
+      "role": "the scribe teacher, comic deadpan",
+      "look": "2D, long beard, toga, a huge stylus he uses as a pointer"
+    },
+    {
+      "name": "Senator Tallus",
+      "role": "proof, wrote 'I am tall'",
+      "look": "2D, enormously long neck, purple-striped toga, bumps on his head"
+    },
+    {
+      "name": "Livia the baker",
+      "role": "proof, endless queue",
+      "look": "2D, flour on her nose, round loaves stacked to the sky"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.2,
+  "scoreNotes": "Hook 9, twist 8, stakes 6.5, visual variety 9.5, shareability 8.5. Escalation: no twist, each misspelling bigger than the last, ending on the biggest image. New world (real historical age), accidental villain. About 10 joke spots: senator bumping arches, the bakery queue, bore to boar, feast to beast, the teacher's red marks, the real Pompeii wall graffito as the 'You see,' line, the walking city.",
+  "sources": [
+    {
+      "fact": "A Pompeii graffito addresses the wall: 'I'm amazed, O wall, that you have not fallen in ruins, you who support the tediousness of so many writers.'",
+      "url": "https://www.smithsonianmag.com/history/reading-the-writing-on-pompeiis-walls-1969367/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-09T00:45:00Z"
+}

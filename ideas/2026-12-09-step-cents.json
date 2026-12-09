@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-09-step-cents",
+  "title": "The Shortest Legs Get Rich",
+  "rule": "In this town, every step you take pays you one cent.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A bright blocky everyday town: a school with a 99-step staircase, a post office where the postman sleeps on a bed of coins, a park track full of joggers counting under their breath, a giant-legged kid's house with a door twice as tall as normal, and a town square with a step-o-meter clock tower that rings a cash register 'ching' for every footstep.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "Every step pays a cent, and Raka has the shortest legs in school, so the tall kid Leo calls him Small Change. When Leo bets his whole step fortune that he can out-earn Raka on the walk to the school fair, Raka has one afternoon to beat him.",
+  "hook": "In this town, every step pays you one cent, and the tallest kid is a millionaire.",
+  "twist": "Leo's long legs cross town in 900 steps while Raka's tiny ones need 2,000, so the short kid who loses every race earns more than double on the same walk, and the whole town starts walking in tiny shuffles.",
+  "clues": [
+    "Raka is always last to arrive but his coin jar is always heavier than he expects",
+    "Leo brags he crosses the playground in six steps",
+    "The postman with the shortest legs in town is the richest man in it",
+    "Raka's little sister on toddler legs earns more than her dad on the way to the shop",
+    "The step-o-meter tower rings much faster behind Raka than behind Leo"
+  ],
+  "finalLine": "Small Change. Big money.",
+  "shareReason": "Everyone short has been teased about it, and everyone loves seeing the underdog's 'weakness' become the win.",
+  "style": "blocky 3D",
+  "styleNotes": "The default blocky 3D town (rounded-box houses, brick paths, bright saturated colours, strong sun with long shadows) built from code shapes as the control arm asks, with gold coins as the one shiny motif everywhere.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, shortest legs in school",
+      "look": "2D Raka, red sneakers with huge laces, shorts, a clinking coin jar"
+    },
+    {
+      "name": "Leo",
+      "role": "the tall rich kid, smug",
+      "look": "2D, legs twice as long as his body, gold headband, pockets bursting with coins"
+    },
+    {
+      "name": "Postman Gus",
+      "role": "proof, tiny legs, richest man in town",
+      "look": "2D, round, very short legs, mail bag spilling coins"
+    },
+    {
+      "name": "Nana Bea",
+      "role": "proof, power-walker, bought a yacht",
+      "look": "2D, grey bun, neon tracksuit, pedometer on each wrist"
+    },
+    {
+      "name": "Mayor Plum",
+      "role": "comic, takes the lift everywhere and is broke",
+      "look": "2D, purple suit, sash, empty pockets turned out"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 7.9,
+  "scoreNotes": "Hook 8, twist 7.5, stakes 8, visual variety 8, shareability 8. Control arm for 11 Dec (variable voice): every default (everyday, loophole, global, underdog, rule opening, code shapes, narrator plus Raka speaking). experiment.json names Kokoro voices, banned since 7 Dec, so voice D is the current default. Twist could be guessed by a sharp viewer, so it scores lower. About 9 joke spots: the postman's coin bed, Nana's yacht, the mayor in a lift, Leo's six-step playground, failed plans (stilts, running, walking backwards), the manpo-kei fact, the tiny-shuffle town ending.",
+  "sources": [
+    {
+      "fact": "The 10,000-steps goal comes from a mid-1960s Japanese marketing campaign tied to the 1964 Tokyo Olympics: Yamasa's step counter was called manpo-kei, meaning '10,000-step metre'.",
+      "url": "https://www.irishtimes.com/life-and-style/health-family/fitness/a-step-too-far-10-000-step-goal-is-marketing-not-science-1.3619282"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-09T00:45:00Z",
+  "test": {
+    "postDate": "2026-12-11",
+    "variable": "voice",
+    "arm": "control",
+    "slot": "12:00"
+  }
+}
