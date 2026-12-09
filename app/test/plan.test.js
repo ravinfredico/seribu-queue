@@ -52,3 +52,19 @@ test('a render running on another machine is not touched', () => {
   const h = host([job('a', { state: 'rendering', requestId: 'initial', machine: 'OTHER-PC' })]);
   assert.equal(h.needsRender(h.queue.read().jobs[0]), false);
 });
+
+test('overlapping queue checks start a job only once (three renders of cats-choose, 9 Dec 2026)', async () => {
+  const jobs = [job('a', { state: 'queued', requestId: 'initial' })];
+  const h = host(jobs);
+  h.browser.ready = true;
+  let syncs = 0, started = 0;
+  h.queue.sync = async () => { syncs++; await new Promise((r) => setTimeout(r, 20)); };
+  h.queue.read = () => ({ ready: true, jobs });
+  h.runRender = async () => { started++; await new Promise((r) => setTimeout(r, 200)); }; // status push + render
+  await Promise.all([h.tick(), h.tick(), h.tick()]);
+  h.planRenders(); h.next(); // a later check while the first render is still pushing its status
+  await new Promise((r) => setTimeout(r, 50));
+  assert.equal(syncs, 1);
+  assert.equal(started, 1);
+  assert.equal(h.pending.length, 0);
+});
