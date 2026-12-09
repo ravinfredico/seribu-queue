@@ -72,7 +72,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
         if (u < 1) bob = CAT_STEP(t, i); if (u <= 0) continue;
       } else if (mode === "turn") { yaw = Math.PI + Math.PI * smooth((f - turn - c.ex * 10) / 8); }
       else if (mode === "toRaka" || mode === "atRaka" || mode === "hook" || mode === "bow") {
-        const u = mode === "toRaka" ? clamp01((f - go - c.d1 * 75) / 45) : 1;
+        const u = mode === "toRaka" ? clamp01((f - go - c.d1 * 70) / 85) : 1;
         x = c.fx + (c.bx - c.fx) * glide(u); z = c.fz + (c.bz - c.fz) * glide(u);
         yaw = u >= 1 ? yawTo(c.bx, c.bz, R[0], R[2]) : yawTo(c.fx, c.fz, c.bx, c.bz); if (u > 0 && u < 1) bob = CAT_STEP(t, i);
         if (mode === "bow") { yaw = yawTo(x, z, tx, tz); pitch = 0.45 * smooth((f - bowF - c.ex * 8) / 8); }
@@ -179,7 +179,7 @@ export const stage = (id: number, f: number, cam: { pos: THREE.Vector3 }): Stage
     case "front": case "past": case "wait": {
       hallCats(f < past ? "enter" : "front"); people("watch");
       if (s.key !== "front" || f >= enter) { /* the stream keeps coming for the "past" shot */ }
-      if (s.key === "past") for (let i = 0; i < 70; i++) { const u = ((t * 0.9 + hh(i, 2)) % 1), x = AT.kFront[0] + (hh(i, 1) - 0.5) * 2.4, z = AT.kFront[2] + 3.5 - u * 5; if (Math.abs(x - AT.kFront[0]) < 0.45) continue; cats.push({ x, y: 0, z, yaw: Math.PI, coat: i % 10, s: 0.9, bob: CAT_STEP(t, i) }); }
+      if (s.key === "past") for (let i = 0; i < 70; i++) { const u = ((t * 0.32 + hh(i, 2)) % 1), x = AT.kFront[0] + (hh(i, 1) - 0.5) * 2.4, z = AT.kFront[2] + 5.5 - u * 7.5; if (Math.abs(x - AT.kFront[0]) < 0.45) continue; cats.push({ x, y: 0, z, yaw: Math.PI, coat: i % 10, s: 0.9, bob: CAT_STEP(t, i) }); }
       fig("kamose", AT.kFront[0], 0, AT.kFront[2], 0, { expr: s.key === "past" ? "shock" : s.key === "wait" ? "miserable" : "smug", arms: s.key === "past" ? "out" : "down", look: s.key === "past" ? Math.sin(t * 3) * 0.7 : 0 });
       fig("sennu", AT.sFront[0], 0, AT.sFront[2], 0.5, { expr: s.key === "wait" ? "worried" : "proud", arms: s.key === "wait" ? "palms" : "down", look: s.key === "wait" ? Math.sin(t * 2) * 0.6 : 0 });
       fig("raka", R[0], 0, R[2], Math.PI * 0.9, { expr: "neutral", held: "basketEmpty", arms: "hold" });
