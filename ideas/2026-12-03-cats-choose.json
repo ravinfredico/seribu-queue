@@ -70,13 +70,11 @@
   "decidedAt": "2026-12-04T05:52:43.455Z",
   "scriptLocked": true,
   "scriptDecidedAt": "2026-12-04T05:57:12.482Z",
-  "productionClaimedAt": "2026-12-08T12:50:00+00:00",
-  "wipBranch": "wip/cats-choose",
-  "wipNote": "Waiting on Ravin (8 Dec). On wip/cats-choose: voice, toy-figure cast, clay Egypt world, 31 shots, mix (-15.0 LUFS, -1.4 dBTP), subtitles, cast entries + portraits, Jokes list (13), PLAN.md, draft job files (not queued). Look check after 8 verifier rounds: lighting 8, depth 8, characters 8, textures 7, composition 7, prop density 6 (pass is 7). Prop density fails only on tight close-ups (Ears on the throne, a few one-person inserts). Asked Ravin: accept the close-ups or keep iterating. Left after that: 540p preview render (about 4 h here), short_qa.py + flicker + pacing, checklist.json, queue on main.",
   "characterException": {
     "by": "Ravin",
     "at": "2026-12-08",
     "rule": "in-this-town 0.14 (characters always flat 2D cards)",
     "note": "This video only: 3D designer-toy figures in Ravin's own style instead of 2D cards."
-  }
+  },
+  "jobSlug": "cats-choose"
 }
