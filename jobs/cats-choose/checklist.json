@@ -58,7 +58,7 @@
    "n": "10",
    "name": "Preview QA",
    "status": "pass",
-   "evidence": "540p preview rendered in the session (swangle, 3 chunks + 2 patches), mix muxed. short_qa.py: 2818 frames, 93.933 s, -15.0 LUFS, no black, no unplanned white, no frozen spans; pops checked one by one: two camera faults (family shot outside the wall, traveller camera through the loom) fixed and re-rendered, the rest planned (flash, oil drops, Ears jump). flicker.py: no stride pattern; spikes are short caption words, the planned flash, bursts and kick. analyze_pacing.py: 46 beats/min (camera follows cartoon-3d-short holds by Ravin's choice), 2 % still, 23 % fast, mean L* 54.3. 2 fps contact sheet eye-checked and read muted."
+   "evidence": "540p preview rendered in the session (swangle, 3 chunks plus 4 patches), mix muxed: pipeline/remotion/out/preview540.mp4 (not committed). short_qa.py: 2818 frames, 93.933 s, -15.0 LUFS, LRA 2.4, peak -1.6 dBFS, the only silence is the planned 0.87 s beat, no black, no unplanned white, no frozen spans. Pops checked frame by frame: camera outside the family wall and the traveller camera through the loom were fixed and re-rendered; the two left are planned (oil drops 1144, Ears jump 2520). flicker.py: no stride pattern (no broken render tabs); spikes are short caption words, the planned flash, bursts and kick, and crowds walking close past the lens; the cats that sprinted past the lens and respawned at it were fixed and re-rendered. analyze_pacing.py: 46 beats/min (camera follows cartoon-3d-short holds by Ravin's choice, inkbeat target 56 not applied), 2 % still, 23 % fast, mean L* 54.3. 2 fps contact sheet eye-checked and read muted: the story reads without sound."
   },
   {
    "n": "11",
