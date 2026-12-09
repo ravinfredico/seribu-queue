@@ -1,0 +1,70 @@
+{
+ "steps": [
+  {
+   "n": "1",
+   "name": "Facts",
+   "status": "pass",
+   "evidence": "One real fact, opened and listed with its source: Herodotus, Histories 2.66 (household shaves its eyebrows when the cat dies), Perseus/Scaife text URL in pipeline/cats-choose/SCRIPT.md and jobs/cats-choose/sources.md. Everything else is marked fiction."
+  },
+  {
+   "n": "2",
+   "name": "Script",
+   "status": "pass",
+   "evidence": "pipeline/cats-choose/SCRIPT.md approved by Ravin (scriptStatus approved, scriptLocked), used word for word: voice/lines.json texts equal the 32 script lines. Beats: rule, proof, me, clue (cats step aside), rival plan, crisis, mystery beat, Luckily/Unluckily, turn, reveal replaying the clues, callback, final line. ## Jokes list added (13 jokes, one about every 7 s), script lines unchanged."
+  },
+  {
+   "n": "3",
+   "name": "Voice",
+   "status": "pass",
+   "evidence": "Chatterbox (pipeline/tools/expressive_voice.py): voice D raka.wav for NARRATOR, RAKA and KAMOSE (ex + 0.1), adult_natural.wav for SENNU, one emotion per line in voice/lines.json. tighten_voice.py: 93.9 s, 328 words, 3.49 words/s, gaps over 0.25 s 0.00 s besides the 0.94 s silence beat. Whisper (small.en) check on every line, lines 4 7 8 13 15 25 29 re-taken until they matched (29 differs only on the name Kamose). Word timings in voice/words.json. Kokoro clips removed from the branch. A new Kamose voice option (kamose_kid.wav) was sent to Ravin and is not used until he approves."
+  },
+  {
+   "n": "4",
+   "name": "Shot plan",
+   "status": "pass",
+   "evidence": "src/videos/cats/story.ts: 31 shots, every shot and camera key anchored to (line, phrase, occurrence) in words.json, readable pipeline/cats-choose/PLAN.md. White flash + music button after the hook, gold flash on 'throne', crossfades at time jumps, glides of 14-30 f, creeping holds with punch-ins, flip kicks on 5 impacts, rolls, foreground props in 11 shots, reactions 2 f before their word, per-shot lens blur."
+  },
+  {
+   "n": "5",
+   "name": "World",
+   "status": "pass",
+   "evidence": "Clay Egypt in sets.ts with the skill machinery: lights.ts presets (day, golden, indoor, night) with a strong key sun and long soft shadows, two-tone shade.ts, painted canvas textures on every surface (mud brick, plaster, friezes, paving, reed, linen), real building parts (plinths, parapets, spouts, lintels, ladders, roof shades), sight-line culling, sky shader, fog (warm hall haze), far layer (far-bank village, dunes, pyramids), living layer (Nile drift, light shafts, cats), per-shot dressing pass for close and medium framings. Verifier round 9: lighting 8, depth 7.5, textures 7, prop density 7."
+  },
+  {
+   "n": "6",
+   "name": "Characters",
+   "status": "pass",
+   "evidence": "Ravin's exception for this video (8 Dec 2026, recorded on the idea): 3D designer-toy figures in his own style instead of 2D cards (figures.ts), lit by the scene (soft Lambert, cast shadows, world ink), painted faces that act every line, blinks, walk bob, poses, held props. Kamose redesigned so he is clearly not Raka. Portraits in app/renderer/assets/cast/, 9 entries added to config/cast.json with style, episode, source. Verifier round 9: characters 7.5."
+  },
+  {
+   "n": "7",
+   "name": "Post",
+   "status": "pass",
+   "evidence": "Cats.tsx: plain postprocessing EffectComposer inside useFrame(..., 1): RenderPass, InkPass, lens blur, bloom, NEUTRAL tone map, grade, HalfFloat, MSAA 4, pixel values scaled by output height / 1920."
+  },
+  {
+   "n": "8",
+   "name": "Sound",
+   "status": "pass",
+   "evidence": "pipeline/cats-choose/audio/cats_audio.py from the template kit (dsp.py, instruments.py), events.json from the locked picture (scripts/cc_events.mjs), twist music (harp plucks, glock, vibes in D with an Egyptian colour), synthesized SFX on events, silence beat before the reveal, white flash music button, standard mix (music +3 dB, SFX -6 dB, -3 dB duck). Result: -15.00 LUFS, -1.40 dBTP (preview measured -15.0 LUFS, peak -1.6 dBFS)."
+  },
+  {
+   "n": "9",
+   "name": "Look checks",
+   "status": "pass",
+   "evidence": "Stills at every shot middle plus joke, clue and reveal frames (39). Side-by-side sheets vs references/frames and design/style-refs plus Ravin's toy sheets. Independent verifier sub-agents, 9 rounds, round 9 PASS: lighting 8, depth 7.5, textures 7, prop density 7, characters 7.5, composition 7.5; the readability items it listed were fixed after. Day frames mean L* 56.3 at round 5, preview mean L* 54.3. Plausibility: no camera inside geometry after the QA fixes, held props in hands. One still per shot in jobs/cats-choose/stills/ (31)."
+  },
+  {
+   "n": "10",
+   "name": "Preview QA",
+   "status": "pass",
+   "evidence": "540p preview rendered in the session (swangle, 3 chunks + 2 patches), mix muxed. short_qa.py: 2818 frames, 93.933 s, -15.0 LUFS, no black, no unplanned white, no frozen spans; pops checked one by one: two camera faults (family shot outside the wall, traveller camera through the loom) fixed and re-rendered, the rest planned (flash, oil drops, Ears jump). flicker.py: no stride pattern; spikes are short caption words, the planned flash, bursts and kick. analyze_pacing.py: 46 beats/min (camera follows cartoon-3d-short holds by Ravin's choice), 2 % still, 23 % fast, mean L* 54.3. 2 fps contact sheet eye-checked and read muted."
+  },
+  {
+   "n": "11",
+   "name": "Deliver",
+   "status": "pass",
+   "evidence": "jobs/cats-choose: job.json, caption.txt, script.md, sources.md, subtitles.en.srt (32 cues, lines up to 42 characters), stills/, checklist.json, status.json queued."
+  }
+ ]
+}
