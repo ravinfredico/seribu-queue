@@ -90,5 +90,7 @@
   },
   "decidedAt": "2026-12-04T05:52:58.843Z",
   "scriptLocked": true,
-  "scriptDecidedAt": "2026-12-10T07:01:35.659Z"
+  "scriptDecidedAt": "2026-12-10T07:01:35.659Z",
+  "productionClaimedAt": "2026-12-10T07:49:38+00:00",
+  "slug": "midnight-doodles"
 }
