@@ -1,10 +1,10 @@
 {
   "youtube": {
-    "views": 1212,
+    "views": 1213,
     "likes": 19,
     "comments": 1,
     "source": "youtube-api",
-    "fetchedAt": "2026-12-08T08:29:49.885Z"
+    "fetchedAt": "2026-12-10T07:00:36.599Z"
   },
   "history": [
     {
@@ -95,6 +95,13 @@
       "at": "2026-12-08T08:29:49.885Z",
       "platform": "youtube",
       "views": 1212,
+      "likes": 19,
+      "comments": 1
+    },
+    {
+      "at": "2026-12-10T07:00:36.599Z",
+      "platform": "youtube",
+      "views": 1213,
       "likes": 19,
       "comments": 1
     }
