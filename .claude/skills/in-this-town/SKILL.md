@@ -1,6 +1,6 @@
 ---
 name: in-this-town
-description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and an ending from one of five engines (twist, loophole, mystery, escalation, horror-lite), an everyday town or a whole new world, a look set per idea and word-by-word captions. Style is set per idea (default blocky 3D). Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
+description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and an ending from one of five engines (twist, loophole, mystery, escalation, horror-lite), an everyday town or a whole new world, a storyline modelled on a well-known anime arc (new names and characters), the Cats Choose look (3D clay world, 3D designer-toy characters) with smooth motion, and word-by-word captions. Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
 ---
 
 # In This Town
@@ -26,8 +26,8 @@ the only shapes allowed: section 2 lists five engines.
    stories, never a separate safety-tip format. Some ideas, not all.
 3. Not everything is an everyday town. Only test-week controls must be everyday, everything else mixes worlds.
 4. New worlds include real historical ages and real countries today, not only fantasy (section 1).
-5. The world is always 3D. 2D characters only inside a 3D world, never 2D in 2D.
-6. His pick "2D cartoon characters in a painted 3D world" (the mromidev look) should appear regularly.
+5. The world is always 3D (still true, see item 17 for the look).
+6. (Replaced 10 Dec 2026 by item 17.) His earlier pick was "2D cartoon characters in a painted 3D world".
 7. Avoid the "family member secretly sacrificed for me" twist, it got skipped repeatedly.
 8. Never reuse a premise he skipped (status "skipped" in ideas/). Pitch fresh.
 9. He approves every idea and every script himself. New ideas stay "new".
@@ -43,7 +43,7 @@ the only shapes allowed: section 2 lists five engines.
 13. **The narrator must have feeling (4 Dec 2026). No robotic voices, ever (7 Dec 2026).** Kokoro's flat delivery was
     rejected, and so were Chatterbox clones of Kokoro clips ("super bot"). Ravin picked voice D (pipeline/tools/voices/
     raka.wav) as THE voice. Use section 6 "Voice". Never use Kokoro, not even to make reference clips.
-14. **Characters are ALWAYS 2D in a 3D world (4 Dec 2026).** Every episode: flat 2D cartoon characters (the
+14. **(Replaced by item 17 on 10 Dec 2026, kept for history.) Characters are ALWAYS 2D in a 3D world (4 Dec 2026).** Every episode: flat 2D cartoon characters (the
     cartoon-3d-short toon.ts bean heads and stick limbs, plum ink, cast.ts billboards lit by cardshade.ts) standing in a
     rich 3D world, like his references. The idea's "style" now sets the WORLD's look only (knitted, clay, blocky, felt,
     comic-book, painted, ...) and the characters' outfits and palette. Never 3D-mesh characters.
@@ -54,7 +54,51 @@ the only shapes allowed: section 2 lists five engines.
     take from inkbeat: the word-anchored plan, its look rules (crisp not milky, mean L* 50 to 54 on day frames, a clear
     key light with definite shadows, warm against cool in every frame, coloured shadows, no grain, at least 12 props in
     every framing, real scale), the physical plausibility checks, the determinism rules and its QA scripts
-    (flicker.py, analyze_pacing.py, a 2 fps contact sheet and a muted read). Section 7 lists where.
+    (flicker.py, analyze_pacing.py, a 2 fps contact sheet and a muted read). Section 7 lists where. Since 10 Dec 2026
+    our characters are 3D toy figures (item 17), so inkbeat's 3D character rigging notes may be used for them where
+    they help, everything else in this item stands.
+16. **Anime storylines (Ravin, 10 Dec 2026): "change the idea into anime based storyline, copy the storyline without
+    using the same name or characters but feel same".** Every new idea is modelled on the storyline of one well-known
+    anime (series, arc or film) and keeps its emotional shape: the same kind of hero, rival or mentor dynamic, the same
+    turning points and the same feeling at the end, squeezed into one short. Write it into the idea's "inspiredBy":
+    {"anime": title, "beats": the storyline beats borrowed, in one or two sentences}, so Ravin sees what it echoes.
+    Rules for the copy:
+    - New names for everyone and everything (people, places, powers, objects, groups). Raka plays the hero role.
+    - New character designs in our toy style (item 17). No signature costume, hairstyle, colours, mark or prop that
+      would make a viewer name the original character.
+    - No quoted lines, catchphrases, attack names, theme songs or title text from the anime. Write every line fresh.
+    - Never name the anime in the video, the caption or the hashtags.
+    - The story still opens with one rule ("In this town, ..." or "In this world, ...") that carries the anime's premise,
+      keeps an engine from section 2, the jokes in 4b and 1 or 2 real sourced facts.
+    - Anime feel on screen: big reaction beats (sweat drop, sparkle eyes, speed lines, a dramatic zoom on a face),
+      an inner-voice line or two, a quiet emotional beat before the turn, done as effect cards and camera moves in the
+      3D toy world.
+    - Vary the anime between ideas (shonen, slice of life, sports, school, fantasy, isekai, mystery, Ghibli-style films)
+      and never base two ideas in a row on the same one. Keep it family friendly: no gore, no fan service.
+17. **One look for every video (Ravin, 10 Dec 2026): "use the 3d for Cats Choose sets for every video now".** Every
+    episode uses the look of "In This Town: The Cats Choose" (src/videos/cats): a matte 3D clay world (clayTex
+    surfaces, museum-figurine feel, soft warm sun with long shadows, the full lights, paint, ink, lens blur, bloom and
+    grade chain) and 3D designer-toy characters in Ravin's own vinyl-toy style (src/videos/cats/figures.ts Figure: an
+    oversized round matte head, small rounded ears, a tiny body under a wide flared robe or outfit to the ground,
+    little dark shoes, a painted minimal face with slit or dot eyes, tiny mouth, tilting brows and round rosy cheeks,
+    bold simple hats, accent palette cream #FFF6E2, gold #F5BA1F, red #BB3226, navy #203a6f). Animals get the same
+    chunky toy look (figures.ts CatCrowd, EarsFig). Start every episode by copying src/videos/cats, then rebuild the
+    sets, outfits, hats and props for the new story and place (the materials and figure proportions stay, the world
+    and costumes change). Item 14's 2D cards are no longer used.
+18. **Smooth movement (Ravin, 10 Dec 2026).** Nothing on screen may snap inside a shot. Use
+    pipeline/remotion/src/lib/smoothMotion.ts in every stage.ts:
+    - Pose changes (arms, lean, tilt, look, nod, pitch, crown, held-item arm angles, animal modes) go through poseAt()
+      key poses with an 8 frame smootherstep blend (5 to 6 for a quick reaction, 10 to 14 for a slow emotional move).
+      Never write `f >= X ? a : b` for a transform value. Expressions may swap the face decal, paired with a small nod
+      or squash so the swap reads as acting.
+    - Walks use walkAt(): eased start and stop, step phase tied to distance (no foot sliding), stride ramped in and out,
+      gaitBob() (sin squared) in place of an abs(sin) bounce. Crowds use the same gait with a per-member phase.
+    - Turns use turnTo() over 8 to 14 frames. Hops and jumps use hopAt() (anticipation, arc, landing squash).
+    - Every figure on screen breathes and shifts weight with idle() during holds. No frozen figure for 4 frames or more.
+    - No teleport inside a shot: if someone changes place, show the move or cut.
+    - Everything stays a pure function of the frame (determinism), no state carried between frames.
+    - QA: motionPops() over every shot, sampling each figure's position, yaw, arm angles, lean and squash (limit 0.12
+      per frame, squash 0.3, cut frames excluded), must return no pops. Record the result in checklist.json step 6.
 
 ## 1. The rule (the premise)
 - Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.
@@ -66,7 +110,7 @@ the only shapes allowed: section 2 lists five engines.
     series note asked for this. A new world can also be a real historical age (ancient Egypt, a medieval village,
     Victorian London, the 1920s) or a real country today (Japan, Morocco, Brazil, ...) with the magic rule added
     (Ravin, 3 Dec 2026). Real times and places are drawn with researched, respectful details, never stereotypes. Worlds are ORIGINAL: genres are fine, franchise names, characters, designs, logos,
-    places and plots (Star Wars, Dune, Avengers, ...) are never used.
+    places and titles (Star Wars, Dune, Avengers, ...) are never used. Since 10 Dec 2026 the STORYLINE follows a well-known anime arc retold with new names and characters (section 0 item 16), nothing else from the original is used.
 - The rule must carry a hidden consequence the audience will not see coming. Test: can you write the twist from the
   rule alone? If not, the rule is too thin. If the twist is obvious from line 1, it is too thin too.
 - Good rule shapes: "every time X happens, you get/lose Y", "everyone has a Z, except...", "you can see A, but not B",
@@ -168,18 +212,20 @@ Score each 0 to 10, total = weighted average:
 - Shareability: who would you send this to? (x1)
 Each idea JSON adds: "rule", "engine" ("twist", "loophole", "mystery", "escalation" or "horror-lite"), "world"
 ("everyday" or "new world"), "setting", "rakaRole", "opening" ("rule" or "image"), "twist" (the ending in one sentence, hidden from the hook),
-"clues" (list), "finalLine", "shareReason". Reject ideas whose twist is guessable from the rule.
+"clues" (list), "finalLine", "shareReason", "inspiredBy" ({"anime", "beats"}, section 0 item 16). Reject ideas whose twist is guessable from the rule.
 Every idea also names its look, so Ravin sees the style before approving:
-- "style": short label for the WORLD (characters are always 2D cards, section 0 item 14), e.g. "blocky 3D", "painted 3D", "3D toon", "3D clay",
-  "knitted 3D", "felt 3D", "low-poly 3D", "voxel 3D". Pick the style that serves this story best and vary it between episodes.
+- "style": always "3D clay world, designer-toy 3D characters" (section 0 item 17, Ravin 10 Dec 2026). What varies is
+  the place, the palette of the world and the costumes.
 - **No "2D in 2D" (Ravin, 3 Dec 2026): the world is always 3D.** 2D characters (flat cartoon, chalk, paper cutout,
-  doodle) are allowed only standing in a 3D world (the cartoon-3d-short look). Never a fully flat 2D world or backdrop.
-- "styleNotes": one sentence on palette, materials and why the style fits the rule.
-- "cast": [{"name","role","look"}] for Raka and every new character, "look" in a few words in that style.
+  doodle) are allowed only standing in a 3D world (the cartoon-3d-short look). Never a fully flat 2D world or backdrop. (Since 10 Dec 2026 characters are 3D toy figures, item 17.)
+- "styleNotes": one sentence on the world's palette and set pieces in matte clay, and the toy outfits and hats.
+- "cast": [{"name","role","look"}] for Raka and every new character, "look" in a few words as a designer-toy figure.
 If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only fill it when it is empty.
 
 ## 6. Look and production
-- **Style: the idea's "style", "styleNotes" and "cast"** decide the world's look and the characters' outfits and palette. Characters are always flat 2D cards lit by the scene (section 0 item 14), the world is in the idea's style. The world is always 3D (no "2D in 2D").
+- **Style (10 Dec 2026): the Cats Choose look for every episode** (section 0 item 17): copy src/videos/cats, matte clay
+  world, 3D designer-toy characters from figures.ts, smooth motion with src/lib/smoothMotion.ts (item 18). The idea's
+  "styleNotes", "environment" and "cast" set the place, palette and costumes. The older default below is history.
   If the idea has no style, use the default blocky 3D town (design/style-samples/round2/blocky.html): rounded box
   characters with a drawn face decal, bright saturated houses, brick paths, trees, sky gradient, strong sun with soft
   shadows, warm grade. Raka is redrawn in the episode's style. Write "style" into job.json and into every new
@@ -270,8 +316,9 @@ The numbers are cartoon-3d-short SKILL.md "Pipeline" steps, with this skill's ad
      build.ts real building parts and kit props with sight-line culling.
    - world.ts sky shader, fog in the horizon colour, a far background layer, one living layer.
    - Set dressing minimums from section 6 (8 to 15 props per set, light pools, light shafts or glow where they fit).
-6. **Characters**: flat 2D cards (toon.ts, cast.ts, cardshade.ts) dressed in the idea's style, lit by the scene light (cardshade.ts or the style's equivalent), never
-   emissive or unlit. Blinks, walk cycles, faces that act every line. Portraits saved for config/cast.json.
+6. **Characters**: 3D designer-toy figures from src/videos/cats/figures.ts (section 0 item 17) in new costumes for the
+   story, lit by the scene and casting shadows, never unlit. Blinks, walk cycles, faces that act every line.
+   Smooth motion per section 0 item 18, evidence: the motionPops() result (zero pops). Portraits saved for config/cast.json.
 7. **Post**: the skill's composer chain in a plain postprocessing EffectComposer inside useFrame(..., 1): ink (outlines
    on 3D geometry, adapted to the style), lens blur, bloom, neutral tone map, grade, MSAA. Pixel values scale with
    output height / 1920. All of them in every style.
