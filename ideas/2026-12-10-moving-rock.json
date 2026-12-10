@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-10-moving-rock",
+  "title": "Who Moved the Elf Rock?",
+  "rule": "In this Icelandic town, every rock has a tiny owner, and they never forgive.",
+  "engine": "mystery",
+  "world": "new world",
+  "environment": "A small Icelandic fishing town in tilt-shift miniature 3D: a black-sand beach with puffins, a steaming hot pool, a red church on a lava hill, a fish shop with a whale weather vane, the school football pitch with a mossy boulder behind the goal, and the mayor's karaoke bar with a speaker on the roof.",
+  "setting": "country: Iceland",
+  "rakaRole": "suspect, Raka has to clear his own name",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking, adult_natural.wav for the mayor",
+  "rakaVoice": "raka",
+  "pitch": "The giant mossy rock behind the school moved ten metres overnight, and since then everyone's socks are wet and every kettle boils over. The whole town blames Raka, who once kicked a pebble, so he has one day to find who really moved it.",
+  "hook": "In this town, every rock has a tiny owner. Somebody moved the big one.",
+  "twist": "Nobody moved the rock: its tiny owner moved it himself to get away from the mayor's new rooftop karaoke speaker, and the bad luck stops when the mayor stops singing.",
+  "clues": [
+    "Tiny footprints in the moss lead away from the rock, not toward it",
+    "The rock's new spot is exactly as far from the karaoke speaker as it can be",
+    "Bad luck gets worse every night at 9, when karaoke starts",
+    "A tiny pair of earmuffs is stuck in the moss",
+    "The puffins have all moved to the other end of the beach too"
+  ],
+  "finalLine": "Case closed. Quietly.",
+  "shareReason": "A cosy mystery with a real fact that sounds made up: Iceland has delayed roads over elf homes.",
+  "style": "tilt-shift miniature 3D",
+  "styleNotes": "A model-railway Iceland seen through a tilt-shift lens: black sand, green moss and red roofs, low golden winter sun with very long shadows, steam from the hot pool catching the light, the 2D characters in chunky woollen jumpers with snowflake patterns.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, the main suspect",
+      "look": "2D Raka in a patterned wool jumper, wellies, a notebook"
+    },
+    {
+      "name": "Mayor Sigga",
+      "role": "karaoke-obsessed mayor, comic",
+      "look": "2D, sequinned cape over a fishing jacket, microphone always in hand"
+    },
+    {
+      "name": "Old Gunnar",
+      "role": "suspect, fisherman who complains the rock blocks his view",
+      "look": "2D, yellow oilskins, pipe, very big beard"
+    },
+    {
+      "name": "Freyja",
+      "role": "suspect, the football captain who wanted a bigger pitch",
+      "look": "2D, goalkeeper gloves, red braid, muddy knees"
+    },
+    {
+      "name": "Mr Patel",
+      "role": "suspect, the new geology teacher with a wheelbarrow",
+      "look": "2D, hiking boots, magnifying loupe, rock-collection waistcoat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 7.8,
+  "scoreNotes": "Hook 8, twist 7.5 (fair mystery solvable one beat before Raka from the karaoke clue), stakes 7 (school and town blame), visual variety 8.5, shareability 9. About 9 joke spots: wet socks curse, kettles boiling over, the mayor's karaoke, puffins moving out, Gunnar's view complaint, the real elf-road fact, tiny earmuffs, the mayor told to stop singing, the quiet final line.",
+  "sources": [
+    {
+      "fact": "Iceland's Public Roads Administration has sometimes delayed or rerouted road construction to avoid what locals believe are elf homes, and in a 2007 University of Iceland survey 62 percent thought elves at least might exist.",
+      "url": "https://www.nbcnews.com/news/world/icelands-hidden-elves-delay-road-projects-flna2d11792552"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-10T00:46:06Z"
+}

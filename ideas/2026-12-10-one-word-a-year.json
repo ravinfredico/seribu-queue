@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-10-one-word-a-year",
+  "title": "The Dog That Saved His Words",
+  "rule": "In this town, every pet gets to say one word a year, on New Year's Eve.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "An everyday town in painted 3D on New Year's Eve: a narrow family house with a creaky staircase and a glowing night-light, a pet shop selling tiny microphones, a vet's waiting room full of animals rehearsing, a snowy park with fireworks stalls, and the town square where pets line up at midnight with their owners holding their breath.",
+  "setting": "global",
+  "rakaRole": "older Raka looking back",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "Every pet in town spends its one word a year on 'food', 'walk' or 'squirrel', but Raka's dog Biscuit has stayed silent for nine years. Everyone says he is broken, and this New Year's Eve, Biscuit finally opens his mouth.",
+  "hook": "In this town, pets get one word a year. My dog has saved nine.",
+  "twist": "Biscuit's nine words are 'You can turn the light off now. I'm not scared', and Raka realises the dog was never afraid of the dark: he whimpered every night so Raka never had to admit that he was.",
+  "clues": [
+    "Raka leaves the hall light on 'for Biscuit' every night",
+    "Biscuit only whimpers on nights after a scary film or a thunderstorm",
+    "Biscuit sleeps soundly in the dark garden shed on summer afternoons",
+    "Biscuit stops whimpering the moment Raka's door is open a crack",
+    "Biscuit always lies down between Raka's bed and the door"
+  ],
+  "finalLine": "Light off. Night, Biscuit.",
+  "shareReason": "Everyone who ever kept a night-light 'for the dog' or 'for a little brother' will feel seen and send it to them.",
+  "style": "painted 3D",
+  "styleNotes": "The mromidev painted 3D look in winter: warm lamplight pools against blue snow, painted brick and wallpaper textures, firework glow on every window, so the small night-light reads as the emotional motif.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, grown up looking back at age 9 to 18",
+      "look": "2D Raka, striped pyjamas as a kid, a scarf and backpack as a teen"
+    },
+    {
+      "name": "Biscuit",
+      "role": "the silent old dog",
+      "look": "2D, scruffy golden mutt, one ear up, grey muzzle by the end"
+    },
+    {
+      "name": "Mrs Okafor",
+      "role": "neighbour whose parrot wastes its word on rude ones",
+      "look": "2D, bright headwrap, parrot on her shoulder with a speech bubble"
+    },
+    {
+      "name": "Tomás",
+      "role": "best friend whose cat says 'no' every year",
+      "look": "2D, braces, puffy jacket, a grumpy grey cat in his arms"
+    },
+    {
+      "name": "Dr Lind",
+      "role": "deadpan vet who has heard every word",
+      "look": "2D, green scrubs, clipboard, earmuffs on New Year's Eve"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.2,
+  "scoreNotes": "Hook 9, twist 8 (reframes five visible clues, no sacrifice twist), stakes 8 (family and pet), visual variety 7.5, shareability 9. About 9 joke spots: pets wasting their word ('squirrel'), the parrot's word bleeped, the cat's yearly 'no', the deadpan vet, a goldfish that says nothing, the real fact that dogs respond to about 89 words, Raka guessing what nine words could be, the town holding its breath. Last 12 s stay clean for the reveal.",
+  "sources": [
+    {
+      "fact": "A Dalhousie University study of 165 dogs (2021) found dogs respond to an average of 89 words and phrases, mostly commands.",
+      "url": "https://www.dal.ca/news/2021/12/17/fido-may-know-more-than-you-think--dalhousie-researchers-discove.html"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-10T00:46:06Z"
+}
