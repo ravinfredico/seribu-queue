@@ -1,0 +1,209 @@
+{
+ "voices": {
+  "NARRATOR": "raka",
+  "RAKA": "raka",
+  "MAYOR": "adult_natural"
+ },
+ "say": {
+  "4B": "four B"
+ },
+ "seed": 7,
+ "lines": [
+  {
+   "who": "NARRATOR",
+   "text": "In this town, every doodle comes alive at midnight.",
+   "ex": 0.95,
+   "pause": 0.15,
+   "dir": "excited hook, wonder"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Priya's unicorn trots to school on its own.",
+   "ex": 0.8,
+   "pause": 0.12,
+   "dir": "bright, a little smug"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Ben's race car parks itself in the teacher's spot.",
+   "ex": 0.8,
+   "pause": 0.2,
+   "dir": "cheeky, grin on 'teacher's spot'"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Raka is the worst drawer in Class 4B.",
+   "ex": 0.6,
+   "pause": 0.2,
+   "dir": "deadpan, honest"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "On Monday, in maths, he doodles a potato. With legs.",
+   "ex": 0.7,
+   "pause": 0.12,
+   "dir": "storytelling, deadpan tag on 'With legs'"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "At midnight, the potato climbs out of his notebook.",
+   "ex": 0.75,
+   "pause": 0.1,
+   "dir": "hushed then lively"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "It eats every snack in the house.",
+   "ex": 0.85,
+   "pause": 0.2,
+   "dir": "mock horror"
+  },
+  {
+   "who": "RAKA",
+   "text": "Okay. I can fix this.",
+   "ex": 0.65,
+   "pause": 0.15,
+   "dir": "nervous, talking himself up"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Tuesday, he draws a cat, to catch the potato.",
+   "ex": 0.75,
+   "pause": 0.12,
+   "dir": "brisk, hopeful"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "His cats always come out wrong. This one is three metres tall, with six legs.",
+   "ex": 0.8,
+   "pause": 0.12,
+   "dir": "deadpan build to big"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "It chases the potato into the bakery. Through the bakery wall.",
+   "ex": 0.9,
+   "pause": 0.15,
+   "dir": "excited, crash"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Wednesday, he draws a dog, to chase the cat.",
+   "ex": 0.75,
+   "pause": 0.12,
+   "dir": "brisk, worried"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The dog is the size of a bus. When it barks, the church bells ring.",
+   "ex": 0.9,
+   "pause": 0.15,
+   "dir": "big, amazed"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Thursday, he draws an eraser. To erase all of it.",
+   "ex": 0.75,
+   "pause": 0.2,
+   "dir": "determined"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Luckily, the eraser rubs out the dog. And the cat.",
+   "ex": 0.7,
+   "pause": 0.2,
+   "dir": "relieved, upbeat"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Unluckily, it doesn't stop.",
+   "ex": 0.5,
+   "pause": 0.15,
+   "dir": "deadpan"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The bus stop. The school. Half of the town hall.",
+   "ex": 0.95,
+   "pause": 0.15,
+   "dir": "rising panic"
+  },
+  {
+   "who": "MAYOR",
+   "text": "Who drew that?!",
+   "ex": 0.9,
+   "pause": 0.2,
+   "dir": "outraged shout"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Wait. How do you stop an eraser?",
+   "ex": 0.65,
+   "pause": 0.15,
+   "dir": "puzzled, mystery beat"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "You see, before rubber erasers, people rubbed out pencil marks with bread. Real bread.",
+   "ex": 0.7,
+   "pause": 0.12,
+   "dir": "explaining, amused on 'Real bread'"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "So Raka draws the biggest loaf of bread in history.",
+   "ex": 0.85,
+   "pause": 0.12,
+   "dir": "proud, epic"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "At midnight, it rolls down the hill and rubs the eraser away. Crumb by crumb.",
+   "ex": 0.85,
+   "pause": 0.12,
+   "dir": "epic, triumphant"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "The whole town cheers.",
+   "ex": 0.9,
+   "pause": 0.8,
+   "dir": "joyful, then the silence beat"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "Then the potato wakes up. And sees the bread.",
+   "ex": 0.55,
+   "pause": 0.12,
+   "dir": "hushed, ominous"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "One bite. Ten bites. The potato grows with every crumb.",
+   "ex": 0.9,
+   "pause": 0.12,
+   "dir": "building panic"
+  },
+  {
+   "who": "NARRATOR",
+   "text": "By morning, a potato the size of a mountain is sitting on the town hall.",
+   "ex": 0.85,
+   "pause": 0.2,
+   "dir": "awed, deadpan wonder"
+  },
+  {
+   "who": "MAYOR",
+   "text": "New rule, Raka. Pens only.",
+   "ex": 0.5,
+   "pause": 0.3,
+   "dir": "stern, exhausted"
+  },
+  {
+   "who": "RAKA",
+   "text": "Pens can't be erased.",
+   "ex": 0.65,
+   "pause": 0.12,
+   "dir": "slow realisation, ominous grin"
+  }
+ ]
+}

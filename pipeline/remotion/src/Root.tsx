@@ -9,6 +9,7 @@ import { FTierBShort, FTIERB_FRAMES } from "./videos/ftierb/FTierB";
 import { ExceptMeCast, SHEET_W, SHEET_H } from "./videos/exceptme/CastSheet";
 import { CatsChooseShort, CATS_FRAMES } from "./videos/cats/Cats";
 import { ExceptMeShort, EXCEPTME_FRAMES } from "./videos/exceptme/ExceptMe";
+import { MidnightDoodlesShort, DOODLES_FRAMES } from "./videos/doodles/Doodles";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -21,6 +22,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="FTierBShort" component={FTierBShort} durationInFrames={FTIERB_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="ExceptMeShort" component={ExceptMeShort} durationInFrames={EXCEPTME_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="ExceptMeCast"component={ExceptMeCast} durationInFrames={1} fps={30} width={SHEET_W} height={SHEET_H} />
+    <Composition id="MidnightDoodlesShort" component={MidnightDoodlesShort} durationInFrames={DOODLES_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="CatsChooseShort" component={CatsChooseShort} durationInFrames={CATS_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

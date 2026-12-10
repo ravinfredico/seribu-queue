@@ -1,0 +1,70 @@
+{
+ "steps": [
+  {
+   "n": "1",
+   "name": "Facts",
+   "status": "pass",
+   "evidence": "One real fact, sources opened when the idea was written and listed in pipeline/midnight-doodles/SCRIPT.md and jobs/midnight-doodles/sources.md: bread was used to rub out pencil marks before rubber erasers (IEEE Spectrum, Snopes). Everything else is marked fiction."
+  },
+  {
+   "n": "2",
+   "name": "Script",
+   "status": "pass",
+   "evidence": "pipeline/midnight-doodles/SCRIPT.md approved by Ravin (scriptStatus approved, scriptLocked, 10 Dec 2026), used word for word: voice/lines.json texts equal the 28 script lines (checked by script, 0 diffs). Beats: rule, proof x2, me, escalation night by night, Luckily/Unluckily, reaction, mystery beat (Wait...?), You see with the real fact, bigger fix, biggest image, callback final line. ## Jokes list added below the script (19 jokes, about one every 3.7 s) plus voice directions, script lines unchanged."
+  },
+  {
+   "n": "3",
+   "name": "Voice",
+   "status": "pass",
+   "evidence": "Chatterbox via pipeline/tools/expressive_voice.py: voice D raka.wav for NARRATOR and RAKA (ex + 0.1), adult_natural.wav for MAYOR PLUM, one emotion per line in voice/lines.json. tighten_voice.py: 70.81 s, 254 words, 3.59 words/s, gaps over 0.25 s 0.00 s besides the 0.83 s silence beat (voice/pace.txt). Whisper small.en check on every line (voice/check.txt): lines 4, 6, 17, 19, 20, 25, 27 re-taken until they matched; 9 and 24 differ only by digits (3 metres, 10 bites). Word timings in voice/words.json. No Kokoro."
+  },
+  {
+   "n": "4",
+   "name": "Shot plan",
+   "status": "pass",
+   "evidence": "src/videos/doodles/story.js: 28 shots, every shot start and beat anchored to (line, word) in words.json (F table), readable pipeline/midnight-doodles/PLAN.md. White flash + music button after the hook (f79), gold/white flashes on the wall crash, the bread rub and the morning; crossfades at time and place jumps; glides; delayed camera moves on the hook, the drawing close-up, the bark and the potato; every hold creeps with 0.6 %/f punch-ins after kicks; 11 flip kicks; 4-4.5 degree rolls; foreground props (bush, pencil cup, mug, lamp post, fence) in 6 shots plus set props framing others; reactions 0-3 f before their word; per-shot lens blur. Framing checked numerically for every shot (subject on screen) with a projection script."
+  },
+  {
+   "n": "5",
+   "name": "World",
+   "status": "pass",
+   "evidence": "world.js, 3D toon town in the skill's machinery: LIGHTS presets day/night/dawn/class/kitchen/study with a strong key (sun or moon) and long soft PCF shadows, cool hemisphere fill, warm-vs-blue split; MeshToon two-tone shading; painted canvas textures on every surface (plaster, bricks, stone, roof tiles, planks, asphalt with seams, tiles, grass, notebook paper); real building parts (plinths, cornices, sills, hoods, chimneys + pots, steps, columns, pediments, belfry with swinging bells, clock tower); code-built props (CC0 not needed, idea assets: code shapes) such as lamps with light pools, trees, fences, flowers, bins, bus, bus stop, playground, desks, chalkboard, posters, globe, fridge, crayons, candle, easel; sky shader, stars, moon/sun disc, fog in the horizon colour, far layer (hill ring, far roofs, windmill hill); living layer (chimney smoke, windmill, leaf sway, crowds). Erased places become ruled notebook paper. Verifier round 2: lighting 7, depth 7, textures 7, prop density 7."
+  },
+  {
+   "n": "6",
+   "name": "Characters",
+   "status": "pass",
+   "evidence": "Flat 2D cards per in-this-town section 0 item 14 (the idea pitched 3D toon townsfolk on 3 Dec, before that rule, so people are 2D toon cards and the style sets the world): cast.ts on the skill's toon.ts bean bodies with plum ink (Raka with pencil behind his ear, Priya, Ben, Mayor Plum, Mr. Osei, the 18th-century artist, townsfolk), doodle.ts crayon cards (potato, six-legged cat, bus-sized dog, eraser, giant loaf, unicorn, race car) whose lines boil every 4 frames. Cards tinted by each light preset (the except-me cardshade equivalent, never emissive) and cast real card shadows (alpha depth material) plus contact blobs. Blinks, breathing, walk cycles, squash-and-stretch reactions, faces that change per line, chomps, barks, erasing. 13 portraits in app/renderer/assets/cast/, entries added to config/cast.json with style, episode, source. Verifier: characters 8."
+  },
+  {
+   "n": "7",
+   "name": "Post",
+   "status": "pass",
+   "evidence": "Doodles.tsx: plain postprocessing EffectComposer inside useFrame(..., 1): RenderPass, InkPass (world only, cards on NOINK), LensBlur pre + main (DOF per shot), Bloom (threshold 1.0, 6 levels), NEUTRAL tone map, GradeEffect (day / golden by light), HalfFloat, MSAA 4, bloom mip size scaled to output height / 1920."
+  },
+  {
+   "n": "8",
+   "name": "Sound",
+   "status": "pass",
+   "evidence": "pipeline/midnight-doodles/audio/midnight_audio.py from the template kit (dsp.py, instruments.py), events.json from the locked picture (scripts/md_events.mjs reading story.js EVENTS). Escalation music: a march in F that adds a layer every night (plucks + glock, + snare, + tuba and horns, + cymbals and timpani), bread fanfare, creeping tuba for the potato, full-band button on the last word; clock strike on 'midnight'; white flash music button; silence beat 57.21-57.91 s before 'Then the potato wakes up'; synthesized SFX on word anchors (pencil scratches, chomps, crash, bark, church bells, eraser rubs, poofs, cheer, bites). Standard mix: music +3 dB, SFX -6 dB, voice unchanged, -3 dB duck. Result -15.00 LUFS, -1.34 dBTP, 70.833 s (2125 frames)."
+  },
+  {
+   "n": "9",
+   "name": "Look checks",
+   "status": "pass",
+   "evidence": "Stills of every shot middle plus hook, clue, joke and reveal frames (out/doodles r1-r4, about 70 stills). Side-by-side sheets with templates/scripts/sbs_sheet.py against references/frames and design/style-refs/ravin-2026-12-04. Independent verifier sub-agent (did not build it): round 1 FAIL (composition 6), fixes applied (camera moves, tree moved, interiors dimmed and dressed, eraser and Raka reframed), round 2 PASS: lighting 7, depth 7, textures 7, prop density 7, characters 8, composition 7; its extra items (paper through Raka in shot 11, Raka at frame edge in shot 7, shot 15 overlap, study too hot) were fixed after. Inkbeat look: day frames mean L* 50.5 (stills of shots 1-4, 8, 11, 13), every framing dressed with 12+ props in the town and class sets. Plausibility: verifier saw no camera inside geometry, nothing through walls, props held. One still per shot in jobs/midnight-doodles/stills/ (28)."
+  },
+  {
+   "n": "10",
+   "name": "Preview QA",
+   "status": "pass",
+   "evidence": "540p preview of the whole video rendered in the session (swangle, 4 chunks, concurrency 2, plus a patch for shot 6), mix muxed: pipeline/remotion/out/doodles/preview540.mp4 (not committed). short_qa.py: 2125 frames, 70.833 s, -15.0 LUFS, LRA 3.3, peak -1.3 dBFS, the only silence is the planned 0.66 s beat, no black, no unplanned white, no frozen spans, 1 held frame; pops at 1025 and 2107 checked frame by frame: both planned squash-and-hop reactions. The 2 fps contact sheet and muted read showed one continuity glitch (shot 6 glided from shot 5 and the potato vanished for a few frames): fixed with a cut and re-rendered. flicker.py: no stride pattern (no broken render tabs); spikes are the doodle line boil, crossfades, the flash and fx bursts. analyze_pacing.py: 71.2 beats/min, 5 % still, 26 % fast, 24 hard cuts, mean L* 46.0 (mostly night). The story reads without sound. The 2K render stays on Ravin's RTX."
+  },
+  {
+   "n": "11",
+   "name": "Deliver",
+   "status": "pass",
+   "evidence": "jobs/midnight-doodles: job.json, caption.txt, script.md, sources.md, subtitles.en.srt (28 cues, lines up to 42 characters), stills/ (28), checklist.json, status.json queued."
+  }
+ ]
+}

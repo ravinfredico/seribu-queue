@@ -1,0 +1,28 @@
+00 1.00 ok    | In this town, every doodle comes alive at midnight. | In this town, every doodle comes alive at midnight!
+01 1.00 ok    | Priya's unicorn trots to school on its own. | Priya's unicorn trots to school on its own.
+02 1.00 ok    | Ben's race car parks itself in the teacher's spot. | Ben's race car parks itself in the teacher's spot.
+03 1.00 ok    | Raka is the worst drawer in Class 4B. | Raka is the worst drawer in Class 4B.
+04 1.00 ok    | On Monday, in maths, he doodles a potato. With legs. | On Monday, in maths, he doodles a potato with legs.
+05 1.00 ok    | At midnight, the potato climbs out of his notebook. | At midnight, the potato climbs out of his notebook.
+06 1.00 ok    | It eats every snack in the house. | It eats every snack in the house.
+07 1.00 ok    | Okay. I can fix this. | Okay, I can fix this.
+08 1.00 ok    | Tuesday, he draws a cat, to catch the potato. | Tuesday, he draws a cat to catch the potato.
+09 0.80 CHECK | His cats always come out wrong. This one is three metres tall, with six legs. | His cats always come out wrong. This one is 3 meters tall, with 6 legs.
+10 1.00 ok    | It chases the potato into the bakery. Through the bakery wall. | It chases the potato into the bakery, through the bakery wall.
+11 1.00 ok    | Wednesday, he draws a dog, to chase the cat. | Wednesday he draws a dog to chase the cat.
+12 1.00 ok    | The dog is the size of a bus. When it barks, the church bells ring. | The dog is the size of a bus when it barks the church bell's ring.
+13 1.00 ok    | Thursday, he draws an eraser. To erase all of it. | Thursday he draws an eraser to erase all of it.
+14 1.00 ok    | Luckily, the eraser rubs out the dog. And the cat. | Luckily, the eraser rubs out the dog and the cat.
+15 1.00 ok    | Unluckily, it doesn't stop. | Unluckily, it doesn't stop.
+16 1.00 ok    | The bus stop. The school. Half of the town hall. | the bus stop, the school, half of the town hall.
+17 1.00 ok    | Who drew that?! | Who drew that?
+18 1.00 ok    | Wait. How do you stop an eraser? | Wait, how do you stop an eraser?
+19 1.00 ok    | You see, before rubber erasers, people rubbed out pencil marks with bread. Real bread. | You see, before rubber erasers, people rubbed out pencil marks with bread. Real bread.
+20 1.00 ok    | So Raka draws the biggest loaf of bread in history. | So, Raka draws the biggest loaf of bread in history!
+21 1.00 ok    | At midnight, it rolls down the hill and rubs the eraser away. Crumb by crumb. | at midnight. It rolls down the hill and rubs the eraser away. Crumb by crumb.
+22 1.00 ok    | The whole town cheers. | The whole town cheers!
+23 1.00 ok    | Then the potato wakes up. And sees the bread. | Then the potato wakes up and sees the bread.
+24 0.80 CHECK | One bite. Ten bites. The potato grows with every crumb. | 1 bite, 10 bites, the potato grows with every crumb.
+25 1.00 ok    | By morning, a potato the size of a mountain is sitting on the town hall. | By morning, a potato the size of a mountain is sitting on the town hall.
+26 1.00 ok    | New rule, Raka. Pens only. | New rule. Raka. Pens only.
+27 1.00 ok    | Pens can't be erased. | Pens can't be erased.
