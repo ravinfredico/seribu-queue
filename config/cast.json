@@ -1,594 +1,713 @@
 {
-  "style": "Characters made so far, each with its style. Not a limit: every episode can bring new characters, sets and styles.",
-  "source": "pipeline/remotion/src/videos/krismon/cast2d.ts",
-  "expressions": [
-    "grin",
-    "smile",
-    "shock",
-    "stern",
-    "laugh",
-    "neutral",
-    "blink"
-  ],
-  "characters": [
-    {
-      "id": "raka",
-      "name": "Raka",
-      "role": "Hero",
-      "image": "raka.png",
-      "colors": {
-        "shirt": "#f2c14e",
-        "pants": "#3b5ba5",
-        "shoes": "#5a3b2a",
-        "hair": "#6b4a32"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "raka-shock",
-      "of": "raka",
-      "name": "Raka (shock)",
-      "role": "Hero, reaction pose",
-      "image": "raka-shock.png",
-      "colors": {
-        "shirt": "#f2c14e",
-        "pants": "#3b5ba5",
-        "shoes": "#5a3b2a",
-        "hair": "#6b4a32"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "ibu",
-      "name": "Bu Sri",
-      "role": "Warung owner, hijab",
-      "image": "ibu.png",
-      "colors": {
-        "dress": "#c4508a",
-        "hijab": "#2f7d6e",
-        "pants": "#3b3f52",
-        "shoes": "#5a3b2a"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "sales",
-      "name": "Salesman",
-      "role": "Extra: dealer, shop, money changer",
-      "image": "sales.png",
-      "colors": {
-        "shirt": "#f4f4f4",
-        "pants": "#2a2f45",
-        "buttons": "#c7343a",
-        "hair": "#241726"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "rich",
-      "name": "Rich Raka",
-      "role": "Hero variant, suit, stout build",
-      "image": "rich.png",
-      "colors": {
-        "suit": "#2a2f45",
-        "buttons": "#e8c45a",
-        "hair": "#6b4a32"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "kakek",
-      "name": "Kakek Raka",
-      "role": "Hero variant, grandpa",
-      "image": "kakek.png",
-      "colors": {
-        "shirt": "#f2c14e",
-        "pants": "#3b5ba5",
-        "hair": "#e9e6e0",
-        "moustache": "#e9e6e0"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "tor",
-      "name": "Tor",
-      "role": "Town clock, a giant Torreites rudist clam (In This Town #1)",
-      "image": "tor.png",
-      "episode": "shorter-day",
-      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
-      "colors": {
-        "shell": "#e6cfa8",
-        "lid": "#d99a4a",
-        "bands": "#7a5434"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "hadi",
-      "name": "Hadi",
-      "role": "Hadrosaur neighbour, runs the fruit stall (In This Town #1)",
-      "image": "hadi.png",
-      "episode": "shorter-day",
-      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
-      "colors": {
-        "body": "#4fa58a",
-        "crest": "#e8853b",
-        "bill": "#f0c35a",
-        "apron": "#f4f1ea"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "moon",
-      "name": "The Moon",
-      "role": "Smug, slowly backing away (In This Town #1)",
-      "image": "moon.png",
-      "episode": "shorter-day",
-      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
-      "colors": {
-        "face": "#dcd7cc",
-        "craters": "#9a8fa6"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "sci",
-      "name": "Lab scientist",
-      "role": "Counts the clam's layers 70 million years later (In This Town #1)",
-      "image": "sci.png",
-      "episode": "shorter-day",
-      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
-      "colors": {
-        "coat": "#f4f6f8",
-        "goggles": "#3a8fb7",
-        "pants": "#4a5368"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "longneck",
-      "name": "Longneck",
-      "role": "Sauropod wading in the warm sea, background extra (In This Town #1)",
-      "image": "longneck.png",
-      "episode": "shorter-day",
-      "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
-      "colors": {
-        "body": "#7d6fb3"
-      },
-      "style": "2D flat cartoon"
-    },
-    {
-      "id": "dad",
-      "name": "Dad",
-      "role": "Raka's dad, honest, quiet, heavy olive work coat (In This Town #2)",
-      "image": "dad.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "coat": "#6d7a3e",
-        "shirt": "#e9e1cf",
-        "pants": "#4a4f5e",
-        "hair": "#2b2230"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "nisa",
-      "name": "Nisa",
-      "role": "Raka's little sister, pigtails (In This Town #2)",
-      "image": "nisa.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "shirt": "#f3a6b8",
-        "skirt": "#e0457b",
-        "hair": "#2b2230"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "wati",
-      "name": "Bu Wati",
-      "role": "Warung owner, hijab and apron, sells tea (In This Town #2)",
-      "image": "wati.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "blouse": "#e8803a",
-        "hijab": "#2f8a7e",
-        "apron": "#fff6e0"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "dodi",
-      "name": "Dodi",
-      "role": "Schoolkid in uniform who did not do his homework (In This Town #2)",
-      "image": "dodi.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "shirt": "#ffffff",
-        "shorts": "#d23a3a",
-        "bag": "#3b6fd9"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "guru",
-      "name": "Bu Guru",
-      "role": "Teacher at the school gate, glasses, hair bun (In This Town #2)",
-      "image": "guru.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "uniform": "#a8865a",
-        "skirt": "#7a5e3e",
-        "glasses": "#7a2e2e"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "beni",
-      "name": "Om Beni",
-      "role": "Calls in sick from a beach chair, flower shirt, sunglasses (In This Town #2)",
-      "image": "beni.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "shirt": "#ff8a3d",
-        "pants": "#f2e19a"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "mayor",
-      "name": "The Mayor",
-      "role": "Trousers so full of pebbles he needs a wheelbarrow (In This Town #2)",
-      "image": "mayor.png",
-      "episode": "heaviest-coat",
-      "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
-      "colors": {
-        "jacket": "#3b3f52",
-        "trousers": "#6a7fae",
-        "sash": "#f2c14e"
-      },
-      "style": "blocky 3D"
-    },
-    {
-      "id": "raka-knit",
-      "name": "Raka (knitted)",
-      "role": "Knitted boy doll in a striped jumper and a too-long red scarf with one loose thread (In This Town #3)",
-      "image": "raka-knit.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "jumper": "#2f9c95",
-        "scarf": "#d8343c"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "granny-purl",
-      "name": "Granny Purl",
-      "role": "Plump felt grandma with silver needles and spectacles, tries to knit the town back (In This Town #3)",
-      "image": "granny-purl.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "cardigan": "#b49ad6",
-        "hair": "#d9dde3"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "mayor-bobble",
-      "name": "Mayor Bobble",
-      "role": "Knitted mayor with a giant striped bobble hat and a felt sash, leads the parade (In This Town #3)",
-      "image": "mayor-bobble.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "coat": "#2d3a6b",
-        "sash": "#c8323c",
-        "hat": "#e04f5f"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "ash",
-      "name": "Ash",
-      "role": "Crochet drummer twin with a pom-pom drum, unravels mid-beat (In This Town #3)",
-      "image": "ash.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "jumper": "#7cc9b0",
-        "drum": "#f2c14e"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "lina",
-      "name": "Lina",
-      "role": "Crochet drummer twin with pigtail buns and a pom-pom drum (In This Town #3)",
-      "image": "lina.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "jumper": "#f08a7a",
-        "drum": "#7cb7e8"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "gruff",
-      "name": "Mr. Gruff",
-      "role": "Grumpy knitted old man with a pom beard who pulled the thread on his sock (In This Town #3)",
-      "image": "gruff.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "jumper": "#8a7a68",
-        "sock": "#d8343c"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "mia",
-      "name": "Mia",
-      "role": "Girl in a yellow knit dress whose kite rained yarn (In This Town #3)",
-      "image": "mia.png",
-      "episode": "loose-thread",
-      "source": "pipeline/remotion/src/videos/loosethread/world.js",
-      "colors": {
-        "dress": "#f2c14e"
-      },
-      "style": "knitted"
-    },
-    {
-      "id": "mama",
-      "name": "Mama",
-      "role": "Raka's mother, works in Hong Kong, thinks of him at 5 a.m. (In This Town: The 4 A.M. Bell)",
-      "image": "mama.png",
-      "episode": "four-am-bell",
-      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
-      "colors": {
-        "uniform": "#8ec5d6",
-        "hair": "#231a22"
-      },
-      "style": "2D cards in 3D world"
-    },
-    {
-      "id": "grandma",
-      "name": "Grandma",
-      "role": "Keeps the second clock with the Mama sticker (The 4 A.M. Bell)",
-      "image": "grandma.png",
-      "episode": "four-am-bell",
-      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
-      "colors": {
-        "batik": "#b8743a",
-        "hair": "#d9d4d2"
-      },
-      "style": "2D cards in 3D world"
-    },
-    {
-      "id": "ujang",
-      "name": "Pak Ujang",
-      "role": "The baker who wakes at three, his bell rings for his bread (The 4 A.M. Bell)",
-      "image": "ujang.png",
-      "episode": "four-am-bell",
-      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
-      "colors": {
-        "jacket": "#fbf6ee",
-        "hat": "chef"
-      },
-      "style": "2D cards in 3D world"
-    },
-    {
-      "id": "popstar",
-      "name": "The Pop Star",
-      "role": "Cannot sleep, the ears ring all night (The 4 A.M. Bell)",
-      "image": "popstar.png",
-      "episode": "four-am-bell",
-      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
-      "colors": {
-        "shirt": "#ff4f8b",
-        "hair": "#9b5de5"
-      },
-      "style": "2D cards in 3D world"
-    },
-    {
-      "id": "jingle-mayor",
-      "name": "The Jingling Mayor",
-      "role": "When he walks by the whole street jingles (The 4 A.M. Bell)",
-      "image": "jingle-mayor.png",
-      "episode": "four-am-bell",
-      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
-      "colors": {
-        "jacket": "#3b3f78",
-        "sash": "#f2c14e"
-      },
-      "style": "2D cards in 3D world"
-    },
-    {
-      "id": "mosque-cat",
-      "name": "The Mosque Cat",
-      "role": "Stares at Raka a lot. Cats don't count (The 4 A.M. Bell)",
-      "image": "mosque-cat.png",
-      "episode": "four-am-bell",
-      "source": "pipeline/remotion/src/videos/fouram/cast.ts",
-      "colors": {
-        "fur": "#e8973e"
-      },
-      "style": "2D cards in 3D world"
-    },
-    {
-      "id": "raka-toy",
-      "name": "Raka (toy figure)",
-      "role": "Fish boy by the Nile, the underdog the cats choose (The Cats Choose)",
-      "image": "raka-toy.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#fff6e2",
-        "hair": "#1e1418",
-        "skin": "#c08a5e"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "sennu",
-      "name": "Sennu",
-      "role": "High priest with a fish-oil plan for his son (The Cats Choose)",
-      "image": "sennu.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#fff6e2",
-        "sash": "#e7b45a",
-        "skin": "#a8724c"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "kamose",
-      "name": "Kamose",
-      "role": "The priest's son, bathed in fish oil three times a day (The Cats Choose)",
-      "image": "kamose.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#f6e9c8",
-        "collar": "#f5ba1f",
-        "skin": "#d39a6a"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "baker-pharaoh",
-      "name": "The Baker Pharaoh",
-      "role": "Last chosen pharaoh. Ruled well, smelled amazing (The Cats Choose)",
-      "image": "baker-pharaoh.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "nemes": "#f5ba1f",
-        "skin": "#c08a5e"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "ears",
-      "name": "Ears",
-      "role": "Scruffy one-eared cat, secretly queen of the temple cats (The Cats Choose)",
-      "image": "ears.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "fur": "#8f8c90",
-        "mark": "#e8b13a"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "brow-dad",
-      "name": "Eyebrow Dad",
-      "role": "Shaved his eyebrows for the family cat (The Cats Choose)",
-      "image": "brow-dad.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#efe0bf",
-        "skin": "#b9805a"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "brow-mum",
-      "name": "Eyebrow Mum",
-      "role": "Shaved her eyebrows too (The Cats Choose)",
-      "image": "brow-mum.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#fff6e2",
-        "hair": "#16121a"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "brow-kid",
-      "name": "Eyebrow Kid",
-      "role": "No eyebrows, big feelings (The Cats Choose)",
-      "image": "brow-kid.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#f2e3c2",
-        "skin": "#c58e62"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    },
-    {
-      "id": "traveller",
-      "name": "The Greek Traveller",
-      "role": "Writes everything down (a generic traveller, not a likeness) (The Cats Choose)",
-      "image": "traveller.png",
-      "episode": "cats-choose",
-      "source": "pipeline/remotion/src/videos/cats/figures.ts",
-      "colors": {
-        "robe": "#4f7fc0",
-        "hat": "#d9b26a"
-      },
-      "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
-    }
-  ],
-  "sets": [
-    "Jakarta street",
-    "Warung + gorengan cart",
-    "Money changer booth with live rate board",
-    "Motorbike dealer",
-    "Mansion",
-    "Money mountain",
-    "Celengan (piggy bank)",
-    "Staircase",
-    "Cretaceous reef town (shell huts, rudist reef, volcano)",
-    "Raka's porch with stone day tablet",
-    "Birthday stage, the morning after",
-    "Merry-go-round",
-    "Lab with laser and wall screen",
-    "Space: Sun, orbit, Earth with tide bulge",
-    "Raka's modern bedroom",
-    "Jakarta rooftop at night with telescope",
-    "Kampung street with house No. 7 (In This Town #2)",
-    "School gate SEKOLAH (In This Town #2)",
-    "Beach-chair corner with palm and pool (In This Town #2)",
-    "Town hall BALAI KOTA (In This Town #2)",
-    "Warung Bu Wati (In This Town #2)",
-    "Raka's house: coat hook, dinner table, rice jar, payday calendar, kitchen door (In This Town #2)",
-    "Woolbridge, a knitted town: cable-stitch hills, felt bakery with a sign on one stitch, crochet river with button fish, pom-pom forest, orange mohair sun, knitted sky over floorboards, Granny Purl's yarn shop (In This Town #3)",
-    "Pre-dawn street with the bakery front and the mosque wall, Raka's bedroom with the red 4:00 clock, Grandma's kitchen with the two clocks, the Lebaran mat, Mama's room in Hong Kong (The 4 A.M. Bell)"
-  ],
-  "templates": [
-    {
-      "name": "Day-by-day",
-      "about": "A number that grows each day, one purchase per beat",
-      "usedBy": "thousand-rupiah-doubles"
-    },
-    {
-      "name": "Then vs now",
-      "about": "Same money, two eras, side by side",
-      "usedBy": "same-money-smaller"
-    },
-    {
-      "name": "Weird true history",
-      "about": "Hook, setting, escalation, twist"
-    },
-    {
-      "name": "In this town",
-      "about": "Raka wakes up in a different world every episode, one real fact drives the world",
-      "usedBy": "shorter-day"
-    }
-  ]
+ "style": "Characters made so far, each with its style. Not a limit: every episode can bring new characters, sets and styles.",
+ "source": "pipeline/remotion/src/videos/krismon/cast2d.ts",
+ "expressions": [
+  "grin",
+  "smile",
+  "shock",
+  "stern",
+  "laugh",
+  "neutral",
+  "blink"
+ ],
+ "characters": [
+  {
+   "id": "raka",
+   "name": "Raka",
+   "role": "Hero",
+   "image": "raka.png",
+   "colors": {
+    "shirt": "#f2c14e",
+    "pants": "#3b5ba5",
+    "shoes": "#5a3b2a",
+    "hair": "#6b4a32"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "raka-shock",
+   "of": "raka",
+   "name": "Raka (shock)",
+   "role": "Hero, reaction pose",
+   "image": "raka-shock.png",
+   "colors": {
+    "shirt": "#f2c14e",
+    "pants": "#3b5ba5",
+    "shoes": "#5a3b2a",
+    "hair": "#6b4a32"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "ibu",
+   "name": "Bu Sri",
+   "role": "Warung owner, hijab",
+   "image": "ibu.png",
+   "colors": {
+    "dress": "#c4508a",
+    "hijab": "#2f7d6e",
+    "pants": "#3b3f52",
+    "shoes": "#5a3b2a"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "sales",
+   "name": "Salesman",
+   "role": "Extra: dealer, shop, money changer",
+   "image": "sales.png",
+   "colors": {
+    "shirt": "#f4f4f4",
+    "pants": "#2a2f45",
+    "buttons": "#c7343a",
+    "hair": "#241726"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "rich",
+   "name": "Rich Raka",
+   "role": "Hero variant, suit, stout build",
+   "image": "rich.png",
+   "colors": {
+    "suit": "#2a2f45",
+    "buttons": "#e8c45a",
+    "hair": "#6b4a32"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "kakek",
+   "name": "Kakek Raka",
+   "role": "Hero variant, grandpa",
+   "image": "kakek.png",
+   "colors": {
+    "shirt": "#f2c14e",
+    "pants": "#3b5ba5",
+    "hair": "#e9e6e0",
+    "moustache": "#e9e6e0"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "tor",
+   "name": "Tor",
+   "role": "Town clock, a giant Torreites rudist clam (In This Town #1)",
+   "image": "tor.png",
+   "episode": "shorter-day",
+   "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+   "colors": {
+    "shell": "#e6cfa8",
+    "lid": "#d99a4a",
+    "bands": "#7a5434"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "hadi",
+   "name": "Hadi",
+   "role": "Hadrosaur neighbour, runs the fruit stall (In This Town #1)",
+   "image": "hadi.png",
+   "episode": "shorter-day",
+   "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+   "colors": {
+    "body": "#4fa58a",
+    "crest": "#e8853b",
+    "bill": "#f0c35a",
+    "apron": "#f4f1ea"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "moon",
+   "name": "The Moon",
+   "role": "Smug, slowly backing away (In This Town #1)",
+   "image": "moon.png",
+   "episode": "shorter-day",
+   "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+   "colors": {
+    "face": "#dcd7cc",
+    "craters": "#9a8fa6"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "sci",
+   "name": "Lab scientist",
+   "role": "Counts the clam's layers 70 million years later (In This Town #1)",
+   "image": "sci.png",
+   "episode": "shorter-day",
+   "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+   "colors": {
+    "coat": "#f4f6f8",
+    "goggles": "#3a8fb7",
+    "pants": "#4a5368"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "longneck",
+   "name": "Longneck",
+   "role": "Sauropod wading in the warm sea, background extra (In This Town #1)",
+   "image": "longneck.png",
+   "episode": "shorter-day",
+   "source": "pipeline/remotion/src/videos/shorterday/cast.ts",
+   "colors": {
+    "body": "#7d6fb3"
+   },
+   "style": "2D flat cartoon"
+  },
+  {
+   "id": "dad",
+   "name": "Dad",
+   "role": "Raka's dad, honest, quiet, heavy olive work coat (In This Town #2)",
+   "image": "dad.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "coat": "#6d7a3e",
+    "shirt": "#e9e1cf",
+    "pants": "#4a4f5e",
+    "hair": "#2b2230"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "nisa",
+   "name": "Nisa",
+   "role": "Raka's little sister, pigtails (In This Town #2)",
+   "image": "nisa.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "shirt": "#f3a6b8",
+    "skirt": "#e0457b",
+    "hair": "#2b2230"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "wati",
+   "name": "Bu Wati",
+   "role": "Warung owner, hijab and apron, sells tea (In This Town #2)",
+   "image": "wati.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "blouse": "#e8803a",
+    "hijab": "#2f8a7e",
+    "apron": "#fff6e0"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "dodi",
+   "name": "Dodi",
+   "role": "Schoolkid in uniform who did not do his homework (In This Town #2)",
+   "image": "dodi.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "shirt": "#ffffff",
+    "shorts": "#d23a3a",
+    "bag": "#3b6fd9"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "guru",
+   "name": "Bu Guru",
+   "role": "Teacher at the school gate, glasses, hair bun (In This Town #2)",
+   "image": "guru.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "uniform": "#a8865a",
+    "skirt": "#7a5e3e",
+    "glasses": "#7a2e2e"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "beni",
+   "name": "Om Beni",
+   "role": "Calls in sick from a beach chair, flower shirt, sunglasses (In This Town #2)",
+   "image": "beni.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "shirt": "#ff8a3d",
+    "pants": "#f2e19a"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "mayor",
+   "name": "The Mayor",
+   "role": "Trousers so full of pebbles he needs a wheelbarrow (In This Town #2)",
+   "image": "mayor.png",
+   "episode": "heaviest-coat",
+   "source": "pipeline/remotion/src/videos/heaviestcoat/world.js",
+   "colors": {
+    "jacket": "#3b3f52",
+    "trousers": "#6a7fae",
+    "sash": "#f2c14e"
+   },
+   "style": "blocky 3D"
+  },
+  {
+   "id": "raka-knit",
+   "name": "Raka (knitted)",
+   "role": "Knitted boy doll in a striped jumper and a too-long red scarf with one loose thread (In This Town #3)",
+   "image": "raka-knit.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "jumper": "#2f9c95",
+    "scarf": "#d8343c"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "granny-purl",
+   "name": "Granny Purl",
+   "role": "Plump felt grandma with silver needles and spectacles, tries to knit the town back (In This Town #3)",
+   "image": "granny-purl.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "cardigan": "#b49ad6",
+    "hair": "#d9dde3"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "mayor-bobble",
+   "name": "Mayor Bobble",
+   "role": "Knitted mayor with a giant striped bobble hat and a felt sash, leads the parade (In This Town #3)",
+   "image": "mayor-bobble.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "coat": "#2d3a6b",
+    "sash": "#c8323c",
+    "hat": "#e04f5f"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "role": "Crochet drummer twin with a pom-pom drum, unravels mid-beat (In This Town #3)",
+   "image": "ash.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "jumper": "#7cc9b0",
+    "drum": "#f2c14e"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "lina",
+   "name": "Lina",
+   "role": "Crochet drummer twin with pigtail buns and a pom-pom drum (In This Town #3)",
+   "image": "lina.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "jumper": "#f08a7a",
+    "drum": "#7cb7e8"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "gruff",
+   "name": "Mr. Gruff",
+   "role": "Grumpy knitted old man with a pom beard who pulled the thread on his sock (In This Town #3)",
+   "image": "gruff.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "jumper": "#8a7a68",
+    "sock": "#d8343c"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "mia",
+   "name": "Mia",
+   "role": "Girl in a yellow knit dress whose kite rained yarn (In This Town #3)",
+   "image": "mia.png",
+   "episode": "loose-thread",
+   "source": "pipeline/remotion/src/videos/loosethread/world.js",
+   "colors": {
+    "dress": "#f2c14e"
+   },
+   "style": "knitted"
+  },
+  {
+   "id": "mama",
+   "name": "Mama",
+   "role": "Raka's mother, works in Hong Kong, thinks of him at 5 a.m. (In This Town: The 4 A.M. Bell)",
+   "image": "mama.png",
+   "episode": "four-am-bell",
+   "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+   "colors": {
+    "uniform": "#8ec5d6",
+    "hair": "#231a22"
+   },
+   "style": "2D cards in 3D world"
+  },
+  {
+   "id": "grandma",
+   "name": "Grandma",
+   "role": "Keeps the second clock with the Mama sticker (The 4 A.M. Bell)",
+   "image": "grandma.png",
+   "episode": "four-am-bell",
+   "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+   "colors": {
+    "batik": "#b8743a",
+    "hair": "#d9d4d2"
+   },
+   "style": "2D cards in 3D world"
+  },
+  {
+   "id": "ujang",
+   "name": "Pak Ujang",
+   "role": "The baker who wakes at three, his bell rings for his bread (The 4 A.M. Bell)",
+   "image": "ujang.png",
+   "episode": "four-am-bell",
+   "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+   "colors": {
+    "jacket": "#fbf6ee",
+    "hat": "chef"
+   },
+   "style": "2D cards in 3D world"
+  },
+  {
+   "id": "popstar",
+   "name": "The Pop Star",
+   "role": "Cannot sleep, the ears ring all night (The 4 A.M. Bell)",
+   "image": "popstar.png",
+   "episode": "four-am-bell",
+   "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+   "colors": {
+    "shirt": "#ff4f8b",
+    "hair": "#9b5de5"
+   },
+   "style": "2D cards in 3D world"
+  },
+  {
+   "id": "jingle-mayor",
+   "name": "The Jingling Mayor",
+   "role": "When he walks by the whole street jingles (The 4 A.M. Bell)",
+   "image": "jingle-mayor.png",
+   "episode": "four-am-bell",
+   "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+   "colors": {
+    "jacket": "#3b3f78",
+    "sash": "#f2c14e"
+   },
+   "style": "2D cards in 3D world"
+  },
+  {
+   "id": "mosque-cat",
+   "name": "The Mosque Cat",
+   "role": "Stares at Raka a lot. Cats don't count (The 4 A.M. Bell)",
+   "image": "mosque-cat.png",
+   "episode": "four-am-bell",
+   "source": "pipeline/remotion/src/videos/fouram/cast.ts",
+   "colors": {
+    "fur": "#e8973e"
+   },
+   "style": "2D cards in 3D world"
+  },
+  {
+   "id": "raka-toy",
+   "name": "Raka (toy figure)",
+   "role": "Fish boy by the Nile, the underdog the cats choose (The Cats Choose)",
+   "image": "raka-toy.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#fff6e2",
+    "hair": "#1e1418",
+    "skin": "#c08a5e"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "sennu",
+   "name": "Sennu",
+   "role": "High priest with a fish-oil plan for his son (The Cats Choose)",
+   "image": "sennu.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#fff6e2",
+    "sash": "#e7b45a",
+    "skin": "#a8724c"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "kamose",
+   "name": "Kamose",
+   "role": "The priest's son, bathed in fish oil three times a day (The Cats Choose)",
+   "image": "kamose.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#f6e9c8",
+    "collar": "#f5ba1f",
+    "skin": "#d39a6a"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "baker-pharaoh",
+   "name": "The Baker Pharaoh",
+   "role": "Last chosen pharaoh. Ruled well, smelled amazing (The Cats Choose)",
+   "image": "baker-pharaoh.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "nemes": "#f5ba1f",
+    "skin": "#c08a5e"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "ears",
+   "name": "Ears",
+   "role": "Scruffy one-eared cat, secretly queen of the temple cats (The Cats Choose)",
+   "image": "ears.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "fur": "#8f8c90",
+    "mark": "#e8b13a"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "brow-dad",
+   "name": "Eyebrow Dad",
+   "role": "Shaved his eyebrows for the family cat (The Cats Choose)",
+   "image": "brow-dad.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#efe0bf",
+    "skin": "#b9805a"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "brow-mum",
+   "name": "Eyebrow Mum",
+   "role": "Shaved her eyebrows too (The Cats Choose)",
+   "image": "brow-mum.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#fff6e2",
+    "hair": "#16121a"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "brow-kid",
+   "name": "Eyebrow Kid",
+   "role": "No eyebrows, big feelings (The Cats Choose)",
+   "image": "brow-kid.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#f2e3c2",
+    "skin": "#c58e62"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "traveller",
+   "name": "The Greek Traveller",
+   "role": "Writes everything down (a generic traveller, not a likeness) (The Cats Choose)",
+   "image": "traveller.png",
+   "episode": "cats-choose",
+   "source": "pipeline/remotion/src/videos/cats/figures.ts",
+   "colors": {
+    "robe": "#4f7fc0",
+    "hat": "#d9b26a"
+   },
+   "style": "3D designer-toy figure (Ravin's own style, exception for this video) in a 3D clay Egypt"
+  },
+  {
+   "id": "raka-pencil",
+   "name": "Raka (pencil)",
+   "role": "Hero, worst drawer in Class 4B, pencil behind his ear (Midnight Doodles)",
+   "image": "raka-pencil.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/cast.ts",
+   "style": "2D toon card (cartoon-3d-short look) in a 3D toon town",
+   "of": "raka"
+  },
+  {
+   "id": "priya",
+   "name": "Priya",
+   "role": "Best drawer in class, braids, perfect sketchbook (Midnight Doodles)",
+   "image": "priya.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/cast.ts",
+   "style": "2D toon card (cartoon-3d-short look) in a 3D toon town"
+  },
+  {
+   "id": "ben",
+   "name": "Ben",
+   "role": "Race-car fan, cap and racing jacket (Midnight Doodles)",
+   "image": "ben.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/cast.ts",
+   "style": "2D toon card (cartoon-3d-short look) in a 3D toon town"
+  },
+  {
+   "id": "mayor-plum",
+   "name": "Mayor Plum",
+   "role": "The mayor, plum suit, gold chain (Midnight Doodles)",
+   "image": "mayor-plum.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/cast.ts",
+   "style": "2D toon card (cartoon-3d-short look) in a 3D toon town"
+  },
+  {
+   "id": "mr-osei",
+   "name": "Mr. Osei",
+   "role": "The teacher, bow tie and glasses (Midnight Doodles)",
+   "image": "mr-osei.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/cast.ts",
+   "style": "2D toon card (cartoon-3d-short look) in a 3D toon town"
+  },
+  {
+   "id": "artist-1700s",
+   "name": "The 18th-century artist",
+   "role": "Rubs out pencil with bread (Midnight Doodles)",
+   "image": "artist-1700s.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/cast.ts",
+   "style": "2D toon card (cartoon-3d-short look) in a 3D toon town"
+  },
+  {
+   "id": "doodle-potato",
+   "name": "The Potato",
+   "role": "Raka's first doodle, ends mountain-sized (Midnight Doodles)",
+   "image": "doodle-potato.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  },
+  {
+   "id": "doodle-cat",
+   "name": "The Cat",
+   "role": "Three metres tall, six legs (Midnight Doodles)",
+   "image": "doodle-cat.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  },
+  {
+   "id": "doodle-dog",
+   "name": "The Dog",
+   "role": "Bus-sized, scribbled spots (Midnight Doodles)",
+   "image": "doodle-dog.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  },
+  {
+   "id": "doodle-eraser",
+   "name": "The Eraser",
+   "role": "Pink, angry eyebrows, erases half the town (Midnight Doodles)",
+   "image": "doodle-eraser.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  },
+  {
+   "id": "doodle-bread",
+   "name": "The Giant Loaf",
+   "role": "The biggest loaf of bread in history (Midnight Doodles)",
+   "image": "doodle-bread.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  },
+  {
+   "id": "doodle-unicorn",
+   "name": "Priya's Unicorn",
+   "role": "A good drawing that trots to school (Midnight Doodles)",
+   "image": "doodle-unicorn.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  },
+  {
+   "id": "doodle-racecar",
+   "name": "Ben's Race Car",
+   "role": "Parks in the teacher's spot (Midnight Doodles)",
+   "image": "doodle-racecar.png",
+   "episode": "midnight-doodles",
+   "source": "pipeline/remotion/src/videos/doodles/doodle.ts",
+   "style": "2D crayon doodle card (wobbly crayon lines, scribble fill) in a 3D toon town"
+  }
+ ],
+ "sets": [
+  "Jakarta street",
+  "Warung + gorengan cart",
+  "Money changer booth with live rate board",
+  "Motorbike dealer",
+  "Mansion",
+  "Money mountain",
+  "Celengan (piggy bank)",
+  "Staircase",
+  "Cretaceous reef town (shell huts, rudist reef, volcano)",
+  "Raka's porch with stone day tablet",
+  "Birthday stage, the morning after",
+  "Merry-go-round",
+  "Lab with laser and wall screen",
+  "Space: Sun, orbit, Earth with tide bulge",
+  "Raka's modern bedroom",
+  "Jakarta rooftop at night with telescope",
+  "Kampung street with house No. 7 (In This Town #2)",
+  "School gate SEKOLAH (In This Town #2)",
+  "Beach-chair corner with palm and pool (In This Town #2)",
+  "Town hall BALAI KOTA (In This Town #2)",
+  "Warung Bu Wati (In This Town #2)",
+  "Raka's house: coat hook, dinner table, rice jar, payday calendar, kitchen door (In This Town #2)",
+  "Woolbridge, a knitted town: cable-stitch hills, felt bakery with a sign on one stitch, crochet river with button fish, pom-pom forest, orange mohair sun, knitted sky over floorboards, Granny Purl's yarn shop (In This Town #3)",
+  "Pre-dawn street with the bakery front and the mosque wall, Raka's bedroom with the red 4:00 clock, Grandma's kitchen with the two clocks, the Lebaran mat, Mama's room in Hong Kong (The 4 A.M. Bell)",
+  "Doodle town at midnight: main street with the school and teacher's parking spot, the bakery with a cat-shaped hole, the church bell tower, bus stop and bus, town square, half-erased town hall, the hill with the windmill; Class 4B; Raka's kitchen at midnight; an 18th-century artist's study (Midnight Doodles)"
+ ],
+ "templates": [
+  {
+   "name": "Day-by-day",
+   "about": "A number that grows each day, one purchase per beat",
+   "usedBy": "thousand-rupiah-doubles"
+  },
+  {
+   "name": "Then vs now",
+   "about": "Same money, two eras, side by side",
+   "usedBy": "same-money-smaller"
+  },
+  {
+   "name": "Weird true history",
+   "about": "Hook, setting, escalation, twist"
+  },
+  {
+   "name": "In this town",
+   "about": "Raka wakes up in a different world every episode, one real fact drives the world",
+   "usedBy": "shorter-day"
+  }
+ ]
 }

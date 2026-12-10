@@ -152,13 +152,13 @@ const PLAN = [
       D('potato', [KT + 3.6, 0.1, -2.9], 1.25, { chomp: 0 }, { sq: 1 + 0.05 * Math.sin(f * 0.15) }),
     ], f));
     api.fx([{ kind: 'zzz', pos: [KT + 4.1, 1.6, -2.6], size: 0.5 + (lf % 30) / 100, o: 0.9 }, ...(fix ? [{ kind: 'shine', pos: [KT + 5.2, 1.6, 2.25], size: 0.5 * pop(f - F.fix), o: 0.9 }] : [])]);
-  }, C([KT + 3.6, 1.45, 7.6], [KT + 4.2, 0.9, 0.0], 42), C([KT + 3.8, 1.35, 6.8], [KT + 4.2, 0.9, 0.0], 38), 10),
+  }, C([KT + 3.9, 1.45, 7.6], [KT + 4.45, 0.9, 0.0], 42), C([KT + 4.1, 1.35, 6.8], [KT + 4.45, 0.9, 0.0], 38), 10),
   // 8 Tuesday, he draws a cat, to catch the potato (over his shoulder; Priya leans in to look)
   S('class', 'class', (api, lf, f) => {
     api.lampAt([CL, 3.8, 1]);
     api.page('cat', pageReveal(f, F.draws8, F.cat8 + 20), boilAt(f));
     api.chars(live([
-      P('raka', DESK, 1.85, { mode: 'sit', expr: f >= F.catch ? 'proud' : 'stern', arms: 'hold', prop: 'pencil', shake: f * 1.1, look: -0.2 }, { react: F.catch }),
+      P('raka', [CL + 1.9, 0, 1.9], 1.85, { mode: 'sit', expr: f >= F.catch ? 'proud' : 'stern', arms: 'hold', prop: 'pencil', shake: f * 1.1, look: -0.2 }, { react: F.catch }),
       P('priya', [CL + 0.2, 0, -0.5], 1.85, { expr: f >= F.cat8 + 10 ? 'worried' : 'smile', look: 1 }, { react: F.cat8 + 10, roll: -0.08 }),
     ], f));
     api.fx(f >= F.cat8 + 10 ? [{ kind: 'question', pos: [CL + 0.3, 2.2, -0.5], size: 0.3 * pop(f - F.cat8 - 10) }] : []);
@@ -193,11 +193,11 @@ const PLAN = [
     api.lampAt([CL, 3.8, 1]);
     api.page('dog', pageReveal(f, F.draws11, F.dog11 + 18), boilAt(f));
     api.chars(live([
-      P('raka', DESK, 1.85, { mode: 'sit', expr: f >= F.chase11 ? 'grin' : 'stern', arms: 'hold', prop: 'pencil', shake: f * 1.3, look: 0 }, { react: F.chase11 }),
+      P('raka', [CL + 0.95, 0, 2.15], 1.85, { mode: 'sit', expr: f >= F.chase11 ? 'grin' : 'stern', arms: 'hold', prop: 'pencil', shake: f * 1.3, look: 0 }, { react: F.chase11 }),
       P('ben', [CL + 2.0, 0, 2.6], 1.85, { expr: f >= F.dog11 + 6 ? 'shock' : 'smile', look: -1 }, { react: F.dog11 + 6 }),
     ], f));
     api.fx([]);
-  }, C([CL - 1.3, 1.25, -0.1], [CL + 0.6, 0.95, 1.4], 42), C([CL - 1.1, 1.2, 0.2], [CL + 0.6, 1.0, 1.4], 38), 10, { xf: 6 }),
+  }, C([CL - 0.5, 1.6, -1.0], [CL + 0.9, 0.8, 1.4], 42), C([CL - 0.3, 1.55, -0.6], [CL + 0.9, 0.82, 1.4], 38), 10, { xf: 6 }),
   // 12 The dog is the size of a bus. When it barks, the church bells ring. (beside the bus; the bark rings the tower)
   S('town', 'night', (api, lf, f) => {
     api.lampAt([-4.6, 3.8, -34]); api.disc([140, 160, -420]);
@@ -239,7 +239,7 @@ const PLAN = [
     const ex = lerp(1.2, -0.4, clamp(lf / 55)), ez = lerp(-26, -30, clamp(lf / 55));
     api.chars(live([
       D('eraser', [ex, 0, ez], 3.6, { rub: Math.sin(f * 0.9) }, { roll: Math.sin(f * 0.9) * 0.08 }),
-      P('rakaPJ', [-3.0, 0, -14.8], 1.85, { expr: f >= F.stop15 ? 'worried' : 'stare', look: 0.2 }, { react: F.stop15, noBlink: f >= F.stop15 }),
+      P('rakaPJ', [-3.6, 0, -14.4], 1.85, { expr: f >= F.stop15 ? 'worried' : 'stare', look: 0.2 }, { react: F.stop15, noBlink: f >= F.stop15 }),
     ], f));
     api.fx([{ kind: 'crumbsPink', pos: [ex + 1.2, 0.6, ez + 0.4], size: 1.4, o: 0.8, rot: f * 0.1 }]);
   }, C([-3.9, 1.2, -10.4], [-1.8, 1.5, -22], 40), C([-3.7, 1.15, -11.2], [-1.9, 1.5, -22], 38), 8, { glide: true }),
@@ -268,9 +268,9 @@ const PLAN = [
     api.disc([140, 160, -420]); api.lampAt([-1, 4, -58]); api.erase('hallR', 1); api.patches(8);
     api.chars(live([
       P('rakaPJ', [-0.6, 0, -58.2], 1.85, { expr: f >= F.stop18 ? 'worried' : 'shock', arms: f >= F.stop18 ? 'point' : 'down', look: Math.sin(f * 0.15) * 0.6 }, { react: F.wait }),
-      D('eraser', [1.4, 0, -70], 7, { rub: Math.sin(f * 0.9) }, { roll: Math.sin(f * 0.7) * 0.08 }),
+      D('eraser', [-1.7, 0, -67], 4.5, { rub: Math.sin(f * 0.9) }, { roll: Math.sin(f * 0.7) * 0.08 }),
     ], f));
-    api.fx([...(f < F.stop18 ? [{ kind: 'exclaim', pos: [-0.5, 2.2, -58.1], size: 0.35 * pop(f - F.wait) }] : [{ kind: 'question', pos: [-0.4, 2.25, -58.1], size: 0.38 * pop(f - F.stop18) }]), { kind: 'crumbsPink', pos: [5.2, 2, -67.6], size: 3, o: 0.8, rot: f * 0.1 }]);
+    api.fx([...(f < F.stop18 ? [{ kind: 'exclaim', pos: [-0.5, 2.2, -58.1], size: 0.35 * pop(f - F.wait) }] : [{ kind: 'question', pos: [-0.4, 2.25, -58.1], size: 0.38 * pop(f - F.stop18) }]), { kind: 'crumbsPink', pos: [-0.6, 1.6, -66.6], size: 2.2, o: 0.8, rot: f * 0.1 }]);
   }, C([0.5, 1.25, -54.4], [-0.4, 1.15, -58.2], 36), C([0.45, 1.22, -55.0], [-0.45, 1.18, -58.2], 32), 14, { glide: false }),
   // 19 You see, before rubber erasers, people rubbed out pencil marks with bread. Real bread. (candlelit 1700s study)
   S('study', 'study', (api, lf, f) => {
@@ -301,7 +301,7 @@ const PLAN = [
     ], f));
     const fx = []; if (f >= F.rubs21 + 1) { const a = (f - F.rubs21 - 1) % 9; fx.push({ kind: 'crumbs', pos: [T.hill[0] - 1.0, 2 + a * 0.15, T.hill[1] + 53], size: 5 * (0.8 + a / 20), o: 1 - a / 9, rot: f * 0.05 }, { kind: 'crumbsPink', pos: [T.hill[0] - 3.4, 2.5, T.hill[1] + 53], size: 3.6, o: 0.9 * (1 - ee) }); }
     api.fx(fx);
-  }, C([-6, 6, -40], [T.hill[0], 16, T.hill[1] + 20], 46), C([-4, 4, -42], [T.hill[0] - 1, 3.5, T.hill[1] + 50], 44), 0, { xf: 8 }),
+  }, C([2.5, 6, -36], [T.hill[0], 16, T.hill[1] + 20], 46), C([3.5, 4.5, -39], [T.hill[0] - 1.4, 3.5, T.hill[1] + 50], 44), 0, { xf: 8 }),
   // 22 The whole town cheers. (square at night, everyone out in pyjamas, the loaf takes a bow; silence beat after)
   S('town', 'night', (api, lf, f) => {
     api.disc([-100, 140, -420]); api.lampAt([2, 4, -60]); api.erase('hallR', 1); api.patches(8);

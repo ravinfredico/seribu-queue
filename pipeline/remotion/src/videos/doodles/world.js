@@ -74,8 +74,8 @@ const LIGHTS = {
   night: { top: '#121845', hor: '#3d4f96', sun: '#a9bcff', si: 1.55, sky: '#7080d0', gnd: '#2a2440', hi: 0.95, dir: [-30, 34, 26], card: [0.8, 0.84, 1.0], stars: true, lamp: 14, disc: 'moon', fn: 30, ff: 330 },
   dawn: { top: '#5a7ad0', hor: '#ffc690', sun: '#ffc489', si: 2.5, sky: '#c8c0f0', gnd: '#7a5a6a', hi: 0.95, dir: [-55, 16, -20], card: [1, 0.92, 0.84], stars: false, lamp: 0, disc: 'sun', fn: 60, ff: 700 },
   class: { top: '#3e7fd2', hor: '#b8d0ec', sun: '#fff0d8', si: 2.1, sky: '#fff0e0', gnd: '#8a6a5a', hi: 1.2, dir: [-40, 30, 10], card: [1, 0.97, 0.93], stars: false, lamp: 8, disc: null, fn: 40, ff: 520 },
-  kitchen: { top: '#121845', hor: '#3d4f96', sun: '#9fb2ff', si: 1.0, sky: '#8090d0', gnd: '#3a3050', hi: 0.75, dir: [-30, 30, 30], card: [0.95, 0.9, 0.95], stars: false, lamp: 22, disc: null, fn: 40, ff: 520 },
-  study: { top: '#5a5aa8', hor: '#ffb27a', sun: '#ffb36b', si: 1.4, sky: '#c8a0a0', gnd: '#5a3a3a', hi: 0.8, dir: [-40, 25, 30], card: [1, 0.88, 0.76], stars: false, lamp: 26, disc: null, fn: 40, ff: 520 },
+  kitchen: { top: '#121845', hor: '#3d4f96', sun: '#9fb2ff', si: 1.1, sky: '#8090d0', gnd: '#3a3050', hi: 0.6, dir: [-30, 30, 30], card: [0.92, 0.88, 0.95], stars: false, lamp: 11, disc: null, fn: 40, ff: 520 },
+  study: { top: '#5a5aa8', hor: '#ffb27a', sun: '#ffb36b', si: 1.1, sky: '#c8a0a0', gnd: '#5a3a3a', hi: 0.7, dir: [-40, 25, 30], card: [1, 0.92, 0.84], stars: false, lamp: 7, disc: null, fn: 40, ff: 520 },
 };
 let cardTint = LIGHTS.day.card, lampPos = [0, 2.5, 0], discDir = [-200, 160, -500], curSet = 'town', curLight = 'day';
 function setLight(name, focusPt) {
@@ -233,7 +233,7 @@ box(46, 0.22, 26, '#ffffff', square, 0, -0.06, -64, { map: stone('#d8c8b0', '#b8
 const fount = new THREE.Group(); fount.position.set(4, 0, -60); square.add(fount);
 cyl(2.2, 2.4, 0.7, '#c9c2d8', fount, 0, 0.35, 0, 30); cyl(2.0, 2.0, 0.05, '#7fc8e8', fount, 0, 0.66, 0, 30); cyl(0.3, 0.4, 1.8, '#c9c2d8', fount, 0, 1.3, 0, 14); cyl(1.0, 0.6, 0.3, '#c9c2d8', fount, 0, 2.2, 0, 20);
 for (const s of [-1, 1]) for (let i = 0; i < 3; i++) lampPost(square, s * 12, -54 - i * 7, -s);
-for (let i = 0; i < 4; i++) tree(square, -18 + i * 12 + (i > 1 ? 0 : 0), -54, 1.1, i % 2 ? '#4c8a5a' : '#5f9a4a');
+for (const [i, x] of [-18, -9, 20, 30].entries()) tree(square, x, -54, 1.1, i % 2 ? '#4c8a5a' : '#5f9a4a');
 const bunt = new THREE.Group(); square.add(bunt);
 for (let i = 0; i < 26; i++) { const x = -12 + i, y = 6.0 - Math.sin((i / 25) * Math.PI) * 1.2; const f = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.5, 3), toon(['#ff5c8a', '#f2c14e', '#7fd1c7', '#86b6d9'][i % 4])); f.rotation.x = Math.PI; f.position.set(x, y, -57); bunt.add(f); }
 for (let i = 0; i < 3; i++) { box(1.8, 0.1, 0.5, '#8a5a3a', square, -10 + i * 9, 0.5, -66); for (const dx of [-0.7, 0.7]) box(0.1, 0.5, 0.4, '#3a3352', square, -10 + i * 9 + dx, 0.25, -66); }
@@ -325,9 +325,9 @@ box(1.0, 0.1, 0.6, '#9aa0b0', kit, -2.4, 1.08, -3.45); cyl(0.04, 0.04, 0.5, '#c9
 cyl(0.16, 0.18, 0.3, '#e36f4c', kit, -0.4, 1.25, -3.5, 14); box(0.5, 0.35, 0.3, '#c9ccd2', kit, 0.6, 1.28, -3.5);
 // the fridge, hinged door (opens), its own light inside, emptied shelves
 const fridge = new THREE.Group(); fridge.position.set(3.6, 0, -3.3); kit.add(fridge);
-box(1.4, 2.6, 1.0, '#e8eef4', fridge, 0, 1.3, 0); const fIn = box(1.2, 2.3, 0.1, '#fffbe8', fridge, 0, 1.3, 0.42); fIn.material = new THREE.MeshBasicMaterial({ color: new THREE.Color('#fff4c8').multiplyScalar(1.15) });
+box(1.4, 2.6, 1.0, '#b8c6d6', fridge, 0, 1.3, 0); const fIn = box(1.2, 2.3, 0.1, '#fffbe8', fridge, 0, 1.3, 0.42); fIn.material = new THREE.MeshBasicMaterial({ color: new THREE.Color('#fff4c8').multiplyScalar(0.62) });
 for (const y of [0.7, 1.3, 1.9]) box(1.2, 0.04, 0.8, '#d8e4f0', fridge, 0, y, 0.1);
-const fDoor = new THREE.Group(); fDoor.position.set(0.7, 0, 0.5); fridge.add(fDoor); box(1.4, 2.6, 0.12, '#f4f8fc', fDoor, -0.7, 1.3, 0.06); box(0.06, 0.6, 0.06, '#9aa0b0', fDoor, -1.25, 1.5, 0.16);
+const fDoor = new THREE.Group(); fDoor.position.set(0.7, 0, 0.5); fridge.add(fDoor); box(1.4, 2.6, 0.12, '#b8c6d6', fDoor, -0.7, 1.3, 0.06); box(0.06, 0.6, 0.06, '#9aa0b0', fDoor, -1.25, 1.5, 0.16);
 for (const [x, y, c] of [[-0.4, 2.1, '#e2453c'], [-0.9, 1.9, '#4c9be8'], [-0.6, 0.9, '#f2c14e']]) box(0.14, 0.14, 0.04, c, fDoor, x, y, 0.14); // magnets
 const fridgeGlow = new THREE.Mesh(new THREE.PlaneGeometry(3, 2.4), new THREE.MeshBasicMaterial({ map: poolTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); fridgeGlow.rotation.x = -Math.PI / 2; fridgeGlow.position.set(3.6, 0.03, -1.8); fridgeGlow.layers.set(NOINK); kit.add(fridgeGlow);
 // the table with Raka's notebook open on it, chairs, a lamp hanging over it
@@ -348,6 +348,12 @@ const mess = new THREE.Group(); kit.add(mess);
 for (let i = 0; i < 26; i++) { const w = box(0.28 + rnd() * 0.2, 0.02, 0.2 + rnd() * 0.15, ['#e2453c', '#f2c14e', '#4c9be8', '#7b5ac9', '#f08a2c'][i % 5], mess, -3 + rnd() * 8, 0.02 + (i % 4) * 0.005, -2.6 + rnd() * 4.6); w.rotation.y = rnd() * 3; }
 for (let i = 0; i < 4; i++) { const b = cyl(0.12, 0.12, 0.34, ['#f2c14e', '#e2453c'][i % 2], mess, 1.2 + i * 0.5, 0.12, -1.2 + (i % 2) * 0.6, 10); b.rotation.z = Math.PI / 2; }
 mess.visible = false;
+// crayons, a sharpener and pencil shavings on the kitchen floor and table (always there: Raka draws in here)
+for (let i = 0; i < 14; i++) { const c = cyl(0.025, 0.025, 0.22, ['#e2453c', '#f2c14e', '#4c9be8', '#4cae6a', '#7b5ac9', '#f08a2c'][i % 6], kit, -2.6 + rnd() * 6.6, 0.03, -1.6 + rnd() * 5.6, 8); c.rotation.set(Math.PI / 2, 0, rnd() * 3); }
+for (let i = 0; i < 10; i++) { const sh = mesh(new THREE.ConeGeometry(0.05, 0.03, 8), '#e8c890', kit); sh.position.set(-1.0 + rnd() * 5, 0.02, 1.6 + rnd() * 1.8); }
+box(0.12, 0.08, 0.08, '#c9ccd2', kit, 0.2, 0.95, 0.7); for (let i = 0; i < 5; i++) { const c = cyl(0.02, 0.02, 0.2, ['#e2453c', '#f2c14e', '#4c9be8', '#4cae6a', '#7b5ac9'][i], kit, -1.4 + i * 0.12, 0.93, 0.9, 8); c.rotation.set(Math.PI / 2, 0, 0.3 * i); }
+for (let i = 0; i < 6; i++) { const pp = box(0.3, 0.005, 0.22, '#fbf8ef', kit, -3.5 + rnd() * 8, 0.015, -2 + rnd() * 5); pp.rotation.y = rnd() * 3; }
+box(0.9, 1.6, 0.5, '#ffffff', kit, -5.4, 0.8, 2.6, { map: planks('#8a6a4a', '#5a4430', [1, 2]) }); for (let i = 0; i < 4; i++) sph(0.18, ['#e2453c', '#f2c14e', '#4cae6a', '#e85a8a'][i], kit, -5.4, 1.72, 2.3 + i * 0.2);
 // the long paper Raka draws the giant loaf on: across the floor and out of the doorway
 const floorPaper = new THREE.Mesh(new THREE.PlaneGeometry(7.5, 2.2), toon('#ffffff', { map: pageTex(null, 0, 0) })); floorPaper.rotation.x = -Math.PI / 2; floorPaper.position.set(2.6, 0.04, 2.4); kit.add(floorPaper); floorPaper.visible = false;
 
@@ -371,6 +377,10 @@ box(1.4, 1.1, 0.06, '#ffffff', easel, 0, 1.8, 0.1, { map: canvasTex(256, 200, (g
 const sw = unlit(canvasTex(256, 256, (g) => { const gr = g.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, '#5a5aa8'); gr.addColorStop(1, '#ffb27a'); g.fillStyle = gr; g.fillRect(0, 0, 256, 256); g.fillStyle = '#3a3a6a'; g.fillRect(0, 200, 256, 56); }), 1.4, 1.6, st, -4.88, 2.5, 0.5, Math.PI / 2); void sw;
 box(0.12, 1.8, 0.12, '#5a3a24', st, -4.85, 2.5, 0.5); box(0.12, 0.12, 1.6, '#5a3a24', st, -4.85, 2.5, 0.5);
 box(3.6, 0.03, 2.4, '#ffffff', st, 0, 0.02, 0.4, { map: stripes('#7a2a3a', '#8a3a4a', [4, 1]) });
+for (const [x, c] of [[-1.6, '#6a8a5a'], [1.4, '#8a5a6a']]) { box(1.1, 0.8, 0.06, '#c9a040', st, x, 2.9, -3.45); box(0.95, 0.65, 0.07, c, st, x, 2.9, -3.42); }
+{ const ch = new THREE.Group(); ch.position.set(-2.0, 0, -0.9); st.add(ch); box(0.6, 0.06, 0.6, '#7a4a2a', ch, 0, 0.5, 0); box(0.6, 0.8, 0.06, '#7a4a2a', ch, 0, 0.9, 0.3); }
+for (let i = 0; i < 5; i++) { const sc = box(0.3, 0.005, 0.22, '#efe2c0', st, -2 + rnd() * 4, 0.02, -0.5 + rnd() * 2); sc.rotation.y = rnd() * 3; }
+box(2.2, 0.08, 0.35, '#5a3a24', st, 1.6, 1.9, -3.3); for (let i = 0; i < 6; i++) cyl(0.1, 0.1, 0.24 + (i % 2) * 0.1, ['#8a6a4a', '#5a7a8a', '#a86a4a'][i % 3], st, 0.8 + i * 0.3, 2.06, -3.3, 10);
 const stGlobe = new THREE.Group(); stGlobe.position.set(4, 0, 0.5); st.add(stGlobe); cyl(0.06, 0.25, 1.0, '#5a3a24', stGlobe, 0, 0.5, 0, 10); sph(0.36, '#c8a060', stGlobe, 0, 1.3, 0);
 
 // ---------- character cards (people + doodles), contact blobs, real card shadows, effect cards
@@ -445,7 +455,7 @@ const api = {
   patches(n) { patches.forEach((p, i) => (p.visible = i < n)); },
   page(kind, k, boil = 0) { rakaPage.material.map = pageTex(kind, k, boil); rakaPage.material.needsUpdate = true; },
   kitPage(kind, k, glow = 0, boil = 0) { kitPage.material.map = pageTex(kind, k, boil); kitPage.material.needsUpdate = true; pageGlow.material.opacity = glow; },
-  fridge(k) { fDoor.rotation.y = k * 1.9; fridgeGlow.visible = k > 0.05; fridgeGlow.material.opacity = k; },
+  fridge(k) { fDoor.rotation.y = k * 1.9; fridgeGlow.visible = k > 0.05; fridgeGlow.material.opacity = k * 0.5; },
   cupboards(k) { cupDoors.forEach((d, i) => (d.rotation.y = -k * (1.2 + (i % 2) * 0.5))); },
   mess(on) { mess.visible = on; },
   /** cards: {kind, pos, h, pose, flip, ry, roll, sq (vertical squash), hop (y offset), lit, shadow} */
