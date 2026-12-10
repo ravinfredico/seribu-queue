@@ -1,0 +1,1 @@
+dur 70.81s words 254 wps 3.59 unmatched 0 gaps>0.25 total (minus silence beat 0.83) 0.00s
