@@ -62,7 +62,8 @@
     }
   ],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
-  "pitchedAt": "2026-12-10T00:46:06Z"
+  "pitchedAt": "2026-12-10T00:46:06Z",
+  "decidedAt": "2026-12-10T13:56:28.083Z"
 }
