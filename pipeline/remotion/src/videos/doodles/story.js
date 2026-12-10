@@ -142,7 +142,7 @@ const PLAN = [
     const fx = []; for (let k = 0; k < 3; k++) { const a = (lf + k * 9) % 27; fx.push({ kind: 'wrappers', pos: [KT + 2.6 + (k - 1) * 0.4, 0.8 + a * 0.06, -1.6], size: 1.0 + a * 0.02, o: 1 - a / 27, rot: k + a * 0.1 }); }
     if (f >= F.house) fx.push({ kind: 'lines', pos: [KT + 2.6, 0.8, -1.7], size: 1.6 * pop(f - F.house) });
     api.fx(fx);
-  }, C([KT + 0.4, 1.3, 2.6], [KT + 2.9, 0.8, -2.2], 42), C([KT + 1.0, 1.15, 1.6], [KT + 2.9, 0.75, -2.2], 38), 9, { glide: true }),
+  }, C([KT + 0.4, 1.3, 2.6], [KT + 2.9, 0.8, -2.2], 42), C([KT + 1.0, 1.15, 1.6], [KT + 2.9, 0.75, -2.2], 38), 9),
   // 7 RAKA: "Okay. I can fix this." (pyjamas, in the doorway, pencil out; the potato snores in the empty fridge)
   S('kitchen', 'kitchen', (api, lf, f) => {
     api.lampAt([KT + 3.6, 1.6, -2.4]); api.fridge(1); api.cupboards(1); api.mess(true);
