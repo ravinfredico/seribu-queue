@@ -1,1 +1,16 @@
-{"state": "queued", "requestId": "initial"}
+{
+  "state": "done",
+  "requestId": "initial",
+  "machine": "LAPTOP-9Q0TVFC8",
+  "startedAt": "2026-12-10T14:14:35.778Z",
+  "finishedAt": "2026-12-10T14:15:41.595Z",
+  "renderSeconds": 64,
+  "output": {
+    "folder": "2026-12-10_toy-motion-test",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 5,
+    "audio": true,
+    "bytes": 6195651
+  }
+}

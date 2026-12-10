@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-08-onion-tears",
+  "title": "The Day I Found Onions",
+  "rule": "On this desert planet, tears are money, and nobody has cried in years.",
+  "engine": "escalation",
+  "world": "new world",
+  "environment": "A low-poly desert planet under two suns: a canyon town of sandstone domes with copper water tanks, a tear bank with tiny glass vials behind bars, a market of cactus stalls and camel-sized beetles, Raka's family dome with a dusty greenhouse, a crash-landed supply pod full of mystery bulbs, and finally the planet's first sea, with dome roofs poking out like islands.",
+  "setting": "fantastical",
+  "rakaRole": "the lucky one",
+  "opening": "rule",
+  "narration": "first person",
+  "voice": "raka.wav (voice D) narrator + Raka speaking",
+  "rakaVoice": "raka",
+  "pitch": "On a planet so dry that one tear buys a week of bread, Raka finds a crate of strange bulbs in a crashed supply pod and cuts one open. One small cry later, he is the richest kid on the planet, and that is where the trouble starts.",
+  "hook": "On this desert planet, tears are money. I just found a crate of onions.",
+  "twist": "Everyone starts chopping onions, tears flood the market until one tear buys nothing, and the crying never stops until the desert becomes the planet's first ocean, where water is free and the only valuable thing left is sand.",
+  "clues": [
+    "The bank keeps tears in vials with tiny locks",
+    "Grandpa says the last real crier was at a wedding twelve years ago",
+    "The mysterious bulbs are labelled only 'ENGINE ROOM SNACKS'",
+    "Prices on the market board double every hour",
+    "The family dome sits lowest in the canyon"
+  ],
+  "finalLine": "Anyone selling sand?",
+  "shareReason": "Anyone who has cried chopping onions, and anyone who likes money jokes about inflation.",
+  "style": "low-poly 3D",
+  "styleNotes": "Faceted low-poly dunes, mesas and domes in burnt orange, rust and turquoise under two hot suns with long double shadows, crisp shapes that make the flood ending read as a big, bright, cartoony turn from orange to blue.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "hero, accidentally the richest kid on the planet",
+      "look": "2D Raka in a sand-coloured hooded poncho, goggles on his forehead"
+    },
+    {
+      "name": "Grandpa Tavi",
+      "role": "remembers 'the last good cry'",
+      "look": "2D, long white beard tucked into his belt, sunhat with a fan on top"
+    },
+    {
+      "name": "Banker Zel",
+      "role": "counts tears with tweezers, panics",
+      "look": "2D, tiny round glasses, vest covered in vial pockets"
+    },
+    {
+      "name": "Market lady Oona",
+      "role": "raises prices every line",
+      "look": "2D, turquoise headscarf, abacus as tall as she is"
+    },
+    {
+      "name": "The beetle",
+      "role": "living layer, carries everyone's shopping",
+      "look": "2D giant beetle with a saddle, unimpressed face"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.1,
+  "scoreNotes": "Hook 8.5, payoff 7.5, stakes 8, visual variety 9, shareability 8. Escalation: each beat bigger (one tear, a bucket, the bank vault, a river, a sea). Raka in a new role (the lucky one), not underdog. Jokes every few lines: the tear bank's tweezers, onion-chopping as a national sport, sad-movie nights banned as 'printing money', the 'You see,' onion chemistry line, the beetle in a life jacket.",
+  "sources": [
+    {
+      "fact": "Cutting an onion breaks its cells, enzymes mix and make propanethial S-oxide, a gas that drifts into the eyes, and the eyes make tears to wash it away (University of Bristol, Molecule of the Month).",
+      "url": "https://www.chm.bris.ac.uk/motm/pso/psoh.htm"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-08T00:46:00Z",
+  "decidedAt": "2026-12-10T14:12:59.461Z",
+  "slug": "onion-tears",
+  "scriptFile": "pipeline/onion-tears/SCRIPT.md",
+  "scriptStatus": "review"
+}
