@@ -97,8 +97,15 @@ the only shapes allowed: section 2 lists five engines.
     - Every figure on screen breathes and shifts weight with idle() during holds. No frozen figure for 4 frames or more.
     - No teleport inside a shot: if someone changes place, show the move or cut.
     - Everything stays a pure function of the frame (determinism), no state carried between frames.
-    - QA: motionPops() over every shot, sampling each figure's position, yaw, arm angles, lean and squash (limit 0.12
-      per frame, squash 0.3, cut frames excluded), must return no pops. Record the result in checklist.json step 6.
+    - Key poses that switch arm presets (keyBlend, arms2 and armsK) must be spaced so each blend finishes before the
+      next starts. Big arm moves (down to wave or up) blend over 12 to 16 frames. A walk uses stride about 0.5 m for a
+      kid so the arms swing about 2 times a second, not faster. A 90 degree turn takes 28 to 30 frames.
+    - QA: motionPops() over every shot, sampling the values the viewer sees (position with bob and hop, yaw, sway,
+      lean, tilt, head turn and nod, every arm angle, squash), not the raw controls. Limits per frame: 0.12 for
+      positions and body angles, 0.3 for arm angles and squash. Cut frames are excluded. It must return no pops.
+      Record the result in checklist.json step 6. Example: src/videos/toymotion/qa.ts (run it with
+      `npx esbuild src/videos/toymotion/qa.ts --bundle --platform=node | node`) and the reference test
+      jobs/toy-motion-test (Ravin's 5 s motion test, 10 Dec 2026).
 
 ## 1. The rule (the premise)
 - Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.

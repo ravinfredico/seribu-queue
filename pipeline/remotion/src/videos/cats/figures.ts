@@ -28,10 +28,14 @@ export type Held = "basket" | "basketEmpty" | "jar" | "loaf" | "fish" | "scroll"
 export type Pose = {
   expr?: Expr; arms?: "down" | "wave" | "up" | "out" | "hold" | "palms"; wave?: number; step?: number; look?: number; nod?: number;
   tilt?: number; lean?: number; cheat?: number; held?: Held; crown?: number; oil?: number; blink?: number; squash?: number; hop?: number;
+  /** smooth motion (src/lib/smoothMotion.ts, 10 Dec 2026): gait = stride amplitude 0..1 (sin squared bob, no hard bounce),
+   *  arms2 + armsK = blend the arm angles from `arms` toward `arms2`, breathe = idle body scale offset */
+  gait?: number; arms2?: "down" | "wave" | "up" | "out" | "hold" | "palms"; armsK?: number; breathe?: number;
 };
 type Look = { bandCol?: string; build: "kid" | "kidStout" | "adult" | "stout" | "tall"; skin: string; robe: string; trim: string; hair?: "bowl" | "bob" | "bald" | "sidelock"; hairCol?: string;
   hat?: "nemes" | "straw" | "none" | "band"; collar?: "broad" | "gold" | "beads" | "none"; sash?: "leopard" | "none"; belt?: string; brows?: boolean; shoes?: string; beard?: boolean };
 export const LOOKS: Record<string, Look> = {
+  rakaSea: { build: "kid", skin: "#c08a5e", robe: TOYCREAM, trim: NAVY, hair: "bowl", hairCol: "#1e1418", collar: "none", belt: RED, brows: true, shoes: "#6a3e22" }, // Whistle Post harbour look (motion test, 10 Dec 2026)
   raka: { build: "kid", skin: "#c08a5e", robe: TOYCREAM, trim: TOYGOLD, hair: "bowl", hairCol: "#1e1418", collar: "beads", belt: TOYGOLD, brows: true, shoes: "#6a3e22" },
   sennu: { build: "tall", skin: "#a8724c", robe: TOYCREAM, trim: NAVY, hair: "bald", collar: "broad", sash: "leopard", brows: true, shoes: "#3a2418" },
   kamose: { build: "kidStout", skin: "#ecbf96", robe: RED, trim: TOYGOLD, hair: "sidelock", hairCol: "#1e1418", hat: "band", bandCol: TOYGOLD, collar: "gold", belt: TOYGOLD, brows: true, shoes: "#7a4a2a" }, // Ravin 8 Dec: clearly not Raka (lighter, chubbier, red and gold, big sidelock, gold band)
@@ -165,16 +169,18 @@ export class Figure {
   pose(p: Pose, t: number) {
     const B = this.B, L = this.L;
     const step = p.step, walking = step !== undefined;
-    const bob = walking ? Math.abs(Math.sin((step! / 4) * Math.PI * 2)) * 0.05 : 0, sway = walking ? Math.sin((step! / 4) * Math.PI * 2) * 0.07 : 0;
+    const smoothGait = p.gait !== undefined, amp = p.gait ?? 1, ph = walking ? Math.sin((step! / 4) * Math.PI * 2) : 0;
+    const bob = walking ? (smoothGait ? ph * ph * 0.05 * amp : Math.abs(ph) * 0.05) : 0, sway = walking ? ph * 0.07 * amp : 0;
     const hop = p.hop ?? 0, sq = p.squash ?? 0;
     this.body.position.y = bob + hop; this.body.rotation.set(-(p.lean ?? 0), 0, sway + ((p.tilt ?? 0) * Math.PI) / 180);
-    this.body.scale.set(1 + sq * 0.12, 1 - sq * 0.15, 1 + sq * 0.12);
+    const br = p.breathe ?? 0; this.body.scale.set(1 + sq * 0.12 - br * 0.5, 1 - sq * 0.15 + br, 1 + sq * 0.12 - br * 0.5);
     this.head.rotation.set((p.nod ?? 0) * 0.3, (p.look ?? 0) * 0.45, ((p.tilt ?? 0) * Math.PI) / 360);
     const arms = p.arms ?? "down", w = p.wave ?? 0;
     const A: Record<string, [number, number]> = { down: [0.12, 0.12], wave: [0.15, 2.4 + 0.35 * Math.sin(w * Math.PI * 2)], up: [2.05, 2.05], out: [0.75, 0.75], hold: [0.45, 0.2], palms: [0.55, 0.55] };
-    const [al, ar] = A[arms];
-    const swing = walking ? Math.sin((step! / 4) * Math.PI * 2) * 0.35 : 0;
-    const fwdA = arms === "palms" || arms === "out" ? -0.7 : arms === "hold" ? -0.5 : 0; this.armL.rotation.set(walking ? swing : fwdA, 0, -al); this.armR.rotation.set(walking ? -swing : arms === "hold" ? 0 : fwdA, 0, ar);
+    const swing = walking ? ph * 0.35 * amp : 0;
+    const rot = (a: string) => { const [l, r] = A[a]; const fw = a === "palms" || a === "out" ? -0.7 : a === "hold" ? -0.5 : 0; return [walking ? swing : fw, -l, walking ? -swing : a === "hold" ? 0 : fw, r]; };
+    const r0 = rot(arms), k = p.arms2 ? Math.min(1, Math.max(0, p.armsK ?? 0)) : 0, r1 = p.arms2 ? rot(p.arms2) : r0, R4 = r0.map((v, i) => v + (r1[i] - v) * k);
+    this.armL.rotation.set(R4[0], 0, R4[1]); this.armR.rotation.set(R4[2], 0, R4[3]);
     for (const k in this.held) this.held[k].visible = k === p.held;
     if (p.held && p.held !== "none") this.armL.rotation.set(-0.55, 0, -0.35);
     const e = p.expr ?? "neutral";

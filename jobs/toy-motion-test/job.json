@@ -1,0 +1,31 @@
+{
+  "slug": "toy-motion-test",
+  "number": 99,
+  "priority": 2,
+  "title": "Motion test: toy Raka (5 s)",
+  "compositionId": "ToyMotionTest",
+  "outputFolder": "2026-12-10_toy-motion-test",
+  "postDate": "",
+  "postTime": "",
+  "projectDir": "pipeline/toy-motion-test",
+  "mix": "pipeline/toy-motion-test/audio/mix.wav",
+  "frames": 150,
+  "fps": 30,
+  "durationSec": 5.0,
+  "cast": [
+    "raka-toy"
+  ],
+  "render": {
+    "codec": "h264",
+    "crf": 16,
+    "scale": 1.3333333333333333,
+    "gl": "angle",
+    "concurrency": 2,
+    "retryConcurrency": 1,
+    "timeoutMs": 120000
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "createdAt": "2026-12-10T22:00:00+07:00",
+  "createdBy": "Claude for Ravin",
+  "note": "Not for posting. A 5 s check of the Cats Choose toy figure moving with src/lib/smoothMotion.ts (walk in, turn, wave, hop, idle). The audio is a silent track because the worker needs one. motionPops QA: 0 jumps."
+}

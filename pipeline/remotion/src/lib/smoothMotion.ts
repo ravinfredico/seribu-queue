@@ -28,7 +28,9 @@ export function poseAt<P extends Record<string, unknown>>(keys: PoseKey<P>[], f:
   while (i + 1 < keys.length && keys[i + 1].f <= f) i++;
   const cur = keys[i];
   if (i === 0 || f < cur.f) return { ...keys[0].pose };
-  const prev = keys[i - 1].pose, next = cur.pose, b = Math.max(1, cur.blend ?? defBlend);
+  // blend from the pose as it was when this key started (the previous blend may not have finished), so a key that
+  // interrupts a blend never jumps
+  const prev = poseAt(keys.slice(0, i), cur.f, defBlend) as Record<string, unknown>, next = cur.pose, b = Math.max(1, cur.blend ?? defBlend);
   const u = smoother((f - cur.f) / b);
   if (u >= 1) return { ...next };
   const out: Record<string, unknown> = {};
@@ -97,4 +99,14 @@ export function motionPops(sample: (f: number) => Record<string, number>, f0: nu
     prev = cur;
   }
   return pops;
+}
+
+/** the two key poses around frame f and the eased blend u between them (for fields that need custom blending, such
+ *  as arm presets: pass {arms: a.arms, arms2: b.arms, armsK: u} to Figure.pose). Space such keys so each blend
+ *  finishes before the next key starts (motionPops catches it if not). */
+export function keyBlend<P>(keys: PoseKey<P>[], f: number, defBlend = 8): { a: P; b: P; u: number } {
+  let i = 0;
+  while (i + 1 < keys.length && keys[i + 1].f <= f) i++;
+  if (i === 0 || f < keys[i].f) return { a: keys[0].pose, b: keys[0].pose, u: 1 };
+  return { a: keys[i - 1].pose, b: keys[i].pose, u: smoother((f - keys[i].f) / Math.max(1, keys[i].blend ?? defBlend)) };
 }
