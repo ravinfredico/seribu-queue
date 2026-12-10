@@ -1,6 +1,16 @@
 {
-  "state": "rendering",
+  "state": "done",
   "requestId": "2026-12-10T13:45:02.211Z",
   "machine": "LAPTOP-9Q0TVFC8",
-  "startedAt": "2026-12-10T13:45:04.321Z"
+  "startedAt": "2026-12-10T13:45:04.321Z",
+  "finishedAt": "2026-12-10T13:54:28.397Z",
+  "renderSeconds": 561,
+  "output": {
+    "folder": "2026-12-11_midnight-doodles",
+    "width": 1440,
+    "height": 2560,
+    "durationSec": 70.83,
+    "audio": true,
+    "bytes": 157656307
+  }
 }
