@@ -62,7 +62,7 @@
     }
   ],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-04T00:45:00+00:00",
   "test": {
@@ -74,5 +74,5 @@
   "slug": "shoes-walk-to-my-bully",
   "scriptFile": "pipeline/shoes-walk-to-my-bully/SCRIPT.md",
   "scriptStatus": "review",
-  "decidedAt": "2026-12-05T11:50:07.127Z"
+  "decidedAt": "2026-12-10T13:56:16.982Z"
 }
