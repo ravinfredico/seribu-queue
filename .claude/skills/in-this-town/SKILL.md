@@ -1,9 +1,11 @@
 ---
 name: in-this-town
-description: Write and produce an "In this town" episode for Seribu Stories. A fiction short set in a town with one magical rule, told in first person, with planted clues and an ending from one of five engines (twist, loophole, mystery, escalation, horror-lite), an everyday town or a whole new world, a storyline modelled on a well-known anime arc (new names and characters), the Cats Choose look (3D clay world, 3D designer-toy characters) with smooth motion, and word-by-word captions. Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
+description: Write and produce a Raka story for Seribu Stories (the series formerly called "In this town"). A fiction short, possibly in several parts, built on one magical premise, told in first person with a regular hook (no series opening line, no "Luckily / Unluckily"), planted clues and an ending from one of five engines (twist, loophole, mystery, escalation, horror-lite), an everyday place or a whole new world, a storyline modelled on a well-known anime arc (new names and characters), the Cats Choose look (3D clay world, 3D designer-toy characters) with smooth motion, and word-by-word captions. Use for any In This Town idea, script or production run (idea agent, production agent, or Ravin asking for an episode).
 ---
 
-# In This Town
+# Raka stories (formerly "In This Town")
+
+**Read section 0 item 19 first (Ravin, 10 Dec 2026): no more "In This Town", regular hooks, no "Luckily / Unluckily", stories can run several parts. Where older text below says otherwise, item 19 wins.**
 
 Each episode is a self-contained fiction story. Every episode has a NEW rule, new side characters and new places.
 Raka is the recurring main character unless Ravin says otherwise. His ROLE changes per episode (see section 3).
@@ -68,8 +70,8 @@ the only shapes allowed: section 2 lists five engines.
       would make a viewer name the original character.
     - No quoted lines, catchphrases, attack names, theme songs or title text from the anime. Write every line fresh.
     - Never name the anime in the video, the caption or the hashtags.
-    - The story still opens with one rule ("In this town, ..." or "In this world, ...") that carries the anime's premise,
-      keeps an engine from section 2, the jokes in 4b and 1 or 2 real sourced facts.
+    - The story carries the anime's premise as one magical rule (told naturally, item 19), keeps an engine from
+      section 2, the jokes in 4b and 1 or 2 real sourced facts.
     - Anime feel on screen: big reaction beats (sweat drop, sparkle eyes, speed lines, a dramatic zoom on a face),
       an inner-voice line or two, a quiet emotional beat before the turn, done as effect cards and camera moves in the
       3D toy world.
@@ -106,9 +108,30 @@ the only shapes allowed: section 2 lists five engines.
       Record the result in checklist.json step 6. Example: src/videos/toymotion/qa.ts (run it with
       `npx esbuild src/videos/toymotion/qa.ts --bundle --platform=node | node`) and the reference test
       jobs/toy-motion-test (Ravin's 5 s motion test, 10 Dec 2026).
+19. **No more "In This Town", regular hooks, no "Luckily / Unluckily", several parts (Ravin, 10 Dec 2026): "no more
+    in this town, just a regular hook, no luckily unluckily, this video can be on several parts".**
+    - No series name anywhere: no "In This Town:" in titles, captions, job titles or hashtags, and no "In this town, ..."
+      or "In this world, ..." opening line. The magical rule still drives the story, but it comes out naturally in the
+      first lines (as Raka's situation), not as a formula.
+    - Hook: a regular strong first line by the 1b rules (a paradox, a flash-forward to the most absurd or tense moment,
+      a confession with stakes), 8 to 16 words, voice on frame 1 to 4. Example: "My only magic power is whistling.
+      And last Tuesday, it stopped working."
+    - Never write "Luckily, ... / Unluckily, ..." lines. The turn is told plainly ("But...", "Then one morning...").
+      "You see," is allowed but no longer required.
+    - Parts: a story may run 1 to 4 parts, chosen by what the story needs (never padded). Each part is 50 to 90 s and
+      stands as its own short: its own hook in line 1, jokes every 8 to 10 s, and a cliffhanger last line (except the
+      final part, which ends on the payoff and final line). Part 2 and later open on the stakes of the last cliffhanger
+      in one line (a flash-forward is fine, then "Three days earlier..." style rewinds are allowed), so a new viewer
+      can follow. Titles and captions: "<Title> (Part N)", plus "Part N" on screen in the first second only.
+    - Idea fields: "parts" (number) and "partsPlan": [{"part", "hook", "ends"}] where "ends" is the cliffhanger or
+      the payoff. Scoring: the hook of every part is judged with 1b, a weak cliffhanger lowers the twist score.
+    - Script: one SCRIPT.md with a "## Part N" section per part, lines numbered from 1 in each part.
+    - Production: one job per part, slug "<slug>-p<N>", composition "<Name>P<N>" (shared world and cast code, one
+      words.json and mix per part), queued together, posted in order in consecutive open slots, part N never before
+      part N-1. job.json adds "part", "parts" and "seriesSlug".
 
 ## 1. The rule (the premise)
-- Line 1 is "In this town, <one rule>." unless the idea sets "opening": "image". The rule fits in about 12 words and a kid could explain it.
+- (Replaced by item 19: regular hook, no "In this town" line.) Formerly line 1 was "In this town, <one rule>." unless the idea set "opening": "image". The rule fits in about 12 words and a kid could explain it.
 - Two kinds of world, set in the idea's "world" field:
   - "everyday": a normal town with one magic rule touching daily life (money, names, food, school, family, time, luck,
     looks, phones, promises, birthdays).
@@ -173,7 +196,7 @@ Do not lean on one twist shape. "A family member secretly sacrificed for me" is 
    plan two) that escalate.
 6. **The crisis / the turn / the snap**: the rule fires at the worst moment, or the hero notices the loophole (often
    from one small sound or line). Right after it, the deadpan double line from cartoon-3d-short:
-   "Luckily, ... / Unluckily, ...".
+   (item 19: no "Luckily / Unluckily" any more, tell the turn plainly.)
 6b. **"You see,"**: one pivot line that explains how the rule really works through an everyday analogy ("Ever ...?",
    "think about the last time ..."). This is the best place for a researched real fact.
 7. **The reveal / the payoff**: twist: replay at least 3 clues, one short line each, each reinterpreted ("She never let
@@ -198,7 +221,7 @@ Ravin wants more: the episode should be funny all the way through, even the twis
 - **Density**: a joke or visual gag about every 8 to 10 seconds (an 80 s episode has 8 or more). Count them.
 - **Kinds that work**: exaggeration ("so slow that ..., and ... was"), deadpan understatement after chaos, a rule
   taken too literally, a side character's one-line reaction, a researched real fact used as a punchline, a background
-  sight gag (a prop doing something silly in the corner), a callback to an earlier gag, the "Luckily / Unluckily" pair.
+  sight gag (a prop doing something silly in the corner), a callback to an earlier gag.
 - **Character comedy**: give 1 or 2 side characters a clear comic trait (the overconfident mayor, the uncle who
   narrates his own life). An Indian-accented character is a welcome option when the story has a natural role for one,
   for example a shopkeeper, a teacher, an uncle or a cricket coach, but there is no natural accented voice clip yet
@@ -218,7 +241,7 @@ Score each 0 to 10, total = weighted average:
 - Visual variety: at least 6 different places or set pieces (x1)
 - Shareability: who would you send this to? (x1)
 Each idea JSON adds: "rule", "engine" ("twist", "loophole", "mystery", "escalation" or "horror-lite"), "world"
-("everyday" or "new world"), "setting", "rakaRole", "opening" ("rule" or "image"), "twist" (the ending in one sentence, hidden from the hook),
+("everyday" or "new world"), "setting", "rakaRole", "opening" ("hook" from 10 Dec 2026), "parts", "partsPlan", "twist" (the ending in one sentence, hidden from the hook),
 "clues" (list), "finalLine", "shareReason", "inspiredBy" ({"anime", "beats"}, section 0 item 16). Reject ideas whose twist is guessable from the rule.
 Every idea also names its look, so Ravin sees the style before approving:
 - "style": always "3D clay world, designer-toy 3D characters" (section 0 item 17, Ravin 10 Dec 2026). What varies is
@@ -270,7 +293,7 @@ If Ravin wrote an idea with "style" (and "styleBy": "you"), keep his style. Only
   from GitHub (resemble-ai/chatterbox) that acts the line, via `pipeline/tools/expressive_voice.py` (setup and usage in
   its header). Write `pipeline/<slug>/voice/lines.json` from the approved script, one entry per line with the speaker and
   an emotion level "ex" (0.3 deadpan, 0.5 normal, 0.7 lively, 0.9 big) that matches what happens in the line: excited
-  for the hook, deadpan for "Unluckily", hushed before the reveal, panic when things break. Punchlines get a short
+  for the hook, deadpan for the bad news, hushed before the reveal, panic when things break. Punchlines get a short
   pause before them (0.2 to 0.3 s on the previous line). Voices clone the clips in pipeline/tools/voices/ (Ravin,
   7 Dec 2026, "I don't want any robotic voice"):
   - **raka.wav = voice D, the default for EVERYTHING**: the narrator (first or third person) and Raka. It is

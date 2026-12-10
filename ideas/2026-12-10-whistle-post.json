@@ -1,18 +1,18 @@
 {
   "id": "2026-12-10-whistle-post",
   "title": "Whistle Post",
-  "rule": "In this world, at thirteen, you leave home for a year with one magic gift.",
+  "rule": "At thirteen, every kid leaves home for a year with one magic gift, and Raka's is whistling up the wind.",
   "engine": "twist",
   "world": "new world",
   "environment": "Portolin, a steep clay harbour town on a sea cliff: nine hundred winding stairs between round-roofed houses in terracotta, mint and cream, laundry lines strung across alleys, a red-and-cream lighthouse with Gran Odda's noodle window at its foot, fishing boats with patched sails, a cliff-top launch ramp made of crates, and a little harbour pool full of hermit crabs.",
   "setting": "fantastical",
   "rakaRole": "newcomer",
-  "opening": "rule",
+  "opening": "hook",
   "narration": "first person",
   "voice": "raka",
   "rakaVoice": "raka",
-  "pitch": "Every thirteen-year-old in this world leaves home for a year with one magic gift, and Raka's is whistling up the wind. He starts a kite delivery service in a cliff town with nine hundred stairs, and it goes great, until one morning he whistles and nothing comes.",
-  "hook": "In this world, at thirteen, you leave home for one year with one magic gift. Mine is whistling.",
+  "pitch": "Raka's one magic gift is whistling up the wind, so he starts a kite delivery service in a cliff town with nine hundred stairs. It goes great, until he whistles and nothing comes, just before his only friend needs him most.",
+  "hook": "My only magic power is whistling. And last Tuesday, it stopped working.",
   "twist": "The wind never left Raka: it stopped because he had turned whistling into nothing but work, and it comes back the moment he whistles only because he wants his friend Pip to fly.",
   "clues": [
     "Early on Raka whistles for fun and the wind dances with Gran's laundry",
@@ -30,18 +30,44 @@
   "style": "3D clay world, designer-toy 3D characters",
   "styleNotes": "Matte clay harbour town in terracotta, mint, cream and sea blue under a bright sea sun with long shadows, kites and laundry as the living layer. Designer-toy cast with oversized round heads and flared outfits to the ground: Raka in a cream sailor smock with a navy collar and a red neckerchief, Gran Odda in a striped apron and a big bun, Pip in goggles and a gold scarf. Anime beats as effect cards: sweat drop, sparkle eyes, speed lines, a dramatic face zoom.",
   "cast": [
-    {"name": "Raka", "role": "13-year-old with the wind whistle, runs Whistle Post, speaks every narration line", "look": "toy Raka in a cream sailor smock with a navy collar, red neckerchief, a diamond kite on his back"},
-    {"name": "Shelby", "role": "Raka's hermit crab, talks only in claw clicks that Raka translates", "look": "chunky toy hermit crab in a too-small spiral shell, big dot eyes on stalks"},
-    {"name": "Gran Odda", "role": "lighthouse keeper with a noodle window, gives Raka a room for sweeping the stairs, speaks two lines", "look": "stout toy grandma, red and cream striped apron, huge grey bun with a pencil in it, ladle"},
-    {"name": "Pip", "role": "boy who builds pedal gliders, falls toward the sea in the climax", "look": "small toy boy, brass goggles, gold scarf, patched glider with bicycle pedals"},
-    {"name": "The goat", "role": "the delivery nobody asks about", "look": "round toy goat in a parcel harness, chewing a letter"}
+    {
+      "name": "Raka",
+      "role": "13-year-old with the wind whistle, runs Whistle Post, speaks every narration line",
+      "look": "toy Raka in a cream sailor smock with a navy collar, red neckerchief, a diamond kite on his back"
+    },
+    {
+      "name": "Shelby",
+      "role": "Raka's hermit crab, talks only in claw clicks that Raka translates",
+      "look": "chunky toy hermit crab in a too-small spiral shell, big dot eyes on stalks"
+    },
+    {
+      "name": "Gran Odda",
+      "role": "lighthouse keeper with a noodle window, gives Raka a room for sweeping the stairs, speaks two lines",
+      "look": "stout toy grandma, red and cream striped apron, huge grey bun with a pencil in it, ladle"
+    },
+    {
+      "name": "Pip",
+      "role": "boy who builds pedal gliders, falls toward the sea in the climax",
+      "look": "small toy boy, brass goggles, gold scarf, patched glider with bicycle pedals"
+    },
+    {
+      "name": "The goat",
+      "role": "the delivery nobody asks about",
+      "look": "round toy goat in a parcel harness, chewing a letter"
+    }
   ],
   "assets": "code shapes",
   "score": 8.6,
-  "scoreNotes": "Hook 8.5 (a magic gift that sounds useless), twist 8.5 (the wind was never gone), stakes 8.5 (burnout, a friend falling), visual variety 9 (stairs, lighthouse, kites, harbour, cliff launch, crab pool), shareability 8.5. Escalation of deliveries feeds the jokes. Two real facts: the Niagara bridge kite and hermit crab shell chains.",
+  "scoreNotes": "Hook 8.5 (a magic gift that sounds useless), twist 8.5 (the wind was never gone), stakes 8.5 (burnout, a friend falling), visual variety 9 (stairs, lighthouse, kites, harbour, cliff launch, crab pool), shareability 8.5. Escalation of deliveries feeds the jokes. Two real facts: the Niagara bridge kite and hermit crab shell chains. Rewritten 10 Dec 2026 as 2 parts with a regular hook and a cliffhanger after Part 1 (no 'In this world' line, no Luckily / Unluckily).",
   "sources": [
-    {"fact": "In 1848 a teenage boy, Homan Walsh, won a contest by flying his kite across the Niagara gorge, and the kite string became the first line for the first suspension bridge there.", "url": "https://www.niagarafallsinfo.com/niagara-falls-history/niagara-falls-municipal-history/historic-bridges-in-niagara/the-first-suspension-bridge"},
-    {"fact": "Hermit crabs line up by size and swap shells in a chain, each moving into the shell the next crab just left (a vacancy chain).", "url": "https://www.scientificamerican.com/article/life-shell-game-hermit-crabs-exchange-shells"}
+    {
+      "fact": "In 1848 a teenage boy, Homan Walsh, won a contest by flying his kite across the Niagara gorge, and the kite string became the first line for the first suspension bridge there.",
+      "url": "https://www.niagarafallsinfo.com/niagara-falls-history/niagara-falls-municipal-history/historic-bridges-in-niagara/the-first-suspension-bridge"
+    },
+    {
+      "fact": "Hermit crabs line up by size and swap shells in a chain, each moving into the shell the next crab just left (a vacancy chain).",
+      "url": "https://www.scientificamerican.com/article/life-shell-game-hermit-crabs-exchange-shells"
+    }
   ],
   "language": "English",
   "status": "new",
@@ -49,5 +75,18 @@
   "pitchedAt": "2026-12-10T21:30:00+07:00",
   "slug": "whistle-post",
   "scriptFile": "pipeline/whistle-post/SCRIPT.md",
-  "scriptStatus": "review"
+  "scriptStatus": "review",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My only magic power is whistling. And last Tuesday, it stopped working.",
+      "ends": "And three days later, my only friend in this town pedalled straight off a cliff."
+    },
+    {
+      "part": 2,
+      "hook": "I can't whistle up wind anymore. And my friend Pip just rode his glider off a cliff.",
+      "ends": "The wind never left. Now I whistle for work, and sometimes just for the goat."
+    }
+  ]
 }
