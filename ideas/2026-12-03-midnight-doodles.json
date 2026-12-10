@@ -94,5 +94,5 @@
   "productionClaimedAt": "2026-12-10T07:49:38+00:00",
   "slug": "midnight-doodles",
   "wipBranch": "wip/midnight-doodles",
-  "wipNote": "Voice done (70.8 s, Whisper-checked). Next: world, shots, stills, verifier, sound, preview QA."
+  "wipNote": "Done on wip/midnight-doodles: voice, world, characters, shots, verifier PASS (round 2), sound (-15.00 LUFS, -1.34 dBTP), subtitles, cast portraits, job files. Left: 540p preview QA (short_qa, flicker, pacing), stills to jobs/, checklist, queue."
 }
