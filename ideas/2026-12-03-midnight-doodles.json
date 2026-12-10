@@ -92,5 +92,7 @@
   "scriptLocked": true,
   "scriptDecidedAt": "2026-12-10T07:01:35.659Z",
   "productionClaimedAt": "2026-12-10T07:49:38+00:00",
-  "slug": "midnight-doodles"
+  "slug": "midnight-doodles",
+  "wipBranch": "wip/midnight-doodles",
+  "wipNote": "Voice done (70.8 s, Whisper-checked). Next: world, shots, stills, verifier, sound, preview QA."
 }
