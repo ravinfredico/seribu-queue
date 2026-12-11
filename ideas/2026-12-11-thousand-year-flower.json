@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-11-thousand-year-flower",
+  "title": "The Flower I Never Asked About",
+  "rule": "Mages in Ellwood live for a thousand years, so a ten-year journey feels like a long weekend.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Ellwood and the road beyond it: a clay mage tower full of jars of useless spells, a mountain pass where four heroes once beat a dragon, a village square with a bronze statue of the old hero party that gets older and greener each visit, a cottage with a tiny garden of blue clay flowers, and a hill where those flowers spread into a whole field.",
+  "setting": "fantastical",
+  "rakaRole": "older Raka looking back",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is a mage who will live a thousand years, and he spent ten of them on an adventure with three friends he barely got to know. Now he walks the same road again, fifty years late.",
+  "hook": "I'm four hundred years old, and I just learned my best friend's favourite flower.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm four hundred years old, and I just learned my best friend's favourite flower.",
+      "ends": "So now I grow them. I have about six hundred years left."
+    }
+  ],
+  "twist": "The silly flower-growing spell Raka collected for fun, which his friend Tobin always asked to see, was Tobin's way of saying goodbye, and Raka fills the hill with them fifty years too late but in time for Tobin's grandchildren.",
+  "clues": [
+    "Tobin always asks Raka to show the flower spell, Raka always says later",
+    "The old hero statue holds a blue flower nobody notices",
+    "Raka's jar labelled 'useless' has the flower spell in it",
+    "Tobin hums by the cottage garden that has one blue flower",
+    "Tobin says 'see you in fifty years' as a joke"
+  ],
+  "finalLine": "I should have asked sooner.",
+  "shareReason": "Everyone has a friend or grandparent they meant to ask one more question, it lands hard and gently.",
+  "inspiredBy": {
+    "anime": "Frieren: Beyond Journey's End (fantasy series)",
+    "beats": "A near-immortal mage looks back after her hero party's quest ends, realises she barely knew the human friends who have now aged and passed, and retraces their journey to understand them, collecting small, silly spells that turn out to matter. New names, spells, statue, flower and lines."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay fantasy road in sage, sky blue and cream under a soft gold morning, with drifting petals and butterflies as the living layer. Toy Raka ageless in a long cream mage robe to the ground with a navy collar and a tall red pointed hat with a gold star, Tobin as a hero in a gold tunic who ages across the story (young, then grey with a cane), a tiny bronze-green statue of the party. Anime beats: sparkle eyes for useless spells, a quiet still beat in the field before the turn.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "ageless mage, tells the story, speaks every narration line",
+      "look": "toy Raka in a long cream mage robe, navy collar, tall red pointed hat with a gold star, a satchel of spell jars"
+    },
+    {
+      "name": "Tobin",
+      "role": "the hero friend, kind and hopeless at cooking, seen young and old",
+      "look": "toy boy in a gold tunic to the ground, round brown cap, wooden sword, later grey beard and a cane"
+    },
+    {
+      "name": "Brannoch",
+      "role": "the party's grumpy strongman, speaks two lines",
+      "look": "wide toy figure in a red cloak, horned navy hat, huge mug"
+    },
+    {
+      "name": "Sister Elsa",
+      "role": "the party healer who naps through everything",
+      "look": "toy figure in a cream habit to the ground, gold halo-shaped hat"
+    },
+    {
+      "name": "Tobin's granddaughter",
+      "role": "small kid who knows the flower's name",
+      "look": "tiny toy girl in a blue dress, flower crown"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 8.5 (an impossible age with a small, human stake), twist 9 (the useless spell was the goodbye), stakes 8 (friendship, time), visual variety 9 (tower, pass, square, cottage, field, statue that ages), shareability 8.5. Joke room: useless spells (one that dries socks, one that finds a lost spoon), 'a quick ten years', the strongman's mug, the healer asleep. One part.",
+  "sources": [
+    {
+      "fact": "Methuselah, a Great Basin bristlecone pine in the White Mountains of California, is about 4,800 years old, and the Forest Service keeps its exact location secret.",
+      "url": "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-11T07:45:00+07:00"
+}

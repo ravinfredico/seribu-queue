@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-11-stone-world-soap",
+  "title": "The First Bar of Soap",
+  "rule": "One morning everyone on Earth turned to stone, and Raka is the first to wake up, three thousand years later.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "Earth three thousand years later in clay: a jungle growing over a stone city, a statue of Raka's teacher with a bird nest on her head, a river cave Raka turns into a lab, a beach where he burns seaweed for ash, a cliff-top village of people who were never stone, and a field of sleeping stone people waiting.",
+  "setting": "global",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka wakes up from stone three thousand years in the future with no phone, no shops and nobody awake. His plan to save the world starts with the smelliest bar of soap in history.",
+  "hook": "Everyone on Earth turned to stone. I woke up first, and I need soap.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Everyone on Earth turned to stone. I woke up first, and I need soap.",
+      "ends": "Then my best friend woke up, and he wanted to keep everyone stone."
+    },
+    {
+      "part": 2,
+      "hook": "I can wake up the whole world. My best friend wants to stop me.",
+      "ends": "He woke up the town himself, and handed me the first bar of soap."
+    }
+  ],
+  "twist": "The cure for stone was the same science Raka used for soap and old wine, and his strong friend who wanted a world without grown-ups changes his mind when his own little brother is the first to wake.",
+  "clues": [
+    "The stone crumbles where bird droppings and rain hit it",
+    "Raka keeps a tally of every second scratched on the cave wall",
+    "His friend Gus always checks one small stone figure first",
+    "Raka's soap fizzes when it touches the statues",
+    "The cliff village elder has a stone flake in her pocket"
+  ],
+  "finalLine": "Step one was always soap.",
+  "shareReason": "Science kids and survival-game fans will send it, the real soap fact is the hook for the comments.",
+  "inspiredBy": {
+    "anime": "Dr. Stone (shonen science series)",
+    "beats": "All of humanity is turned to stone, a science-obsessed boy wakes thousands of years later and rebuilds civilisation step by step from real chemistry, clashes with his strong friend who wants a new world without the old adults, and wins by turning science into a way to save everyone. New names, designs, cure, villages and lines."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay overgrown jungle city in moss green, cream stone and warm terracotta under a hot gold sun with light shafts through leaves, birds and vines as the living layer. Toy Raka in a cream leaf poncho to the ground with a navy belt pouch and a gold headband, Gus in a red bark tunic with a stone axe, the elder in a wide navy grass robe and a tall woven hat. Anime beats: speed lines when the soap fizzes, sparkle eyes at each invention, a dramatic face zoom on the first wake-up.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "science kid, first to wake, speaks every narration line",
+      "look": "toy Raka in a cream leaf poncho to the ground, navy belt pouch, gold headband, flask in hand"
+    },
+    {
+      "name": "Gus",
+      "role": "strongest kid alive, Raka's best friend turned rival, speaks three lines",
+      "look": "wide toy boy in a red bark tunic, stone axe, wild brown hair tuft"
+    },
+    {
+      "name": "Pip",
+      "role": "Gus's little brother, still stone until the end",
+      "look": "tiny grey clay statue figure, later a toy kid in a gold smock"
+    },
+    {
+      "name": "Elder Mbali",
+      "role": "leader of the cliff village of people who were never stone",
+      "look": "toy grandma in a wide navy grass robe, tall woven hat, shell necklace"
+    },
+    {
+      "name": "Mrs Hale",
+      "role": "Raka's old teacher, a statue with a bird nest on her head",
+      "look": "grey clay statue with a nest and three chicks"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.45,
+  "scoreNotes": "Hook 9 (a world-ending paradox with a silly need), twist 8 (the rival is won over by his brother, the cure is the soap science), stakes 8 (friendship, family), visual variety 9 (jungle city, cave lab, beach, cliff village, statue field), shareability 8.5. Real science jokes every few seconds. Two parts, cliffhanger when Gus turns rival. Weighted 8.45.",
+  "sources": [
+    {
+      "fact": "The earliest recorded evidence of soap-like material dates back to about 2800 BC in ancient Babylon, and a clay tablet from about 2500 BC gives a formula of oil heated with wood ash.",
+      "url": "https://en.wikipedia.org/wiki/Soap"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-11T07:45:00+07:00"
+}

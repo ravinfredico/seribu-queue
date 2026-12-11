@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-11-mind-reader-family",
+  "title": "Everyone in My New Family Is Lying",
+  "rule": "Raka can secretly hear thoughts, and the family that adopted him is hiding three secrets from each other.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "A neat clay suburb in any big city: a pastel family house with a too-perfect garden, a strict hilltop private school with a giant gate and a stern interview hall, a park with a duck pond where spies 'feed ducks', a cafe with a suspiciously big newspaper, and a rooftop at sunset.",
+  "setting": "global",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka can hear what people think, and his new adoptive dad thinks only about a secret mission. Then he hears what his new mom is thinking.",
+  "hook": "I can hear everyone's thoughts. My new dad is a spy, and he's terrible at it.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I can hear everyone's thoughts. My new dad is a spy, and he's terrible at it.",
+      "ends": "Nobody in this house is who they say. Best family I ever had."
+    }
+  ],
+  "twist": "Every member of the family is faking it for a secret job (a spy dad, a secret bodyguard mom, a tortoise that sneezes before disasters), and the only real thing in the house is that they all, privately, love Raka.",
+  "clues": [
+    "Dad hides a tiny camera in a croissant",
+    "Mom bends a fork while smiling at dinner",
+    "The tortoise sneezes every time something is about to fall",
+    "Dad thinks 'only for the mission' but puts a plaster on Raka's knee",
+    "Mom thinks 'just my cover' while knitting Raka a scarf"
+  ],
+  "finalLine": "Best family I ever had.",
+  "shareReason": "Pure feel-good comedy every family sends to each other, and the spy-cat fact gets a laugh.",
+  "inspiredBy": {
+    "anime": "Spy x Family (comedy series)",
+    "beats": "A spy fakes a family for a mission, adopting a child who secretly reads minds and marrying a woman with her own secret job, and the child keeps the fake family together through a school entrance interview while all three slowly become a real family. New names, jobs, designs, pet (a sneezing tortoise, not a dog), school and lines. Raka is a boy with no signature look from the original."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay suburb in mint, butter yellow and cream under a bright noon sun with long hedge shadows, ducks and sprinklers as the living layer. Toy Raka in a navy school robe to the ground with a red bow tie and a gold school cap, Dad in a long cream trench coat and a navy brimmed hat, Mom in a red apron dress and a gold headscarf, the tortoise with a tiny navy helmet. Anime beats: thought bubbles as effect cards, sweat drops on Dad, sparkle eyes on Raka at every secret.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "adopted boy who hears thoughts, speaks every narration line",
+      "look": "toy Raka in a navy school robe to the ground, red bow tie, gold school cap"
+    },
+    {
+      "name": "Dad (Victor)",
+      "role": "spy who is great at plans and awful at dinner, speaks two lines",
+      "look": "tall toy figure in a long cream trench coat, navy brimmed hat, croissant in his pocket"
+    },
+    {
+      "name": "Mom (Ines)",
+      "role": "secret bodyguard who is too strong for doorknobs, speaks two lines",
+      "look": "toy figure in a red apron dress to the ground, gold headscarf, a bent fork"
+    },
+    {
+      "name": "Pebble",
+      "role": "the tortoise who sneezes before disasters",
+      "look": "chunky toy tortoise with a tiny navy helmet"
+    },
+    {
+      "name": "Headmaster Gruber",
+      "role": "the scariest interviewer alive, thinks only about lunch",
+      "look": "wide toy man in a black gown, square gold mortarboard, huge moustache"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.5,
+  "scoreNotes": "Hook 9 (paradox plus comedy stakes), twist 8 (the secrets escalate to a warm, not guessable final reveal of what they all think), stakes 8.5 (family, school), visual variety 8 (house, school gate, interview hall, park, cafe, rooftop), shareability 9. Thought-bubble jokes fit every 8 s easily. One part.",
+  "sources": [
+    {
+      "fact": "In the 1960s the CIA ran 'Acoustic Kitty', fitting a cat with a microphone to spy on Soviet officials. A former officer said it cost about 20 million dollars, and it was cancelled in 1967.",
+      "url": "https://en.wikipedia.org/wiki/Acoustic_Kitty"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-11T07:45:00+07:00"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-11-skyball-shortest",
+  "title": "The Shortest Kid Who Jumped Over a House",
+  "rule": "On Cloudhill, kids play skyball on mountain courts, and some jump impossibly high, nobody knows why.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Cloudhill, a mountain village of round clay houses on stilts above the clouds: a patched skyball court on a cliff with a rope net, a school gym with a leaking roof, a noodle stall that sells 'tall soup', the rival school's shiny court with banners, a rope bridge to the big tournament dome, and a bus that climbs the hill backwards.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is the shortest player in the whole skyball league, and he is paired with the grumpiest genius setter in the school. Then he starts jumping higher than the houses, but only on some days.",
+  "hook": "I'm the shortest kid on my team. Yesterday I jumped over a house.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm the shortest kid on my team. Yesterday I jumped over a house.",
+      "ends": "We lost the final. But next year, he says, I jump over the dome."
+    }
+  ],
+  "twist": "On Cloudhill you jump as high as the person passing to you believes you can, so Raka's flights came from his grumpy setter Kenji's secret faith in him, which is why he flew only on Kenji's passes.",
+  "clues": [
+    "Raka only flies on Kenji's passes, never the captain's",
+    "Kenji stays late every night, 'to practise alone', always where Raka trains",
+    "When Kenji shouts 'jump', Raka goes highest",
+    "An old coach says 'it's not your legs' and walks off",
+    "On the one day Kenji is sick, Raka cannot jump at all"
+  ],
+  "finalLine": "Next year, the dome.",
+  "shareReason": "Every kid told they are too small, and every grumpy friend who secretly believed in them.",
+  "inspiredBy": {
+    "anime": "Haikyu!! (volleyball sports series)",
+    "beats": "The shortest player with an enormous jump is forced to team up with a cold genius setter who became his rival, their impossible fast attack works only on total trust, they reach a big tournament and lose, ending hungry and determined for next year. New sport rules, names, team colours, designs and lines."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay mountain village in sky blue, cream and sunset orange above a sea of clay clouds, prayer-flag style bunting and drifting clouds as the living layer. Toy Raka in a wide navy team jersey-robe to the ground with a red number 1 and a gold sweatband, Kenji in a cream jersey with a navy beanie and folded arms, rival team in red robes with tall gold caps. Anime beats: speed lines on every jump, sweat drop when Raka lands on the noodle stall, dramatic face zoom on Kenji before the final pass.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "shortest player, speaks every narration line",
+      "look": "toy Raka in a wide navy jersey-robe to the ground, red number 1, gold sweatband"
+    },
+    {
+      "name": "Kenji",
+      "role": "grumpy genius setter, speaks three short lines",
+      "look": "toy boy in a cream jersey-robe, navy beanie, permanent frown brows"
+    },
+    {
+      "name": "Coach Ama",
+      "role": "old coach who naps on the bench and knows everything",
+      "look": "stout toy grandma in a gold tracksuit robe, whistle, sunhat"
+    },
+    {
+      "name": "Big Tomas",
+      "role": "rival school's giant blocker",
+      "look": "very tall toy figure in a red robe with a tall gold cap"
+    },
+    {
+      "name": "The noodle man",
+      "role": "sells 'tall soup', gets landed on twice",
+      "look": "round toy man in a cream apron and a red bandana"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.3,
+  "scoreNotes": "Hook 8.5 (an impossible jump from the shortest kid), twist 8 (the rule is hidden, the belief came from the rival), stakes 8.5 (team, friendship, the final), visual variety 8 (cliff court, gym, noodle stall, rival court, rope bridge, dome), shareability 8.5. Jump jokes (landing on roofs, the noodle stall) fit every 8 s. One part.",
+  "sources": [
+    {
+      "fact": "The highest recorded jump by an insect is 70 cm, by the froghopper, an insect about 6 mm long.",
+      "url": "https://www.guinnessworldrecords.com/world-records/highest-jump-by-an-insect"
+    },
+    {
+      "fact": "Volleyball was invented in 1895 by William G. Morgan in Holyoke, Massachusetts, and was first called mintonette.",
+      "url": "https://en.wikipedia.org/wiki/Volleyball"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-11T07:45:00+07:00"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-11-teapot-sister",
+  "title": "My Sister Is a Teapot",
+  "rule": "In Brasswick anyone can make anything with trade magic, but every making costs something of the same weight.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Brasswick, a steep clay workshop town of copper roofs and crooked chimneys: a cobbled market where traders swap bread for buttons on brass scales, Raka's attic workshop with chalk circles on the floor, a steam tram that clanks over a rooftop bridge, the Guild Hall with a giant set of scales in the doorway, and a misty quarry where the legendary Weight Stone is said to sleep.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka and his little sister Mina broke the one rule of trade magic to get their lost dog back, and now Mina lives inside a talking teapot. He will cross the whole country to undo it, whatever it costs.",
+  "hook": "My little sister is a teapot. And honestly, that's completely my fault.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My little sister is a teapot. And honestly, that's completely my fault.",
+      "ends": "The Weight Stone was real, and the old guild master said the price was me."
+    },
+    {
+      "part": 2,
+      "hook": "I found the stone that can turn my sister back. It wants to eat me.",
+      "ends": "I traded my magic instead. Now I make tea the boring way, and she pours it."
+    }
+  ],
+  "twist": "The stone never wanted Raka himself, only something that weighs as much as what he loves most, so he trades away his gift for trade magic and gets Mina back as a girl.",
+  "clues": [
+    "Every trade in the market is weighed by feel, not scales, the old guild master always taps her chest first",
+    "Mina's teapot rattles warm whenever Raka does magic, cold when he laughs",
+    "Raka makes a perfect brass bird and it feels too light in his hands",
+    "The guild master has no magic and the happiest shop in town",
+    "The first chalk circle we see has Raka's heart drawn in the middle, he rubbed it out"
+  ],
+  "finalLine": "She pours. I don't miss it.",
+  "shareReason": "Every big sibling who once broke something of their little sibling's will feel this, and the teapot sister jokes write themselves.",
+  "inspiredBy": {
+    "anime": "Fullmetal Alchemist: Brotherhood (shonen series)",
+    "beats": "Two siblings break the law of equal exchange trying to bring back someone they lost, one sibling ends up bound to an object, they hunt a legendary stone across the country, learn its terrible price and win by giving up the hero's own power to bring the sibling back whole. New names, magic, object (a teapot, not armour), world and lines."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay steam town in copper, cream and smoky teal under a warm late sun with long chimney shadows, steam puffs and pigeons as the living layer. Toy Raka in a navy work smock to the ground with a gold scarf and a red cap with goggles pushed up, Mina as a round cream teapot with painted dot eyes, rosy cheeks and a tiny red bow on the lid, guild master in a wide copper robe and a tall flat hat. Anime beats as effect cards: sweat drop on the teapot, speed lines on the tram chase, dramatic face zoom when the stone wakes.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "12-year-old maker, broke the rule, speaks every narration line",
+      "look": "toy Raka in a navy work smock to the ground, gold scarf, red cap with goggles on top, chalk on his hands"
+    },
+    {
+      "name": "Mina",
+      "role": "Raka's little sister, now a talking teapot, sarcastic and brave",
+      "look": "round cream clay teapot with dot eyes, rosy cheeks, a red bow on the lid, steam when she's angry"
+    },
+    {
+      "name": "Guild Master Orla",
+      "role": "old mentor with no magic, runs a tea shop, speaks three lines",
+      "look": "stout toy grandma in a wide copper robe, tall flat navy hat, tiny gold spectacles"
+    },
+    {
+      "name": "Dash",
+      "role": "the lost dog everything started with, comes home on his own in part 1",
+      "look": "chunky toy sausage dog in a knitted gold jumper"
+    },
+    {
+      "name": "The Weight Stone",
+      "role": "huge sleepy stone that speaks once",
+      "look": "round mossy clay boulder with a painted sleepy face"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.9,
+  "scoreNotes": "Hook 9.5 (a confession with stakes and an absurd image), twist 8.5 (the price was never Raka himself, he trades his gift openly, not a secret sacrifice), stakes 9 (siblings, guilt), visual variety 8.5 (attic, market, tram bridge, guild hall, quarry, stone), shareability 8.5. Joke room: Mina complaining as a teapot, market trades by weight, the dog walking home alone. Two parts, cliffhanger after the guild master's warning.",
+  "sources": [
+    {
+      "fact": "The law of conservation of mass says mass can be neither created nor destroyed, and Antoine Lavoisier popularized it in the late 18th century.",
+      "url": "https://en.wikipedia.org/wiki/Conservation_of_mass"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-11T07:45:00+07:00"
+}
