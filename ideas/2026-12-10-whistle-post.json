@@ -70,7 +70,7 @@
     }
   ],
   "language": "English",
-  "status": "new",
+  "status": "skipped",
   "addedBy": "Claude for Ravin",
   "pitchedAt": "2026-12-10T21:30:00+07:00",
   "slug": "whistle-post",
@@ -88,5 +88,6 @@
       "hook": "I can't whistle up wind anymore. And my friend Pip just rode his glider off a cliff.",
       "ends": "The wind never left. Now I whistle for work, and sometimes just for the goat."
     }
-  ]
+  ],
+  "decidedAt": "2026-12-11T03:43:47.951Z"
 }
