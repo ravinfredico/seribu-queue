@@ -81,5 +81,8 @@
   "status": "approved",
   "addedBy": "idea agent",
   "pitchedAt": "2026-12-11T07:45:00+07:00",
-  "decidedAt": "2026-12-11T03:51:43.351Z"
+  "decidedAt": "2026-12-11T03:51:43.351Z",
+  "slug": "skyball-shortest",
+  "scriptFile": "pipeline/skyball-shortest/SCRIPT.md",
+  "scriptStatus": "review"
 }
