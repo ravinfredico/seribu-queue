@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-12-six-year-old-detective",
+  "title": "The Best Detective Is Six",
+  "rule": "A gumball from a strange machine shrank Raka, the city's top teen detective, into a six-year-old, and nobody listens to a six-year-old.",
+  "engine": "mystery",
+  "world": "everyday",
+  "environment": "A busy global harbour city in matte clay: the Grand Chocolate Fair in a glass hall with a life-size chocolate swan, a sweet shop with a creepy gumball machine, a tram station, a sleepy detective office above a laundromat, the fair's cold storage room and a sunny pier where gulls steal chips.",
+  "setting": "global",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka was the city's best teen detective until a gumball shrank him to age six. Now the prize chocolate swan has vanished from a locked hall, and the only adult who will listen is a detective who falls asleep in every case.",
+  "hook": "I'm the best detective in this city. Since Tuesday, I'm also six years old.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm the best detective in this city. Since Tuesday, I'm also six years old.",
+      "ends": "Payoff: Raka solves it through the sleepy detective, the swan was never stolen, and nobody believes the six-year-old did it."
+    }
+  ],
+  "twist": "The swan was never carried out: the head judge moved it next to the hall's sunny heater, chocolate melts at about 34 degrees, and the 'thief's footprints' are the swan's own chocolate dripping across the floor to the drain, so the judge staged a theft to hide that he ruined it.",
+  "clues": [
+    "The hall's heater dial is turned to the maximum when Raka sneaks in",
+    "A brown trail on the floor looks like footprints but has no heel marks",
+    "The judge keeps his hands in his pockets, they smell of cocoa",
+    "The cold storage room is empty though the swan was meant to go there",
+    "A gull on the pier is eating something brown and very happy"
+  ],
+  "finalLine": "Case closed. Nap time.",
+  "shareReason": "A fair kid-sized whodunit viewers can solve one beat early, plus the shrunken detective comedy, sent to the friend who always guesses the ending.",
+  "inspiredBy": {
+    "anime": "Detective Conan / Case Closed (mystery series)",
+    "beats": "A brilliant teen detective is shrunk into a small child, hides who he is, and solves cases by quietly steering a bumbling adult detective who takes the credit while dozing off. New names, cause (a gumball, no poison), designs, case and lines, no bow tie, glasses or gadgets from the original."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay harbour city in sea blue, cocoa brown and cream under bright midday sun through glass roofs, gulls, balloons and a shuffling fair crowd as the living layer. Toy Raka as a tiny six-year-old version in an oversized navy raincoat robe dragging on the ground and a red flat cap, the sleepy detective in a wide grey trench robe and a crumpled gold hat, the judge in a tall cream chef robe and a towering toque, anime beats as effect cards: dramatic face zoom when Raka spots the clue, sweat drop when an adult pats his head, speed lines as he runs on tiny legs.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "top teen detective, now six, narrates and solves",
+      "look": "tiny toy Raka in an oversized navy raincoat robe, red flat cap, a magnifying lollipop"
+    },
+    {
+      "name": "Detective Bram Doyle",
+      "role": "bumbling adult detective who 'solves' it asleep",
+      "look": "stout toy man in a wide grey trench robe, crumpled gold hat, sleepy slit eyes"
+    },
+    {
+      "name": "Judge Pierre Coco",
+      "role": "head judge of the fair, the culprit",
+      "look": "tall toy man in a cream chef robe with a towering toque and a gold sash"
+    },
+    {
+      "name": "Mira",
+      "role": "Raka's best friend, the only one who suspects who he is",
+      "look": "toy girl in a flared red dress with a navy ribbon hat"
+    },
+    {
+      "name": "Gulliver",
+      "role": "the pier gull, comic witness",
+      "look": "chunky white clay gull with gold feet and a smug face"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.5,
+  "scoreNotes": "Hook 9 (paradox with instant stakes), twist 8 (melting solution is fair from the heater, trail and smell clues, a viewer can solve it one beat early), stakes 7.5 (a fair, reputation), visual variety 8.5 (sweet shop, fair hall, office, storage, tram, pier), shareability 8.5. Joke room: adults ignoring the tiny genius, the detective asleep mid-case, kids-menu indignities, the gull, the melting-point fact as the reveal punchline.",
+  "sources": [
+    {
+      "fact": "Cocoa butter typically melts at around 34 to 38 degrees C (93 to 100 F), just below body temperature.",
+      "url": "https://en.wikipedia.org/wiki/Cocoa_butter"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-12T07:45:00+07:00"
+}

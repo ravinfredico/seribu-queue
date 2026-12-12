@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-12-pudding-kingdom",
+  "title": "I Woke Up as a Pudding",
+  "rule": "Raka fell asleep in maths and woke up in a fantasy world as a wobbly pudding that can copy the power of anything it swallows.",
+  "engine": "escalation",
+  "world": "new world",
+  "environment": "The Wobblewood, a fantasy valley in matte clay: a dragon's crystal cave sealed with glowing chains, a mushroom forest, a goblin village of upside-down pots, a wolf ridge, a river of honey and, by the end, a whole pudding-shaped kingdom with jelly towers and a market.",
+  "setting": "fantastical",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka nodded off in maths and woke up as a pudding in a dragon's cave. Every thing he swallows gives him a new power, and every new friend brings a bigger problem.",
+  "hook": "I fell asleep in maths and woke up as a pudding. Now I'm a king.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I fell asleep in maths and woke up as a pudding. Now I'm a king.",
+      "ends": "A whole army of wolves showed up asking for the pudding in charge."
+    },
+    {
+      "part": 2,
+      "hook": "I'm a pudding, and three hundred wolves just asked me to be their king.",
+      "ends": "Payoff: the kingdom is built, and the maths teacher's voice booms from the sky asking for his homework."
+    }
+  ],
+  "twist": "Each 'tiny' favour (freeing the sealed dragon, naming the goblins, feeding the wolves) snowballs until a pudding rules the biggest kingdom in the valley, and the final image is the whole kingdom wobbling when his teacher's voice wakes him.",
+  "clues": [
+    "The dragon is lonely, not scary",
+    "Every creature Raka names gets stronger and more loyal",
+    "Swallowing a rock makes him a rock pudding, swallowing honey makes him a sticky pudding",
+    "A jellyfish in the honey river tells him puddings and jellies never really die"
+  ],
+  "finalLine": "Homework? I have a kingdom.",
+  "shareReason": "Pure escalation comedy with a wobbly hero, sent to every friend who has fallen asleep in class.",
+  "inspiredBy": {
+    "anime": "That Time I Got Reincarnated as a Slime (isekai series)",
+    "beats": "An ordinary person wakes up in a fantasy world as a weak blob creature that copies what it swallows, befriends a sealed dragon, names monsters who grow stronger, and ends up founding a nation of monsters. New names, a pudding not a slime, new designs, creatures, powers and lines, no reincarnation by death."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay fantasy valley in caramel, mint, lilac and gold under a warm afternoon sun, glowing crystals, fireflies and bouncing mushrooms as the living layer. Toy Raka as a round caramel pudding with Raka's painted face and a tiny red crown that grows, plus his normal toy self in a navy school robe for the classroom bookends, the dragon a huge friendly navy clay dragon with gold horns, goblins as small green toy figures in flared pot-shaped robes, wolves as chunky grey toy wolves with red scarves. Anime beats as effect cards: sparkle eyes for each new power, sweat drop when the wolves arrive, dramatic face zoom on the wobble.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the pudding hero, narrates, names everyone",
+      "look": "round caramel clay pudding with Raka's slit-eye face, rosy cheeks and a tiny red crown, plus toy Raka in a navy school robe"
+    },
+    {
+      "name": "Thundra",
+      "role": "the sealed dragon, lonely and dramatic, Raka's first friend",
+      "look": "huge friendly navy clay dragon with gold horns and a cream belly, sparkly eyes"
+    },
+    {
+      "name": "Gob Chief Pip",
+      "role": "goblin chief who over-thanks everything",
+      "look": "small green toy goblin in a flared red pot-shaped robe and a saucepan hat"
+    },
+    {
+      "name": "Alpha Grey",
+      "role": "wolf leader, deadpan",
+      "look": "chunky grey toy wolf with a red scarf and a gold ear tag"
+    },
+    {
+      "name": "Mr Ledger",
+      "role": "maths teacher, a voice from the sky",
+      "look": "toy man in a long cream robe with a navy flat cap and a giant clay ruler"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.4,
+  "scoreNotes": "Hook 9 (two absurd facts in one breath), twist 7 (escalation, the ending is the biggest image, not a twist), stakes 7.5 (school, friends, a whole kingdom), visual variety 9.5 (classroom, cave, forest, goblin village, wolf ridge, honey river, kingdom), shareability 8.5. Joke room: pudding powers (rock pudding, sticky pudding), goblins over-thanking, the jellyfish fact, the teacher bookend. Two parts, cliffhanger on the wolf army.",
+  "sources": [
+    {
+      "fact": "The jellyfish Turritopsis dohrnii is called biologically immortal because, when stressed, injured or old, it can turn back into its young polyp stage.",
+      "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-12T07:45:00+07:00"
+}

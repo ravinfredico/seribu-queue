@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-12-ghost-bathhouse",
+  "title": "My Boss Keeps Names in Jars",
+  "rule": "Raka took a night job at a bathhouse for spirits, where the owner keeps every worker's name in a jar, and anyone who forgets their name can never leave.",
+  "engine": "horror-lite",
+  "world": "new world",
+  "environment": "A spirit bathhouse on stilts over a misty river in matte clay: a red lantern bridge, a steaming boiler room run by a many-armed stoker, giant wooden tubs full of bubbles and rubber ducks, the owner's office with shelves of glowing name jars, a night train that runs on water, and a sunrise meadow on the far bank.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka followed a lost lantern across a river and ended up scrubbing tubs at a bathhouse for spirits. If he forgets his own name before sunrise, he stays forever, and it is getting harder to remember.",
+  "hook": "I work nights scrubbing tubs for ghosts. If I forget my name, I stay forever.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I work nights scrubbing tubs for ghosts. If I forget my name, I stay forever.",
+      "ends": "I opened my jar to check my name. It was empty."
+    },
+    {
+      "part": 2,
+      "hook": "My name was gone from its jar, and the sun comes up in one hour.",
+      "ends": "Payoff: Raka remembers by remembering someone else's name first, crosses the bridge at sunrise and a yellow rubber duck floats home after him."
+    }
+  ],
+  "twist": "The quiet boy who helps Raka every night is the old canal Raka fell into as a toddler, a river spirit who forgot his own name when the canal was paved over, and when Raka shouts the canal's old name, both of their names come back.",
+  "clues": [
+    "The helper boy smells of rain and always stands near water",
+    "He knows Raka hates deep water before Raka says it",
+    "Raka has a faint scar on his chin from 'falling in the canal' that his mum jokes about",
+    "An empty jar on the shelf has a label with a wavy line, not a name",
+    "The bathhouse ducks are all 'from the sea', one has a faded 1992 stamp"
+  ],
+  "finalLine": "The duck came home too.",
+  "shareReason": "Spooky but warm, a mystery about remembering who you are, sent to the friend who loves cosy creepy stories.",
+  "inspiredBy": {
+    "anime": "Spirited Away (Studio Ghibli film, 2001)",
+    "beats": "A kid strays into a spirit world, has to work at a bathhouse for spirits under a powerful owner who takes workers' names, is helped by a mysterious boy who turns out to be a river spirit who forgot his own name, and frees them both by remembering it. New names, places, owner, creature designs and lines, no parents turning into animals, no faceless spirit."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay bathhouse in lantern red, teal and cream under a deep blue night that warms to a gold sunrise, steam, floating lanterns, bubbles and drifting rubber ducks as the living layer. Toy Raka in a navy work robe to the ground with a red sash and a small white cloth cap, the helper boy in a long teal robe with a water-drop hat, the owner as a very wide toy lady in a gold robe with a tall red tower hat and tiny spectacles, the stoker with six clay arms in a cream apron. Anime beats as effect cards: sweat drop at the first huge guest, dramatic face zoom on the empty jar, speed lines on the sunrise run.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "newcomer worker, narrates, must keep his name",
+      "look": "toy Raka in a navy work robe, red sash, small white cloth cap, a long scrub brush"
+    },
+    {
+      "name": "Brook",
+      "role": "quiet helper boy, secretly the old canal's spirit",
+      "look": "slim toy boy in a long teal robe and a water-drop shaped hat, soft dot eyes"
+    },
+    {
+      "name": "Madam Vessa",
+      "role": "the bathhouse owner who keeps names in jars, spooky but fair",
+      "look": "very wide toy lady in a gold robe, tall red tower hat, tiny gold spectacles"
+    },
+    {
+      "name": "Old Tobb",
+      "role": "six-armed boiler stoker, grumpy and kind",
+      "look": "chunky toy man with six clay arms, cream apron, a navy cap"
+    },
+    {
+      "name": "The Soggy Guest",
+      "role": "a huge damp spirit who turns out to be a lost rain cloud",
+      "look": "big round grey clay blob with a tiny umbrella hat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.7,
+  "scoreNotes": "Hook 9 (rule plus forever stakes in one line), twist 8.5 (the helper is the canal from Raka's own childhood, planted with the scar and wavy jar, not guessable from the hook, nobody sacrifices themselves), stakes 8.5 (your own name, a friend), visual variety 9 (lantern bridge, boiler room, tubs, office, water train, meadow), shareability 8.5. Joke room: absurd spirit guests, the six-armed stoker multitasking, the rubber duck fact (28,800 toys lost at sea), Raka mixing up names, a duck that keeps following him. Two parts, cliffhanger on the empty jar.",
+  "sources": [
+    {
+      "fact": "On 10 January 1992 a storm in the North Pacific washed a container of 28,800 bath toys (ducks, frogs, turtles and beavers) overboard, and they drifted across the oceans.",
+      "url": "https://en.wikipedia.org/wiki/Friendly_Floatees"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-12T07:45:00+07:00"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-12-mountain-swap",
+  "title": "I Keep Waking Up as Her",
+  "rule": "Some nights Raka falls asleep in his city flat and wakes up in the body of Lio, a girl in a mountain lake village, and she wakes up in his.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Two worlds in matte clay: Raka's tiny city flat above a noodle bar with neon steam and a rattling tram outside, and Lio's lake village of stilt houses, a wooden shrine on a rock, a jam stall at the harbour, a cable ferry, terraced plum orchards and a giant old bell on the hill, plus the same lake three years later as a quiet crater bay with a new village on the far shore.",
+  "setting": "fantastical",
+  "rakaRole": "older Raka looking back",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Twice a week Raka wakes up as Lio, a girl in a lake village far away, and they leave each other rude notes about how to live their lives. Then the swaps stop, and he goes looking for her village.",
+  "hook": "Twice a week I wake up in a stranger's body. She leaves me rude notes.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Twice a week I wake up in a stranger's body. She leaves me rude notes.",
+      "ends": "I finally found her village on a map. It was a crater, three years old."
+    },
+    {
+      "part": 2,
+      "hook": "The girl I swap bodies with lives in a village that's been gone three years.",
+      "ends": "Payoff: years later on a tram, a stranger holds out the chewed pencil, and we both just know."
+    }
+  ],
+  "twist": "Lio lives three years in the past, the night before a falling star hit her lake, and Raka uses his last swap to ring the village bell and get everyone up the hill, so the village survived and moved, and Lio is alive somewhere in his own city.",
+  "clues": [
+    "Lio's notes mention a phone model Raka's grandma used to have",
+    "Her calendar on the wall always shows a year Raka thinks is a typo",
+    "The village radio talks about a 'pretty comet' Raka has never heard of",
+    "Raka's chewed pencil keeps turning up in her house, he lent it to a stranger once on a tram",
+    "The old bell on the hill is the only thing that is still there in the crater photo"
+  ],
+  "finalLine": "She still owes me a pencil.",
+  "shareReason": "Anyone who ever felt they met the right person at the wrong time sends it to that person, and the swap notes are pure comedy.",
+  "inspiredBy": {
+    "anime": "Your Name (Makoto Shinkai film, 2016)",
+    "beats": "A city boy and a country girl randomly swap bodies, bicker through notes, the swaps stop, he searches and finds her town was destroyed years earlier by a falling star, he uses one last swap to save the town, and they meet again as strangers who feel they know each other. New names, places, objects (a pencil, not a cord), design and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in two palettes: neon pinks and navy steam for the city flat, cream, plum and lake teal for the village under a warm late sun with long stilt shadows, the night sky with a gold streak of the falling star, drifting lanterns and fish as the living layer. Toy Raka in a navy hoodie robe to the ground and a red beanie, toy Lio in a flared plum dress with a gold apron and a wide round straw hat, villagers in cream and gold, anime beats as effect cards: sweat drop when Raka wakes up as Lio, speed lines on the run up the hill, dramatic face zoom on the crater photo.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "city kid, narrates as older Raka, swaps with Lio",
+      "look": "toy Raka in a long navy hoodie robe, red beanie, ink stains from the pencil"
+    },
+    {
+      "name": "Lio",
+      "role": "village girl, sharp-tongued note writer",
+      "look": "toy girl in a flared plum dress, gold apron, wide round straw hat, dot eyes and rosy cheeks"
+    },
+    {
+      "name": "Grandpa Teo",
+      "role": "Lio's grandpa, the bell keeper, deadpan",
+      "look": "tiny round toy grandpa in a long cream robe with a tall navy cone hat and a big gold mallet"
+    },
+    {
+      "name": "Mayor Brune",
+      "role": "Lio's dad, refuses to believe the warning",
+      "look": "stout toy man in a wide red coat to the ground and a flat gold hat"
+    },
+    {
+      "name": "Nell",
+      "role": "Raka's tram friend, thinks he has been acting strange",
+      "look": "toy kid in a striped gold robe with headphones"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.8,
+  "scoreNotes": "Hook 9 (a confession with stakes and an instant comedy image), twist 9 (the crater reveal at the end of part 1 recontextualizes the notes, not guessable from the hook, not a secret sacrifice), stakes 8.5 (a friend and a whole village), visual variety 9 (city flat, tram, stilt village, harbour, shrine, bell hill, crater, falling star), shareability 8.5. Joke room: rude notes ('stop buying three desserts with my money'), Raka failing at village chores in her body, grandpa's deadpan, the biggest meteorite fact. Two parts, cliffhanger on the crater.",
+  "sources": [
+    {
+      "fact": "The Hoba meteorite in Namibia, more than 60 tonnes, is the largest known intact meteorite and has never been moved from where it fell.",
+      "url": "https://en.wikipedia.org/wiki/Hoba_meteorite"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-12T07:45:00+07:00"
+}

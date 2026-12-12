@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-12-fifty-two-cards",
+  "title": "Fifty-Two Loose Cards",
+  "rule": "Raka opened a dusty library book and let fifty-two magic cards escape, and each card is a living piece of weather or mischief that only he can catch.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "Puddleford, a cosy clay town of round roofs and crooked library towers: the Great Library with a sleeping-book vault and rolling ladders, a school yard where the Jump card turns the hopscotch grid into trampolines, a bakery where the Sweet card floods the street with icing, a clock tower, a rainy canal market and a hilltop park at dusk.",
+  "setting": "fantastical",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka opened the wrong library book and fifty-two magic cards flew out into his town. Now a grumpy flying bookworm makes him catch them one by one before the librarian notices.",
+  "hook": "I let fifty-two magic cards out of a library book. Forty-nine are still loose.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I let fifty-two magic cards out of a library book. Forty-nine are still loose.",
+      "ends": "Payoff: Raka shuffles the deck so every card scatters into the book in a brand new order, and the book closes itself."
+    }
+  ],
+  "twist": "Raka cannot out-chase forty-nine cards, so he uses the real maths of shuffling: he calls the Shuffle card, which makes every card land in a deck order that has never existed before, and a never-seen order is the only thing the book was waiting for.",
+  "clues": [
+    "The book's lock is shaped like a deck, not a keyhole",
+    "The bookworm says the book only closes on 'something new'",
+    "Every card Raka catches pulls back toward the book in a different order",
+    "Maths teacher says 'no two shuffles are ever the same' in the school scene",
+    "The Shuffle card is the one card that keeps running toward Raka, not away"
+  ],
+  "finalLine": "Never seen that order before.",
+  "shareReason": "A fun loophole with a real maths fact kids love to repeat, and every card is a new chaos gag to send to a friend who borrows books and never returns them.",
+  "inspiredBy": {
+    "anime": "Cardcaptor Sakura (magical girl series)",
+    "beats": "A kid accidentally releases a set of magic cards from an old book, a small grumpy guardian creature makes them catch the cards one by one around town with a loyal best friend filming, and each card is a new magical chaos. New names, guardian (a flying bookworm, not a winged plush), cards, designs and lines, no wands or costumes from the original."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay storybook town in cream, mint and tomato red under a soft morning sun turning to gold dusk, rain puddles, paper pages and pigeons as the living layer. Toy Raka in a navy library-helper robe to the ground with a gold scarf and a red bucket hat, the bookworm as a chunky green clay worm with round glasses and paper wings, librarian in a tall red robe with a stack-of-books hat, each loose card a floating clay card with a painted face. Anime beats as effect cards: sparkle eyes when a card is caught, sweat drop when the librarian walks by, speed lines on the Jump card chase.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the kid who opened the book, catches the cards",
+      "look": "toy Raka in a long navy robe, gold scarf, red bucket hat, a butterfly net"
+    },
+    {
+      "name": "Pagewick",
+      "role": "grumpy flying bookworm guardian, sarcastic",
+      "look": "chunky green clay worm with round gold glasses and folded paper wings"
+    },
+    {
+      "name": "Ivy",
+      "role": "best friend who films every catch, wants to be a director",
+      "look": "toy girl in a flared mint dress, navy beret, a big clay camera"
+    },
+    {
+      "name": "Ms Quill",
+      "role": "strict librarian who must never find out",
+      "look": "tall toy woman in a red robe to the ground with a hat made of three stacked books"
+    },
+    {
+      "name": "The Shuffle card",
+      "role": "the card that keeps running toward Raka",
+      "look": "floating gold clay card with a sleepy grin and tiny legs"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 9 (confession plus a number that makes it worse), twist 8 (the loophole is fair from the clues and uses a real fact), stakes 7.5 (school trouble and a whole town), visual variety 9.5 (library, school yard, bakery, clock tower, canal market, hill park, a new chaos per card), shareability 8.5. Joke room: a card per gag (icing flood, trampoline hopscotch, a rain cloud following the librarian), the bookworm's sass, Ivy's director notes, the 52! fact as the punchline.",
+  "sources": [
+    {
+      "fact": "A 52-card deck can be ordered in 52! ways, about 8.07 x 10^67, so two truly shuffled decks are exceedingly unlikely to ever match.",
+      "url": "https://en.wikipedia.org/wiki/Shuffling"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-12T07:45:00+07:00"
+}
