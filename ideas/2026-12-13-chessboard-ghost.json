@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-13-chessboard-ghost",
+  "title": "A Ghost Wins All My Chess Games",
+  "rule": "A 600-year-old chess master's ghost lives inside Grandpa's old chessboard, and only Raka can hear him whisper the moves.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A city of games in matte clay: Grandpa's dusty attic with the cracked chessboard, a noisy kids' chess club above a bakery, a park with giant clay chess pieces and pigeons, a grand tournament hall with gold banners and a scoreboard of flip numbers, a quiet night bus, and a rooftop at dawn.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka cannot play chess, but the ghost in Grandpa's board can, and suddenly Raka is beating champions. Then a girl who never loses decides he is her rival, and Raka starts wanting to win on his own.",
+  "hook": "I beat the world's number three at chess. I still don't know how the horse moves.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I beat the world's number three at chess. I still don't know how the horse moves.",
+      "ends": "The morning of the rematch, I opened the board. Sir Quill was gone."
+    },
+    {
+      "part": 2,
+      "hook": "The ghost who won every game for me vanished the night before my biggest match.",
+      "ends": "Payoff: Raka plays Hana alone, loses bravely, then finds Quill's favourite move coming out of his own hand."
+    }
+  ],
+  "twist": "Sir Quill was never there to win games, he faded because Raka finally learned to play, and in the last match Quill's whole style turns up inside Raka's own moves.",
+  "clues": [
+    "Quill gets quieter every time Raka figures out a move himself",
+    "Quill always opens with the same odd pawn move he calls 'the sneeze'",
+    "The board's crack grows a little after every win",
+    "Hana says Raka's style changed, 'like two different people'",
+    "Quill keeps asking Raka to try one move himself, 'just one'"
+  ],
+  "finalLine": "The sneeze. Hi, Quill.",
+  "shareReason": "Anyone who had a mentor, teacher or grandparent they still hear in their head sends it to them, and the cheating comedy works for every age.",
+  "inspiredBy": {
+    "anime": "Hikaru no Go (sports and board game series)",
+    "beats": "An ordinary kid finds an ancient game master's ghost in an old board, wins games he does not understand, gains a prodigy rival who wants to beat the real him, learns the game, the ghost fades away, and the hero finds the ghost living on in his own play. Here the game is chess, with new names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in warm attic browns and bakery cream, the tournament hall in navy and gold with soft spotlights and long shadows of the pieces, clay pigeons and drifting dust as the living layer. Toy Raka in a long red robe with a navy beanie, Sir Quill as a see-through pale gold toy ghost in a flared court robe with a tall feathered hat shaped like a rook, Hana in a sharp navy robe with a gold bow hat, anime beats as effect cards: sparkle eyes at each win, sweat drop when Raka is asked to explain a move, speed lines on the clock slap, a dramatic face zoom on Hana.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the kid who cannot play, narrates",
+      "look": "toy Raka in a long red robe, navy beanie, dot eyes"
+    },
+    {
+      "name": "Sir Quill",
+      "role": "600-year-old chess ghost, dramatic and vain",
+      "look": "see-through pale gold toy ghost in a flared court robe, tall rook-shaped feathered hat, slit eyes"
+    },
+    {
+      "name": "Hana Vell",
+      "role": "prodigy who never loses, Raka's rival",
+      "look": "toy girl in a sharp navy robe to the ground, big gold bow hat, serious brows"
+    },
+    {
+      "name": "Grandpa Ozzie",
+      "role": "owner of the board, naps through everything",
+      "look": "tiny toy grandpa in a cream cardigan robe, red flat cap, round glasses"
+    },
+    {
+      "name": "Coach Dunmore",
+      "role": "chess club coach who believes Raka is a genius",
+      "look": "stout toy man in a gold robe, navy bowler hat, huge eyebrows decal"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.7,
+  "scoreNotes": "Hook 9 (paradox stated as fact, 16 words), twist 8.5 (the fade and the move inside Raka are set up by clues, not guessable from the hook), stakes 8 (a mentor, a rival, pride), visual variety 8.5 (attic, club, park with giant pieces, hall, bus, rooftop), shareability 9. Joke room: Raka copying a ghost who narrates his own genius, the horse question, Grandpa sleeping through the final, the Shannon number joke. Two parts with the vanished ghost as the cliffhanger.",
+  "sources": [
+    {
+      "fact": "The Shannon number estimates about 10 to the power 120 possible chess games, far more than the roughly 10 to the power 80 atoms in the observable universe.",
+      "url": "https://en.wikipedia.org/wiki/Shannon_number"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-13T07:41:00+07:00"
+}

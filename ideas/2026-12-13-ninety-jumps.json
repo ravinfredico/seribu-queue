@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-13-ninety-jumps",
+  "title": "I Wasted My Time Jumps on Pudding",
+  "rule": "Raka trips over a strange seed pod and can now jump back in time a few minutes, but a tiny clay hourglass on his wrist counts down how many jumps he has left.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A sunny hillside school town in matte clay: a classroom with a wobbly fan and a pudding fridge, a riverside bike path with a steep hill and a level crossing, a small art workshop where Aunt Mira restores an old painting under a lamp, a baseball cage behind the school, a karaoke booth, and a sunset river bank with tall clay grass.",
+  "setting": "global",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka finds out he can rewind a few minutes, and he uses it the way any kid would: on pudding, quizzes and getting out of chores. Then he notices the counter, and the quiet new kid who keeps watching him.",
+  "hook": "I can jump back in time. I wasted twenty-nine jumps on one pudding.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I can jump back in time. I wasted twenty-nine jumps on one pudding.",
+      "ends": "My hourglass says zero jumps left. And Jun's bike brakes just snapped."
+    },
+    {
+      "part": 2,
+      "hook": "I have zero time jumps left, and my best friend's bike is heading for a train.",
+      "ends": "Payoff: the new kid Ori freezes time, admits he came from the future to see one painting, saves Jun, and has to go home."
+    }
+  ],
+  "twist": "The seed pod was Ori's, he came from the future only to see Aunt Mira's painting, which is lost by his time, and he spends his own last jump to save Jun, so Raka promises to keep the painting safe until Ori's year.",
+  "clues": [
+    "Ori stares at Aunt Mira's painting like he has never seen paint before",
+    "Ori does not know how to use a coin, he pays for juice with a button",
+    "Ori keeps asking what the sky looked like 'back then', meaning now",
+    "Ori goes pale whenever Raka's hourglass runs low",
+    "Jun's bike squeaks louder in every scene"
+  ],
+  "finalLine": "Room four. Don't be late.",
+  "shareReason": "Everyone has wasted a superpower on something silly in their head, and the goodbye hits anyone who had a friend move far away.",
+  "inspiredBy": {
+    "anime": "The Girl Who Leapt Through Time (Mamoru Hosoda film, 2006)",
+    "beats": "A teen gets a limited number of time leaps, wastes them on small pleasures, runs out just before a friend's bike accident, and a quiet classmate reveals he is from the future, uses his own leap to save them and must leave, with a promise about a painting. New names, objects (a clay hourglass, a seed pod), designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay summer town in cream, sky blue and leafy green with gold afternoon light and long shadows from the bike path railings, then a red and violet sunset for the river bank, clay clouds and cicada leaves as the living layer. Toy Raka in a long navy school robe and a red cap, toy students in cream robes with gold collars, Ori in a pale grey robe with a tall navy bucket hat, anime beats as effect cards: speed lines on every time jump with a rewinding clock ring, sweat drop when the counter shows 1, sparkle eyes at the pudding, a dramatic face zoom on the snapped brake cable.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the kid with the jumps, narrates",
+      "look": "toy Raka in a long navy school robe, red cap, clay hourglass charm on his wrist"
+    },
+    {
+      "name": "Jun",
+      "role": "Raka's best friend, rides the squeaky bike, very competitive at catch",
+      "look": "toy kid in a flared gold robe, round red helmet, dot eyes"
+    },
+    {
+      "name": "Ori",
+      "role": "quiet new kid, secretly from the future",
+      "look": "toy kid in a pale grey robe to the ground, tall navy bucket hat, slit eyes"
+    },
+    {
+      "name": "Aunt Mira",
+      "role": "painting restorer, deadpan advice giver",
+      "look": "tall toy woman in a cream smock robe, red beret, tiny gold glasses"
+    },
+    {
+      "name": "Mr. Kettle",
+      "role": "maths teacher who keeps losing the same quiz",
+      "look": "round toy man in a navy robe, flat cream cap, big moustache decal"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.8,
+  "scoreNotes": "Hook 9 (a confession with stakes and a silly image, 13 words), twist 9 (the future kid reveal is fair from the clues and not guessable from the hook, not a secret sacrifice by family), stakes 8.5 (a best friend's life and a goodbye), visual variety 8.5 (classroom, bike path, crossing, workshop, batting cage, karaoke, river bank), shareability 8.5. Joke room: pudding rewound 29 times, the quiz Raka aces by memorising it, karaoke redone until perfect, Jun's squeaky bike, the Mona Lisa fact from Aunt Mira. Two parts with a hard cliffhanger on the brakes.",
+  "sources": [
+    {
+      "fact": "In August 1911 a former Louvre worker, Vincenzo Peruggia, walked out with the Mona Lisa wearing a white work smock, and it stayed hidden in a trunk in his flat for about two years until 1913.",
+      "url": "https://en.wikipedia.org/wiki/Vincenzo_Peruggia"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-13T07:41:00+07:00"
+}

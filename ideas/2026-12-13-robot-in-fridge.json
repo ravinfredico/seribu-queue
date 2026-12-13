@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-13-robot-in-fridge",
+  "title": "A Robot From 2126 Climbed Out of My Fridge",
+  "rule": "A round robot from 2126 climbs out of Raka's fridge with a belly full of future gadgets, sent by his great-great-grandson to stop him ruining the family's future.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "A busy apartment block in matte clay: Raka's tiny kitchen with a humming fridge and fridge magnets, his messy bedroom with a bunk bed, the stairwell with a grumpy neighbour's cactus, a vacant lot playground with a big concrete pipe, a corner shop with a gumball machine, and the rooftop water tank at sunset.",
+  "setting": "global",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "A robot from the future moves into Raka's kitchen with a belly full of gadgets to fix his life, and every gadget makes it worse, until the whole block thinks Raka is a supervillain. Then the robot gets called home.",
+  "hook": "A robot from the year 2126 climbed out of my fridge to fix my life.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "A robot from the year 2126 climbed out of my fridge to fix my life.",
+      "ends": "Payoff: the robot has to go home, so Raka faces the bully alone, keeps standing up, and the robot can leave because he will be fine."
+    }
+  ],
+  "twist": "The robot could only go home once Raka showed he did not need gadgets any more, so Raka stands up to Dex by himself, and the robot leaves its last gadget behind, unused.",
+  "clues": [
+    "The robot's battery light dims a little every week",
+    "Its gadgets only ever backfire when Raka uses them to avoid trying",
+    "It keeps a photo of a future family that looks a lot like Raka",
+    "It sighs whenever Raka says 'just one more gadget'",
+    "It always eats Raka's toast crusts, 'they don't exist in 2126'"
+  ],
+  "finalLine": "Still in the drawer. Unused.",
+  "shareReason": "Every kid who wished for a magic helper and every parent who had to let a child stand alone will feel it, and the gadget chaos is pure comedy.",
+  "inspiredBy": {
+    "anime": "Doraemon (comedy series and its 'goodbye' episode)",
+    "beats": "A robot from the future arrives through a household object to fix a hapless boy's future with gadgets that backfire, until the robot must return and the boy fights his bully alone so the robot can leave without worrying. New robot design (no blue cat, no bell, no pocket), new gadgets, names and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay apartment block in warm cream and brick red with navy window frames, a sunny kitchen with long shadows of the fridge magnets, the rooftop under a gold and violet sunset, laundry lines and pigeons as the living layer. Toy Raka in a long red hoodie robe with a navy cap, Bolt-7 as a squat round toy robot in matte gold with a cream belly hatch, stubby arms and a single antenna with a red bulb, Dex in a huge navy robe and a gold crown-shaped beanie, anime beats as effect cards: sparkle eyes at each new gadget, sweat drop when it backfires, speed lines on the chase down the stairwell, a dramatic face zoom when Raka gets up again.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the kid whose future needs fixing, narrates",
+      "look": "toy Raka in a long red hoodie robe, navy cap, toast in hand"
+    },
+    {
+      "name": "Bolt-7",
+      "role": "robot from 2126, polite, tired, loves toast crusts",
+      "look": "squat round matte gold toy robot with a cream belly hatch, stubby arms, one antenna with a red bulb"
+    },
+    {
+      "name": "Dex",
+      "role": "the block's bully, all talk",
+      "look": "big toy kid in a huge navy robe, gold crown-shaped beanie, slit eyes"
+    },
+    {
+      "name": "Mrs. Petrov",
+      "role": "downstairs neighbour, blames Raka for every gadget disaster",
+      "look": "small toy lady in a flared cream robe, red headscarf hat, a cactus pot"
+    },
+    {
+      "name": "Suki",
+      "role": "Raka's crush who keeps seeing him at his worst",
+      "look": "toy girl in a flared gold robe, navy beret"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.4,
+  "scoreNotes": "Hook 8.5 (an absurd confession, 14 words), twist 8 (the leaving and the unused gadget land the emotion, not guessable from the hook, not a secret family sacrifice), stakes 8.5 (a friend, a bully, growing up), visual variety 8.5 (kitchen, bedroom, stairwell, playground pipe, corner shop, rooftop), shareability 8.5. Joke room: a compliment umbrella that rains praise on Dex, shrink sneakers, the 'undo' eraser that erases Raka's trousers, the robot on strike quoting where the word 'robot' comes from, Mrs. Petrov's cactus in every disaster. One part, about 80 s.",
+  "sources": [
+    {
+      "fact": "The word 'robot' comes from Karel Capek's 1920 play R.U.R., from the Czech 'robota', meaning forced labour.",
+      "url": "https://en.wikipedia.org/wiki/R.U.R."
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-13T07:41:00+07:00"
+}

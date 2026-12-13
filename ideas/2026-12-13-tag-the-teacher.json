@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-13-tag-the-teacher",
+  "title": "We Have One Year to Tag Our Teacher",
+  "rule": "Raka's class got a jelly teacher who moves faster than sound, and the world's leaders say if no pupil tags him by graduation, he will squash the planet flat like a pancake.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A hilltop school in matte clay: the forgotten basement classroom of Class Z with leaky pipes and a goldfish in a mug, a sports field with chalk lines and a rusty goal, a forest trail with rope bridges, the shiny top-floor classroom of Class A, the school kitchen, and the rooftop at graduation with paper streamers in the wind.",
+  "setting": "global",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "The worst class in school gets the strangest teacher on Earth, and the deal is simple: tag him once before graduation. Raka fills a notebook with his weaknesses, while the teacher quietly turns Class Z into the best class in the school.",
+  "hook": "Our teacher can lap the planet before lunch. We have one year to tag him.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Our teacher can lap the planet before lunch. We have one year to tag him.",
+      "ends": "Payoff: the whole class tags him at once on graduation day, and he smiles and admits the planet was never in danger."
+    }
+  ],
+  "twist": "The pancake threat was his trick to get the forgotten class nobody would teach, and the only way to tag him was the thing he spent the year teaching them: all thirty of them moving together.",
+  "clues": [
+    "Mr. Wobble slows down by a hair whenever a kid finally helps another kid",
+    "Raka's notebook weakness list keeps growing: hates the cold, loves gossip, cries at report cards",
+    "He only ever gets close to being tagged when the class plans together",
+    "He keeps a photo of an old class on his desk",
+    "He never once gets angry about the threat, only about late homework"
+  ],
+  "finalLine": "Tag, sir. You're it.",
+  "shareReason": "Everyone remembers the one teacher who believed in their class, and the slapstick tag attempts are made for kids and parents alike.",
+  "inspiredBy": {
+    "anime": "Assassination Classroom (school series)",
+    "beats": "A super-fast, unbeatable creature becomes the teacher of the school's lowest class, who must defeat him within a year or the world ends, a quiet boy keeps a notebook of his weaknesses, the teacher turns the misfits into the best students, and the class's final victory is a bittersweet graduation. Here it is a game of tag with no weapons, with new names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay school in cream walls, navy floors and gold trims, the basement in damp teal with one warm lamp pool, the field in bright green with long goalpost shadows, clay leaves and streamers as the living layer. Toy Raka in a long navy school robe with a red cap and a notebook, Mr. Wobble as a big round pale yellow jelly toy in a cream teacher's robe with a gold bow tie and a tiny graduation cap, Class Z kids in mismatched robes and bold hats, anime beats as effect cards: speed lines whenever he moves, sweat drop on Raka after every failed tag, sparkle eyes when a kid aces a test, a dramatic face zoom when he finally gets tagged.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "quiet kid with the weakness notebook, narrates",
+      "look": "toy Raka in a long navy school robe, red cap, tiny clay notebook"
+    },
+    {
+      "name": "Mr. Wobble",
+      "role": "the super-fast jelly teacher, kind and smug",
+      "look": "big round pale yellow jelly toy with a wide smile decal, cream teacher's robe, gold bow tie, tiny graduation cap"
+    },
+    {
+      "name": "Kiko",
+      "role": "loud classmate who tries a new tag plan every day",
+      "look": "toy girl in a flared red robe, navy baseball cap on backwards"
+    },
+    {
+      "name": "Principal Graves",
+      "role": "looks down on Class Z, deadpan villain",
+      "look": "tall toy man in a long navy suit robe, flat black top hat"
+    },
+    {
+      "name": "Agent Pell",
+      "role": "government agent watching the deal, always out of breath",
+      "look": "stout toy in a grey trench robe, gold earpiece, dark glasses"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 9 (paradox with stakes, 15 words), twist 8 (the threat was a trick and teamwork is the tag, fair from the clues, not guessable from the hook), stakes 8.5 (school, a teacher, a class nobody wanted), visual variety 8.5 (basement, field, forest trail, Class A room, kitchen, rooftop), shareability 9. Joke room: a tag attempt every beat, the teacher marking homework mid-dodge, the notebook weaknesses, Usain Bolt's top speed as a punchline, the goldfish in the mug. One part, about 85 s.",
+  "sources": [
+    {
+      "fact": "Usain Bolt's top speed, measured between 60 m and 80 m in his 2009 World Championships 100 m, was 44.72 km/h, the fastest any human has been measured running.",
+      "url": "https://en.wikipedia.org/wiki/Footspeed"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-13T07:41:00+07:00"
+}

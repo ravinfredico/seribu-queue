@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-13-dragon-cookbook",
+  "title": "A Dragon Ate My Sister, So I'm Learning to Cook",
+  "rule": "In the deep dungeon, everything is a monster, and Raka's party has no money for food, so they have to cook the monsters, which the Adventurers' Guild says is disgusting and banned.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "A dungeon under a castle town built in matte clay: a mossy entrance hall with a guild notice board, a mushroom forest floor where the mushrooms walk, a flooded crystal cave with glowing clay fish, a haunted kitchen of an old castle with a giant stove, a lava staircase, and the dragon's round treasure nest full of gold coins and old pots.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "A dragon swallowed Raka's big sister, the rescue fee costs more than his whole town, so he walks down into the dungeon with a tiny chef who cooks everything that attacks them. The only problem: every monster looks less like lunch than the last.",
+  "hook": "A dragon swallowed my big sister. So obviously, I'm learning to cook.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "A dragon swallowed my big sister. So obviously, I'm learning to cook.",
+      "ends": "Payoff: the dragon tastes Raka's stew, cries happy tears and burps his sister out, holding a ladle."
+    }
+  ],
+  "twist": "The dragon only ate Lumi because it was starving on bad dungeon food, so the way to win is not a sword but a better meal, and Raka out-cooks it.",
+  "clues": [
+    "Every monster they meet is skinny and grumpy",
+    "The dragon's nest is full of empty pots and burnt pans",
+    "Lumi always said the way to anyone's heart is soup",
+    "Chef Barra says angry monsters are just hungry monsters",
+    "Raka's sword stays stuck in its sheath the whole trip"
+  ],
+  "finalLine": "Seconds? Not you, Lumi.",
+  "shareReason": "Foodies and siblings share it, and anyone who has eaten something they could not name at a family dinner sees themselves.",
+  "inspiredBy": {
+    "anime": "Delicious in Dungeon (fantasy cooking series)",
+    "beats": "A dragon swallows the hero's sister, a broke party descends a dungeon and survives by cooking the monsters with a small expert chef while a squeamish mage protests, and the rescue is won through food. Here the dragon is just hungry and the sister comes out unharmed, with new names, designs, recipes and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay dungeon in moss green, crystal teal and lava orange with warm torch pools and long shadows, the nest in shining gold, drifting spores and bubbling pots as the living layer. Toy Raka in a long red adventurer robe with a navy saucepan helmet, Chef Barra as a tiny round toy in a cream apron robe with a huge gold pot hat, Pip the mage in a tall navy cone hat and a robe covered in stars who refuses to eat anything, anime beats as effect cards: sparkle eyes on every finished dish, sweat drop when Pip sees the menu, speed lines on the mushroom chase, a dramatic face zoom on the dragon's first bite.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "little brother on a rescue, narrates, cooks badly then well",
+      "look": "toy Raka in a long red adventurer robe, navy saucepan helmet, wooden spoon"
+    },
+    {
+      "name": "Lumi",
+      "role": "Raka's big sister, a great cook, swallowed",
+      "look": "toy girl in a flared cream robe, gold headscarf hat, a ladle"
+    },
+    {
+      "name": "Chef Barra",
+      "role": "tiny monster chef, calm about everything",
+      "look": "tiny round toy in a cream apron robe, huge gold pot hat, bushy beard decal"
+    },
+    {
+      "name": "Pip",
+      "role": "squeamish mage, refuses to eat monsters, eats the most",
+      "look": "thin toy in a navy robe with gold stars, tall droopy navy cone hat"
+    },
+    {
+      "name": "Old Ember",
+      "role": "the hungry dragon",
+      "look": "chunky toy dragon in red with a round belly, tiny wings, rosy cheeks"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 9 (absurd logic with stakes, 12 words), twist 8 (the hungry-dragon loophole is fair from the clues, not guessable from the hook), stakes 8.5 (a sister), visual variety 9.5 (guild hall, walking mushroom forest, crystal cave, castle kitchen, lava stairs, gold nest), shareability 8. Joke room: Pip refusing then asking for more, a walking mushroom that is 'related to the biggest living thing on Earth', menu names, the sword that never comes out, the dragon's burp. One part, about 80 s.",
+  "sources": [
+    {
+      "fact": "A honey mushroom fungus in Oregon's Blue Mountains covers about 9.1 square kilometres and is estimated to be around 8,000 years old, often called the world's largest single living organism.",
+      "url": "https://en.wikipedia.org/wiki/Armillaria_ostoyae"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-13T07:41:00+07:00"
+}
