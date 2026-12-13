@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-13-read-tests-at-24h",
+  "area": "Scheduler",
+  "change": "Read test arms and hook results from a 24 h stats snapshot instead of 48 h, and post the test-week arms that were made but never posted (f-tier-b, cats-choose, midnight-doodles) so the experiment has data.",
+  "why": "Our own numbers: loose-thread had 1,425 of 1,488 views at about 30 h, four-am-bell 1,212 of 1,217 and except-me 1,280 of 1,289 at about 15 h, then each gained under 70 views in 5 to 8 days, and no test-week arm has a post.json or stats.json yet. Changes the 48 h comparison in config/experiment.json.",
+  "evidence": [
+    "jobs/loose-thread/stats.json",
+    "jobs/four-am-bell/stats.json",
+    "jobs/except-me/stats.json",
+    "jobs/heaviest-coat/stats.json",
+    "config/experiment.json"
+  ],
+  "status": "open",
+  "createdAt": "2026-12-13T13:50:00Z"
+}

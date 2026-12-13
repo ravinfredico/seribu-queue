@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-13-action-hook",
+  "area": "Script agent",
+  "change": "Write every hook (and each part's hook) as Raka doing one strange concrete action with the reason hidden, for example 'I put salt on the classroom door every night before the exam', instead of an 'I am X, and Y' identity line, and draft three variants before picking one.",
+  "why": "Outside examples only: the 33M-view Ricks Clips hook is an action with the reason hidden while its abstract 'Every Memory Has a Price' sits at 497k, and the same shape drives the HookBomb and 33M Nas Daily examples (research/hooks/2026-12-13.md patterns 1 and 4). Extends in-this-town 1b with a new proven shape and a three-variant step that no current rule has.",
+  "evidence": [
+    "research/hooks/2026-12-13.md",
+    "https://www.revid.ai/true-story-cartoon-shorts",
+    "https://www.socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views/",
+    "https://www.vidiq.com/blog/post/viral-video-hooks-youtube-shorts"
+  ],
+  "status": "open",
+  "createdAt": "2026-12-13T13:50:00Z"
+}

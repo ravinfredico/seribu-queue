@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-13-muted-hook-frame",
+  "area": "Shot planner",
+  "change": "Make frame 1 the flash-forward image with Raka's big anime reaction face in it (shock, sweat drop or sparkle eyes) plus the whole hook line as a static text band over that shot for the first 2 s, next to the word-by-word captions.",
+  "why": "Outside examples plus one weak signal from our numbers: muted starts are common and text hooks are called underused (DEV, Social Media Examiner), anime cold opens show the power or outcome first, and our best video loose-thread (1,488 views) was the only image-first opening. Changes 1b 'no title card' (a text band over the hook shot, not a separate card) and moves item 16 reaction beats into frame 1, both new.",
+  "evidence": [
+    "research/hooks/2026-12-13.md",
+    "jobs/loose-thread/stats.json",
+    "https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9",
+    "https://fictionhorizon.com/best-cold-opens-in-anime/",
+    "https://air.io/en/youtube-hacks/13-types-of-shorts-that-always-go-viral-with-examples"
+  ],
+  "status": "open",
+  "createdAt": "2026-12-13T13:50:00Z"
+}
