@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-14-flower-war",
+  "title": "I Started a War Against a Flower",
+  "rule": "Raka is a rookie red blood cell in the busy city inside a boy named Benny, and his only job is delivering oxygen without getting lost.",
+  "engine": "escalation",
+  "world": "new world",
+  "environment": "A city inside a body in matte clay: red tube-roads of the bloodstream with clay traffic lights, the Lung Docks where oxygen boxes are loaded, the Memory Office full of dusty clay scrolls, the Nose Gate with a giant hairy portcullis, the Histamine Silos, and the Tear Reservoir with a little dam.",
+  "setting": "fantastical",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is a lost rookie red blood cell who helps a spiky stranger find the way. By lunchtime the whole body is at war, and it is kind of his fault.",
+  "hook": "I'm one red blood cell, and today I started a war against a flower.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm one red blood cell, and today I started a war against a flower.",
+      "ends": "Payoff: the biggest sneeze in Benny's life launches the pollen out, plus half the city, and Raka clinging to the Nose Gate."
+    }
+  ],
+  "twist": "The spiky invader everyone fought all day was a harmless pollen grain, the whole war was the body overreacting, and the fix is one giant sneeze.",
+  "clues": [
+    "The 'invader' Raka escorts keeps politely asking for the exit",
+    "The Memory Office reads an ancient scroll about 'the yellow spikes' and panics",
+    "The white cell guard sniffs the grain and shrugs before the alarm goes off",
+    "Every new alarm makes Benny outside go 'ah... ah...'"
+  ],
+  "finalLine": "Bless you, Benny.",
+  "shareReason": "Everyone with hay fever sends it to a friend who sneezes every spring, and parents use it to explain allergies to kids.",
+  "inspiredBy": {
+    "anime": "Cells at Work! (comedy science series, the pollen allergy episode)",
+    "beats": "A clumsy rookie red blood cell who keeps getting lost meets a harmless-looking pollen invader, a panicky memory cell reads an old prophecy, the mast cells overreact with a flood of histamine, and the body's war ends in a giant sneeze and tears. Every name, design and line is new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in warm reds and pinks with cream tube-roads, the Memory Office in navy and gold, histamine as gold clay bubbles, drifting clay platelets as the living layer. Toy Raka in a long red robe with a gold delivery cap and a cream oxygen box, the pollen grain as a round gold toy with soft spikes and a friendly face, the white cell guard all cream with a navy helmet, anime beats as effect cards: sweat drop when Raka reads the map, sparkle eyes for the tiny platelet crew, speed lines on the tear flood, a dramatic face zoom on the Memory Keeper.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "rookie red blood cell who always gets lost, narrates",
+      "look": "toy Raka in a long red robe, gold delivery cap, cream oxygen box on his back, dot eyes"
+    },
+    {
+      "name": "Fuzz",
+      "role": "the pollen grain, polite and confused",
+      "look": "round gold toy ball with soft clay spikes, tiny dark shoes, sleepy slit eyes"
+    },
+    {
+      "name": "Officer Pell",
+      "role": "white blood cell guard, deadpan",
+      "look": "tall toy in a cream robe to the ground, navy helmet, flat brows"
+    },
+    {
+      "name": "Keeper Orm",
+      "role": "memory cell who panics over old scrolls",
+      "look": "stooped toy in a navy robe with gold trim, tall scroll hat, round glasses"
+    },
+    {
+      "name": "The Platelets",
+      "role": "a tiny repair crew who cheer everything",
+      "look": "knee-high toy kids in red and cream robes with little hard hats"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.35,
+  "scoreNotes": "Hook 8.5 (paradox stated as fact, 14 words), twist 8.5 (the war was against something harmless, a real fact, not guessable from the hook), stakes 7 (Benny's picnic and the city), visual variety 9.5 (docks, office, gate, silos, reservoir, tube-roads), shareability 9. Joke room: a cell lost with a map, a scroll prophecy about pollen, the platelet crew, the replacement-speed fact, tears as a flood warning, the sneeze countdown. 60 to 75 s, one part.",
+  "sources": [
+    {
+      "fact": "Adults make about 2.4 million new red blood cells every second, and each lives about 100 to 120 days.",
+      "url": "https://en.wikipedia.org/wiki/Red_blood_cell"
+    },
+    {
+      "fact": "Hay fever (allergic rhinitis) is the immune system overreacting to harmless things in the air like pollen, and 10 to 30 percent of people in Western countries get it in a given year.",
+      "url": "https://en.wikipedia.org/wiki/Allergic_rhinitis"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-14T07:41:00+07:00"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-14-meter-at-99",
+  "title": "When My Number Hits 100",
+  "rule": "When Raka feels too much, a number floating over his head climbs, and at 100 everything around him floats away.",
+  "engine": "horror-lite",
+  "world": "everyday",
+  "environment": "A rainy city in matte clay: a tiny strip-mall office with a flickering 'Spirit Help' sign and a lucky cat clock, a laundromat where one dryer moans, an old ice rink closed for years with clay icicles, a school hallway with lockers, a noodle stand under a bridge, and a rooftop water tank at night.",
+  "setting": "global",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka has the strongest power in the city and spends all day keeping it calm, so he works for a loud spirit consultant who teaches him to stay cool. Then they take a job at the old ice rink, and this time the ghost is real.",
+  "hook": "There's a number floating over my head. When it hits 100, the furniture leaves.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "There's a number floating over my head. When it hits 100, the furniture leaves.",
+      "ends": "Mister Fennick stepped in front of the real ghost and said 'leave this to me'. He has no powers. My number said 99."
+    },
+    {
+      "part": 2,
+      "hook": "My boss has zero powers, and he just challenged a real ghost to a fight.",
+      "ends": "Payoff: Raka lets the number reach 100 on purpose, floats the whole rink gently, and hands the lonely ghost its lost skate."
+    }
+  ],
+  "twist": "Mister Fennick was a fake all along and Raka knew it, but his fake advice was the real training, and the ghost only wanted someone to stop being scared of it.",
+  "clues": [
+    "Fennick's 'holy salt spray' is labelled 'table salt'",
+    "Every 'haunting' they fix is a loose pipe or a raccoon",
+    "Fennick always stands half a step in front of Raka anyway",
+    "The rink ghost keeps pushing one small skate toward them",
+    "Fennick's advice is always about breathing, never about ghosts"
+  ],
+  "finalLine": "Above his head, a tiny 1.",
+  "shareReason": "Anyone who had a boss, coach or teacher who bluffed their way through but always had their back sends it to them.",
+  "inspiredBy": {
+    "anime": "Mob Psycho 100 (shonen comedy series)",
+    "beats": "A quiet boy with enormous psychic power and an emotion counter works for a loud con-man spirit consultant who has no powers at all, and when a real threat comes, the fake mentor stands up for him with nothing but a bluff, proving he was the real teacher. Names, designs and every line are new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in rainy blues and wet navy with warm gold shop light pools, the ice rink pale cream and frosty blue with long gold shadows, rain streaks and a flickering sign as the living layer. Toy Raka in a plain navy robe to the ground with a round red bucket hat and a floating gold number, Mister Fennick in a too-big cream suit robe with a red bow tie and a slick little top hat, the rink ghost as a see-through pale blue toy in a skating dress, anime beats as effect cards: sweat drop on Fennick's bluffs, sparkle eyes when a client pays, speed lines as the furniture floats, a dramatic face zoom on the number ticking to 99.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "kid with the strongest power, keeps it calm, narrates",
+      "look": "toy Raka in a plain navy robe, round red bucket hat, slit eyes, gold number floating above"
+    },
+    {
+      "name": "Mister Fennick",
+      "role": "loud self-made spirit consultant with no powers",
+      "look": "toy man in a too-big cream suit robe, red bow tie, tiny slick top hat, confident tilted brows"
+    },
+    {
+      "name": "Pip the Ghost",
+      "role": "lonely ice rink ghost who just wants her skate back",
+      "look": "see-through pale blue toy girl in a flared skating dress, white bobble hat, dot eyes"
+    },
+    {
+      "name": "Mrs Abernathy",
+      "role": "client sure her dryer is haunted",
+      "look": "round toy lady in a gold robe, red curler hat, huge earrings"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.55,
+  "scoreNotes": "Hook 9 (paradox stated as fact, 14 words, absurd stakes), twist 8.5 (the fake mentor was the real teacher, set up by clues, not guessable from the hook), stakes 8 (a mentor, staying in control, a lonely ghost), visual variety 8.5 (office, laundromat, rink, school, noodle stand, rooftop), shareability 8.5. Joke room: table salt exorcisms, a raccoon 'demon', the brain energy fact, a staring contest with a ghost that never blinks, Fennick's business cards. Two parts with the 99 cliffhanger.",
+  "sources": [
+    {
+      "fact": "The brain is about 2 percent of body weight but uses up to 20 percent of the body's energy.",
+      "url": "https://en.wikipedia.org/wiki/Human_brain"
+    },
+    {
+      "fact": "Adults blink about 17 times a minute on average in a lab setting.",
+      "url": "https://en.wikipedia.org/wiki/Blinking"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-14T07:41:00+07:00"
+}

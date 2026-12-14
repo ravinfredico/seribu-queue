@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-14-first-to-ask",
+  "title": "Whoever Asks First Loses",
+  "rule": "At Thornbury School, whenever you say what you really feel out loud, a little bell rings over your head for the whole school to hear.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A proud old school in matte clay: a grand student council room with a long desk and portraits, a library with tall ladders, a busy cafeteria with a pudding counter, a sports field on sports day, the bike shed in the rain, and the roof garden at sunset.",
+  "setting": "global",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka and his rival Mina are the two smartest kids in school, and both secretly want to be friends. Neither will say it first, because at Thornbury the bell would ring, so they fight a war of schemes to make the other one ask.",
+  "hook": "My greatest enemy has outsmarted me forty-one times, and all I want is to be friends.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My greatest enemy has outsmarted me forty-one times, and all I want is to be friends.",
+      "ends": "Payoff: clueless Poppy asks 'are you two friends?', both answer with a nod at the exact same moment, no bell can ring, and the school clock strikes four as if for both of them."
+    }
+  ],
+  "twist": "The bell only rings for spoken words, so the duel ends when both answer with a silent nod at the same time, and nobody loses.",
+  "clues": [
+    "The bell rang when Poppy said she loves pudding, never when she just pointed",
+    "Mina blinks only twice in a three-minute staring contest because she is reading",
+    "Raka and Mina sit at the same lunch table every day 'by accident'",
+    "Both keep a list of the other's schemes, Mina's has a smiley at the bottom",
+    "The school clock is set to strike at 4 p.m."
+  ],
+  "finalLine": "Same time tomorrow, rival.",
+  "shareReason": "Anyone with a friend they met as a rival, or who is too proud to text first, sends it to that person.",
+  "inspiredBy": {
+    "anime": "Kaguya-sama: Love Is War (school comedy series)",
+    "beats": "Two proud genius students on the student council both want the other to make the first move, wage elaborate mind games with a dramatic inner narration, and keep getting derailed by a cheerful clueless friend, until they come close to admitting it at the same time. Here it is friendship, not romance, with new names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in school navy, cream and polished gold with red ribbon accents, warm late-afternoon sun with long shadows of windows, drifting chalk dust and paper planes as the living layer. Toy Raka in a long navy school robe with a gold-trimmed cap, Mina in a red school robe to the ground with a tall navy bow hat, Poppy in a gold robe with a pudding-shaped beret, anime beats as effect cards: dramatic face zooms for every scheme, sweat drop when a plan fails, sparkle eyes for Poppy and pudding, speed lines on the race to the last pudding, inner-voice lines for both rivals.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "top student and schemer, narrates",
+      "look": "toy Raka in a long navy school robe, gold-trimmed cap, sharp slit eyes"
+    },
+    {
+      "name": "Mina Vale",
+      "role": "rival genius who wins every scheme",
+      "look": "toy girl in a red school robe to the ground, tall navy bow hat, calm dot eyes"
+    },
+    {
+      "name": "Poppy",
+      "role": "cheerful clueless friend who ruins every plan",
+      "look": "round toy girl in a gold robe, pudding-shaped beret, rosy cheeks, big grin"
+    },
+    {
+      "name": "Headmaster Crumb",
+      "role": "proud headmaster obsessed with the clock",
+      "look": "stout toy man in a cream robe, navy mortarboard hat, curly moustache decal"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.2,
+  "scoreNotes": "Hook 8.5 (confession with stakes and a number, 16 words), twist 8 (the nod loophole and the clock bell are planted, not guessable from the hook), stakes 8 (friendship, pride), visual variety 7.5 (council room, library, cafeteria, field, bike shed, roof), shareability 9. Joke room: scheme names with dramatic zooms, Poppy derailing everything, the staring contest blink fact, the 41 counter, a bell ringing over the headmaster for 'I love this clock'. 60 to 80 s, one part.",
+  "sources": [
+    {
+      "fact": "People blink about 17 times a minute on average, but only about 4 to 5 times a minute while reading.",
+      "url": "https://en.wikipedia.org/wiki/Blinking"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-14T07:41:00+07:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-14-thundercloud-pet",
+  "title": "My Pet Thundercloud Hates Me",
+  "rule": "On Starter Day every kid on Pebblecove Island gets a tiny weather creature in a jar, and Raka overslept and got the last one.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "An island town in matte clay: the Professor's lab with rows of glass jars on shelves, Raka's bedroom with a broken alarm clock, a winding cliff road with a wooden bridge, a pier full of rowdy seagulls, a lighthouse cafe, and a stormy beach under a dark clay sky.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka shows up late on the most important day of his life and gets the creature nobody wanted, a grumpy little thundercloud that refuses its jar. Then a storm traps them both on the cliff road.",
+  "hook": "My new pet is a thundercloud. So far it has struck me eleven times.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My new pet is a thundercloud. So far it has struck me eleven times.",
+      "ends": "Payoff: Grumble shields Raka from the storm with one huge bolt, and Raka learns why it waited."
+    }
+  ],
+  "twist": "Grumble was not the leftover nobody wanted, it had zapped every other kid all morning because it had watched Raka bike past the lab window every day and was waiting for him.",
+  "clues": [
+    "The Professor says the cloud 'bit three kids already today'",
+    "A tiny bike shape is scratched inside Grumble's jar",
+    "Grumble zaps everything except Raka's bike bell",
+    "Raka always waves at the lab window on his way to school",
+    "Grumble perks up at the sound of a bike bell"
+  ],
+  "finalLine": "Ding ding. Morning, Grumble.",
+  "shareReason": "Anyone who got the 'worst' pet that turned out to be the best one sends it to their pet-owner friends.",
+  "inspiredBy": {
+    "anime": "Pokemon (the first episode of the original series)",
+    "beats": "A boy oversleeps on the day kids get their first creature, gets the stubborn leftover that refuses its capsule and shocks him, is chased by an angry flock in a storm, shields the creature with his own body, and the creature saves him with a giant bolt, starting a lifelong bond. Every name, design and line is new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in sunny cream, sea blues and gold, then storm navy with gold lightning, clay seagulls and waves as the living layer, long shadows on the cliff road. Toy Raka in a long red raincoat robe with a navy fisherman hat, Grumble as a small grey clay cloud with stubby legs, a cross little face and gold spark cheeks, Professor Lune in a cream lab robe with a tall gold hat, anime beats as effect cards: sweat drop at each zap, sparkle eyes when the other kids show off their creatures, speed lines on the seagull chase, a dramatic face zoom on Grumble before the big bolt.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the late kid with the worst pet, narrates",
+      "look": "toy Raka in a long red raincoat robe, navy fisherman hat, dot eyes"
+    },
+    {
+      "name": "Grumble",
+      "role": "grumpy tiny thundercloud creature",
+      "look": "small grey clay cloud with stubby dark legs, cross slit eyes, gold spark cheeks"
+    },
+    {
+      "name": "Professor Lune",
+      "role": "creature professor, very calm about burns",
+      "look": "tall toy in a cream lab robe, tall gold hat, round glasses, singed sleeve"
+    },
+    {
+      "name": "Dex",
+      "role": "show-off rival kid with a perfect sunbeam creature",
+      "look": "toy boy in a gold robe, navy cap worn sideways, smug slit eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.45,
+  "scoreNotes": "Hook 8.5 (paradox with a number, 13 words), twist 8.5 (it was waiting for him, planted by the bike clues, not guessable from the hook), stakes 8 (a pet, being the late kid, a storm), visual variety 8.5 (lab, bedroom, cliff road, bridge, pier, stormy beach), shareability 9. Joke room: eleven zaps counted on screen, Raka's hair standing up, the calm Professor, Dex's perfect pet, seagulls stealing chips, the lightning fact. 70 to 85 s, one part.",
+  "sources": [
+    {
+      "fact": "Lightning can heat the air it passes through to 50,000 degrees Fahrenheit, about five times hotter than the surface of the Sun.",
+      "url": "https://www.weather.gov/safety/lightning-temperature"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-14T07:41:00+07:00"
+}

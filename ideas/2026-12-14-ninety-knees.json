@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-14-ninety-knees",
+  "title": "Twelve Years Old, Ninety-Year-Old Knees",
+  "rule": "A grumpy Fog Duchess cursed Raka, and now the twelve-year-old lives in the body of a ninety-year-old.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "A windy hill kingdom in matte clay: Raka's family button shop with jars of buttons, foggy moors with clay sheep, a lighthouse that walks on four tall stilt legs with a kitchen full of copper pans, a market port with striped awnings, a flower field by a lake, and the Duchess's grey cloud palace.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Cursed into an old man overnight, Raka talks his way into a walking lighthouse as its cleaner and learns that being ninety has surprising perks. But his age keeps flickering, and nobody can tell him why.",
+  "hook": "I'm twelve years old. My knees are ninety. A duchess did that on Tuesday.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm twelve years old. My knees are ninety. A duchess did that on Tuesday.",
+      "ends": "Then I caught my reflection in a copper pan. For one second, I was twelve again."
+    },
+    {
+      "part": 2,
+      "hook": "For one second I was twelve again. Then I worried, and my knees came back.",
+      "ends": "Payoff: Raka stands up to the Duchess without a single worry, his age melts back to twelve, and the lighthouse walks him home."
+    }
+  ],
+  "twist": "The curse was never fixed at ninety, it only holds while Raka believes he is small and worn out, and every brave moment had already been turning him young.",
+  "clues": [
+    "His back stops hurting whenever he yells at the vain wizard",
+    "His cane keeps getting left behind after brave moments",
+    "The stove spirit says 'curses feed on what you think of yourself'",
+    "In the port market a kid calls him 'boy' for a moment",
+    "His beard shrinks a bit after he saves the lighthouse from falling"
+  ],
+  "finalLine": "I left the cane by the door.",
+  "shareReason": "Anyone who ever felt older and smaller than they are, or a grandparent who still feels twelve, gets it sent to them.",
+  "inspiredBy": {
+    "anime": "Howl's Moving Castle (Studio Ghibli film, 2004)",
+    "beats": "A young shopkeeper is cursed into old age by a jealous witch, gets taken in as the cleaner of a vain wizard's walking castle, makes a bargain with the fire spirit that powers it, and finds the curse fading whenever courage beats worry. Every name, design and line is new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in soft sky blues, moss greens and warm copper, the Duchess's palace in cool greys and navy, clay sheep and drifting fog as the living layer, golden sun with long shadows of the stilt legs. Toy Raka as a tiny old man in a long cream cardigan robe, red knitted beanie, a stubby cane and a soft clay beard that changes size, the wizard Lorne in a gold robe with a ridiculous tower of hats, the stove spirit Wick as a small orange candle flame with eyebrows, the Fog Duchess in a wide grey robe with a cloud-shaped hat, anime beats as effect cards: sweat drop when Raka stands up too fast, sparkle eyes at free seats, speed lines when the lighthouse runs, a dramatic face zoom when his face flickers young.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "twelve-year-old trapped at ninety, narrates",
+      "look": "tiny old toy man in a long cream cardigan robe, red knitted beanie, stubby cane, soft clay beard"
+    },
+    {
+      "name": "Lorne",
+      "role": "vain young wizard who owns the walking lighthouse",
+      "look": "slim toy in a flared gold robe, a tower of five stacked hats, sparkly slit eyes"
+    },
+    {
+      "name": "Wick",
+      "role": "stove spirit bound to the lighthouse, sarcastic",
+      "look": "small orange clay candle flame with heavy navy eyebrows and tiny arms"
+    },
+    {
+      "name": "The Fog Duchess",
+      "role": "jealous duchess who cast the curse, sulks",
+      "look": "wide toy in a grey robe to the ground, a big cloud-shaped hat, pouting mouth"
+    },
+    {
+      "name": "Tamsin",
+      "role": "cheeky port kid, first to see Raka young",
+      "look": "small toy girl in a red robe, navy sailor cap, rosy cheeks"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.3,
+  "scoreNotes": "Hook 8.5 (paradox stated as fact, 13 words), twist 8 (the curse feeds on how he sees himself, planted by the stove spirit line, not guessable from the hook), stakes 8 (confidence, home, growing up), visual variety 9 (shop, moors, walking lighthouse, port, flower lake, cloud palace), shareability 8.5. Joke room: perks of being ninety (free seats, nobody argues with a grandpa, naps anywhere), the hat tower, a sarcastic candle, the oldest tortoise fact, knees that crack like popcorn. Two parts with the flicker cliffhanger.",
+  "sources": [
+    {
+      "fact": "Jonathan, a tortoise on Saint Helena, hatched around 1832, is estimated to be 194 in 2026 and is the oldest known living land animal.",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_(tortoise)"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-14T07:41:00+07:00"
+}
