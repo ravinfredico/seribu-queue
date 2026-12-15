@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-15-grandmas-iou-book",
+  "title": "Grandma Beat 300 Monsters at Cards",
+  "rule": "Raka inherits his grandma's notebook of IOUs from every spirit she beat at games, and now the spirits knock at night to win their promises back.",
+  "engine": "horror-lite",
+  "world": "everyday",
+  "environment": "A sleepy countryside town in matte clay: Grandma's crooked house with a squeaky screen door and a shelf of card decks, a bus stop in the rain with one flickering lamp, a mossy shrine stair with stone lanterns, a river bridge in fog, a school classroom where the window keeps opening by itself, and a moonlit clearing with a tree stump card table.",
+  "setting": "global",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka moves into his late grandma's house and finds a notebook full of promises she won from spirits at cards, and spirits start tapping at the window at night. A lazy piggy-bank spirit offers to guard him, as long as it gets the notebook when he is done.",
+  "hook": "My grandma beat three hundred monsters at cards. Now they're knocking at my window.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My grandma beat three hundred monsters at cards. Now they're knocking at my window.",
+      "ends": "The last page had no name, only a promise in Grandma's handwriting: 'I'll come back for one more game.' Something with no face was waiting at the bridge."
+    },
+    {
+      "part": 2,
+      "hook": "A spirit with no face has waited on a bridge for fifty years. For my grandma.",
+      "ends": "Payoff: Raka sits down at the stump and plays the one last game in Grandma's place, loses on purpose, and the faceless spirit finally smiles."
+    }
+  ],
+  "twist": "The scary visitors only want their promises back because Grandma was their only friend, and the faceless one just wanted his last game with her.",
+  "clues": [
+    "Every card deck in the house is worn on the same corner",
+    "The spirits all knock in the same rhythm Grandma used",
+    "Biscuit the piggy bank never tries very hard to steal the notebook",
+    "One page is torn out and kept in Grandma's old hat",
+    "The bus stop has two seats, one always wiped clean"
+  ],
+  "finalLine": "New page. My name. Three hundred one.",
+  "shareReason": "Anyone who misses a grandparent who was quietly a legend sends it to their cousins.",
+  "inspiredBy": {
+    "anime": "Natsume's Book of Friends (fantasy slice of life series)",
+    "beats": "A lonely boy inherits his late grandmother's book of bonds with the spirits she once beat in contests, gains a lazy, greedy guardian who wants the book, and returns the bonds one by one, learning his grandmother was lonely and loved. Here the bonds are promises, not names. Names, designs and every line are new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in misty sage green and dusk lilac with warm gold lamp pools, night scenes deep navy with cream moonlight, fog, fireflies and drifting leaves as the living layer. Toy Raka in a navy flared school robe to the ground with a cream bucket hat and slit eyes, Biscuit the guardian a fat round pink-and-gold clay piggy bank toy with a coin slot and tiny cream wings, spirits as chunky toys: a tall lamp-post spirit in a red robe, a mossy boulder spirit in a gold scarf, and the faceless one a smooth cream toy in a navy robe with a wide straw hat. Anime beats as effect cards: sweat drop at every knock, sparkle eyes when Biscuit sees snacks, speed lines on the chase across the bridge, a dramatic face zoom on the faceless spirit.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "grandson who inherits the notebook, narrates",
+      "look": "toy Raka in a navy flared school robe, cream bucket hat, slit eyes, rosy cheeks"
+    },
+    {
+      "name": "Biscuit",
+      "role": "lazy greedy piggy-bank guardian who wants the notebook",
+      "look": "fat round pink and gold clay piggy bank toy, coin slot on top, tiny cream wings, sleepy dot eyes"
+    },
+    {
+      "name": "Lampwick",
+      "role": "tall nervous lamp-post spirit, first to knock",
+      "look": "tall thin toy in a red robe, glowing gold lantern head hat"
+    },
+    {
+      "name": "Old Mossback",
+      "role": "boulder spirit who still owes Grandma a rematch",
+      "look": "squat round toy in a gold scarf, moss-covered head, tiny slit eyes"
+    },
+    {
+      "name": "The Faceless One",
+      "role": "waited fifty years on the bridge for one more game",
+      "look": "smooth blank cream toy face, navy robe to the ground, wide straw hat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.51,
+  "scoreNotes": "Hook 8.8 (absurd legacy plus an immediate threat, 14 words), twist 8.3 (the spooky visitors were lonely friends, set up by the knock rhythm and the two seats, last small chill on the new page), stakes 8.5 (a grandparent, family memory, a lonely spirit), visual 8.5 (house, bus stop, shrine stair, bridge, classroom, clearing), shareability 8.3. Joke room: spirits cheating badly at cards, Biscuit falling asleep mid-guard, a spirit who only wants his umbrella back, Raka losing at snap to a rock, the faces fact as a punchline (we know about 5,000 faces and none of these have one). Different from 14 Dec's ghost idea: the scares come from many visitors and a family legacy, not a mentor.",
+  "sources": [
+    {
+      "fact": "People know about 5,000 faces on average, with individuals ranging from about 1,000 to 10,000 (Jenkins, Dowsett and Burton, 2018).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6191703"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-15T07:41:00+07:00"
+}

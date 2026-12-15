@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-15-one-of-us-built-it",
+  "title": "One of Us Built This Game",
+  "rule": "Ten thousand players are trapped inside a fantasy video game until someone clears the top floor, and anyone whose hearts run out turns into a stone statue in the town square.",
+  "engine": "mystery",
+  "world": "new world",
+  "environment": "A tower world built from matte clay game tiles: a starting town with a fountain full of frozen statue players, a floating pixel menu over every head, a forest floor with square trees and loot chests, an inn where nobody ever needs to sleep, a blacksmith forge glowing gold, and a boss door the size of a cliff on floor seventy-five.",
+  "setting": "fantastical",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka and ten thousand other players have been stuck inside a game for two years, climbing floor by floor while the statue garden in town grows. He starts to suspect the game's creator never logged out at all, and is climbing right next to them.",
+  "hook": "Ten thousand of us are trapped inside a video game. One of us built it.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Ten thousand of us are trapped inside a video game. One of us built it.",
+      "ends": "Then I noticed it. In two years and seventy-four boss fights, Commander Aldous had never lost more than half his hearts."
+    },
+    {
+      "part": 2,
+      "hook": "I'm about to attack the strongest, kindest player in the game, on a hunch.",
+      "ends": "Payoff: in a duel Raka knocks Aldous to exactly half, a gold PROTECTED tag pops up, the creator is unmasked, and beating him wakes every statue in the square."
+    }
+  ],
+  "twist": "The friendly commander who leads every raid is the game's creator, given away by the one rule his own code obeys: his hearts can never drop below half.",
+  "clues": [
+    "Aldous always knows where the hidden chests are 'by instinct'",
+    "His health bar stops dead at half in every fight, shown in the corner",
+    "He calls the game world 'my garden' once, then laughs it off",
+    "He is the only player who never eats at the inn",
+    "The merchant and the blacksmith both have bars that drop to almost zero"
+  ],
+  "finalLine": "Log out. Press yes.",
+  "shareReason": "Every gamer who ever thought 'the developer must be playing' sends it to their gaming friend.",
+  "inspiredBy": {
+    "anime": "Sword Art Online (first arc, isekai series)",
+    "beats": "Thousands of players are trapped in a virtual game until the top floor is cleared, a lone player climbs it with a skilled girl partner, and he unmasks the beloved guild commander as the game's creator when the commander's health refuses to drop. Kid-safe: losing turns you into a statue, not death. Names, designs and every line are new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay game world in bright leaf green, cream stone and sky blue with gold loot glints, floor seventy-five dusky navy and red, floating clay menus and heart bars as props, falling leaf pixels and other players walking past as the living layer. Toy Raka in a navy flared traveller cloak to the ground with a little round cream helmet and one short sword, Sela the blacksmith in a red apron robe with a gold goggle hat, Bram the merchant round in a green robe with a towering loot backpack, Commander Aldous tall in a gold robe with a navy plumed helmet and a clock-faced shield. Anime beats as effect cards: sweat drop when a chest is a mimic, sparkle eyes at rare loot, speed lines in duels, a dramatic face zoom when the gold tag appears.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "solo player turned detective, narrates",
+      "look": "toy Raka in a navy flared traveller cloak, round cream helmet, slit eyes, rosy cheeks, one short sword"
+    },
+    {
+      "name": "Sela",
+      "role": "blacksmith girl and Raka's sharp-tongued partner",
+      "look": "toy girl in a red apron robe, gold goggle hat, soot on one cheek, dot eyes"
+    },
+    {
+      "name": "Bram",
+      "role": "cheerful merchant and first suspect, sells everything twice",
+      "look": "round toy man in a green robe, huge loot backpack, cream feather hat"
+    },
+    {
+      "name": "Commander Aldous",
+      "role": "kind, perfect raid leader with a secret",
+      "look": "tall toy man in a gold robe to the ground, navy plumed helmet, clock-faced shield, calm smile"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.7,
+  "scoreNotes": "Hook 9 (paradox plus a suspect in 14 words), twist 8.5 (the half-heart clue is fair and visible, viewers can solve it one beat early as the mystery engine asks), stakes 8.5 (friends frozen as statues, getting home), visual 9 (town, statue square, forest, inn, forge, boss door, duel arena), shareability 8.5. Joke room: a mimic chest, an inn nobody needs, Bram selling the same sword twice, players arguing over who gets the respawn bench, the Pac-Man level 256 fact as proof that every game has a bug. Two parts, cliffhanger on the half-heart discovery.",
+  "sources": [
+    {
+      "fact": "In Pac-Man, an integer overflow makes the 256th level load improperly, so it is impossible to complete. It is known as a kill screen.",
+      "url": "https://en.wikipedia.org/wiki/Pac-Man"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-15T07:41:00+07:00"
+}

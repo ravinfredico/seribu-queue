@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-15-half-wolf",
+  "title": "The Year I Picked the Mountain",
+  "rule": "Raka and his big sister Mira are half wolf: whenever they sneeze, laugh too hard or get angry, they turn into wolf pups.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A city and a mountain village in matte clay: a tiny city flat with scratched doors and a neighbour's angry note, a creaky old farmhouse with a sunken stove and a potato field, a village school with a bell, a snowy slope, a cold creek, a cedar forest with moss boulders, and a mountain ridge above the clouds at dawn.",
+  "setting": "global",
+  "rakaRole": "older Raka looking back",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka and his sister turn into wolf pups every time they sneeze, so their mum moves them from a city flat to an old farmhouse on a mountain. Mira is the wild one who runs the forest and Raka is the one scared of everything, until the year they both have to choose which half to keep.",
+  "hook": "Every time I sneeze, I turn into a wolf. At ten, I had to choose one.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Every time I sneeze, I turn into a wolf. At ten, I had to choose one.",
+      "ends": "That night Mira asked Mum for a normal school and a normal hat. I didn't tell anyone where I'd been going every afternoon."
+    },
+    {
+      "part": 2,
+      "hook": "My sister wants to be human. I've been sneaking up the mountain to meet a fox.",
+      "ends": "Payoff: in a storm Mum chases Raka to the ridge, he chooses the mountain, Mira chooses school, and Mum hears him howl good morning across the valley."
+    }
+  ],
+  "twist": "The wild sister chooses to be human and the scared little brother, the one afraid of the forest, is the one who becomes the wolf.",
+  "choiceMoment": "On the ridge in the storm, Raka has to choose: go home with Mum, or follow the old fox into the mountain. Viewers pick before he does.",
+  "clues": [
+    "Raka stops carrying tissues halfway through part 1",
+    "He always knows the way home in fog, Mira never does",
+    "Mira wears a hat in every shot after the first day of school",
+    "An old one-eyed fox waits at the same moss boulder every afternoon",
+    "Mum leaves the back door open every night"
+  ],
+  "finalLine": "Every morning, she howls back.",
+  "shareReason": "Every parent who watched a kid pick a different life, and every sibling who went separate ways, sends it to family.",
+  "inspiredBy": {
+    "anime": "Wolf Children (Mamoru Hosoda film, 2012)",
+    "beats": "A mother raises a wolf-human sister and brother, moves them from the city to a mountain farmhouse, and watches the wild sister choose a human life at school while the timid brother learns from an old fox and chooses the mountain in a storm. Raka plays the brother. Names, designs and every line are new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in warm farmhouse cream, potato-field gold and cedar green, the storm part slate navy with red lantern light, a first-snow white scene, mist, falling snow and leaves as the living layer. Toy Raka in a navy flared padded robe to the ground with a red knitted cap and little ears that pop into wolf ears, Mira in a red flared coat robe with a big cream sun hat that hides her ears, Mum in a cream robe with a gold scarf and a straw hat, the old fox a chunky gold clay toy with one painted eye closed, wolf-pup forms chunky toy pups in navy and red. Anime beats as effect cards: sweat drop at the neighbour's note, sparkle eyes at first snow, speed lines on the wolf run, a dramatic face zoom before the sneeze.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the timid little brother, telling it years later",
+      "look": "toy Raka in a navy padded robe, red knitted cap, slit eyes, rosy cheeks, pops into a chunky navy wolf pup"
+    },
+    {
+      "name": "Mira",
+      "role": "the wild big sister who chooses school",
+      "look": "toy girl in a red flared coat robe, wide cream sun hat over her ears, bold brows, pops into a red wolf pup"
+    },
+    {
+      "name": "Mum",
+      "role": "tired, brave mum who keeps the back door open",
+      "look": "toy woman in a cream robe, gold scarf, straw hat, soft dot eyes"
+    },
+    {
+      "name": "Old Juniper",
+      "role": "one-eyed mountain fox who teaches Raka the forest",
+      "look": "chunky gold clay fox toy, one eye painted closed, cream tail tip"
+    },
+    {
+      "name": "Mr Haldane",
+      "role": "grumpy farmer neighbour who secretly helps",
+      "look": "square toy old man in a navy work robe, cream flat cap, huge eyebrows"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.81,
+  "scoreNotes": "Hook 8.7 (paradox plus a choice with stakes, 15 words), twist 8.5 (the role swap is hidden by setting Raka up as the scared one and Mira as the wild one, clues fair), stakes 9.5 (family, a mum letting go, siblings), visual 8.5 (city flat, farmhouse, field, school, snow slope, creek, forest, ridge), shareability 9. Joke room: sneezing at pepper in the city flat, the neighbour's notes getting longer, Mira chasing chickens, Raka scared of a snail, the farmer's eyebrows, the howl fact as the final joke. Choice story. No secret-sacrifice twist.",
+  "sources": [
+    {
+      "fact": "Depending on the conditions, wolf howls can be heard over areas of up to 130 square kilometres (50 square miles).",
+      "url": "https://en.wikipedia.org/wiki/Wolf"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-15T07:41:00+07:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-15-melt-on-stage",
+  "title": "Two Million Fans, and I Melt",
+  "rule": "Raka's whole clay body starts to melt whenever he gets nervous, and nothing makes him more nervous than people.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "A small city in matte clay: Raka's bedroom wardrobe turned into a tiny studio with egg-box walls, a park with one lonely swing, a basement live house with a sticky clay floor and a cracked mirror ball, a convenience store with a cardboard box display, a school hallway, and a festival stage in the gym with paper lanterns.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka practises guitar six hours a day in his wardrobe and is a masked star online, but in front of one real person he literally melts into a puddle. A loud drummer whose guitarist just quit drags him into her band, and the gigs keep getting bigger.",
+  "hook": "Two million people online love my guitar playing. In real life, I literally melt.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Two million people online love my guitar playing. In real life, I literally melt.",
+      "ends": "Payoff: at the school festival a string snaps, Raka melts completely, keeps playing as a puddle, and the whole hall melts with him into one giant happy clay crowd."
+    }
+  ],
+  "twist": "Raka never stops melting, but he learns to play as a puddle, and his nerves turn out to be contagious in the best way.",
+  "clues": [
+    "His online videos only ever show his hands",
+    "He melts a little when the cashier says thank you",
+    "Tilly the drummer has a mop in her drum case from day two",
+    "The band rehearses with Raka inside a cardboard box",
+    "His guitar is the only thing that never melts"
+  ],
+  "finalLine": "Turns out, it's contagious.",
+  "shareReason": "Everyone who is brave online and shy in person sends it to the friend who dragged them out of the house.",
+  "inspiredBy": {
+    "anime": "Bocchi the Rock! (slice of life music series)",
+    "beats": "A painfully shy guitarist who is secretly a star online gets pulled into a struggling band by a cheerful drummer after their guitarist runs off, survives a disastrous first gig, and saves the school festival show by improvising when a string breaks. Names, designs and every line are new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in soft bubblegum pink and cream for the bedroom, moody navy and red for the basement live house with gold stage lights, the festival gym warm gold with paper lanterns, drips and puddles of clay as the running gag and a crowd of toy fans bobbing as the living layer. Toy Raka in a navy flared hoodie robe to the ground with a red bucket hat pulled low, Tilly in a gold flared robe with a cream headband hat and drumsticks in her collar, Juno the bassist tall and sleepy in a red robe with a navy beret, Mrs Okafor the live house owner in a cream robe with huge gold hoop earrings. Anime beats as effect cards: sweat drops that turn into actual drips, sparkle eyes at a good riff, speed lines on the solo, a dramatic face zoom before the melt.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "shy guitarist who melts when nervous, narrates",
+      "look": "toy Raka in a navy flared hoodie robe, red bucket hat pulled low, slit eyes, rosy cheeks, gold guitar"
+    },
+    {
+      "name": "Tilly",
+      "role": "loud cheerful drummer who drafts him on the spot",
+      "look": "toy girl in a gold flared robe, cream headband hat, drumsticks tucked in her collar, big dot eyes"
+    },
+    {
+      "name": "Juno",
+      "role": "sleepy bassist who has seen everything",
+      "look": "tall toy kid in a red robe, navy beret, half-closed slit eyes"
+    },
+    {
+      "name": "Mrs Okafor",
+      "role": "live house owner, tough but secretly a fan",
+      "look": "round toy lady in a cream robe, big gold hoop earrings, tiny navy flat cap"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.3,
+  "scoreNotes": "Hook 9 (a number plus a literal absurd confession, 14 words), twist 7.5 (escalation engine ends on the biggest image, not a hidden reveal), stakes 8 (friends, the band, the festival), visual 8.5 (wardrobe studio, park, live house, store, hallway, festival stage), shareability 9. Joke room: melting at a cashier's thank you, rehearsing inside a box, Tilly's mop, puddle Raka still playing, a fan asking for an autograph from a puddle, the palm sweat gland fact as the punchline. Ravin's 'strong simple core' model fits: a shy kid, a power everyone laughs at, a hidden strength.",
+  "sources": [
+    {
+      "fact": "The palm has around 370 sweat glands per square centimetre, while the back and legs have 60 to 80 per square centimetre.",
+      "url": "https://en.wikipedia.org/wiki/Sweat_gland"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-15T07:41:00+07:00"
+}

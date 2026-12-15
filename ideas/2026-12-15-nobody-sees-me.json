@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-15-nobody-sees-me",
+  "title": "Nobody Has Ever Seen Me Play",
+  "rule": "Three seconds after anyone looks at Raka, they forget he is there, even in the middle of a basketball game.",
+  "engine": "loophole",
+  "world": "everyday",
+  "environment": "A rainy city school in matte clay: an old gym with squeaky clay floorboards and a scoreboard missing two bulbs, a locker room where one locker never closes, a corner shop with a slushie machine, a rooftop court with a chain net, and a giant shiny arena where the champions play under gold lights.",
+  "setting": "global",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is the new kid at a school with a losing basketball team, and nobody can keep him in their eyes for more than three seconds, so he passes the ball from nowhere. The hothead ace thinks he is a ghost, until the city's champion team arrives and one of them can see Raka perfectly.",
+  "hook": "I've played forty basketball games, and not one person, not even the referee, has seen me.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I've played forty basketball games, and not one person, not even the referee, has seen me.",
+      "ends": "Vance, my old best friend and captain of the champions, looked across the court, straight at me, and waved."
+    },
+    {
+      "part": 2,
+      "hook": "The only player in the whole city who can see me is on the other team.",
+      "ends": "Payoff: Raka stops hiding and makes himself the loudest thing in the arena, so every eye follows him, and for once nobody can see Dex score the winning shot."
+    }
+  ],
+  "twist": "Raka flips his curse: he makes the whole arena stare at him, so the ace becomes the invisible one and wins the game.",
+  "clues": [
+    "Raka always stands next to the loudest person in the room",
+    "He wears a plain grey hat, never a bright one",
+    "When the crowd cheers, Dex keeps losing the ball in the noise",
+    "Vance never blinks when he watches Raka",
+    "Coach Mirela tells him a shadow only works next to a bright light"
+  ],
+  "finalLine": "For once, they all saw me.",
+  "shareReason": "Anyone who was the quiet one on a team, the one who passed but never scored, sends it to the teammate who always got the credit.",
+  "inspiredBy": {
+    "anime": "Kuroko's Basketball (sports series)",
+    "beats": "A barely noticeable boy who cannot shoot becomes the hidden passer for a hot-headed new ace on a weak school team, and they face the prodigy team he used to play for, where one old teammate can read him, until he turns his invisibility around. Names, designs and every line are new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay in rainy slate blue and wet navy outside, warm honey wood and gold scoreboard light inside the gym, the champions' arena cream and gold with red banners, rain on the windows and a crowd of toy fans waving cards as the living layer. Toy Raka in a plain grey flared jersey robe to the ground with a tiny grey beanie and slit eyes, Dex in a gold flared jersey robe with a red sweatband crown hat and fierce brows, Coach Mirela tiny in a cream tracksuit robe with a navy visor and a huge whistle, Vance tall in a navy and gold champion robe with a cream flat cap. Anime beats as effect cards: sweat drops on everyone who loses Raka, sparkle eyes on Dex at a perfect pass, speed lines on the steals, a dramatic face zoom when Vance waves.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the new kid nobody can see on court, narrates",
+      "look": "toy Raka in a plain grey flared jersey robe, tiny grey beanie, slit eyes, rosy cheeks"
+    },
+    {
+      "name": "Dex",
+      "role": "loud hot-headed ace who thinks Raka is a ghost",
+      "look": "tall toy kid in a gold jersey robe, red sweatband crown hat, fierce tilted brows, big grin"
+    },
+    {
+      "name": "Coach Mirela",
+      "role": "tiny fierce coach who believes in weird players",
+      "look": "small round toy lady in a cream tracksuit robe, navy visor, oversized gold whistle"
+    },
+    {
+      "name": "Vance",
+      "role": "Raka's old best friend, captain of the champions, the one who can see him",
+      "look": "tall calm toy boy in a navy and gold champion robe, cream flat cap, half-closed dot eyes"
+    },
+    {
+      "name": "Referee Bo",
+      "role": "referee who keeps asking who passed that",
+      "look": "round toy man in a striped cream robe, red bobble hat, whistle always mid-blow"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.46,
+  "scoreNotes": "Hook 8.8 (impossible claim with a number, 16 words, sound-off friendly), twist 8.4 (flipping the curse is set up by the shadow and light clues but not guessable from the hook), stakes 8 (friends, a team, an old friendship), visual 8.5 (gym, locker room, corner shop, rooftop court, arena, rainy street), shareability 8.5. Joke room: a referee who calls fouls on an empty spot, Dex screaming at a ball that arrives from nowhere, Raka eating three slushies unseen, the invisible gorilla fact as the punchline, a fan holding a sign for a player who isn't there. Two parts with the wave cliffhanger.",
+  "sources": [
+    {
+      "fact": "In the 'invisible gorilla' experiments on inattentional blindness, about 50 percent of people counting basketball passes did not notice a person in a gorilla suit walk through the game.",
+      "url": "https://en.wikipedia.org/wiki/Inattentional_blindness"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-15T07:41:00+07:00"
+}
