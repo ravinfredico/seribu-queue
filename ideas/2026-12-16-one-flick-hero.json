@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-16-one-flick-hero",
+  "title": "One Flick, Ranked Dead Last",
+  "rule": "Raka can beat any monster with one flick of his finger, but the Hero Guild ranks him dead last because he fails the written test.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "A busy everyday city in matte clay: the Hero Guild office with a giant ranking board and a stack of forms, a bus stop crushed by a jelly monster, a seaside pier with a squid as big as a ferry, a supermarket with a 'buns half price at 6' sign, Raka's tiny flat with a rice cooker and a cactus, and a rooftop where the moon-sized monster finally arrives.",
+  "setting": "global",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka trained for three years and can now beat any monster with one flick, which is great, except every fight is over in a second and the Hero Guild keeps ranking him last. His only fan is a very serious robot apprentice who takes notes on everything he does.",
+  "hook": "I can beat any monster with one flick. The Hero Guild ranks me dead last.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I can beat any monster with one flick. The Hero Guild ranks me dead last.",
+      "ends": "Payoff: a moon-sized monster blocks the sky at 5:59, Raka flicks it into space without looking up so he can make the half-price buns, and the guild still files it under 'weather'."
+    }
+  ],
+  "twist": "Each monster is bigger than the last and every flick is credited to someone else, until the biggest threat in history is beaten by a boy in line for half-price buns, and the only fight Raka ever loses is board games with his grandma.",
+  "clues": [
+    "Raka's ranking card is filed under 'C' for 'cleaner' by mistake",
+    "Bolt the robot apprentice writes 'master yawned' after every battle",
+    "A famous hero poses for photos next to every monster Raka flicked",
+    "The supermarket clock is shown before every fight",
+    "Grandma's board game box is open on the table in every flat shot"
+  ],
+  "finalLine": "Best fight all year, Grandma.",
+  "shareReason": "Everyone who is great at something but terrible at forms and exams sends it to a friend.",
+  "inspiredBy": {
+    "anime": "One Punch Man (shonen comedy series, first arc)",
+    "beats": "A hero so strong he wins every fight with a single blow is bored, ignored and ranked low by a hero association that cares about exams and paperwork, gains an overly serious cyborg disciple, and saves the city from ever bigger monsters while others take the credit. Raka plays the hero. New names, a flick instead of a punch, his own look and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay city in sunny cream and gold with navy shadows, a sea-blue pier, the final rooftop under a huge red monster that blocks the sky, pigeons, buses and a crowd of toy extras as the living layer, monsters as chunky cute clay blobs (jelly, squid, rock, moon). Toy Raka in a plain gold flared hero robe to the ground with a floppy red scarf cape and a little navy beanie, bored slit eyes, Bolt a shiny navy and cream robot toy with a square head and a notepad. Anime beats as effect cards: speed lines and a white flash on each flick, a sweat drop on the guild clerk, sparkle eyes on Bolt, a dramatic face zoom on Raka staring at the bun sign.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the strongest hero, ranked last",
+      "look": "toy Raka in a gold flared hero robe, red scarf cape, navy beanie, bored slit eyes, rosy cheeks"
+    },
+    {
+      "name": "Bolt",
+      "role": "over-serious robot apprentice who writes everything down",
+      "look": "navy and cream robot toy with a square head, round lamp eyes, a tiny notepad and pencil"
+    },
+    {
+      "name": "Captain Glimmer",
+      "role": "famous hero who takes the credit",
+      "look": "toy man in a shiny red flared cape robe, tall gold crest helmet, a huge smile, sunglasses"
+    },
+    {
+      "name": "Clerk Moss",
+      "role": "guild clerk who loves forms",
+      "look": "tired toy woman in a cream office robe, navy visor hat, glasses, a stamp in each hand"
+    },
+    {
+      "name": "Grandma",
+      "role": "the only person who has ever beaten Raka",
+      "look": "tiny toy granny in a red knitted robe, gold bun hat, sly dot eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.27,
+  "scoreNotes": "Hook 9 (paradox, the strongest hero ranked last, 14 words), twist 7.8 (escalation engine, the grandma loss is a small final turn, not a big twist), stakes 7.5 (pride and the city, but light), visual 8.5 (guild office, bus stop, pier, supermarket, flat, rooftop), shareability 8.8. Joke room on every line: the written test ('Question 1: how do you defeat a monster? I wrote: flick'), credit stealing, Bolt's notes, the bun sale clock, monsters getting bigger and cuter, the mantis shrimp fact ('a shrimp punches at 83 km an hour, and the guild ranks it above me'). Comedy, family friendly, monsters just pop like balloons.",
+  "sources": [
+    {
+      "fact": "A smasher mantis shrimp, Odontodactylus scyllarus, strikes at about 23 m/s (83 km/h) with an acceleration of 10,400 g, and the strike creates vapour-filled bubbles in the water.",
+      "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-16T07:41:00+07:00"
+}

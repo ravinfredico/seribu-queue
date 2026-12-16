@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-16-smallest-prince",
+  "title": "The Prince Shorter Than a Giant's Boot",
+  "rule": "In Thunderhold, a kingdom of giants, the strongest child becomes king, and the eldest prince, Raka, is the size of a teacup.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Thunderhold in matte clay: a giant stone castle with doors forty times Raka's height and a throne he needs a ladder for, a royal kitchen where a spoon is his sword, a giant boot cupboard, a mossy shadow cave where the vanished Shade folk once lived, an old swordmaster's hut on stilts in a reed marsh, and a round arena with drums for the crowning trial.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is next in line to rule a kingdom of giants, but he is the size of a teacup, and the whole court laughs when he tries to lift a sword. With a little shadow creature as his only friend, he sets out to find out why he was born so small and to prove he can be king.",
+  "hook": "I'm next in line to rule a kingdom of giants. I'm shorter than their boots.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm next in line to rule a kingdom of giants. I'm shorter than their boots.",
+      "ends": "The court votes his huge little brother as king, the cold queen votes against Raka too, and that night the old swordmaster whispers: you were not born small, someone took your strength."
+    },
+    {
+      "part": 2,
+      "hook": "My dad was the strongest king in history. Last night I found out where he got it.",
+      "ends": "Payoff: Raka wins the crowning trial by dodging every blow and finding the one weak spot, and the cold queen is the first one on her feet, cheering louder than the drums."
+    }
+  ],
+  "twist": "The great king borrowed his newborn son's strength from a mountain spirit to save the kingdom, and the stepmother who voted against Raka did it because she was the only one who believed he could win without it.",
+  "clues": [
+    "Dad's crown always sits a little crooked, like it's too heavy for him",
+    "Every portrait of Dad before Raka was born shows a skinny, ordinary giant",
+    "The queen sends Raka's favourite plum cake 'by accident' every night",
+    "The swordmaster's hut is full of carvings of a tiny baby next to a mountain",
+    "Raka can push a boulder a dung beetle's way, backwards and with his legs, but never with his arms"
+  ],
+  "finalLine": "She cheered louder than the drums.",
+  "shareReason": "Everyone who was the smallest in their family or class, and every step-parent who was misread, shares it.",
+  "inspiredBy": {
+    "anime": "Ranking of Kings (fantasy series, first arc)",
+    "beats": "A tiny, mocked prince in a kingdom of giants befriends a small shadow creature from a wiped-out clan, is passed over for his strong little brother, learns to dodge and strike weak points from a swordmaster, and finds out his father took his strength while the stepmother he thought hated him truly loves him. Raka plays the prince. New names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay kingdom in giant grey-blue stone, royal navy and gold banners, a warm cream kitchen, the marsh in soft green with fireflies, the arena in sunset red with drum smoke as the living layer, giant boots, spoons and cups built at true scale next to toy Raka. Toy Raka in a tiny gold flared royal robe to the ground with an oversized navy crown that slips over his eyes, Shade a round ink-navy blob toy with two white dot eyes, giants as huge versions of the same toy figure in navy and red robes with tall square hats. Anime beats as effect cards: sweat drops when the crown slips, speed lines on every dodge, sparkle eyes at cake, a dramatic face zoom on the queen.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "teacup-sized eldest prince",
+      "look": "tiny toy Raka in a gold flared royal robe, navy crown two sizes too big, slit eyes, rosy cheeks"
+    },
+    {
+      "name": "Shade",
+      "role": "last of the shadow folk, Raka's only friend",
+      "look": "chunky ink-navy blob toy with stubby arms and two white dot eyes, wears a stolen cream button as a hat"
+    },
+    {
+      "name": "Queen Ilse",
+      "role": "the cold stepmother who never smiles",
+      "look": "giant toy woman in a red flared gown robe, tall cream veil hat, thin straight brows, tiny gold earrings"
+    },
+    {
+      "name": "Prince Oswin",
+      "role": "huge, sweet little brother who wants Raka to win",
+      "look": "giant toddler toy in a navy robe, little gold helmet hat, round dot eyes, holds Raka like a doll"
+    },
+    {
+      "name": "King Haldor",
+      "role": "the strongest king in history",
+      "look": "enormous toy king in a navy and gold robe, crooked crown, tired kind dot eyes"
+    },
+    {
+      "name": "Master Reed",
+      "role": "old swordmaster in the marsh",
+      "look": "stooped toy giant in a cream straw robe, wide reed hat, one squinting eye, a stick for a sword"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.82,
+  "scoreNotes": "Hook 8.7 (paradox, the heir to giants who is smaller than a boot, 15 words), twist 8.8 (a double turn on Dad and the stepmother, both planted, a strong part 1 cliffhanger), stakes 9 (family, a throne, being laughed at), visual 9 (castle, kitchen, boot cupboard, shadow cave, marsh hut, arena), shareability 8.7. Ravin's F Tier shape: the mocked underdog with a hidden strength. Joke room: the crown over his eyes, a spoon as a sword, being rescued from a soup bowl, Oswin carrying him like a doll, Shade stealing clothes, the dung beetle fact ('a dung beetle pulls 1,141 times its weight, I lost tug of war to one'). The queen does not sacrifice herself, so it is not the secret-sacrifice twist.",
+  "sources": [
+    {
+      "fact": "Male Onthophagus taurus dung beetles can pull 1,141 times their own body weight.",
+      "url": "https://en.wikipedia.org/wiki/Dung_beetle"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-16T07:41:00+07:00"
+}

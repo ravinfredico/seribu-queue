@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-16-soup-mountain",
+  "title": "I've Only Ever Raced a Bowl of Soup",
+  "rule": "Dad's mountain soup is magic: spill one drop on the way down and the whole pot turns into cold grey porridge.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Switchback Mountain in matte clay: Dad's soup shop at the foot with steaming pots and a wonky bowl-shaped lamp sign, forty hairpin bends with chunky clay guard rails, cedar trees and little stone shrines, a misty summit car park where kart crews park under paper lanterns, Old Tully's fuel shed with a dusty covered trophy, and a shiny city kart garage full of rocket karts.",
+  "setting": "fantastical",
+  "rakaRole": "the lucky one",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Every dawn Raka drives a full pot of his dad's soup down a forty-bend mountain on a clay go-kart, because one spilled drop ruins the whole pot. He thinks he is just a delivery boy, until the fastest kart racer from the city shows up at the summit and wants a race.",
+  "hook": "I'm the fastest racer on the mountain. I've only ever raced a bowl of soup.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm the fastest racer on the mountain. I've only ever raced a bowl of soup.",
+      "ends": "Vex, the city champion, challenges the 'soup kid' to a night race, and Dad, still half asleep, hands Raka the kart keys and says: take the soup."
+    },
+    {
+      "part": 2,
+      "hook": "Tonight I race the fastest kid in the city, with a full bowl of soup on my dashboard.",
+      "ends": "Payoff: Raka wins on the last bend because he never jerks the wheel, the soup arrives warm, and Old Tully pulls the cover off the trophy with Dad's younger face on it."
+    }
+  ],
+  "twist": "Sleepy Dad was the Ghost of Switchback, the legend every racer still chases, and the spill-proof soup was his secret training plan all along.",
+  "clues": [
+    "A trophy-shaped lump under a dust sheet in Old Tully's shed",
+    "Dad hums a tune with exactly forty notes while stirring, one per bend",
+    "The kart's tyres are always new, but Dad never seems to wake up before Raka",
+    "Old Tully goes quiet whenever anyone says 'Ghost of Switchback'",
+    "The bowl on the dashboard has a tiny painted ghost on the bottom"
+  ],
+  "finalLine": "Not one drop, Dad.",
+  "shareReason": "Everyone who had a parent who made them do a boring chore that turned out to be training sends it to that parent.",
+  "inspiredBy": {
+    "anime": "Initial D (racing series, first arc)",
+    "beats": "A sleepy teen who delivers for his dad's shop every dawn down a mountain road, with a full cup that must not spill, turns out to be the best downhill driver, beats a cocky city racer, and learns his dad was a racing legend. Raka plays the delivery boy. New names, a go-kart instead of a car, soup instead of tofu, every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay mountain in cedar green, dawn cream and gold, the night race in slate navy with red paper lanterns, warm steam and drifting mist as the living layer, chunky clay karts (Raka's a dented cream soup kart with a gold lid on the dashboard bowl, Vex's a sleek red and navy rocket kart). Toy Raka in a navy flared delivery robe to the ground, a cream bandana hat and sleepy slit eyes, Dad in a cream apron robe with a floppy gold chef hat and permanently half-closed eyes. Anime beats as effect cards: speed lines on every bend, a sweat drop when the soup wobbles, sparkle eyes for Pip, a dramatic face zoom before the last bend.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "sleepy soup delivery boy who is secretly the best driver on the mountain",
+      "look": "toy Raka in a navy flared delivery robe, cream bandana hat, sleepy slit eyes, rosy cheeks, tiny driving gloves"
+    },
+    {
+      "name": "Dad (Bram)",
+      "role": "soup cook who is always asleep, the old legend",
+      "look": "round toy man in a cream apron robe to the ground, floppy gold chef hat, half-closed dot eyes, big ladle"
+    },
+    {
+      "name": "Vex",
+      "role": "cocky city kart champion",
+      "look": "toy teen in a red flared racing robe with a navy stripe, tall glossy navy helmet hat, sharp tilted brows"
+    },
+    {
+      "name": "Pip",
+      "role": "Raka's loud best friend who wants to race but is terrible at it",
+      "look": "small toy kid in a gold flared jacket robe, oversized cream goggles cap, sparkle eyes"
+    },
+    {
+      "name": "Old Tully",
+      "role": "fuel shed owner who knows the secret",
+      "look": "square toy old woman in a navy overall robe, red knitted beanie, one eyebrow always raised"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.67,
+  "scoreNotes": "Hook 8.8 (paradox, the fastest racer who only races soup, 15 words), twist 8.6 (Dad's legend is hidden by making him the sleepy comic relief, fair clues, the part 1 cliffhanger is a clear race challenge), stakes 8.5 (dad and son, pride, a rival), visual 9 (soup shop, forty bends, summit car park, fuel shed, city garage, night race), shareability 8.5. Joke room: the porridge punishment, Dad asleep standing up, Pip crashing into a hay bale every week, Vex's kart having a cup holder for show, Raka overtaking while yawning, the coffee-spill study as a punchline ('scientists studied spilling coffee for a whole paper, Dad just yelled'). No secret-sacrifice twist.",
+  "sources": [
+    {
+      "fact": "A 2012 physics study (Mayer and Krechetnikov, Physical Review E) looked at when and why coffee spills when people walk and found that cup size, the drink and the way people walk cause it.",
+      "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.85.046117"
+    },
+    {
+      "fact": "Krechetnikov's coffee-spill research found it depends less on how fast you walk than on how quickly you reach that speed: speeding up suddenly makes it spill sooner.",
+      "url": "https://www.scientificamerican.com/blog/scicurious-brain/ignobel-prize-winner-in-fluid-dynamics-argh-i-spilled-my-coffee-in-the-hall-again/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-16T07:41:00+07:00"
+}

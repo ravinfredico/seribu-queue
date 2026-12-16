@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-16-palace-curse",
+  "title": "The Royal Babies Aren't Cursed",
+  "rule": "Raka can name every ingredient in anything after one sip, and the palace he works in says its babies are cursed.",
+  "engine": "mystery",
+  "world": "new world",
+  "environment": "The Jade Palace in matte clay: a steamy laundry yard with lines of silk robes and huge tubs, a nursery pavilion with round windows and little cradles, three consorts' gardens (a peony garden, a plum orchard, a gold lantern courtyard), the royal kitchen with towers of dumpling baskets, the court astrologer's star tower, and a moonlit bridge where Raka leaves his warning.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka takes a job washing robes in a grand palace to pay off his village's herb debt, and he has one odd talent: one sip, and he can name every ingredient. The royal babies keep falling ill, the whole court blames a curse, and three people look very guilty.",
+  "hook": "I can name every ingredient in one sip. The palace says its babies are cursed.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I can name every ingredient in one sip. The palace says its babies are cursed.",
+      "ends": "Payoff: Raka proves it is the fancy white face powder, every baby recovers, and the smiling steward makes the laundry boy the emperor's official food taster."
+    }
+  ],
+  "twist": "There is no curse and no poisoner: the sick babies belong to the richest ladies, whose fashionable white face powder is made with lead, and the babies get it from every loving cuddle.",
+  "clues": [
+    "Only babies of the richest ladies get sick, the laundry maid's baby is the healthiest in the palace",
+    "The babies are always worse after cuddle time",
+    "Consort Lin, who never wears powder because of a rash, has the only healthy royal baby",
+    "Raka's lip goes numb when he licks his thumb after folding a lady's robe",
+    "The palace powder seller gets richer every week"
+  ],
+  "finalLine": "Wash your face, Your Majesty.",
+  "shareReason": "Fans of cosy palace mysteries and history buffs share the real lead-makeup fact, and parents share the 'check the ingredients' moral.",
+  "inspiredBy": {
+    "anime": "The Apothecary Diaries (palace mystery series, first arc)",
+    "beats": "A sharp, low-ranking palace worker with expert knowledge of herbs and poisons secretly works out that the royal infants are sick from the lead-based face powder their mothers wear, leaves an anonymous warning, and is found out and promoted to food taster by a charming palace official. Raka plays the worker. New names, places, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay palace in jade green, cream plaster and gold roof tiles, warm red lanterns at night, steam, drying robes and petals as the living layer, an invented palace that copies no real dynasty. Toy Raka in a plain cream flared laundry robe to the ground with a navy cloth cap and an apron full of pegs, the ladies in wide red, navy and gold gown robes with tall bold hats and chalk-white painted faces, the steward in a long navy robe with a gold sash and a tall square hat. Anime beats as effect cards: a sweat drop at each suspect, sparkle eyes when Raka tastes a dumpling, a dramatic face zoom with an inner-voice line when he figures it out.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "laundry boy with a perfect tongue",
+      "look": "toy Raka in a cream flared laundry robe, navy cloth cap, apron of wooden pegs, slit eyes, rosy cheeks"
+    },
+    {
+      "name": "Steward Corin",
+      "role": "charming palace official who is far too curious",
+      "look": "tall toy man in a long navy robe, gold sash, tall square hat, sparkly dot eyes, always smiling"
+    },
+    {
+      "name": "Lady Marisol",
+      "role": "proud consort, first suspect",
+      "look": "toy lady in a wide red gown robe, huge gold fan hat, chalk-white face, tilted brows"
+    },
+    {
+      "name": "Consort Lin",
+      "role": "quiet consort with the only healthy baby",
+      "look": "toy lady in a soft cream gown robe, small navy flower hat, no powder, rosy cheeks"
+    },
+    {
+      "name": "Astrologer Pell",
+      "role": "court star-reader who blames the stars, second suspect",
+      "look": "skinny toy old man in a navy robe with gold stars, pointed hat that keeps tipping over"
+    },
+    {
+      "name": "Cook Barra",
+      "role": "grumpy head cook, third suspect",
+      "look": "round toy woman in a red apron robe, tall cream chef hat, a cleaver-shaped spoon"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.63,
+  "scoreNotes": "Hook 8.6 (a strange power plus a curse with stakes, 15 words), twist 8.7 (the real cause is everyday and real, three suspects misdirect, the viewer can solve it from the healthy laundry baby one beat early), stakes 8.8 (babies, a job, the palace), visual 8.5 (laundry yard, nursery, three gardens, kitchen, star tower, moonlit bridge), shareability 8.3. Joke room: Raka naming the ingredients of everything (including the astrologer's tea, '40 percent sugar'), robes taller than him, the astrologer's hat, the cook's suspicious cleaver spoon, the steward popping up in impossible places, the lead-makeup fact as the 'You see,' line. Babies recover, no gore.",
+  "sources": [
+    {
+      "fact": "Lead white was one of the most popular ingredients in cosmetics to whiten the skin, and the danger of lead poisoning made lead white cosmetics especially hazardous.",
+      "url": "https://en.wikipedia.org/wiki/Lead_white"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-16T07:41:00+07:00"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-16-blank-faces",
+  "title": "I Haven't Seen a Face in Five Years",
+  "rule": "Ever since the day Raka made the new deaf girl cry, every face he looks at is blank, and a face only comes back when he truly listens to that person.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "An everyday town in matte clay: a primary school classroom with a seating chart and a lost-property box, a canal footbridge with ducks and a hire-bike rack, a high school corridor of blank-faced students, a community centre sign-language class in a church hall, a corner bakery with a bell over the door, and Raka's bedroom with a muddy notebook drying on the radiator.",
+  "setting": "global",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "At eleven, Raka was the class clown who picked on the new deaf girl until she left the school, and since that day every face he sees is a smooth blank. Now sixteen, he learns sign language to give back the notebook he threw in the canal, one blank face at a time.",
+  "hook": "I haven't seen a single human face in five years, and honestly, I deserved it.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I haven't seen a single human face in five years, and honestly, I deserved it.",
+      "ends": "Raka finally finds Noa at the bakery, holds out her muddy notebook, and her face is still completely blank."
+    },
+    {
+      "part": 2,
+      "hook": "The girl I bullied is standing right in front of me. Her face is still blank.",
+      "ends": "Payoff: Raka signs his apology badly, Noa laughs and makes the old hooked-finger gesture, and her face is the first one to come back."
+    }
+  ],
+  "twist": "The two-finger gesture Noa kept making at Raka every day in primary school, the one he copied to mock her, was the sign for 'friend', and her face is the first one that returns.",
+  "clues": [
+    "Noa makes the same small hooked-finger gesture at Raka every morning in part 1",
+    "Raka copies it to make the class laugh, and she smiles anyway",
+    "Noa's little sister photographs Raka every time he walks past the bakery",
+    "The muddy notebook's last page is a drawing of two kids on the footbridge",
+    "His mum's face flickers back for a second when he listens to her talk about her day"
+  ],
+  "finalLine": "She was saying it all along.",
+  "shareReason": "Everyone who once was the mean kid, or was picked on, or wishes they could apologise to someone, shares it with the person it reminds them of.",
+  "inspiredBy": {
+    "anime": "A Silent Voice (Kyoto Animation film, 2016)",
+    "beats": "A boy who bullied a deaf classmate until she moved schools becomes an outcast who cannot look people in the face, learns sign language years later to return her notebook and apologise, and slowly rebuilds friendship with her and her protective little sister. Raka plays the boy. No X marks over faces (blank clay faces instead), new names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay town in soft canal blue, school cream and bakery gold, the flashback part warm summer colours, the present cool spring, ducks, falling cherry petals and hire bikes as the living layer, blank faces done as smooth egg-shaped toy heads with no painted features that 'paint in' with a gold sparkle when Raka listens. Toy Raka in a navy flared school blazer robe to the ground with a red bucket hat (an older, taller sixteen-year-old version too), Noa in a cream flared cardigan robe with a big gold beret and a notebook on a string. Anime beats as effect cards: sweat drops when he greets a mannequin, a dramatic face zoom on the blank face, sparkle eyes when the first face returns, an inner-voice line in the bakery.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "former class clown, now the boy who cannot see faces",
+      "look": "toy Raka in a navy flared school blazer robe, red bucket hat, slit eyes, rosy cheeks (eleven and sixteen versions)"
+    },
+    {
+      "name": "Noa",
+      "role": "deaf girl he picked on, now a baker's apprentice",
+      "look": "toy girl in a cream flared cardigan robe, big gold beret, notebook on a string, soft dot eyes"
+    },
+    {
+      "name": "Juno",
+      "role": "Noa's fierce little sister with a camera",
+      "look": "small toy kid in a red flared hoodie robe, navy cap on backwards, a chunky toy camera"
+    },
+    {
+      "name": "Mum",
+      "role": "Raka's mum who runs a hair salon",
+      "look": "toy woman in a gold apron robe, cream headscarf, a comb in her pocket"
+    },
+    {
+      "name": "Mr Okafor",
+      "role": "cheerful sign-language teacher",
+      "look": "tall toy man in a navy cardigan robe, cream flat cap, huge expressive hands"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.81,
+  "scoreNotes": "Hook 9 (a confession with stakes and a paradox, 15 words), twist 8.5 (the gesture is shown twice in part 1 and misread by Raka and the viewer, a strong part 1 cliffhanger), stakes 9.3 (guilt, school, a friendship), visual 8 (classroom, footbridge, corridor, sign class, bakery, bedroom), shareability 9. Joke room: Raka recognising people by shoes and hats, apologising to a mannequin, his mum identified only by her comb, signing 'I'm a potato' instead of 'I'm sorry', Juno's camera ambushes, the sign-language fact in class ('over 200 sign languages, I learned one and still ordered a horse'). The bullying is shown briefly and kindly, focus on the apology. No secret-sacrifice twist.",
+  "sources": [
+    {
+      "fact": "There are 200+ national sign languages in the world, and only 40% of them are legally recognised.",
+      "url": "https://wfdeaf.org/contact/faqs/"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-16T07:41:00+07:00"
+}
