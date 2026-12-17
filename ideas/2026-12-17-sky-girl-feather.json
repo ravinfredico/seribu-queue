@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-17-sky-girl-feather",
+  "title": "She Fell Slower Than a Feather",
+  "rule": "A girl floats down from the sky holding a glowing blue pebble, and everyone who wants the lost flying city above the clouds is now chasing her.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Copperdeep in matte clay: a mining town on a gorge with rope bridges, chugging ore carts and a bakery whose bread smells reach the clouds, Raka's tiny shack with a rooftop pigeon loft, a rattling pirate airship with a patched balloon and a kitchen full of dented pots, a grey army fortress on a cliff, a storm wall of swirling clay clouds, and Aloft, a quiet floating garden city wrapped in tree roots where a mossy robot gardener waters flowers.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is a mine-town apprentice who catches a girl drifting down from the sky, and by breakfast a family of loud air pirates and a cold army officer both want her stone. He has to choose between the city in the clouds that could make his poor town rich and the friend who never asked to be a key.",
+  "hook": "A girl fell out of the sky last night. She landed slower than a feather.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "A girl fell out of the sky last night. She landed slower than a feather.",
+      "ends": "The army officer locks Wren in the fortress and tells Raka, smiling, that she is not a girl who fell, she is the key to a city."
+    },
+    {
+      "part": 2,
+      "hook": "Everyone wants the key to a city in the sky. The key is my friend.",
+      "ends": "Payoff: Raka and Wren say her grandmother's old 'get home' rhyme together, the city's weapons crumble off and the garden floats away for good, and the robot gardener waves goodbye."
+    }
+  ],
+  "twist": "Wren is the last princess of Aloft, and the rhyme her grandmother taught her 'for when you are in trouble' is the one thing that sends the city away from anyone who would use it, so they choose to lose it forever.",
+  "choiceMoment": "Keep the city's power to make Copperdeep rich, or say the rhyme and lose the city for good.",
+  "clues": [
+    "Wren's grandmother's rhyme ends with 'and the sky goes home'",
+    "The stone glows brighter whenever Wren is scared, not when she is happy",
+    "The officer reads a book written in the same squiggles as Wren's necklace",
+    "The robot gardener bows to Wren before it bows to anyone else",
+    "Every flower on Aloft grows facing away from the fortress cannons"
+  ],
+  "finalLine": "Some cities belong to the sky.",
+  "shareReason": "A big adventure with a real choice, for anyone who ever had to give up something amazing to keep a friend safe.",
+  "inspiredBy": {
+    "anime": "Castle in the Sky (Studio Ghibli film, 1986)",
+    "beats": "A mine-town boy catches a girl who floats down with a glowing crystal, they flee loud sky pirates who become their friends and a cold agent who wants the floating city's power, and at the end the two kids speak her family's old words together to send the city away. Raka plays the boy. New names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay world in warm copper, rust and sky blue for Copperdeep, soot grey for the fortress, a soft green and cream garden for Aloft with gold light shafts through roots, drifting clay clouds and flapping pigeons as the living layer. Toy Raka in a copper-brown flared work robe to the ground with a round leather cap, Wren in a cream flared dress robe with a navy sash and a blue pebble on a cord, the pirates in red flared coats with huge floppy hats, the officer in a navy robe with a stiff tall gold-rimmed hat. Anime beats as effect cards: sparkle eyes at the airship, sweat drops when the pirate mum shouts, speed lines in the cart chase, a face zoom on the officer.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "mine-town apprentice",
+      "look": "toy Raka in a copper-brown flared work robe, round leather cap, slit eyes, rosy cheeks, a tiny wrench at his belt"
+    },
+    {
+      "name": "Wren",
+      "role": "the girl who fell from the sky",
+      "look": "toy girl in a cream flared dress robe, navy sash, small round sky-blue beret, a glowing blue pebble on a cord"
+    },
+    {
+      "name": "Ma Gusta",
+      "role": "loud air pirate mother with a soft heart",
+      "look": "stout toy woman in a red flared coat robe, enormous floppy red hat, gold hoop earrings, a pet sheep under her arm"
+    },
+    {
+      "name": "Gusta boys",
+      "role": "her three clumsy sons",
+      "look": "three toy men in matching red robes and small round red hats, one very tall, one very wide, one very small"
+    },
+    {
+      "name": "Officer Krell",
+      "role": "cold army officer who wants the city",
+      "look": "thin toy man in a navy flared robe, tall stiff hat with a gold rim, tiny round dark glasses, thin straight brows"
+    },
+    {
+      "name": "Mossback",
+      "role": "robot gardener of Aloft",
+      "look": "chunky clay robot toy with a round stone head, moss on its shoulders, one gentle dot eye, holds a watering can"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.65,
+  "scoreNotes": "Hook 9.2 (a calm impossible image with a mystery, 14 words), twist 8.3 (she is the heir and her rhyme is the off switch, planted in clue 1, part 1 ends on 'she is a key'), stakes 8.0 (a friend against riches for a poor town), visual 9.5 (mine gorge, shack, airship, fortress, storm wall, floating garden), shareability 8.5. Choice story. Joke room: the pirate mum's sheep named after the first balloon passenger, the sons failing to look scary, Raka's pigeons stealing the officer's hat, bread as a weapon, the robot watering Raka's head. No secret sacrifice.",
+  "sources": [
+    {
+      "fact": "The first living passengers in a balloon, on 19 September 1783, were a sheep called Montauciel ('Climb-to-the-sky'), a duck and a rooster.",
+      "url": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-17T07:41:00+07:00"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-17-wish-bell-socks",
+  "title": "We Crossed the World for One Wish",
+  "rule": "Ring all seven pieces of the broken Wishing Bell together and a giant sleepy moon-whale grants the first wish anyone says out loud.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "A wild clay world in matte colours: Raka's hut on a mountain above the clouds with a stone bathtub, a market town where noodle stalls are stacked ten storeys high, a red desert canyon with a bandit's tent full of mirrors, a lake island with one very old turtle and a shell house, a gold toy-tower palace of the smallest emperor in the world, and a night meadow where the moon-whale rises out of the clouds.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka has lived alone on a mountain his whole life with one strange bell piece, until a girl inventor crashes into his bath and says there are six more. Together with a shape-changing goat and a bandit who faints when girls say hello, they race a very small emperor to the one wish that matters.",
+  "hook": "We crossed the whole world for one wish. Then a goat wished for socks.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "We crossed the whole world for one wish. Then a goat wished for socks.",
+      "ends": "The tiny emperor's guards grab Pip's bell-finder, and Raka realises they have just handed over the seventh piece: the emperor now has all seven."
+    },
+    {
+      "part": 2,
+      "hook": "The smallest emperor in the world has all seven bell pieces. He has practised his wish for three years.",
+      "ends": "Payoff: the moon-whale rises, the emperor clears his throat for his very long wish, and Bram the goat blurts 'warm socks' first, so the world is safe and Bram has the best feet on Earth."
+    }
+  ],
+  "twist": "The goat's silly sock wish is what saves the world, because the moon-whale grants only the first wish spoken, and the emperor's wish was three minutes long.",
+  "clues": [
+    "Bram complains about cold hooves in every scene",
+    "Pip reads out the bell rule: only the first wish counts",
+    "The emperor rehearses a wish that starts with eleven of his own titles",
+    "Raka's grandpa kept his bell piece in an old sock",
+    "The moon-whale yawns and only stays awake for ten seconds"
+  ],
+  "finalLine": "Best socks in the world, though.",
+  "shareReason": "Pure comedy adventure with a stupid-genius ending, sent to the friend who always says the wrong thing at the right time.",
+  "inspiredBy": {
+    "anime": "Dragon Ball (first arc, the hunt for the wish-granting balls)",
+    "beats": "A super strong, naive boy who grew up alone in the wild meets a city girl inventor hunting a set of magic objects that grant one wish, picks up a shape-shifting friend and a shy desert bandit, and at the very end the comic sidekick blurts a silly wish first to stop a tiny would-be ruler of the world. Raka plays the wild boy. No tail, staff, cloud, orange outfit, star orbs or dragon: new names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay world with bold contrasts: snowy white and pine green mountain, the market in red and gold lanterns, the canyon in burnt orange, a turquoise lake, the emperor's palace as a stack of gold toy blocks, a lilac night for the moon-whale, steam, lantern flicker and flying noodles as living layers. Toy Raka in a moss-green flared poncho robe with a round fur hat and bare little dark shoes, Pip in a cream flared work dress with a copper pot helmet hat with a bell antenna, Bram a chunky cream toy goat, the emperor a tiny navy-robed toy with a hat three times his height. Anime beats as effect cards: speed lines on every run, sweat drops for the bandit, sparkle eyes at food, a huge face zoom on the emperor.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "strong, naive mountain kid who never left home",
+      "look": "toy Raka in a moss-green flared poncho robe, round fur hat, slit eyes, rosy cheeks, a bell piece on a string"
+    },
+    {
+      "name": "Pip",
+      "role": "bossy girl inventor with a bell-finder",
+      "look": "toy girl in a cream flared work dress robe, copper pot helmet hat with a little bell antenna, gold tool belt"
+    },
+    {
+      "name": "Bram",
+      "role": "shape-changing goat with cold hooves",
+      "look": "chunky cream toy goat with tiny horns, dot eyes, turns into a lamp, a bench or a very bad dragon"
+    },
+    {
+      "name": "Sandor",
+      "role": "desert bandit who faints when a girl says hello",
+      "look": "toy young man in a burnt-orange flared robe, red scarf hat, big brave eyebrows"
+    },
+    {
+      "name": "Emperor Tibbet",
+      "role": "the smallest emperor in the world",
+      "look": "teeny toy in a navy flared robe with gold trim, a towering gold hat three times his height"
+    },
+    {
+      "name": "Ollo",
+      "role": "sleepy moon-whale that grants one wish",
+      "look": "giant lilac clay whale with cream belly stripes and slow-blinking dot eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.49,
+  "scoreNotes": "Hook 9.0 (a flash-forward to the most absurd moment, 13 words, the why stays hidden), twist 8.3 (first wish only, planted by the rule, the long rehearsal and the cold hooves, part 1 ends with the villain holding all seven), stakes 7.5 (friends, the world), visual 9.5 (mountain, noodle market, canyon, turtle island, toy palace, moon meadow), shareability 8.5. Joke density is the highest of the batch: Raka has never seen another kid, Bram's terrible transformations, Sandor fainting, the emperor's titles, the sock fact ('people have been knitting socks since about the year 300, Bram waited 1,700 years for this').",
+  "sources": [
+    {
+      "fact": "Some of the oldest surviving socks were found in Egypt and date from about the years 300 to 500, made by naalbinding with a split toe to wear with sandals.",
+      "url": "https://en.wikipedia.org/wiki/Sock"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-17T07:41:00+07:00"
+}

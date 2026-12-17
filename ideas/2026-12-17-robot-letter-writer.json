@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-17-robot-letter-writer",
+  "title": "Four Hundred Love Letters, No Idea What Love Is",
+  "rule": "Raka is a clay robot who writes letters for anyone who cannot find the words, but he does not understand a single feeling he writes down.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Lettering, a harbour town of clay in matte pastels: the Quill and Ink letter office with pigeonholes to the ceiling and a grumpy stamp machine, a playwright's messy cliff house buried in crumpled paper, a lighthouse on a rock where an old keeper counts birthdays, a snowy mountain post station reached by cable car, a busy fish market with gulls stealing envelopes, and the dusty 'undeliverable' drawer room in the office basement.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is a robot built by an old professor who left on a long voyage, and the last thing the professor said was a sentence Raka could not understand. To find out what it meant, Raka takes a job writing letters for strangers, one feeling at a time.",
+  "hook": "I've written four hundred love letters for strangers. I still don't know what love means.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I've written four hundred love letters for strangers. I still don't know what love means.",
+      "ends": "Sorting the undeliverable drawer, Raka finds an old envelope with his own name on it in the professor's handwriting, dated the day he left."
+    },
+    {
+      "part": 2,
+      "hook": "There's a letter for me in the drawer for lost mail. It's from the man who built me.",
+      "ends": "Payoff: Raka finally reads the letter, understands every word because of the strangers he wrote for, and writes his first letter of his own back to the professor."
+    }
+  ],
+  "twist": "The professor wrote Raka a letter before he sailed and asked the office to hide it until Raka could understand it, because he knew Raka would only learn what his words meant by writing everyone else's first.",
+  "clues": [
+    "The office boss never lets Raka sort the basement drawer 'yet'",
+    "Every customer's letter has one sentence the professor also used to say",
+    "The professor built Raka with a pen in each hand, not tools",
+    "The boss checks Raka's 'understood' notebook every Friday and nods",
+    "The office stamp on Raka's own collar has the same date as the hidden letter"
+  ],
+  "finalLine": "Dear Professor, I understand now.",
+  "shareReason": "Anyone who ever struggled to say how they feel to someone they love will send it to that person.",
+  "inspiredBy": {
+    "anime": "Violet Evergarden (drama series)",
+    "beats": "A child built for one job who cannot understand feelings becomes a ghostwriter of letters to find out what the last words of the man who raised them meant, learning a little more from each client until those words finally make sense. Raka plays the letter writer, the mentor is not a soldier and there is no war. New names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay harbour in soft pastels, pale blue sea, cream and pink houses, gold lamplight in the letter office, a white snowy post station, an orange sunset on the lighthouse, gulls and drifting envelopes as the living layer. Toy Raka in a navy flared postal robe to the ground with a cream collar, a small round gold-buttoned postal cap and two pen holders on his belt, faint clay seams on his cheeks to show he is built. Anime beats as effect cards: sweat drops at every tricky feeling, sparkle eyes at a good stamp, a face zoom when he finds his name, one quiet clay tear at the end.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "clay robot letter writer",
+      "look": "toy Raka in a navy flared postal robe, cream collar, small round postal cap with a gold button, slit eyes, faint seams on his cheeks"
+    },
+    {
+      "name": "Professor Alder",
+      "role": "the kind old inventor who built Raka",
+      "look": "tall toy man in a cream flared coat robe, round gold spectacles, tall brown felt hat, white moustache"
+    },
+    {
+      "name": "Madame Pell",
+      "role": "brisk owner of the letter office",
+      "look": "round toy woman in a red flared robe, cream apron, big red bow hat, a pencil behind each ear"
+    },
+    {
+      "name": "Otto Brindle",
+      "role": "dramatic playwright who can't finish a play",
+      "look": "skinny toy man in a gold flared robe covered in ink spots, floppy navy beret"
+    },
+    {
+      "name": "Keeper Haldane",
+      "role": "old lighthouse keeper writing twenty birthday letters",
+      "look": "stout toy grandpa in a navy oilskin robe, yellow rain hat, bushy white brows"
+    },
+    {
+      "name": "Stampy",
+      "role": "the grumpy stamp machine",
+      "look": "boxy clay machine toy with one red stamp arm and a little frowning face"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.6,
+  "scoreNotes": "Hook 8.8 (a confession with a paradox, 15 words), twist 8.6 (the letter was waiting for him, planted by the drawer and the notebook, strong part 1 cliffhanger), stakes 8.5 (family, saying what you feel), visual 8.0 (office, cliff house, lighthouse, snowy post station, fish market, basement), shareability 8.8. Joke room: Raka writing love letters like instruction manuals, the playwright fainting at every compliment, gulls delivering the wrong mail, Stampy stamping Raka's face, the first-stamp fact ('the first stamp cost one penny and the queen on it was twenty-one, Stampy is older and angrier'). The keeper is going far away, not sacrificing anything, so it avoids the secret-sacrifice twist.",
+  "sources": [
+    {
+      "fact": "The Penny Black was the world's first adhesive postage stamp, issued in the UK on 1 May 1840, showing a profile of the 21-year-old Queen Victoria.",
+      "url": "https://en.wikipedia.org/wiki/Penny_Black"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-17T07:41:00+07:00"
+}

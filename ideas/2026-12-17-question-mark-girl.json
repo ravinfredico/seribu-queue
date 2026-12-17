@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-17-question-mark-girl",
+  "title": "She Has 312 Questions Over Her Head",
+  "rule": "At Hollowbrook School, every unanswered question floats over the head of whoever asked it as a little clay question mark, and it only pops when the answer is found.",
+  "engine": "mystery",
+  "world": "everyday",
+  "environment": "Hollowbrook School in matte clay: a sleepy classroom where question marks bob over desks, the tiny Old Books Club room in the attic with one creaky window and stacks of old club anthologies, a library with a book that comes back every Friday, a music room whose piano plays at 4 p.m., a rooftop with a bent weather vane, and a school hallway mural painted over thirty years ago.",
+  "setting": "global",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka never asks questions, because questions mean effort, so his head is the only empty one in school. Then Ivy joins his tiny club with 312 question marks over her head, and the one she cares about most has been floating since before she was born.",
+  "hook": "Ivy has 312 question marks over her head. I'm the only one who pops them.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Ivy has 312 question marks over her head. I'm the only one who pops them.",
+      "ends": "Payoff: Raka solves why the club's old anthology is called 'Whale', the oldest question mark pops, and Ivy finally cries for the uncle she barely remembers."
+    }
+  ],
+  "twist": "The club anthology Ivy's uncle named 'Whale' thirty years ago is a hidden 'wail': he took the blame alone for a protest the whole school joined and was sent away, and the title was the only way he could cry about it.",
+  "clues": [
+    "The oldest, dustiest question mark hangs over the attic club room, not over Ivy",
+    "Every old anthology cover is a cheerful drawing, except 'Whale', a sad blue fish",
+    "The hallway mural shows a crowd of students and one empty space",
+    "The school still holds a 'quiet week' every autumn and no one knows why",
+    "Ivy's uncle sent her one postcard, of the sea, with no words on it"
+  ],
+  "finalLine": "Some answers you just carry.",
+  "shareReason": "A cosy school mystery with a gut-punch ending, for anyone whose family has a story nobody tells.",
+  "inspiredBy": {
+    "anime": "Hyouka (school mystery series, first arc)",
+    "beats": "An energy-saving boy joins a near-empty school club and gets pulled into small everyday mysteries by a girl with endless curiosity, until the big one: why her uncle named the club's old anthology what he did, which turns out to hide a quiet cry about the day he took the blame for the whole school. Raka plays the reluctant detective. The title wordplay is new, no character designs or lines from the series."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay school in autumn tones: cream walls, warm wood, gold late sun through tall windows with dust in the light shafts, red maple leaves outside as the living layer, a navy and cream school palette, and small glossy-free clay question marks in gold bobbing over heads. Toy Raka in a navy flared school robe to the ground with a cream collar and a flat navy cap pulled low, Ivy in a cream flared school robe with a red ribbon hat and very big round dot eyes, teachers and students in navy robes with simple hats. Anime beats as effect cards: sparkle eyes every time Ivy gets curious, sweat drops for Raka, a dramatic face zoom when he finds the answer, speed lines for his one sprint.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "energy-saving student who never asks anything",
+      "look": "toy Raka in a navy flared school robe, cream collar, flat navy cap pulled low, half-closed slit eyes"
+    },
+    {
+      "name": "Ivy",
+      "role": "endlessly curious new club member",
+      "look": "toy girl in a cream flared school robe, big red ribbon hat, very round dot eyes, a cloud of gold question marks"
+    },
+    {
+      "name": "Uncle Teo",
+      "role": "Ivy's uncle who left school thirty years ago",
+      "look": "young toy man in an old-style navy school robe and cream cap, seen only in a photo and a mural"
+    },
+    {
+      "name": "Ms. Okafor",
+      "role": "librarian who knows more than she says",
+      "look": "tall toy woman in a gold flared cardigan robe, round red glasses, a small cream bun hat"
+    },
+    {
+      "name": "Benji",
+      "role": "Raka's best friend who answers every question wrong with confidence",
+      "look": "round toy boy in a navy school robe, a too-big red baseball cap, big grin"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.22,
+  "scoreNotes": "Hook 8.6 (a visual rule plus a mystery about the narrator, 15 words), twist 8.4 (the title hides a cry, fair clues in the cover, the mural gap and the quiet week, viewers can solve it one beat early), stakes 7.5 (family, school), visual 8.0 (classroom, attic club room, library, music room, rooftop, mural hallway), shareability 8.2. Joke room: Raka's empty head as a flex, Ivy's marks bumping the ceiling fan, Benji's confidently wrong answers, small mysteries solved lazily (the piano is a cat), the Voynich fact ('a book has been unreadable since at least 1912, Ivy has asked about it 40 times'). The uncle is not family secretly sacrificing for Raka, so it avoids that twist.",
+  "sources": [
+    {
+      "fact": "The Voynich manuscript, a hand-written book on parchment radiocarbon dated to 1404 to 1438, is in an unknown script nobody has been able to read, named after Wilfrid Voynich who bought it in 1912.",
+      "url": "https://en.wikipedia.org/wiki/Voynich_manuscript"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-17T07:41:00+07:00"
+}

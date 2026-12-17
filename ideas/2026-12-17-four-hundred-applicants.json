@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-17-four-hundred-applicants",
+  "title": "Four Hundred Kids, One License",
+  "rule": "Once a year, four hundred kids take the Seeker Exam, the only license that lets you go anywhere, and the examiners are allowed to test you with absolutely anything.",
+  "engine": "escalation",
+  "world": "new world",
+  "environment": "The Seeker Exam in matte clay: a sleepy lake village with a fishing dock and Raka's aunt's noodle hut, a long dark tunnel with glow-mushrooms that never seems to end, a foggy swamp where everything is pretending to be something else, a giant outdoor kitchen where two examiners judge food, a tall tower with trick doors that need five votes, a jungle island of hide-and-seek, and a grand marble hall where licenses are handed out.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka's dad left to become a Seeker when Raka was a baby, so Raka sets out to pass the world's strangest exam and find him. On the first day he makes a best friend, a runaway heir from the world's most famous family of cat burglars, and the family wants him back.",
+  "hook": "Four hundred kids started the exam. The first test was keeping up with a man walking.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Four hundred kids started the exam. The first test was keeping up with a man walking.",
+      "ends": "At the tower, a smiling applicant who never blinks pulls off his mask, and Juno goes white: it is his big brother, here to take him home."
+    },
+    {
+      "part": 2,
+      "hook": "My best friend's big brother joined the exam for one reason: to take him home.",
+      "ends": "Payoff: Raka passes, Juno is talked into quitting and taken away, and Raka spends his first day as a Seeker walking up to the gates of Juno's family mountain with two lunches."
+    }
+  ],
+  "twist": "Raka passes the exam everyone said a village kid could not, but the license only matters to him for one thing: it lets him walk into the one place no one may enter, to bring his friend back.",
+  "clues": [
+    "Juno flinches every time someone says 'family'",
+    "Juno can open any lock but always asks Raka first",
+    "The never-blinking applicant always stands near Juno",
+    "The examiners say a license lets you enter 'any gate in the world'",
+    "Raka packs two lunches every morning out of habit"
+  ],
+  "finalLine": "I brought two lunches.",
+  "shareReason": "For the best friend you would cross the world for, with a ridiculous exam full of gags along the way.",
+  "inspiredBy": {
+    "anime": "Hunter x Hunter (2011, the Hunter Exam arc)",
+    "beats": "A cheerful wild boy looking for the father who left to become a licensed adventurer takes a deadly strange exam with stage after stage of absurd tests, befriends a runaway kid from a family of professional criminals, and sees him taken home by his eerie older brother before deciding to go and get him back. Raka plays the boy, the family are cat burglars, nobody is hurt. No fishing rod, skateboard, needles or spiky hair: new names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay world shifting by stage: a calm teal lake village, a dark tunnel lit by blue-green glow-mushrooms, a misty purple swamp, a sunny yellow kitchen with steam clouds, a grey stone tower, a deep green jungle and a cream marble hall with gold banners, other applicants running and falling in the background as the living layer. Toy Raka in a sea-green flared travel robe with a wide straw hat, Juno in a soft grey flared hooded robe with a navy beanie, the walking examiner in a navy suit robe with a tiny bowler hat, the brother in a tall grey hat and a fixed smile. Anime beats as effect cards: speed lines in the tunnel, sweat drops at the food judges, sparkle eyes at Juno's lock tricks, a slow face zoom on the brother's unblinking eyes.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "lake-village boy looking for his dad",
+      "look": "toy Raka in a sea-green flared travel robe, wide straw hat, slit eyes, rosy cheeks, a lunchbox on a strap"
+    },
+    {
+      "name": "Juno",
+      "role": "runaway heir of a cat burglar family, Raka's best friend",
+      "look": "toy boy in a soft grey flared hooded robe, navy beanie, half-moon sleepy eyes, a ring of tiny keys"
+    },
+    {
+      "name": "Examiner Sato",
+      "role": "first examiner who only ever walks",
+      "look": "tall toy man in a navy flared suit robe, tiny bowler hat, no mouth drawn, very long legs under the robe"
+    },
+    {
+      "name": "Chef Bunty and Chef Mo",
+      "role": "food examiners, one huge, one tiny",
+      "look": "a giant round toy in a white chef robe with a tall chef hat and a tiny toy with a hat even taller"
+    },
+    {
+      "name": "Orrin",
+      "role": "Juno's never-blinking big brother",
+      "look": "tall toy figure in a flat grey flared robe, tall grey stovepipe hat, wide round dot eyes that never close, a fixed little smile"
+    },
+    {
+      "name": "Aunt Mei",
+      "role": "Raka's aunt, noodle cook, worrier",
+      "look": "round toy woman in a red apron robe, cream headscarf hat, a ladle always in hand"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.41,
+  "scoreNotes": "Hook 8.4 (an easy-sounding test with stakes, 16 words), twist 8.0 (the license as a way to reach his friend, planted by the 'any gate' rule and the two lunches, part 1 ends on the brother unmasking), stakes 8.5 (a lost dad, a best friend), visual 9.5 (village, tunnel, swamp, kitchen, tower, jungle, hall), shareability 8.4. Escalation: each stage bigger and sillier. Joke room: the walking examiner never sweats, kids collapse after 21 miles, a swamp frog pretending to be an examiner, Raka cooking soup for a giant, five-vote doors where everyone votes wrong, the horse fact ('in 2004 a man beat every horse in a 21-mile race in Wales, so this examiner is basically normal').",
+  "sources": [
+    {
+      "fact": "The Man versus Horse Marathon in Llanwrtyd Wells, Wales, is about 21 miles, and in 2004 Huw Lobb became the first runner on foot to beat all the horses.",
+      "url": "https://en.wikipedia.org/wiki/Man_versus_Horse_Marathon"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-17T07:41:00+07:00"
+}
