@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-18-sea-came-looking",
+  "title": "The Sea Came Looking for Her",
+  "rule": "Raka saved a goldfish with a girl's face from a jam jar, she tasted one drop of his blood from a scraped knee and wanted legs, and the sea rises higher every day she stays.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "A seaside cliff town in matte clay: Raka's little white house on the cliff with a signal lamp, a harbour of round fishing boats, a seaweed-green tide pool, a hilltop care home for grandparents, a lighthouse with a stripy cap, and later the whole town under clear clay water with giant ancient fish swimming over the roads.",
+  "setting": "global",
+  "rakaRole": "older Raka looking back",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "When he was nine, Raka found a goldfish in a jam jar who wanted to be a girl, and her fussy sea-wizard father wanted her back. Every day she stayed, the sea came a little closer to his door.",
+  "hook": "I saved a goldfish from a jam jar. Then the whole sea came looking for her.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I saved a goldfish from a jam jar. Then the whole sea came looking for her.",
+      "ends": "Pip runs across the backs of giant waves shaped like fish to find Raka, and her father raises the sea to the top of the lighthouse."
+    },
+    {
+      "part": 2,
+      "hook": "My whole town is underwater, because a goldfish wanted to hold my hand.",
+      "ends": "Payoff: the sea mother asks Raka if he will keep Pip whether she is a fish or a girl, he says yes without blinking, and she steps onto the dry cliff as a girl in muddy boots."
+    }
+  ],
+  "twist": "The only way to stop the sea was not to fight the sea wizard but for Raka to promise he would like Pip just as much if she turned back into a fish.",
+  "choiceMoment": "Keep Pip safe as a fish in a bucket, or promise to love her as she is and risk losing her to the sea.",
+  "clues": [
+    "Pip's bucket overflows whenever she laughs",
+    "Her father counts the days on a shell abacus",
+    "Pip forgets nothing, she repeats Raka's name exactly as he said it on day one",
+    "The old ladies at the care home say they have seen this tide once before",
+    "Every wave that hits the cliff has two little eyes"
+  ],
+  "finalLine": "Fish or girl. Still Pip.",
+  "shareReason": "A warm, giant, splashy story for anyone who remembers their first best friend.",
+  "inspiredBy": {
+    "anime": "Ponyo (Studio Ghibli film, 2008)",
+    "beats": "A boy on a seaside cliff saves a fish girl from a jar, she tastes his blood and wants to be human, her magic floods the town with ancient sea life while her father tries to take her back, and the boy passes her mother's test by promising to love her whether she is a fish or a girl. Raka plays the boy, told as an older Raka looking back. New names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay sea world in teal, sand cream and coral, clay fishing boats, buoys and stacked lobster pots, round clay waves with painted eyes, drifting jellyfish and giant prehistoric clay fish as the living layer, soft gold sun shafts through the water. Toy Raka in a navy flared sailor robe with a small round cream sailor cap, Pip as a pale-blue spotted fish with a cream ribbon and later a toy girl in a teal flared dress robe with yellow rain boots, her father in a deep navy robe with a tall wobbly kelp hat and a shell abacus, Grandpa Lucio on a red scooter. Anime beats as effect cards: sparkle eyes at a ham sandwich, sweat drops when the sea wizard fusses, speed lines as Pip runs on the waves, a face zoom on the sea mother rising.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "nine-year-old cliff-house kid, told by older Raka",
+      "look": "toy Raka in a navy flared sailor robe, small round cream sailor cap, slit eyes, rosy cheeks, a plaster on one knee"
+    },
+    {
+      "name": "Pip",
+      "role": "fish girl who wants legs",
+      "look": "pale-blue spotted clay fish with a tiny face and cream ribbon, later a toy girl in a teal flared dress robe, short wavy cream hair, big yellow rain boots, dot eyes"
+    },
+    {
+      "name": "Old Marrow",
+      "role": "fussy sea wizard father who hates dry land",
+      "look": "thin toy man in a deep navy flared robe dotted with shells, tall wobbly kelp hat, tiny round spectacles, a shell abacus"
+    },
+    {
+      "name": "The Sea Mother",
+      "role": "calm giant who sets the test",
+      "look": "enormous gentle toy woman rising from the waves in a glowing teal robe, a crown of gold coral, closed smiling eyes"
+    },
+    {
+      "name": "Grandpa Lucio",
+      "role": "Raka's grandpa who drives far too fast",
+      "look": "round toy man in a cream robe, red scooter, goggles pushed up on a little flat cap"
+    },
+    {
+      "name": "Care home grannies",
+      "role": "three ladies who have seen it all",
+      "look": "three small toy women in coral, gold and navy robes with sun hats, one in a wheelchair that turns into a little boat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.54,
+  "scoreNotes": "Hook 9.0 (tiny kind act, enormous consequence, 15 words), twist 7.9 (escalation with a choice test at the end, planted in the bucket and the abacus, part 1 ends on the lighthouse drowning), stakes 8.3 (a best friend, the whole town), visual 9.5 (cliff house, harbour, tide pool, care home, lighthouse, underwater town with giant fish), shareability 8.6. Choice story. Joke room: Pip eating a whole ham, Grandpa's scooter on the waves, the sea wizard refusing to touch land, the grannies cheering, the goldfish memory myth busted as a punchline. No secret sacrifice.",
+  "sources": [
+    {
+      "fact": "Goldfish have a memory span of at least three months, not the famous three seconds.",
+      "url": "https://en.wikipedia.org/wiki/Goldfish"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-18T07:41:00+07:00"
+}

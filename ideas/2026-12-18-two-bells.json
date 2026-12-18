@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-18-two-bells",
+  "title": "Two Bells, Three Kids",
+  "rule": "Raka was born with a thunderstorm asleep in his belly, and to become a Storm Keeper he must steal a bell from a lazy teacher before sunset, but there are three kids and only two bells.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "Thunderpeak in matte clay: a cliff village of storm keepers with a lightning rod on every round roof, kite bridges swaying between rocks, a noodle stall with a dented gong, the training meadow with three tree stumps and a pond full of grumpy frogs, and the Stormhall where a giant cracked bell hangs over the door.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Everyone in Thunderpeak steps around Raka because of the storm asleep in his belly, and his last chance to prove himself is one afternoon, one sleepy teacher and two little bells. He has two teammates he does not trust and a plan that keeps exploding in his face.",
+  "hook": "Our teacher wore two bells. Three of us had to steal them. One goes home forever.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Our teacher wore two bells. Three of us had to steal them. One goes home forever.",
+      "ends": "At sunset Raka is tied to a stump with no lunch, and the teacher says anyone who feeds him fails too."
+    },
+    {
+      "part": 2,
+      "hook": "I'm tied to a stump, starving, and anyone who feeds me fails forever.",
+      "ends": "Payoff: Juniper and Corvin feed him anyway, the storm sky booms, and the teacher grins and passes all three because the test was never about the bells."
+    }
+  ],
+  "twist": "The bells were a trick: the only way to pass was to share, so the moment his two rivals break the rule to feed Raka, all three become Storm Keepers.",
+  "clues": [
+    "The teacher never once looks up from his cookbook while he dodges",
+    "The bell ribbons are tied in a knot that needs three hands to undo",
+    "Every Keeper badge on the Stormhall wall comes in a set of three",
+    "The teacher packs three lunches but says only two kids will eat",
+    "Raka's storm rumbles quieter whenever someone stands next to him"
+  ],
+  "finalLine": "Three kids. Zero bells.",
+  "shareReason": "For anyone who was ever the kid nobody picked, and the friends who picked them anyway.",
+  "inspiredBy": {
+    "anime": "Naruto (shonen series, the bell test from the first arc)",
+    "beats": "An outcast boy with a dangerous creature sealed inside him, a sulky genius rival and a clever girl must take two bells from a lazy masked teacher, the boy ends up tied to a post, and the other two pass by breaking the rule to share their lunch with him. Raka plays the outcast boy. New names, designs, powers and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay world in slate blue, storm violet and warm straw yellow, clay lightning rods, kites and paper lanterns, rain puddles and hopping frogs as the living layer, a gold glow in Raka's belly when the storm stirs. Toy Raka in a straw-yellow flared training robe with a navy belt and a small round storm-cloud cap, Juniper in a sage-green robe with a flat flower hat, Corvin in a charcoal robe with a tall stiff collar and a tiny gold kite pin, the teacher in a huge fluffy beard and a tea-cosy hat. Anime beats as effect cards: speed lines in the bell chase, sweat drops when the plan explodes, a dramatic face zoom on the teacher turning a page.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "outcast trainee with a storm in his belly",
+      "look": "toy Raka in a straw-yellow flared training robe, navy belt, small round storm-cloud cap, slit eyes, rosy cheeks, a faint gold glow under the belt"
+    },
+    {
+      "name": "Teacher Mizzle",
+      "role": "lazy Storm Keeper teacher who dodges while reading",
+      "look": "tall toy man in a grey-blue flared robe, enormous fluffy white beard, red knitted tea-cosy hat, a cookbook always open in one hand, two little gold bells on his belt"
+    },
+    {
+      "name": "Juniper",
+      "role": "top-of-class girl who wants Corvin to like her",
+      "look": "toy girl in a sage-green flared robe, flat wide flower hat, dot eyes, a notebook full of plans"
+    },
+    {
+      "name": "Corvin",
+      "role": "cool rival who never asks for help",
+      "look": "toy boy in a charcoal flared robe with a tall stiff collar, small gold kite pin, half-closed slit eyes, one eyebrow always raised"
+    },
+    {
+      "name": "Frogs",
+      "role": "the meadow's grumpy audience",
+      "look": "chunky round green clay frog toys with tiny cream bellies and judging dot eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.56,
+  "scoreNotes": "Hook 8.8 (a clear game with stakes and a missing third bell, 15 words), twist 8.4 (the test was sharing, planted in the three lunches and the three-hand knot, part 1 ends on 'anyone who feeds him fails'), stakes 8.5 (belonging, friends, being sent home), visual 8.5 (cliff village, kite bridges, meadow, pond, noodle stall, Stormhall), shareability 8.5. Loophole engine: three failed plans that escalate, then the real loophole. Joke room: the teacher dodging without looking up, Raka's storm burping thunder at the worst time, frogs scoring each fall, Corvin refusing help while stuck in a tree, the noodle-stall gong, the giant bell fact.",
+  "sources": [
+    {
+      "fact": "The Tsar Bell in Moscow weighs 201,924 kg and has never been rung.",
+      "url": "https://en.wikipedia.org/wiki/Tsar_Bell"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-18T07:41:00+07:00"
+}

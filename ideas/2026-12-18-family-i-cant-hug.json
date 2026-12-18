@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-18-family-i-cant-hug",
+  "title": "The Family I'm Not Allowed to Hug",
+  "rule": "Raka moves in with the Willow family, where anyone hugged by an outsider turns into an animal, and the angry cousin who never takes off his scarf hides the scariest secret of all.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A wooded hillside in matte clay: Raka's little orange tent under a pine tree, the Willows' big old wooden house with paper sliding doors and a messy kitchen, a school with a vegetable garden on the roof, a moss-covered shrine-like gate in the forest, and a rainy path lined with paper lanterns.",
+  "setting": "global",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka has been living in a tent in the woods, and the strange Willow family take him in on one condition: never hug any of them. Then he trips, hugs three cousins by accident, and gets a rabbit, a goat and a very offended rooster.",
+  "hook": "I hugged my classmate to say thanks. He turned into a rabbit and ate my homework.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I hugged my classmate to say thanks. He turned into a rabbit and ate my homework.",
+      "ends": "In the rain, angry cousin Ash pulls off his scarf, and something huge and smoky stands up behind him."
+    },
+    {
+      "part": 2,
+      "hook": "My new family turns into animals. One of them turns into a monster.",
+      "ends": "Payoff: Raka hugs the shadow anyway, it shrinks back into Ash, and that night all the Willows squeeze into Raka's tiny tent."
+    }
+  ],
+  "twist": "The scarf does not hold a monster in, it hides what Ash looks like when he believes nobody wants him, and the shadow only shrinks when someone chooses to hug it.",
+  "choiceMoment": "Run back to the tent like everyone says, or hug the thing that scares the whole family.",
+  "clues": [
+    "Ash is the only Willow who never sits at the family table",
+    "He fixes Raka's tent every night and pretends he did not",
+    "The family photos all have Ash cut out of the edge",
+    "The animal cousins all shrink when Raka is kind and grow when people shout",
+    "Ash's scarf is knitted from many different coloured wools, one from each person who ever gave up on him"
+  ],
+  "finalLine": "One tent. Twelve animals.",
+  "shareReason": "For anyone who ever felt like the scary one in their family, and the person who stayed anyway.",
+  "inspiredBy": {
+    "anime": "Fruits Basket (2019 series, first season)",
+    "beats": "A kind orphan living in a tent is taken in by a cursed family whose members turn into animals when hugged by an outsider, clashes with the angry outcast cousin, and accepts him when his true monstrous form is revealed in the rain. Raka plays the kind newcomer. New names, designs, animals and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay forest world in moss green, rain grey and warm lantern orange, clay paper sliding doors, a stacked rice-cooker tower in the kitchen, dripping pine trees and hopping toy animals as the living layer, soft gold light from inside the house against cool blue rain. Toy Raka in an orange flared hoodie robe with a small round knit hat and a torch, the Willows in matching cream robes with different bold hats, Ash in a charcoal robe with a huge multicoloured scarf and a flat cap pulled low, the shadow as a giant soft charcoal clay shape with two gold dot eyes. Anime beats as effect cards: sparkle eyes at the rabbit, sweat drops when the rooster cousin crows at dawn, speed lines in the rooftop chase, a face zoom on Ash in the rain.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "kid living in a tent, newcomer to the family",
+      "look": "toy Raka in an orange flared hoodie robe, small round knit hat, slit eyes, rosy cheeks, a little torch"
+    },
+    {
+      "name": "Ash Willow",
+      "role": "angry outcast cousin with a scarf he never removes",
+      "look": "toy boy in a charcoal flared robe, huge multicoloured knitted scarf, flat cap pulled low, narrow slit eyes, a plaster on one cheek"
+    },
+    {
+      "name": "Mo Willow",
+      "role": "classmate who turns into a rabbit",
+      "look": "toy boy in a cream robe with a tall soft beanie, later a round grey clay rabbit toy that chews everything"
+    },
+    {
+      "name": "Granny Fern",
+      "role": "head of the Willow house",
+      "look": "small toy woman in a moss-green robe, wide straw hat, closed smiling eyes, always holding tea"
+    },
+    {
+      "name": "The animal cousins",
+      "role": "a goat, a rooster and a sheep after accidental hugs",
+      "look": "chunky clay farm animal toys, each still wearing its owner's tiny hat"
+    },
+    {
+      "name": "The shadow",
+      "role": "what Ash becomes without the scarf",
+      "look": "giant soft charcoal clay shape with two gold dot eyes and Ash's flat cap floating on top"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.66,
+  "scoreNotes": "Hook 9.0 (a kind act, an absurd result and a joke, 16 words), twist 8.4 (the monster is loneliness, planted in the cut photos and the scarf, part 1 ends on the shadow standing up), stakes 8.7 (a home, a family, belonging), visual 8.2 (tent, house, kitchen, rooftop school, forest gate, rainy lantern path), shareability 8.8. Choice story. Joke room: the rabbit eating homework, the rabbit teeth fact, the rooster cousin crowing at 4 am, Granny Fern ignoring chaos, Raka apologising to a goat, Ash fixing the tent while yelling he is not. No secret sacrifice.",
+  "sources": [
+    {
+      "fact": "Rabbits' teeth never stop growing, all of them keep growing for life.",
+      "url": "https://en.wikipedia.org/wiki/Rabbit"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-18T07:41:00+07:00"
+}

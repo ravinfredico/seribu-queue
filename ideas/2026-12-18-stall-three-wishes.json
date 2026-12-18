@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-18-stall-three-wishes",
+  "title": "The Ghost in Stall Three Grants Wishes",
+  "rule": "A ghost who lives in the third-floor school bathroom grants wishes for a price, and every rumour students tell about the school's seven ghosts comes true.",
+  "engine": "mystery",
+  "world": "everyday",
+  "environment": "An old hilltop school in matte clay: a tiled third-floor bathroom with a cracked mirror and stall three glowing faintly, a library where books whisper, a staircase that has one extra step at night, a science room with a skeleton in a cardigan, the gossip club's noticeboard covered in notes, and a rooftop water tank under the moon.",
+  "setting": "global",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka wishes for one thing from the bathroom ghost and pays for it by becoming the ghost's assistant. Now someone is changing the rumours about the school's seven ghosts, and every new rumour makes them meaner.",
+  "hook": "There's a ghost in our school bathroom who grants wishes. I really wish I hadn't asked.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "There's a ghost in our school bathroom who grants wishes. I really wish I hadn't asked.",
+      "ends": "Payoff: Raka works out that the rumour changing the staircase ghost started with a silly joke he told on day one, so he tells a new, nicer rumour and the staircase starts carrying kids up instead of eating their homework, and one last stall door creaks open by itself."
+    }
+  ],
+  "twist": "The person spreading the rumour that made the staircase mean was Raka himself, with a throwaway joke on his first day, and the fix is to start a kinder rumour.",
+  "clues": [
+    "Raka jokes on day one that the stairs 'eat homework'",
+    "The gossip club noticeboard dates every rumour, and the staircase one is the oldest",
+    "The ghost Pim laughs every time Raka tells a joke, then goes quiet",
+    "The staircase only bites kids who are carrying homework",
+    "The skeleton in the science room has been knitting the same cardigan for 40 years"
+  ],
+  "finalLine": "Stall three. Still listening.",
+  "shareReason": "Spooky but funny, for anyone whose school had one bathroom nobody used.",
+  "inspiredBy": {
+    "anime": "Toilet-bound Hanako-kun (supernatural school series, first arc)",
+    "beats": "A student summons the ghost of the school bathroom for a wish, pays by becoming his assistant, and helps him investigate the school's seven mysteries, spirits whose forms are shaped by the rumours students tell. Raka plays the student. New names, designs, spirits and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay school world at dusk in mint tile green, chalk cream and moon blue, clay lockers, a cracked mirror, floating clay lanterns, drifting paper notes and tiny ghost-light orbs as the living layer, a warm gold glow from stall three against cool night corridors. Toy Raka in a navy flared school robe with a round red cap, Pim as a pale cream translucent toy boy in a long sea-green robe and a tall folded paper-lantern hat, the staircase ghost as a clay staircase with a mouth, the gossip club as three toy girls in gold robes with matching beret hats. Anime beats as effect cards: sweat drops when the mirror talks, sparkle eyes at the wish, speed lines in the staircase chase, a dramatic face zoom on Raka realising it was him.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "student who becomes the bathroom ghost's assistant",
+      "look": "toy Raka in a navy flared school robe, round red cap, slit eyes, rosy cheeks, a notebook of clues"
+    },
+    {
+      "name": "Pim",
+      "role": "wish-granting ghost of stall three",
+      "look": "pale cream translucent toy boy in a long sea-green flared robe, tall folded paper-lantern hat, dot eyes, floats with no feet showing"
+    },
+    {
+      "name": "The Staircase",
+      "role": "ghost number four, turned mean by a rumour",
+      "look": "a clay staircase with round cheeks, a big clay mouth on the extra step and little stubby legs"
+    },
+    {
+      "name": "Gossip Club",
+      "role": "three suspects who post every rumour",
+      "look": "three toy girls in gold flared robes, matching navy berets, one megaphone between them"
+    },
+    {
+      "name": "Mr Bones",
+      "role": "science-room skeleton suspect",
+      "look": "cream clay skeleton toy in a red knitted cardigan, round glasses, two knitting needles"
+    },
+    {
+      "name": "Caretaker Ostrow",
+      "role": "night caretaker suspect",
+      "look": "stout toy man in a grey robe, mop, big bundle of keys, a tiny bucket hat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.4,
+  "scoreNotes": "Hook 8.8 (spooky wish with regret, 16 words), twist 8.3 (the culprit is Raka's own day-one joke, a fair clue in beat 1, solved by the rule), stakes 7.9 (school, friends, a ghost who trusts him), visual 8.6 (bathroom, library, staircase, science room, noticeboard, rooftop), shareability 8.3. Mystery engine with horror-lite chill at the end. Joke room: Pim's 'even the Romans had a toilet goddess' line, the skeleton knitting, the gossip club suspecting each other, the staircase burping homework, Raka paying for his wish by cleaning ghost mirrors.",
+  "sources": [
+    {
+      "fact": "Ancient Rome had a goddess, Cloacina, who presided over the Cloaca Maxima, the city's main sewer.",
+      "url": "https://en.wikipedia.org/wiki/Cloacina"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-18T07:41:00+07:00"
+}
