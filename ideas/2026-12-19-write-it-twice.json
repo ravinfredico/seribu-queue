@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-19-write-it-twice",
+  "title": "Everything I Write Happens Twice",
+  "rule": "Whatever Raka writes in a notebook that fell from the sky comes true, and the next day the same thing happens to him.",
+  "engine": "mystery",
+  "world": "everyday",
+  "environment": "Hollis Bay in matte clay: tiny houses on Maple Row with milk bottles on the steps, a school with a crooked clock tower, the town square fountain guarded by a grumpy clay pelican statue, a big screen on the bakery wall that shows the news, and a pier where gulls steal chips.",
+  "setting": "global",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka finds a notebook that makes anything he writes come true, and he starts quietly fixing his town, one rude neighbour at a time. The whole town cheers for the secret 'Pen', except one eleven-year-old detective who says she will catch him by Friday.",
+  "hook": "Everything I write in this notebook comes true. Then, the next day, it happens to me.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Everything I write in this notebook comes true. Then, the next day, it happens to me.",
+      "ends": "Raka writes that the detective gives up and admits she is beaten, closes the notebook with a grin, and the bored keeper creature starts laughing."
+    },
+    {
+      "part": 2,
+      "hook": "Yesterday I wrote that the detective would give up. Today I woke up wanting to confess.",
+      "ends": "Payoff: 'Wren' was never her real name, so only Raka gets the order, he gives up on the bakery screen, and Wren explains she simply watched who copied every victim one day later."
+    }
+  ],
+  "twist": "The detective never needed proof: the notebook's rule gave Raka away, because he did every embarrassing thing one day after each victim, and her fake name sent his last order straight back to him.",
+  "clues": [
+    "The morning after the honking baker goes quiet, Raka loses his voice",
+    "The day after bully Dex falls in the fountain, Raka slips into the same fountain",
+    "Wren's name badge is written in pencil, not ink",
+    "The keeper creature giggles every time Raka writes, as if waiting for something",
+    "The first page of the notebook says 'twice' in faded gold letters"
+  ],
+  "finalLine": "Tomorrow, I get one too.",
+  "shareReason": "Send it to the friend who always thinks they are one step ahead.",
+  "inspiredBy": {
+    "anime": "Death Note (mystery thriller series, first arc)",
+    "beats": "A bright schoolboy finds a supernatural notebook dropped by a bored otherworldly creature, uses it to 'fix' the world in secret while the public cheers his alias, and a strange young genius detective hunts him in a battle of wits using a decoy name to trap him. Kid-safe: the notebook only makes small everyday things happen, nobody is hurt, and Raka is out-thought rather than beaten. New names, designs and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay seaside town in sea blue, brick red and cream with a gold sunset, clay milk bottles, chip cones, a pelican fountain, gulls and fountain spray as the living layer, the notebook a black clay book with a gold corner. Toy Raka in a navy flared school coat with a red scarf and a small gold-badge cap, Wren in an oversized cream flared cape with a tall gold top hat with a marshmallow pinned on it, the keeper creature a lanky pale-moth toy. Anime beats as effect cards: a dramatic face zoom on Raka's grin with a dark vignette, inner-voice lines, speed lines on the pen, a sweat drop the size of his head when Wren says 'Maple Row', a quiet hold before the confession.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "good student who finds the notebook",
+      "look": "toy Raka in a navy flared school coat to the ground, red scarf, small navy cap with a gold badge, slit eyes, rosy cheeks, a pen always behind his ear"
+    },
+    {
+      "name": "Grizzle",
+      "role": "the bored keeper creature who dropped the notebook",
+      "look": "tall lanky pale-moth toy with dusty cream wings, floppy feathery antennae, round black eyes and a jar of pickles he eats all the time"
+    },
+    {
+      "name": "Wren",
+      "role": "eleven-year-old detective",
+      "look": "small toy girl in an oversized cream flared cape, tall gold top hat with a marshmallow pinned to it, tiny dot eyes, always holding a paper bag of marshmallows"
+    },
+    {
+      "name": "Dex",
+      "role": "school bully",
+      "look": "chunky toy boy in a red flared tracksuit and a tiny cap worn backwards"
+    },
+    {
+      "name": "Mr Boyle",
+      "role": "baker who honks his van horn at 6 am",
+      "look": "round toy baker in a white flared apron robe, tall floppy chef hat, bushy moustache"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.64,
+  "scoreNotes": "Hook 9.0 (a power and its catch in 16 words, the viewer instantly wonders what he will write), twist 8.8 (the rule solves the case, planted in the lost voice, the fountain slip and the pencil badge, part 1 ends on the fatal order), stakes 8.0 (school, neighbours, getting caught), visual 8.5 (Maple Row, school, clock tower, fountain, bakery screen, pier, Raka's bedroom), shareability 8.5. Mystery engine inverted: the viewer knows the culprit and can solve how he gets caught one beat before Raka. Joke room: every order boomeranging on Raka (silent, soaked, singing), Grizzle's pickle crunching at tense moments, Wren eating marshmallows through a dramatic speech, the pelican statue judging, the town cheering the 'Pen' with bad home-made signs, the eraser fact.",
+  "sources": [
+    {
+      "fact": "In 1770 Joseph Priestley wrote about a substance that wipes pencil marks off paper, and that is how rubber got its name.",
+      "url": "https://en.wikipedia.org/wiki/Eraser"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-19T07:41:00+07:00"
+}

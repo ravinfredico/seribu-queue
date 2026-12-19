@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-19-one-word-a-day",
+  "title": "One Word a Day",
+  "rule": "In Chatterfield every kid draws a bucket of words from the Word Well each morning, and Raka's bucket always holds exactly one.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "Chatterfield in matte clay: a hill town where the Word Well spits tiny clay letters into buckets at dawn, a market where people swap spare words in jars, Raka's school with a whispering library and a creaky loudspeaker on the roof, the lantern meadow, and a bakery that sells alphabet buns.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is new in a town where everyone talks all day, and the Word Well only ever gives him one word. To float his lantern at Friday's festival he needs a hundred friends to sign it, so he has five days to spend five words very carefully.",
+  "hook": "I can only say one word a day, and I need a hundred friends by Friday.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I can only say one word a day, and I need a hundred friends by Friday.",
+      "ends": "Payoff: on Friday Raka grabs the school loudspeaker and says his one word to the whole town at once, and the meadow fills with hundreds of kids holding pens."
+    }
+  ],
+  "twist": "The rule counts words, not listeners, so Raka spends his last word on the loudspeaker and asks the whole town to be his friend at once.",
+  "clues": [
+    "Monday: Raka spends 'Hi' on the headmaster by mistake",
+    "Tuesday: a sneeze makes him waste 'Sorry'",
+    "Wednesday: he saves his word and everyone thinks he is snubbing them",
+    "Thursday: his one helper, Ned, reads his silences and writes notes for him",
+    "The loudspeaker on the roof crackles every morning with the weather"
+  ],
+  "finalLine": "Best word I ever spent.",
+  "shareReason": "For every shy kid who has a lot to say and finds it hard to say it.",
+  "inspiredBy": {
+    "anime": "Komi Can't Communicate (school comedy series)",
+    "beats": "A new student who can barely speak sets a goal of making a hundred friends, an ordinary classmate becomes the first friend by understanding the silences and helping through notes, and a string of awkward attempts slowly wins over a loud and odd class. Raka plays the student who cannot talk. New names, designs, a new magic rule and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay hill town in pastel mint, peach and sky blue with gold letters everywhere, clay word buckets, jars of spare words, alphabet buns and paper lanterns, little clay letters drifting in the air as the living layer. Toy Raka in a peach flared school robe to the ground with a navy collar and a small round bucket-shaped hat, Ned in a plain grey flared robe and a flat cap, the headmaster in a huge navy robe and a tall gold hat shaped like a quill. Anime beats as effect cards: sparkle eyes when a kid signs his lantern, a giant sweat drop on the 'Hi' to the headmaster, speed lines up the roof ladder, a quiet hold on his empty lantern on Thursday night.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "new kid with one word a day",
+      "look": "toy Raka in a peach flared school robe with a navy collar, a small round bucket-shaped hat, slit eyes, rosy cheeks, a notebook on a string"
+    },
+    {
+      "name": "Ned",
+      "role": "ordinary classmate who reads Raka's silences",
+      "look": "plain toy boy in a grey flared robe, flat grey cap, dot eyes, a stubby pencil"
+    },
+    {
+      "name": "Headmaster Quillby",
+      "role": "chatty headmaster who never stops talking",
+      "look": "big toy man in a huge navy flared robe, tall gold hat shaped like a quill, a long white moustache"
+    },
+    {
+      "name": "Pippa Fizz",
+      "role": "loudest girl in class who talks in exclamation marks",
+      "look": "toy girl in a red flared robe, a gold hat shaped like a megaphone, wide sparkly eyes"
+    },
+    {
+      "name": "Old Marlo",
+      "role": "word-jar seller at the market",
+      "look": "small round toy grandpa in a cream flared apron robe, a basket hat full of tiny word jars"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.43,
+  "scoreNotes": "Hook 8.9 (an impossible limit and a deadline in 16 words), twist 8.2 (the loudspeaker loophole, planted in the morning crackle and five escalating failed days), stakes 8.5 (friends, a new school, a festival), visual 7.5 (Word Well, market, classroom, library, roof, lantern meadow), shareability 8.5. One part, about 70 s. Joke room: the wasted 'Hi', the sneeze 'Sorry', Pippa using 400 words a minute, the headmaster's speech never ending, a word-jar black market, Ned's notes getting longer, the Dunbar's number fact as a punchline.",
+  "sources": [
+    {
+      "fact": "Dunbar's number, the suggested limit on how many stable relationships one person can keep, is usually given as about 150.",
+      "url": "https://en.wikipedia.org/wiki/Dunbar%27s_number"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-19T07:41:00+07:00"
+}

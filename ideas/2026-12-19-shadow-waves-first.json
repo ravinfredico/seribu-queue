@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-19-shadow-waves-first",
+  "title": "My Shadow Waves First",
+  "rule": "Raka's shadow does whatever he secretly wants to do, so it waves, hugs and high-fives people on its own.",
+  "engine": "horror-lite",
+  "world": "everyday",
+  "environment": "Oakhill School in matte clay: a sunny courtyard where long afternoon shadows stretch across painted tiles, a classroom with a wobbly ceiling fan, a squeaky gym, the rooftop with cream festival banners, the old wing turned into a festival haunted house with cardboard tombstones and paper bats, and a groundhog mascot statue by the gate.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka's shadow keeps doing the friendly things he is too shy to do, and to everyone else it looks like a haunting. When the school festival needs someone to run the haunted house, the kid everyone runs from gets his one chance to be seen.",
+  "hook": "My shadow waves at people. That's why the whole school thinks I'm a ghost.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My shadow waves at people. That's why the whole school thinks I'm a ghost.",
+      "ends": "Payoff: Raka's haunted house is the hit of the festival, he finally says hello out loud, and the new boy's shadow waves back a second before the new boy does."
+    }
+  ],
+  "twist": "The cheerful new boy was never brave, he was just like Raka: his shadow also moves on its own, and it waved first.",
+  "clues": [
+    "Theo never flinches when Raka's shadow waves",
+    "Theo always stands where his shadow falls behind a wall or a bin",
+    "Theo laughs half a second before Raka's shadow does something silly",
+    "Theo signs up for the haunted house before anyone asks him"
+  ],
+  "finalLine": "His shadow waved first.",
+  "shareReason": "For the shy kid who is friendlier inside than anyone knows.",
+  "inspiredBy": {
+    "anime": "Kimi ni Todoke: From Me to You (school series, first season)",
+    "beats": "A shy, kind student whom the whole class fears because of spooky rumours, a cheerful popular new classmate who simply says good morning, a school test-of-courage night where playing the ghost turns the outcast into a hit, and two loud classmates who become real friends. Raka plays the misunderstood student. New names, designs and every line, the shadow is our own magic."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay school in warm sandstone, sky blue and leafy green with a gold late-afternoon sun for long shadows, clay lockers, a wobbly fan, festival bunting and paper bats as the living layer, Raka's shadow a flat violet-black silhouette on the clay ground with two cream dot eyes. Toy Raka in a grey-violet flared hoodie robe to the ground and a droopy black beanie, Theo in a sunny gold flared jacket and a bright red cap, Ivy and Bea in a navy flared tracksuit with a tall ponytail hat and a cream frilly robe with a cherry clip. Anime beats as effect cards: sparkle eyes when someone says hi, a sweat-drop rain when the class runs, speed lines on the shadow, a quiet dusk hold on the rooftop before the turn.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "shy kid everyone thinks is a ghost",
+      "look": "toy Raka in a grey-violet flared hoodie robe, droopy black beanie low over sleepy slit eyes, rosy cheeks"
+    },
+    {
+      "name": "Raka's shadow",
+      "role": "does what Raka secretly wants",
+      "look": "flat violet-black silhouette of toy Raka on the clay ground and walls, two cream dot eyes, extra-long waving arms"
+    },
+    {
+      "name": "Theo",
+      "role": "cheerful new boy",
+      "look": "toy boy in a sunny gold flared jacket to the ground, bright red cap, big curved smile, dot eyes"
+    },
+    {
+      "name": "Ivy",
+      "role": "loud sporty girl who believes every rumour",
+      "look": "toy girl in a navy flared tracksuit robe, tall ponytail-shaped hat, raised brows"
+    },
+    {
+      "name": "Bea",
+      "role": "dreamy girl who wants a ghost friend",
+      "look": "toy girl in a cream frilly flared robe, cherry-red hair clip, sparkly dot eyes"
+    },
+    {
+      "name": "Mr Plume",
+      "role": "festival-crazy teacher",
+      "look": "tall toy teacher in a green flared cardigan robe, enormous moustache, whistle on a red cord"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.53,
+  "scoreNotes": "Hook 8.8 (a creepy image that turns sweet in 14 words), twist 8.4 (Theo's shadow is free too, planted in him never flinching and hiding his shadow, the last small chill horror-lite wants), stakes 8.5 (school, friends, being seen), visual 8.0 (courtyard, classroom, gym, rooftop, haunted house, gate), shareability 8.7. One part, about 70 s. Joke room: the shadow high-fiving a teacher who faints, Ivy's ghost-protection kit of garlic bread, Raka's shadow ordering lunch for him, the haunted house reviews, the groundhog mascot and the shadow-forecast fact, Bea trying to adopt the shadow.",
+  "sources": [
+    {
+      "fact": "Punxsutawney Phil the groundhog 'predicts' winter by seeing his shadow, and estimates put his accuracy at only 35 to 41 percent.",
+      "url": "https://en.wikipedia.org/wiki/Punxsutawney_Phil"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-19T07:41:00+07:00"
+}

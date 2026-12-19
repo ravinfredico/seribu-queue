@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-19-ten-centimetres-tall",
+  "title": "The Boy Who Saw Me",
+  "rule": "Raka's family is ten centimetres tall and lives under the floor, and if a human ever sees them, they must move away forever.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "A house seen from ten centimetres tall, in matte clay: the family's home under the kitchen floor with a thimble bathtub, stamp paintings and a spool table, pipe tunnels lit by a fridge-light glow, the giant kitchen with a cliff-like counter and a sugar bowl like a castle, the garden where a cat is a monster and ivy is a ladder, and the sick boy's bedroom with a window full of rain.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka's family borrows tiny things from a human house and lives by one rule: never be seen. On his very first borrowing night Raka breaks it, and the human boy who saw him starts leaving gifts by the vent.",
+  "hook": "I'm ten centimetres tall, and a human boy just saw me.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I'm ten centimetres tall, and a human boy just saw me.",
+      "ends": "Raka hides the gifts from his parents, and then the housekeeper catches Mum under a jam jar."
+    },
+    {
+      "part": 2,
+      "hook": "My mum is trapped under a jam jar, and the only one who can help is a human.",
+      "ends": "Payoff: Raka and the boy free Mum, the family must move, and at the goodbye the boy admits he has been leaving them things for years."
+    }
+  ],
+  "twist": "The boy did not just see Raka once: he has known about the family since he was four and secretly left every 'lucky find' they ever borrowed.",
+  "clues": [
+    "Every great borrowing sits right by the vent, as if placed",
+    "The thimble bathtub has 'bath' written on it in tiny letters",
+    "The boy never looks surprised to see a person the size of a pencil",
+    "Stamp-sized paintings of the family's own hallway hang downstairs",
+    "When he leaves the sugar cube, he whispers 'same as always'"
+  ],
+  "finalLine": "One sugar cube, every night.",
+  "shareReason": "For anyone who had a secret friend nobody else believed in.",
+  "inspiredBy": {
+    "anime": "The Secret World of Arrietty (Studio Ghibli film, 2010)",
+    "beats": "A tiny family secretly borrowing from a human house, a first borrowing night that goes wrong when a quiet sick boy sees the youngest, a suspicious housekeeper who traps the mother in a jar, a rescue with the boy's help, and a bittersweet goodbye as the family moves away. Raka plays the young borrower. New names, designs, props (a paperclip hook instead of any blade) and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay giant-scale house in warm wood brown, kitchen cream and rain grey-blue, clay sugar cubes, buttons, a thimble bath, a spool table, giant cutlery and crumbs, dust motes and a ticking clock as the living layer. Toy Raka in a gold flared tunic to the ground made of a sweet wrapper with a navy thread belt and a bottle-cap hat, Mum in a red flared dress of a ribbon scrap, Dad in a navy flared coat of a sock cuff. Anime beats as effect cards: speed lines in the sugar-cube run, a huge sweat drop when the boy's eye fills the vent, sparkle eyes at the first gift, a quiet rain hold before the goodbye.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "young borrower on his first borrowing night",
+      "look": "tiny toy Raka in a gold flared sweet-wrapper tunic, navy thread belt, red bottle-cap hat, slit eyes, rosy cheeks, a paperclip hook on his back"
+    },
+    {
+      "name": "Felix",
+      "role": "quiet sick boy resting in the country house",
+      "look": "giant-scale toy boy in a pale blue flared pyjama robe, a cream knitted hat, sleepy dot eyes, a book always open"
+    },
+    {
+      "name": "Mum",
+      "role": "worried borrower mum",
+      "look": "tiny toy woman in a red flared dress made from a ribbon, a thimble hat, a button brooch"
+    },
+    {
+      "name": "Dad",
+      "role": "careful borrower dad",
+      "look": "tiny toy man in a navy flared coat made from a sock cuff, a bottle-cork hat, a rope of thread over the shoulder"
+    },
+    {
+      "name": "Mrs Grubb",
+      "role": "suspicious housekeeper",
+      "look": "giant toy woman in a grey flared apron robe, a tall white bonnet, narrow slit eyes, a jam jar in one hand"
+    },
+    {
+      "name": "Pudding",
+      "role": "the house cat, a monster at this size",
+      "look": "huge chunky orange clay cat toy with cream paws and lazy half-closed eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.64,
+  "scoreNotes": "Hook 8.7 (an impossible size and broken secret in 11 words), twist 8.6 (the boy knew all along, planted in the perfect finds, the labelled thimble and 'same as always', part 1 ends on Mum under the jar), stakes 8.5 (family, home, a friend you must leave), visual 9.0 (under-floor home, pipe tunnels, kitchen cliff, sugar bowl, garden with cat, bedroom, a whole scale change), shareability 8.5. Joke room: a sugar cube carried like a fridge, Dad's borrowing rules list as long as Raka is tall, the cat as a kaiju, a sneeze from Felix as a hurricane, Mrs Grubb's pest-catching gadgets failing, the sugar-cube invention fact.",
+  "sources": [
+    {
+      "fact": "Sugar cubes were invented after Jakub Kryštof Rad's wife hurt herself chopping a sugarloaf, and he got a patent in 1843.",
+      "url": "https://en.wikipedia.org/wiki/Sugar_cube"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-19T07:41:00+07:00"
+}

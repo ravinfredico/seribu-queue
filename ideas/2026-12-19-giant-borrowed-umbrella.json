@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-19-giant-borrowed-umbrella",
+  "title": "The Giant Who Borrowed My Umbrella",
+  "rule": "In Mossbrook Valley a huge sleepy forest spirit lives in the oldest tree, and only children can see him.",
+  "engine": "twist",
+  "world": "new world",
+  "environment": "Mossbrook Valley in matte clay: a creaky stilted wooden house with a rattling tin roof and dust-fluff puffs hiding in the attic, green cornfields and a stream with stepping stones, a lonely stone bus stop with one lamp in the rain, the giant hollow tree on the hill with a moss tunnel behind the hedge, and the little town hospital with one lit window.",
+  "setting": "fantastical",
+  "rakaRole": "older Raka looking back (big brother)",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "The summer Raka and his little sister moved to a creaky valley house, a giant furry spirit started turning up at their bus stop and in their dreams. Then the one day everything goes wrong, a forest that only children can see is the only thing that can help.",
+  "hook": "A giant furry forest spirit borrowed my umbrella. Then my little sister went missing.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "A giant furry forest spirit borrowed my umbrella. Then my little sister went missing.",
+      "ends": "Mum's weekend visit home is cancelled, Pip storms off alone with a corn cob for Mum, and by sunset the whole valley is searching and she is still gone."
+    },
+    {
+      "part": 2,
+      "hook": "My little sister has been missing for six hours, and only a forest giant can find her.",
+      "ends": "Payoff: the giant calls a flying moss coach, Raka finds Pip, they leave the corn on Mum's hospital windowsill, and at home Dad hangs a faded childhood drawing of the giant next to the umbrella."
+    }
+  ],
+  "twist": "Grown-ups can see the giant too if they never stop looking, and Dad never did: he met the same spirit as a boy, which is why he believed every word.",
+  "clues": [
+    "Dad never laughs at Pip's giant story, he just asks what colour its moss was",
+    "Dad buys three umbrellas on the first day though there are only two kids",
+    "A rolled-up crayon drawing in the attic is signed with a child's wobbly name",
+    "The giant hums the same three-note tune Dad whistles while cooking",
+    "The giant already knows the way to the town hospital"
+  ],
+  "finalLine": "Dad never stopped looking up.",
+  "shareReason": "For every big brother or sister, and every parent who still believes their kid's wildest story.",
+  "inspiredBy": {
+    "anime": "My Neighbor Totoro (Studio Ghibli film, 1988)",
+    "beats": "Two siblings move to an old country house while their mother recovers in hospital, meet a giant gentle forest spirit at a rainy bus stop and lend it an umbrella, then the little sister runs off to see Mum and goes missing until the spirit's flying creature-bus finds her. Raka plays the older sibling. New names, designs and every line, the spirit is a mossy mushroom-topped giant, not grey, and the bus is a moss caterpillar."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay valley in fresh leaf green, rain blue and warm corn gold, clay stepping stones, a rattling tin roof, glowing dandelion-fluff puffs as the living layer, rain sheets and puddle rings at the bus stop. Toy Raka in a moss-green flared raincoat to the ground and a round yellow rain hat, Pip in a red flared dress with an enormous round straw hat, Dad in a navy cardigan robe with round glasses and a flat cap. Anime beats as effect cards: sparkle eyes when the seeds sprout, sweat drops when the giant sneezes the umbrella away, speed lines on the moss coach, a quiet hold on Raka alone on the road at dusk.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "big brother, narrating as an older boy",
+      "look": "toy Raka in a moss-green flared raincoat, round yellow rain hat, slit eyes, rosy cheeks, muddy little dark boots"
+    },
+    {
+      "name": "Pip",
+      "role": "five-year-old sister who sees the giant first",
+      "look": "tiny toy girl in a red flared dress, huge round straw hat tied under the chin, dot eyes, always holding a corn cob or an acorn"
+    },
+    {
+      "name": "Dad",
+      "role": "gentle dad who believes everything",
+      "look": "tall toy man in a navy flared cardigan robe, round gold glasses, cream flat cap, a pencil behind one ear"
+    },
+    {
+      "name": "Grumbleroot",
+      "role": "the giant sleepy forest spirit",
+      "look": "huge round moss-green clay giant with a cream belly, little mushrooms and a leaf sprouting on his head, a drooping moss beard, tiny sleepy slit eyes, a booming yawn"
+    },
+    {
+      "name": "The Moss Coach",
+      "role": "the spirit's flying ride",
+      "look": "long chunky moss caterpillar toy with twelve stubby legs, glowing lantern eyes and a round open door in its side"
+    },
+    {
+      "name": "Granny Odette",
+      "role": "neighbour who knows the valley",
+      "look": "small round toy granny in a patchwork flared robe and a wide cream sunhat, carrying a basket of cucumbers"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.71,
+  "scoreNotes": "Hook 8.7 (an impossible giant and a missing sister in 14 words, both arms of the stakes in one breath), twist 8.4 (Dad saw him too, planted in the three umbrellas, the attic drawing and the hummed tune, part 1 ends on Pip gone at sunset), stakes 9.0 (siblings, a parent away, a lost child), visual 9.0 (stilted house, attic, fields, rainy bus stop, giant tree, moss tunnel, flying coach, hospital window), shareability 8.8. Joke room: the dust puffs fleeing the broom, the giant learning what rain on an umbrella sounds like and jumping to make it louder, Pip's 'I saw him, he's THIS big' with her arms too short, the seed dance making corn shoot up overnight, the date-seed fact, Granny Odette's cucumbers as a cure for everything, the coach braking with twelve legs.",
+  "sources": [
+    {
+      "fact": "A 2,000-year-old date palm seed found at Masada was sprouted in 2005, and the tree grown from it is nicknamed Methuselah.",
+      "url": "https://en.wikipedia.org/wiki/Judean_date_palm"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-19T07:41:00+07:00"
+}
