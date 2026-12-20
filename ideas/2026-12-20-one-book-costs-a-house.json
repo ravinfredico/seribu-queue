@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-20-one-book-costs-a-house",
+  "title": "One Book Costs a House",
+  "rule": "Raka was reborn as a sickly kid in a world where one book costs as much as a house, and every day he goes without reading, his Bookfever makes him boil hotter.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "A walled medieval-style market town in matte clay: Raka's family's one-room flat above a dye shop with steam leaking from his ears onto the ceiling, a river bank of tall clay reeds, the Parchment Guild hall with a single chained book on a velvet stand, a kind merchant's cart full of rolls and crates, a bark-soaking yard with clay tubs and drying frames, and the town square on market day with bunting and pigeons.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka loved books more than anything, then woke up in a world where only the rich ever touch one, and his body literally overheats without them. With no money and a fever that will not wait, he decides to make his own.",
+  "hook": "One book here costs a whole house. If I stop reading, I start to boil.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "One book here costs a whole house. If I stop reading, I start to boil.",
+      "ends": "His first sheet of bark paper works, and the Parchment Guild master is standing in the doorway asking who made it."
+    },
+    {
+      "part": 2,
+      "hook": "I made one sheet of paper, and now the whole Parchment Guild wants me stopped.",
+      "ends": "Payoff: the Guild's law bans selling books, so Raka never sells one: he opens a lending shelf, and the Guild master is the first in line."
+    }
+  ],
+  "twist": "The Guild's iron law says nobody may sell a book without them, so Raka beats it by never selling one: he opens the town's first lending library, and the Guild master turns out to be its first borrower.",
+  "clues": [
+    "The Guild law painted on the hall door says 'sell', never 'lend'",
+    "The Guild master's cuffs are stained with ink, he secretly writes stories",
+    "The merchant keeps saying 'what nobody sells, nobody can tax'",
+    "Kids in the square read Raka's practice sheets over his shoulder",
+    "Raka's fever drops every time someone reads aloud to him"
+  ],
+  "finalLine": "Free to borrow. Never for sale.",
+  "shareReason": "For every book lover, and anyone who ever wanted something they could not afford.",
+  "inspiredBy": {
+    "anime": "Ascendance of a Bookworm (isekai fantasy series, first season)",
+    "beats": "A book lover is reborn as a sickly child in a medieval town where books are a luxury for nobles, fights a mysterious fever, fails with clay tablets and reed sheets, makes plant-fibre paper with a merchant's help, and runs into the guilds that control trade. Raka plays the reborn book lover. New town, new fever, new names, a lending-library ending of our own and every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay medieval town in terracotta, oat beige and river teal, clay half-timbered houses with real beams, sills and chimneys, tall reeds, soaking tubs, drying frames with cream sheets, a velvet book stand under a chain, market bunting and pigeons as the living layer, Raka's ear steam as a recurring gag. Toy Raka in a patched oat flared tunic to the ground with a red wool hood, the merchant in a navy flared travelling coat and a wide gold hat, the Guild master in a deep red flared robe with a tall black hat and ink cuffs, Raka's sister in a teal flared dress with a cream headscarf. Anime beats as effect cards: speed lines in the reed hunt, a giant sweat drop at the book's price, sparkle eyes at the first sheet, a dramatic face zoom on the Guild master, a quiet candlelit hold before the paper dries.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "reborn book lover with Bookfever",
+      "look": "small toy Raka in a patched oat flared tunic to the ground, a red wool hood, slit eyes, rosy cheeks, steam puffing from his ears when the fever rises"
+    },
+    {
+      "name": "Lise",
+      "role": "Raka's big sister, practical and protective",
+      "look": "toy girl in a teal flared dress, a cream headscarf, determined dot eyes, a basket of reeds"
+    },
+    {
+      "name": "Bertram Quill",
+      "role": "kind travelling merchant who backs Raka's paper",
+      "look": "round toy man in a navy flared travelling coat, a wide gold hat, a coin pouch, cheerful slit eyes"
+    },
+    {
+      "name": "Master Vellum",
+      "role": "stern Parchment Guild master",
+      "look": "tall toy man in a deep red flared robe to the ground, a tall black hat, narrow eyes, ink-stained cuffs"
+    },
+    {
+      "name": "Mum and Dad",
+      "role": "poor, loving parents",
+      "look": "toy dyer parents in oat and terracotta flared work robes, Dad's hands dyed blue"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.48,
+  "scoreNotes": "Hook 8.6 (a book costs a house and he boils without one, two absurd stakes in 15 words), twist 8.4 (the lending loophole is planted in the door law and the merchant's line, part 1 ends on the Guild master in the doorway), stakes 8.3 (money, family, health), visual 8.8 (flat, reeds, Guild hall, cart, soaking yard, square, steaming ears), shareability 8.4. Joke room: clay tablets so heavy they crack Dad's cart, reed paper that turns to soup, Raka boiling a kettle with his own head, the chained book with its own bodyguard, the real fact that one old Bible took the skins of 515 cattle, and that paper was first made from bark, rags and old fishing nets.",
+  "sources": [
+    {
+      "fact": "The 1,030 leaves of the Codex Amiatinus, a giant medieval Bible, would have used the skins of about 515 cattle (Christopher de Hamel).",
+      "url": "https://en.wikipedia.org/wiki/Codex_Amiatinus"
+    },
+    {
+      "fact": "Cai Lun presented papermaking to the Chinese emperor in 105 CE, using tree bark, hemp, old rags and fishing nets.",
+      "url": "https://en.wikipedia.org/wiki/Cai_Lun"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-20T07:41:00+07:00"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-20-sister-aged-fourteen",
+  "title": "My Sister, Aged Fourteen",
+  "rule": "Since Raka's baby sister came home, anyone who walks through the old lemon tree in the garden comes out as family from another year.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A small family house and garden in matte clay: the cramped living room full of baby things and Raka's toy trains, a courtyard garden with a crooked clay lemon tree and a tiny pond, Mum's childhood flat in a rainy year with a flooded bathroom, a dusty country lane where a young man fixes an old bicycle, and a huge echoing Lost Child Station of the future with clay ticket machines and floating signs.",
+  "setting": "global",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is four, the house now revolves around a crying baby, and he wants things back the way they were. Then the lemon tree in the garden starts sending him visitors who all seem to know him a little too well.",
+  "hook": "My baby sister is three days old. This morning, she scolded me. Aged fourteen.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My baby sister is three days old. This morning, she scolded me. Aged fourteen.",
+      "ends": "Payoff: lost in the Lost Child Station, Raka finally answers who he is: Ana's big brother."
+    }
+  ],
+  "twist": "Every visitor from the lemon tree was family at another age, the bossy teenager is baby Ana grown up, and the only way Raka gets home from the future is to say he is her big brother.",
+  "clues": [
+    "The teenage girl has the same tiny mole on her hand as baby Ana",
+    "The messy little girl who floods the bathroom hums Mum's exact lullaby",
+    "The young man on the bicycle limps on the same leg as great-grandpa's old photo",
+    "Every visitor calls the lemon tree 'the waiting tree'",
+    "The teen keeps reminding Raka to put Ana's first-birthday lantern away"
+  ],
+  "finalLine": "I'm Ana's big brother.",
+  "shareReason": "For every big brother or sister who once wanted to send the new baby back.",
+  "inspiredBy": {
+    "anime": "Mirai (Mamoru Hosoda film, 2018)",
+    "beats": "A small boy jealous of his newborn sister meets family members from other times through the garden tree, including his sister as a teenager, his mother as a child and his great-grandfather as a young man, until he is lost in a station of the future and can only get home by accepting who he is to her. Raka plays the boy. New names, new visitors, no dog-prince, a lemon tree and a lantern instead of the original tree and dolls, every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay home in warm lemon yellow, sage green and soft peach, clay toy trains, nappies, a baby crib, a crooked lemon tree with clay fruit, a rainy flat in cool blue, a sunny dust lane in ochre and a giant pale-grey future station with floating clay signs, falling lemon leaves as the living layer. Toy Raka in a gold flared smock with a navy train-driver cap, Ana as a teen in a red flared school coat with a cream beret, little Mum in a navy flared raincoat and yellow rain hat, great-grandpa in a cream flared work coat and a flat cap. Anime beats as effect cards: a huge sweat drop when the teen appears, jealous storm clouds over Raka's head, speed lines on the bicycle, sparkle eyes when he rides alone, a quiet hold on the empty station before he answers.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "four-year-old big brother, jealous of the new baby",
+      "look": "small toy Raka in a gold flared smock to the ground, a navy train-driver cap, slit eyes, rosy cheeks, a toy train in one hand"
+    },
+    {
+      "name": "Ana",
+      "role": "baby sister, and her fourteen-year-old self from the future",
+      "look": "baby: tiny clay bundle in a cream flared wrap with a red knitted cap. Teen: toy girl in a red flared school coat, a cream beret, sharp dot eyes, a mole on one hand"
+    },
+    {
+      "name": "Mum (aged five)",
+      "role": "Raka's mum as a messy little girl from the past",
+      "look": "tiny toy girl in a navy flared raincoat, a yellow rain hat, mischievous slit eyes, muddy shoes"
+    },
+    {
+      "name": "Great-grandpa Teodor",
+      "role": "great-grandfather as a young man, teaches the bike",
+      "look": "tall toy man in a cream flared work coat, a flat brown cap, calm dot eyes, a bandaged knee"
+    },
+    {
+      "name": "Mum and Dad",
+      "role": "tired new parents",
+      "look": "toy parents in sage and peach flared home robes, Dad in a lopsided apron, Mum with a baby sling"
+    },
+    {
+      "name": "Station Clerk",
+      "role": "robot clerk at the Lost Child Station",
+      "look": "tall pale clay toy figure in a grey flared uniform, a round lamp for a hat, blank dot eyes"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.83,
+  "scoreNotes": "Hook 8.8 (a three-day-old who scolds you at fourteen, a paradox in 14 words), twist 8.8 (every visitor is family, planted in the mole, the lullaby, the limp and the lantern, guessable only one beat early), stakes 9.0 (a new baby in the family, almost everyone has lived it), visual 8.5 (home, garden tree, rainy flat, dust lane, bike ride, future station), shareability 9.0. Joke room: Raka tries to post the baby back to the hospital in a parcel, his angry faces from across the room do nothing because a newborn only sees 20 to 30 cm, Mum aged five floods the bathroom and blames Raka, the teen sister bossing her own future parents, great-grandpa's terrible bike advice, the robot clerk who files Raka under 'unknown sandwich'.",
+  "sources": [
+    {
+      "fact": "A newborn sees best at about 20 to 30 cm away, and distance vision is blurry.",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx"
+    },
+    {
+      "fact": "Babies have good colour vision by 5 months of age.",
+      "url": "https://www.aoa.org/healthy-eyes/eye-health-for-life/infant-vision"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-20T07:41:00+07:00"
+}

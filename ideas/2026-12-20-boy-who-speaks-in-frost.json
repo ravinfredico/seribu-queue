@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-20-boy-who-speaks-in-frost",
+  "title": "The Boy Who Speaks in Frost",
+  "rule": "Raka can see the Motes, tiny glowing creatures living inside everything, and in a snowy village one has moved into a boy's voice.",
+  "engine": "mystery",
+  "world": "new world",
+  "environment": "A snowy mountain village in matte clay: Raka's path through a pine forest where glowing Motes drift like dust, a cluster of round-roofed cottages with frosted windows and stacked firewood, the village well with an icicle beard, an old bell tower with a cracked bell, the family's kitchen with a dog asleep by an empty boot rack, and the hill road that winds down to the far valley.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka travels from village to village curing problems only he can see. In Frostmere the villagers say a boy has been cursed, because he has not spoken since spring, and every night his windows fill with frost words.",
+  "hook": "Teo hasn't said a word since spring, but his windows won't stop talking.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Teo hasn't said a word since spring, but his windows won't stop talking.",
+      "ends": "Payoff: Teo says the words out loud to his dad's letter, the Mote drifts out into the snow, and the windows go clear."
+    }
+  ],
+  "twist": "It is no curse: a Mote that feeds on unsaid words moved into Teo when his dad left for work in the far city, and the frost words are the goodbye Teo never said, so it leaves the moment he says it out loud.",
+  "clues": [
+    "The frost words only appear on windows facing the hill road",
+    "The words are odd pieces: 'left', 'boots', 'seven', 'come back'",
+    "The dog sleeps by an empty pair of boots in the rack",
+    "Grandma hums but never looks at the hill road",
+    "The Mote in Teo's throat glows brighter whenever someone mentions Dad's lantern"
+  ],
+  "finalLine": "The windows are just windows now.",
+  "shareReason": "For anyone who still has something they never said to someone far away.",
+  "inspiredBy": {
+    "anime": "Mushishi (supernatural slice of life series)",
+    "beats": "A calm wanderer who can see tiny primal life-forms that others cannot visits a remote village, where a strange affliction is blamed on a curse, studies the clues and the people, and cures it by understanding the creature rather than fighting it, leaving with a gentle, bittersweet ending. Raka plays the wanderer. No white hair, no pipe, no wooden box, a new creature, village, case and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay winter village in snow white, pine green and lantern amber, round-roofed cottages with real eaves, sills and chimneys, stacked firewood, frosted window panes with clay frost letters, an icicle well, a cracked bell, a kitchen with copper pots and a sleeping clay dog, glowing Motes and gently falling snow as the living layer, warm amber window light against blue snow. Toy Raka in a long pine-green flared travelling coat to the ground with a wide cream snow hat and a satchel of tiny clay jars, Teo in a red flared knitted coat with a navy pompom hat, Grandma in a navy flared shawl robe with a cream headscarf, the headman in a gold flared fur coat with a tall fur hat. Anime beats as effect cards: sparkle eyes at the first Mote, a sweat drop when the dog sits on Raka, a dramatic face zoom on the frost words, an inner-voice line as Raka listens, a long quiet hold before Teo speaks.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "wandering Mote-curer, new in the village",
+      "look": "small toy Raka in a long pine-green flared travelling coat, a wide cream snow hat, calm slit eyes, rosy cheeks, a satchel of tiny glowing clay jars"
+    },
+    {
+      "name": "Teo",
+      "role": "the boy who stopped speaking",
+      "look": "small toy boy in a red flared knitted coat, a navy pompom hat, sad dot eyes, mittens on a string"
+    },
+    {
+      "name": "Grandma Ilse",
+      "role": "Teo's grandmother, hiding her own worry",
+      "look": "toy woman in a navy flared shawl robe, a cream headscarf, kind closed eyes, a ladle"
+    },
+    {
+      "name": "Headman Borg",
+      "role": "loud village headman who blames a curse",
+      "look": "round toy man in a gold flared fur coat, a tall fur hat, bushy painted brows, a big brass bell-ringer"
+    },
+    {
+      "name": "Biscuit",
+      "role": "the family dog",
+      "look": "chunky cream clay toy dog with a red scarf and sleepy eyes"
+    },
+    {
+      "name": "The Mote",
+      "role": "tiny creature that feeds on unsaid words",
+      "look": "a pea-sized glowing clay wisp in pale blue with two dot eyes and a frost trail"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.53,
+  "scoreNotes": "Hook 8.6 (a silent boy and talking windows, a paradox in 13 words), twist 8.5 (fair mystery: the hill-road windows, the word pieces, the boots and the lantern solve it one beat before Raka, no death or sacrifice), stakes 8.6 (a family split by work far away, a goodbye never said), visual 8.3 (forest path, cottages, well, bell tower, kitchen, hill road, frost words), shareability 8.5. Joke room: the headman's twelve failed curse cures (a louder bell, a scarier hat, a goat), the frost words that spell 'boots' on the headman's window, the dog who only obeys the Mote, Raka's jars labelled with silly names, the real fact that the body holds about 38 trillion bacteria and about 30 trillion of its own cells, so 'you are mostly tiny visitors', and the headman refusing to shake hands after.",
+  "sources": [
+    {
+      "fact": "The average 70 kg human body holds about 38 trillion bacteria and about 30 trillion human cells (Sender, Fuchs and Milo, 2016).",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-20T07:41:00+07:00"
+}

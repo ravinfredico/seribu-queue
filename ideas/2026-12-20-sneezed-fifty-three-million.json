@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-20-sneezed-fifty-three-million",
+  "title": "The Sneeze That Cost Fifty-Three Million",
+  "rule": "At Goldleaf Academy a little price tag floats over everything, even feelings: a polite smile is worth a penny, and a real laugh is worth a fortune.",
+  "engine": "escalation",
+  "world": "everyday",
+  "environment": "A ridiculously rich boarding school in matte clay: a marble entrance hall with a fountain shaped like a teacup, the empty music room where the vase stood on a velvet pillar, the Teacup Club's pink parlour with a cake tower taller than Raka, a croquet lawn with a hedge maze, the scholarship kid's tiny dorm room with a bucket under a leak, and the grand ballroom with a chandelier like a clay wedding cake.",
+  "setting": "global",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is the only scholarship kid at a school where everything wears a floating price tag. One sneeze in the wrong room leaves him owing more money than his whole street will ever see, and the only way to pay is to work for the school's strangest club.",
+  "hook": "I sneezed once, and now I owe my school fifty-three million.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I sneezed once, and now I owe my school fifty-three million.",
+      "ends": "Payoff: Raka's real laugh rings up the biggest price tag in school history and gold confetti tags rain over the whole ballroom."
+    }
+  ],
+  "twist": "Every plan to pay grows the debt, until Raka laughs for real at the president's terrible joke and his laugh rings up a price tag bigger than the vase, because nobody at Goldleaf had heard a real laugh in years.",
+  "clues": [
+    "The club members' smiles all show 1p tags",
+    "The president keeps telling awful jokes that nobody laughs at",
+    "Raka's own laugh is the only tag nobody can read yet",
+    "The vase's tag flickers whenever Raka stops worrying"
+  ],
+  "finalLine": "Paid in full. With a laugh.",
+  "shareReason": "For the friend who laughs at your worst jokes, and anyone who ever felt like the poor kid in the room.",
+  "inspiredBy": {
+    "anime": "Ouran High School Host Club (school comedy series, first episode and arc)",
+    "beats": "A scholarship student at an absurdly rich school breaks a very expensive vase, has to work off the debt in an eccentric club of rich students, and wins them over because their honesty and ordinary joy are worth more than anything the rich kids own. Raka plays the scholarship kid. A Teacup Club of our own with new members, no disguise plot, a floating price-tag rule of our own and every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay school in mint, blush pink and gold, marble floors with painted veining, a teacup fountain, cake towers, velvet pillars, a hedge maze, a cake-like chandelier, floating clay price tags over everything as the living layer, gold confetti at the end. Toy Raka in a hand-me-down navy flared school coat a size too big with a patched cream cap, the club president in a long gold flared coat with a tall red top hat, a poem-speaking girl in a mint flared gown with a tiny crown hat, a boy in a red flared riding coat with his clay pony, the headmistress in a navy flared gown with a pearl bun hat. Anime beats as effect cards: a giant sweat drop as the vase tips, speed lines on the sneeze, sparkle eyes at the cake tower, a dramatic face zoom on the debt total, a quiet hold before the laugh.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the only scholarship kid at Goldleaf",
+      "look": "small toy Raka in a navy flared school coat a size too big, a patched cream cap, slit eyes, rosy cheeks, a red nose before the sneeze"
+    },
+    {
+      "name": "Percival Gilt",
+      "role": "dramatic Teacup Club president who tells awful jokes",
+      "look": "tall toy boy in a long gold flared coat, a tall red top hat, sparkly dot eyes, a feather pen"
+    },
+    {
+      "name": "Odette",
+      "role": "club member who only speaks in rhymes",
+      "look": "toy girl in a mint flared gown to the ground, a tiny gold crown hat, sleepy slit eyes"
+    },
+    {
+      "name": "Barnaby",
+      "role": "club member who brings his pony everywhere",
+      "look": "round toy boy in a red flared riding coat, a black riding cap, beside a chunky cream clay pony"
+    },
+    {
+      "name": "Headmistress Plume",
+      "role": "keeps the debt ledger",
+      "look": "toy woman in a navy flared gown, a pearl bun hat, a ledger taller than Raka"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.54,
+  "scoreNotes": "Hook 8.9 (one sneeze, a 53 million debt, 10 words), twist 8.2 (escalation, no twist needed, the payoff is planted in the 1p smiles and the unreadable laugh tag), stakes 8.5 (money, school, fitting in), visual 8.6 (hall, music room, parlour, maze, dorm, ballroom, floating tags everywhere), shareability 8.5. Joke room: the sneeze in slow motion, every 'helpful' job breaks something pricier, the pony eating the cake tower, the rhyming girl's debt poems, Raka's dorm bucket tagged 'worth more than you', the real fact that a vase found in a house clearance, guessed at about a million pounds, sold for 53.1 million.",
+  "sources": [
+    {
+      "fact": "A Chinese Qianlong vase found during a house clearance was expected to fetch £800,000 to £1.2 million and sold for a record £53.1 million at Bainbridges in London in 2010.",
+      "url": "https://www.hnn.us/article/133527"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-20T07:41:00+07:00"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-20-nobody-writes-back",
+  "title": "Nobody Writes Back",
+  "rule": "At Clover House every kid gets perfect dinners, perfect beds and, at twelve, a new family, and nobody who leaves has ever written back.",
+  "engine": "horror-lite",
+  "world": "new world",
+  "environment": "A too-perfect orphanage in matte clay: a cosy white house with green shutters and forty identical beds, a dining hall with plates that always match, a sunny meadow ringed by an impossibly tall stone wall with no door, a single iron gate lit by lanterns at midnight, Mama's locked study full of measuring sticks and blue ribbons, and beyond the wall a giant garden where pumpkins tower like houses.",
+  "setting": "fantastical",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is the smartest kid at Clover House, where life is perfect and every twelve-year-old leaves for a lovely new family. When his best friend's toy rabbit turns up behind the gate the night she left, he starts to wonder why the letters never come.",
+  "hook": "At Clover House we get perfect dinners, perfect beds, and nobody who leaves ever writes back.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "At Clover House we get perfect dinners, perfect beds, and nobody who leaves ever writes back.",
+      "ends": "At the midnight gate a giant hand picks up Lila's rabbit, and Mama's voice behind Raka says: 'You weren't meant to see that, number 31.'"
+    },
+    {
+      "part": 2,
+      "hook": "Mama knows I saw the giant hand. I have nine days to get forty kids over the wall.",
+      "ends": "Payoff: the kids escape and learn Clover House is a giant's prize garden, the 'adopted' kids are pampered fair winners in a dollhouse, and over the wall waits a second, bigger wall."
+    }
+  ],
+  "twist": "Clover House is a giant grandma's prize garden and the kids are grown for the Giant County Fair like prize pumpkins: the winners live pampered in a dollhouse and their letters never arrive because giant stamps are the size of doors, but over the wall there is a bigger wall marked Garden 2.",
+  "clues": [
+    "A number is stitched inside every shirt collar",
+    "Every morning test ends with Mama measuring and weighing them",
+    "The wall has no door, only a gate that opens at midnight",
+    "Mama's calendar has a blue rosette on every child's twelfth birthday",
+    "Every perfect dinner is served with giant-sized pumpkin seeds as decoration"
+  ],
+  "finalLine": "Number 31. Next year's winner.",
+  "shareReason": "For friends who love a mystery and a clever escape plan, and anyone who thought their house was too perfect.",
+  "inspiredBy": {
+    "anime": "The Promised Neverland (mystery series, first season)",
+    "beats": "Clever orphans at a perfect home with a loving mother figure discover that the children who leave for new families are not what they seem, the trust in the mother breaks, and the three smartest kids plan an escape over the wall with everyone. Raka plays the clever leader. Kid-safe version of our own (prize garden, no harm to anyone), no numbers on necks, new house, names and every line."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay orphanage in milk white, clover green and sky blue, a white house with shutters, sills and chimney pots, forty matching beds, a meadow with clay daisies, a huge mossy wall, lanterns on an iron gate, measuring sticks and blue rosettes in Mama's study, giant pumpkins beyond the wall, swaying grass and moths around the lanterns as the living layer, moonlit blue for the night beats. Toy Raka in a cream flared smock to the ground with a clover-green cap, Lila in a sky-blue flared dress with a white bonnet, the planner friend Odo in a navy flared smock with round spectacles, Mama in a long white flared apron dress with a tall starched cap and a silver whistle, the giant grandma as a vast clay hand and a pair of huge kind eyes over the wall. Anime beats as effect cards: a dramatic face zoom on Mama's smile, a sweat drop at the measuring stick, speed lines in the midnight run, a quiet moonlit hold before the climb, sparkle eyes at the first star outside.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "the smartest kid at Clover House, number 31",
+      "look": "small toy Raka in a cream flared smock to the ground, a clover-green cap, sharp slit eyes, rosy cheeks, a stub of pencil behind one ear"
+    },
+    {
+      "name": "Lila",
+      "role": "Raka's best friend, adopted first",
+      "look": "toy girl in a sky-blue flared dress, a white bonnet, gentle dot eyes, a knitted toy rabbit"
+    },
+    {
+      "name": "Odo",
+      "role": "the planner who maps the wall",
+      "look": "toy boy in a navy flared smock, round clay spectacles, a rolled map, worried brows"
+    },
+    {
+      "name": "Mama",
+      "role": "the perfect, smiling house mother",
+      "look": "tall toy woman in a long white flared apron dress, a tall starched cap, a silver whistle, closed smiling eyes"
+    },
+    {
+      "name": "Granny Bramblehorn",
+      "role": "the giant who grows prize kids for the fair",
+      "look": "only a huge matte clay hand with a gardening glove and two enormous kind eyes over the wall, a blue rosette on her hat"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.61,
+  "scoreNotes": "Hook 8.8 (a perfect home where nobody ever writes back, the stakes hide in the last four words), twist 8.6 (the prize-garden reveal is planted in the numbers, weighing, rosettes and pumpkin seeds, harmless and funny, then one last chill with Garden 2, part 1 ends on Mama catching Raka), stakes 8.4 (friends, home, trust), visual 8.7 (house, dining hall, meadow, wall, gate, study, giant garden), shareability 8.4. Joke room: the dinners so perfect the peas are counted, Odo's escape map drawn on a pancake, the drill where forty kids pretend to be asleep, Mama's whistle that even the moths obey, a pumpkin as tall as the house, the real fact that the heaviest pumpkin ever weighs 1,431.5 kg, heavier than a car, and Raka working out he would lose to it.",
+  "sources": [
+    {
+      "fact": "The heaviest pumpkin ever weighed 1,431.5 kg (3,156 lb), grown by Ron Wallace and weighed on 10 October 2026 in Warren, Rhode Island, USA.",
+      "url": "https://www.guinnessworldrecords.com/world-records/heaviest-pumpkin"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-20T07:41:00+07:00"
+}
