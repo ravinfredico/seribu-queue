@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-20-loop-ending",
+  "area": "Script agent",
+  "change": "End every single-part story (and the final part of a series) on a last line and last image that lead straight back into the first line and first image, so a replay reads as one continuous story, instead of a closed object callback followed by a hard cut.",
+  "why": "Our own numbers plus outside examples: loose-thread (1,490 views, our best) is the only video whose last line ('Then the cat woke up.') points back at its first image, and Jake Fellman's matched-frame loop reached 15 million views in 48 h against his usual 3 to 4 million, with YouTube advising an ending that flows into the beginning (research/hooks/2026-12-20.md pattern 3). Changes in-this-town beat 8 and the mromidev 'ends on the last word' rule.",
+  "evidence": [
+    "research/hooks/2026-12-20.md",
+    "jobs/loose-thread/stats.json",
+    "jobs/loose-thread/script.md",
+    "https://vidiq.com/blog/post/double-youtube-watch-time-looping-shorts",
+    "https://www.fortressofsolitude.co.za/how-a-youtube-animated-series-became-the-biggest-pilot-on-the-planet/"
+  ],
+  "status": "open",
+  "createdAt": "2026-12-20T13:55:00Z"
+}

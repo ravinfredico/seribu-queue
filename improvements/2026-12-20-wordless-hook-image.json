@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-20-wordless-hook-image",
+  "area": "Idea agent",
+  "change": "Add a 'hookImage' field to every idea (and to each part in partsPlan): one sentence describing a moving first-second picture that tells the premise with sound and captions off, and score the hook lower when the premise only works in words.",
+  "why": "Outside examples only: the biggest animated Shorts found are wordless or show the premise in second one (Jake Fellman 88M views and about 85% watched, Noodle and Bun every video over 1 million, Zack D. Films 253 million with the needle at the skin in second one), see research/hooks/2026-12-20.md pattern 1. New: ideas now carry only a hook line and 1b tests only the caption, this moves the picture test to the idea stage (it does not repeat 2026-12-13-muted-hook-frame, which is a production text band).",
+  "evidence": [
+    "research/hooks/2026-12-20.md",
+    "https://vidiq.com/blog/post/youtube-creator-billion-views-shorts/",
+    "https://cartoonbrew.com/apps/meet-the-animators-who-are-reaching-millions-of-viewers-on-tiktok-199436.html",
+    "https://danielrusnok.substack.com/p/how-a-faceless-channel-engineered"
+  ],
+  "status": "open",
+  "createdAt": "2026-12-20T13:55:00Z"
+}
