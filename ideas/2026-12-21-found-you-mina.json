@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-21-found-you-mina",
+  "title": "She Came Back to Be Found",
+  "rule": "Six years after Raka's best friend Mina was gone, she is back in his room, a ghost only he can see, and she cannot leave until her one wish comes true, but she has forgotten what it was.",
+  "engine": "mystery",
+  "world": "everyday",
+  "environment": "A small river town in matte clay: Raka's messy bedroom with game controllers and a dusty clay globe, a kitchen where Mum counts the toast, the old secret base (a crooked clay treehouse with a hand-painted sign and a rope ladder), the riverbank with tall reeds and stepping stones, the high school gate with clay bicycles, Teo's tidy study desk, and the hill above town at dawn with mist in the valley.",
+  "setting": "global",
+  "rakaRole": "detective",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka stopped going to school, stopped seeing his old gang and stopped talking about Mina. Now Mina is eating his breakfast, and the only way to help her leave is to get four ex-friends who no longer speak back together.",
+  "hook": "My best friend has been gone six years. This morning, she ate my breakfast.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "My best friend has been gone six years. This morning, she ate my breakfast.",
+      "ends": "Cliffhanger: Teo, who called Raka a liar, quietly admits he has been finding Mina's hiding-game chalk marks on his door every night."
+    },
+    {
+      "part": 2,
+      "hook": "Five friends who stopped talking. One ghost. And one game we never finished.",
+      "ends": "Payoff: at dawn all five see Mina for one second, and Raka finally says the words the game never got to."
+    }
+  ],
+  "twist": "Mina's wish was never something new: on her last day they were playing hide and seek, Raka was counting, and nobody ever found her, so her wish is simply to be found by all five of them together.",
+  "clues": [
+    "Mina always counts out loud and stops at 99, never 100",
+    "She keeps hiding behind Raka's curtains and asking 'did everyone come?'",
+    "She draws a little chalk circle on each friend's door, the hiding game's 'base' mark",
+    "The treehouse sign still says 'it: Raka' in faded crayon",
+    "She has never once said 'found you'"
+  ],
+  "finalLine": "Found you, Mina.",
+  "shareReason": "For the old friend group that drifted apart and still has a chat nobody posts in.",
+  "inspiredBy": {
+    "anime": "Anohana: The Flower We Saw That Day (drama series, 2011)",
+    "beats": "A teen shut-in starts seeing the ghost of the childhood friend who died, she asks him to grant a wish she cannot remember, and he has to reunite the scattered old friend group, each hiding guilt, until they can all see her goodbye. Raka plays the shut-in. New names, a hide-and-seek wish in place of the original wish, no flower motif, no rocket, every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay river town in late-summer greens, warm straw yellow and dusk lilac, a clay treehouse with a crayon sign, reeds that sway as the living layer, chalk circles on clay doors, a misty dawn hill in soft pink. Toy Raka in a navy flared hoodie-robe with the hood up and a gold knitted cap, Mina as a pale cream toy girl in a wide flared summer dress and a red wide-brim sun hat, her feet never quite touching the ground, the four friends each in one bold accent colour. Anime beats as effect cards: a huge sweat drop when Mum counts the missing toast, sparkle eyes when Mina sees the treehouse, speed lines on the bike chase to the river, a dramatic zoom on Teo's face, a long quiet hold at dawn before the reveal.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "15, stopped going to school, the only one who can see Mina",
+      "look": "toy Raka in a navy flared hoodie-robe with the hood up, a gold knitted cap, sleepy slit eyes, rosy cheeks, little dark shoes"
+    },
+    {
+      "name": "Mina",
+      "role": "the childhood friend, back as a ghost who still acts nine",
+      "look": "pale cream toy girl in a wide flared summer dress, a red wide-brim sun hat, big dot eyes, a faint glow and floating feet"
+    },
+    {
+      "name": "Juno",
+      "role": "old friend, now the trendy one",
+      "look": "toy girl in a red flared coat, oversized gold hoop earrings, tilted slit eyes, a phone always in hand"
+    },
+    {
+      "name": "Teo",
+      "role": "old friend, top student who says ghosts are nonsense",
+      "look": "tall toy boy in a crisp navy flared school robe, a flat cream cap, sharp dot eyes, a stack of books"
+    },
+    {
+      "name": "Bram",
+      "role": "old friend, cheerful drifter who camps by the river",
+      "look": "round toy boy in a mustard flared poncho, a bucket hat with fishing lures, big grin"
+    },
+    {
+      "name": "Sasha",
+      "role": "old friend, quiet, keeps everything",
+      "look": "small toy girl in a sage flared cardigan-robe, a cream beret, half-closed eyes, a crayon box"
+    },
+    {
+      "name": "Mum",
+      "role": "Raka's mum, notices the missing breakfast",
+      "look": "toy mum in a peach flared apron-dress, a red head scarf, a toast rack"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.8,
+  "scoreNotes": "Hook 8.8 (a friend gone six years eating your breakfast, 13 words, the rule comes out in line 1), twist 8.8 (the wish is just to be found, planted in the count to 99, the chalk circles and the crayon sign, solvable one beat before Raka), stakes 9.0 (a drifted friend group, almost everyone has one), visual 8.2 (bedroom, kitchen, treehouse, river, school, study, dawn hill), shareability 9.0. Joke room: Mum blames Raka for eating six slices, Mina wants to ride on the bike handlebars and nobody can see why Raka wobbles, Juno thinks Raka joined a cult, Teo's dramatic 'ghosts are statistically impossible' speech, Bram's campfire that never lights, the hide-and-seek world championship fact, Mina winning every round because she can walk through walls. Part 2 drops the jokes in the last 15 s.",
+  "sources": [
+    {
+      "fact": "There is a Hide-and-Seek World Championship in Italy. It began in Bergamo in 2010 as a joke, and the 2016 and 2017 editions were held in Consonno, a ghost town in Lombardy.",
+      "url": "https://en.wikipedia.org/wiki/Hide-and-seek"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-21T07:41:00+07:00"
+}

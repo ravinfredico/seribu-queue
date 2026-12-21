@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-21-diner-against-a-castle",
+  "title": "I Bet My Dad's Diner Against a Castle",
+  "rule": "At the Golden Ladle Academy, any student can challenge any other to a cook-off, and the loser hands over whatever they bet, forever.",
+  "engine": "escalation",
+  "world": "new world",
+  "environment": "The Golden Ladle Academy in matte clay: Dad's tiny corner diner with eight stools and a hand-painted menu, the academy gates with giant clay ladles, a grand duel hall with three judges' thrones and a scoreboard, a cramped student dorm kitchen with one working stove, a seaweed market at the harbour, and the Countess's floating castle kitchen with gold pots and copper chimneys.",
+  "setting": "fantastical",
+  "rakaRole": "newcomer",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka arrives at the snobbiest cooking school in the world with nothing but his dad's diner recipes and a big mouth. One small cook-off over a frying pan keeps doubling until the whole academy is on the plate.",
+  "hook": "I bet my dad's tiny diner against a castle. On one plate of fried rice.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I bet my dad's tiny diner against a castle. On one plate of fried rice.",
+      "ends": "Payoff: Raka's cheap seaweed fried rice makes all three judges' hats fly off at once, he wins the castle and gives it back for one thing: the Countess has to come and eat at the diner."
+    }
+  ],
+  "twist": "Each duel doubles the bet, from a frying pan to a dorm to the diner against the Countess's castle, and the cheapest dish in the academy wins because Raka's secret is a strip of seaweed and a crispy crust, not money.",
+  "clues": [
+    "Dad always drops a dried seaweed strip in the stock pot and never says why",
+    "Raka scrapes the crunchy bottom of the rice pan first",
+    "The judges' hats wobble a little whenever food is honestly good",
+    "The Countess secretly orders diner food under a fake name"
+  ],
+  "finalLine": "Table for one? Eight coins.",
+  "shareReason": "For anyone whose favourite meal costs less than the parking at a fancy restaurant.",
+  "inspiredBy": {
+    "anime": "Food Wars! Shokugeki no Soma (cooking school series, first season)",
+    "beats": "The cocky son of a small family diner enrols in an elite cooking academy, vows to be top, and wins high-stakes cooking duels against a rich heir with a perfect palate using humble diner tricks. Raka plays the diner son. New names, an escalating-bet rule, flying hats in place of the original's reactions, no fan service, every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay academy in cream, copper and tomato red, giant clay ladles at the gate, a duel hall with gold thrones and a flip-number scoreboard, a cosy diner in mint and mustard, a harbour market with clay seaweed racks, a floating castle kitchen with gold pots, steam puffs as the living layer. Toy Raka in a red flared diner apron to the ground and a cream folded bandana hat, the Countess in a wide gold flared chef gown and a tall navy chef's crown hat, judges in towering white chef hats that fly off. Anime beats as effect cards: sparkle eyes and golden steam on every tasting, speed lines on chopping, a giant sweat drop when the bet doubles, a dramatic zoom on the Countess tasting, a quiet hold on Dad's diner sign before the last dish.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "diner kid, new at the academy",
+      "look": "toy Raka in a red flared diner apron to the ground, a cream folded bandana hat, slit eyes, rosy cheeks, a wooden spatula"
+    },
+    {
+      "name": "Countess Odile",
+      "role": "rich heir with a perfect tongue",
+      "look": "toy girl in a wide gold flared chef gown, a tall navy crown-shaped chef hat, half-closed dot eyes, a silver tasting spoon"
+    },
+    {
+      "name": "Dad",
+      "role": "runs the tiny diner, never explains his tricks",
+      "look": "toy dad in a mustard flared apron, a red headband, a toothpick, sleepy grin"
+    },
+    {
+      "name": "Judge Pell, Judge Ash, Judge Rue",
+      "role": "three judges whose hats fly off",
+      "look": "three toy judges in white flared robes with absurdly tall white chef hats of different heights"
+    },
+    {
+      "name": "Moss",
+      "role": "Raka's shy dorm-mate who only cooks soup",
+      "look": "small toy kid in a sage flared smock, a cream knitted cap, a ladle bigger than him"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.38,
+  "scoreNotes": "Hook 8.7 (a tiny diner against a castle on one plate, 15 words, clear stakes), twist 8.0 (escalating bets, the cheapest dish wins, planted in Dad's seaweed and the crust), stakes 8.5 (family business, school), visual 8.4 (diner, gate, duel hall, dorm kitchen, harbour market, floating castle kitchen), shareability 8.3. Joke room: the judges' hats flying higher each round, the scoreboard running out of zeros, Moss's soup for every course, the umami fact (a chemist found it in seaweed broth in 1908) as Raka's 'ancient secret', the crust fact (browning runs fast at about 140 to 165 C) shouted like a battle cry, the Countess ordering diner food in disguise.",
+  "sources": [
+    {
+      "fact": "Chemist Kikunae Ikeda traced the savoury umami taste to kombu seaweed and by 1908 had isolated glutamate as its cause.",
+      "url": "https://en.wikipedia.org/wiki/Kikunae_Ikeda"
+    },
+    {
+      "fact": "The Maillard browning reaction runs quickly at about 140 to 165 C, and it was first described by Louis Camille Maillard in 1912.",
+      "url": "https://en.wikipedia.org/wiki/Maillard_reaction"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-21T07:41:00+07:00"
+}

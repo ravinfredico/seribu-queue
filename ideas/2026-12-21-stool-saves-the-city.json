@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-21-stool-saves-the-city",
+  "title": "The Stool That Saves the City",
+  "rule": "Lonely doors left standing in abandoned places let out a giant storm worm, only a Door Keeper can lock them, and a tiny white trickster cat has turned Raka's Door Keeper into a three-legged wooden stool.",
+  "engine": "twist",
+  "world": "everyday",
+  "environment": "A seaside island town and the road across the country in matte clay: Raka's harbour house with a stool by the door, a ruined water park with cracked slides and one lonely door standing in a dry pool, a ferry with clay life rings, a hillside hot spring town with steaming tubs and paper lanterns, a closed funfair at night with a still Ferris wheel, a big city rooftop with clay water tanks, and the Everwhen, a field of stars and silver grass behind every door.",
+  "setting": "global",
+  "rakaRole": "accidental villain",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka pulls a little stone statue out of the ground in an old water park, and it runs off as a cat that ruins everything. Now he has to cross the country with a grumpy talking stool to lock every door it opens.",
+  "hook": "The only one who can save my city is a wooden stool. And I sat on it.",
+  "parts": 2,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "The only one who can save my city is a wooden stool. And I sat on it.",
+      "ends": "Cliffhanger: at the last door the white cat purrs, 'A door this big needs a door stopper', and the stool starts to turn to stone."
+    },
+    {
+      "part": 2,
+      "hook": "To lock the biggest door in the world, my friend became the doorstop. Forever, unless I go in.",
+      "ends": "Payoff: in the Everwhen Raka finds a crying five-year-old lost on the worst night of his life and hands him the stool, and he is that boy."
+    }
+  ],
+  "twist": "The stranger who gave little Raka the stool on the night he got lost in a storm was Raka himself from the future, so to bring Ilan back and close the loop he must hand the stool to his younger self.",
+  "clues": [
+    "The stool has 'R' carved under the seat in a wobbly child's hand, and Raka never remembers carving it",
+    "Raka has had the same dream since he was five: a tall boy in a gold coat handing him a stool",
+    "The white cat keeps looking at Raka as if it already knows him",
+    "Every lost door opens onto the same field of stars Raka drew in his kindergarten notebook",
+    "The stool is the one thing Raka refused to give away when his family moved"
+  ],
+  "finalLine": "You'll be fine. Keep the stool.",
+  "shareReason": "For anyone who once wished they could tell their younger self it gets better.",
+  "inspiredBy": {
+    "anime": "Suzume (Makoto Shinkai film, 2022)",
+    "beats": "A teen on an island meets a travelling young keeper of doors, frees a trickster cat that turns him into a three-legged chair, and they chase it across the country closing doors that let out a disaster, until the hero walks into the other side and meets her younger self. Raka plays the hero. New names, a stool, a storm worm and a field of stars in place of the originals, every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay island in sea teal, sun yellow and coral, the dry pool in chalky pink, a steamy spa town in warm amber, the night funfair in navy and lantern gold, a grey-blue city rooftop and the Everwhen in deep navy with gold star specks, a giant soft storm worm of swirling cream clay smoke. Toy Raka in a gold flared school coat and a navy fisherman's cap, the stool as a chunky three-legged clay stool with two painted dot eyes and one chipped leg, the white cat as a tiny round toy cat. Anime beats as effect cards: speed lines as the stool runs on three legs, a big sweat drop when Raka sits on it by mistake, sparkle eyes at the hot springs, a dramatic zoom on the cat's grin, a long quiet star-field hold before the twist.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "13, island kid who freed the cat by mistake",
+      "look": "toy Raka in a gold flared school coat, a navy fisherman's cap, slit eyes, rosy cheeks, a backpack"
+    },
+    {
+      "name": "Ilan",
+      "role": "travelling Door Keeper, spends the story as a stool",
+      "look": "tall calm toy figure in a long navy flared travel coat, a wide cream hat with a key charm. As a stool: a chunky three-legged clay stool with painted dot eyes"
+    },
+    {
+      "name": "Pip",
+      "role": "tiny white trickster cat, the old door stone",
+      "look": "small round white toy cat with a red collar bell, huge gold eyes, a tiny smug mouth"
+    },
+    {
+      "name": "Auntie Dora",
+      "role": "Raka's aunt, chases him across the country",
+      "look": "toy aunt in a red flared raincoat, a cream bucket hat, a phone with 99 missed calls"
+    },
+    {
+      "name": "Kenji the driver",
+      "role": "show-off rooftop friend with an old convertible",
+      "look": "toy man in a cream flared jacket, gold sunglasses, a tiny quiff hat"
+    },
+    {
+      "name": "Little Raka",
+      "role": "Raka aged five, lost in the storm",
+      "look": "tiny toy Raka in a yellow flared raincoat, a navy rain hat, tear-streaked cheeks"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.72,
+  "scoreNotes": "Hook 8.9 (the saviour is a stool and Raka sat on it, absurd and funny in 15 words), twist 8.7 (Raka gave himself the stool, planted in the carved 'R', the dream and the star drawings), stakes 8.3 (a city in danger and a lonely childhood night), visual 9.2 (water park, ferry, spa town, funfair, rooftop, star field, storm worm), shareability 8.6. Joke room: people keep sitting on the hero, the stool running for a ferry on three legs, the cat becoming a social media star, the three-legs-never-wobble fact told as the stool's proud boast right before he falls over, Auntie's 99 missed calls, a spa guest using Ilan as a foot rest, Kenji singing badly on the highway.",
+  "sources": [
+    {
+      "fact": "A three-legged table or stool cannot wobble, because three legs are exactly the right number to define a flat plane.",
+      "url": "https://engines.egr.uh.edu/episode/2533"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-21T07:41:00+07:00"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-21-granny-bike-champion",
+  "title": "My Granny Bike Beat the Champion",
+  "rule": "On Spoke Hill, every bicycle goes exactly as fast as its rider is happy, and the town's grim racing champions are slowly getting slower.",
+  "engine": "loophole",
+  "world": "new world",
+  "environment": "Spoke Hill, a mountain town built for bikes in matte clay: Raka's grandma's bakery with a basket bike leaning outside, a 30 km switchback road with clay guard rails and cow fields, a tiny comic stall at the summit, the Hill School racing club garage full of shiny clay bikes and trophies, a frozen mountain pass with a giant clay thermometer, and the Mountain Cup finish line with a crowd waving flags.",
+  "setting": "fantastical",
+  "rakaRole": "underdog",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Every Saturday Raka rides his grandma's shopping bike up the mountain to the comic stall, humming the whole way. The town's champion only notices him the day Raka passes him uphill.",
+  "hook": "I passed the national champion uphill. On my grandma's shopping bike. With eggs in the basket.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "I passed the national champion uphill. On my grandma's shopping bike. With eggs in the basket.",
+      "ends": "Payoff: in the Mountain Cup Raka sings the whole pack happy, the grim champion smiles for the first time, and they cross the line side by side with every egg unbroken."
+    }
+  ],
+  "twist": "The racing club trains miserable on purpose to be 'serious', so the loophole is not riding harder but getting the whole pack, his rival included, to laugh, which makes the race the fastest the mountain has ever seen.",
+  "clues": [
+    "Raka hums the same silly cartoon song on every climb",
+    "The champion Vero has not smiled once in three seasons, and gets slower every year",
+    "The club's coach makes everyone train in silence",
+    "The eggs in Raka's basket never break when he is happy",
+    "Grandma's bike has a little bell she says is 'the fast button'"
+  ],
+  "finalLine": "Same time next Saturday?",
+  "shareReason": "For the friend who takes their hobby so seriously they forgot it was supposed to be fun.",
+  "inspiredBy": {
+    "anime": "Yowamushi Pedal (cycling sports series, first season)",
+    "beats": "A shy fan boy who rides a basket bike up a big hill every week to reach his favourite shop is spotted by a racing rival, joins the school cycling club, and in his first big race climbs from last place by singing his favourite cartoon song while his teammates carry him. Raka plays the boy. New names and a happiness rule, no anime song, every line new."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay mountain town in cream, mint green and sky blue, terracotta roof tiles, cow fields with chunky toy cows, a summit comic stall in red and gold, a frost-white pass, the finish in bunting and confetti, falling leaves and flapping flags as the living layer. Toy Raka in a cream flared baker's smock with a navy flat cap, the club riders in sleek navy flared race capes and pointed gold helmets, grandma's bike pale mint with a wicker basket of eggs. Anime beats as effect cards: speed lines on every climb, sparkle eyes at the comic stall, a giant sweat drop when the champion sees eggs pass him, a dramatic zoom on Vero's frown, a quiet hold on the frozen pass before Raka starts to sing.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "bakery kid who rides for comics",
+      "look": "toy Raka in a cream flared baker's smock, a navy flat cap, slit eyes, rosy cheeks, flour on one cheek"
+    },
+    {
+      "name": "Vero",
+      "role": "grim national youth champion",
+      "look": "tall toy rider in a sleek navy flared race cape, a pointed gold helmet, narrow slit eyes, a permanent frown"
+    },
+    {
+      "name": "Grandma Ines",
+      "role": "owns the bakery and the bike",
+      "look": "tiny round toy grandma in a red flared apron dress, a cream bonnet, a rolling pin"
+    },
+    {
+      "name": "Captain Bruno",
+      "role": "huge gentle club captain",
+      "look": "big toy rider in a red flared cape, a tiny gold helmet too small for his head"
+    },
+    {
+      "name": "Ota",
+      "role": "loud sprinter who talks in race commentary",
+      "look": "skinny toy rider in a gold flared cape, a red headband, wide open mouth"
+    },
+    {
+      "name": "Coach Morrow",
+      "role": "strict coach who bans smiling",
+      "look": "toy man in a grey flared tracksuit robe, a whistle, a clipboard, square glasses"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.51,
+  "scoreNotes": "Hook 8.8 (granny bike beats the champion uphill with eggs in the basket, 16 words, strong first image), twist 8.2 (the loophole is making the rival happy, planted in the silent training and the eggs), stakes 8.4 (school, friends, a big race), visual 8.6 (bakery, switchbacks, summit stall, club garage, frozen pass, finish), shareability 8.7. Joke room: eggs that never break, the coach's no-smiling rule, Ota narrating his own life, Bruno's tiny helmet, cows racing alongside, the 1903 race fact as a punchline ('one day was 471 km, nobody was smiling'), the champion trying to smile and it looking painful.",
+  "sources": [
+    {
+      "fact": "The first Tour de France, in 1903, had six stages averaging over 400 km, the last one 471 km, and riders rode on through the night.",
+      "url": "https://en.wikipedia.org/wiki/1903_Tour_de_France"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-21T07:41:00+07:00"
+}

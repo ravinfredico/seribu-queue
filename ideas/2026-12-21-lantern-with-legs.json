@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-21-lantern-with-legs",
+  "title": "I Haunted the Bulldozers",
+  "rule": "In Acorn Hills forest, raccoon dogs can turn into anything with a leaf on their head, but the moment they laugh, they pop back, and the humans are flattening the hills for a new town.",
+  "engine": "horror-lite",
+  "world": "new world",
+  "environment": "Acorn Hills in matte clay: a mossy den under giant tree roots, a clearing where the elders hold shapeshifting school with leaf piles, a hillside half cut away by clay bulldozers and orange cones, the new town's empty streets of identical boxy houses, the builders' night camp with a single swinging lamp, and a moonlit ghost parade along the ridge with floating lanterns and giant faces.",
+  "setting": "fantastical",
+  "rakaRole": "rule-breaker",
+  "opening": "hook",
+  "narration": "first person",
+  "voice": "raka",
+  "rakaVoice": "raka",
+  "pitch": "Raka is the worst shapeshifter in the forest because he always giggles halfway through. To save their hills, the elders plan the scariest night the humans have ever seen, and they need every raccoon dog, even him.",
+  "hook": "Last night I scared forty builders away. I was a paper lantern with legs.",
+  "parts": 1,
+  "partsPlan": [
+    {
+      "part": 1,
+      "hook": "Last night I scared forty builders away. I was a paper lantern with legs.",
+      "ends": "Payoff: the forest shrinks, the raccoon dogs move into town disguised as people, and the last shot shows the new mayor's hat has a leaf on top."
+    }
+  ],
+  "twist": "The ghost parade works and then backfires, because a theme park boss calls it his own advert and crowds pour in, so the raccoon dogs survive by disguising themselves as the very humans they tried to scare, and one is now running the town.",
+  "clues": [
+    "The new mayor keeps tapping the top of his hat",
+    "The theme park boss laughs a lot, then vanishes from every photo for a second",
+    "A neighbour at the town bakery always buys acorn bread",
+    "Raka's grandfather says 'not every human started out human'"
+  ],
+  "finalLine": "Some of us got very good at it.",
+  "shareReason": "For anyone whose favourite field or park became a car park, with a smile instead of a sigh.",
+  "inspiredBy": {
+    "anime": "Pom Poko (Studio Ghibli film, 1994)",
+    "beats": "Shapeshifting raccoon dogs fight a new town swallowing their hills, train the young ones, stage a huge ghost parade that a theme park owner takes credit for, and end up living disguised among humans. Raka plays a young raccoon dog. New names and a laugh-and-you-pop rule, no folklore spirits from the film, every line new, kid-safe."
+  },
+  "style": "3D clay world, designer-toy 3D characters",
+  "styleNotes": "Matte clay forest in moss green, acorn brown and dusk orange, giant clay roots, leaf piles, a cut hillside in raw ochre with orange cones, a new town in pale grey and beige, the night parade in navy and lantern gold with floating clay faces, fireflies and drifting leaves as the living layer. Raka and the raccoon dogs as chunky round toy animals with dark eye masks and fluffy striped tails, a green leaf on the head when shifting, the builders as toy figures in red flared coveralls and gold hard hats. Anime beats as effect cards: a giant sweat drop when Raka giggles mid-shift, speed lines as builders flee, sparkle eyes at the town's snack shop, a dramatic zoom on a lantern's painted face, a quiet hold on the empty hill before the turn.",
+  "cast": [
+    {
+      "name": "Raka",
+      "role": "young raccoon dog, worst shapeshifter, giggles",
+      "look": "small round toy raccoon dog with a dark eye mask, a fluffy striped tail, a green leaf on his head, rosy cheeks"
+    },
+    {
+      "name": "Granny Bramble",
+      "role": "strict shapeshifting teacher",
+      "look": "old toy raccoon dog in a cream flared shawl, round gold spectacles, a walking stick"
+    },
+    {
+      "name": "Grandpa Tumble",
+      "role": "Raka's grandfather, knows a secret about humans",
+      "look": "plump toy raccoon dog with a grey muzzle in a navy flared robe, a straw hat"
+    },
+    {
+      "name": "Pip and Pok",
+      "role": "Raka's twin cousins, shift into the same thing by mistake",
+      "look": "two tiny toy raccoon dogs with red neckerchiefs"
+    },
+    {
+      "name": "Foreman Grieg",
+      "role": "builder boss who says he is never scared",
+      "look": "toy man in red flared coveralls, a gold hard hat, a giant moustache, a clipboard"
+    },
+    {
+      "name": "Mr Gloss",
+      "role": "theme park boss who takes the credit",
+      "look": "toy man in a shiny gold flared suit, a red top hat, a too-wide smile"
+    }
+  ],
+  "assets": "code shapes",
+  "score": 8.49,
+  "scoreNotes": "Hook 8.6 (a paper lantern with legs scaring forty builders, 14 words, a clear spooky-funny first image), twist 8.3 (the parade backfires and the shapeshifters end up running the town, planted in the hat, the vanishing photos and grandpa's line), stakes 8.2 (losing home), visual 9.3 (den, school clearing, cut hill, new town, night camp, ghost parade, big toy crowds that suit smooth motion), shareability 8.5. Joke room: Raka popping back mid-shift from giggling, the twins both turning into the same teapot, a raccoon dog stuck as a vending machine, the real fact that raccoon dogs are the only canids known to hibernate ('half of our army was asleep'), the foreman's moustache flying off, Mr Gloss bowing to a crowd of ghosts.",
+  "sources": [
+    {
+      "fact": "Common raccoon dogs are the only canids known to hibernate, and their metabolism drops by about 25% while they do.",
+      "url": "https://en.wikipedia.org/wiki/Common_raccoon_dog"
+    }
+  ],
+  "language": "English",
+  "status": "new",
+  "addedBy": "idea agent",
+  "pitchedAt": "2026-12-21T07:41:00+07:00"
+}
